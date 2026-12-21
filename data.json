@@ -42464,6 +42464,39 @@
    "desc": "GPU-powered WebGL2/WebGPU framework for large-scale data visualization, with layers, views, and geospatial basemap integration; available as JS, React, and Python (pydeck).",
    "license": "MIT",
    "id": "it_c886bc92556a4af67651"
+  },
+  {
+   "name": "Optima CLI",
+   "url": "https://github.com/ArtificialAnalysis/optima",
+   "website": "https://artificialanalysis.ai/optima",
+   "cat": "ai_cli",
+   "desc": "Artificial Analysis CLI for building benchmarks from your own tasks, running model evaluations and comparing scores and costs from a terminal or coding agent.",
+   "tags": [
+    "evals",
+    "benchmarks",
+    "Artificial Analysis"
+   ],
+   "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "id": "it_cb68b9b7bb705fec5ed7"
+  },
+  {
+   "name": "Tokedex",
+   "url": "https://github.com/ArtificialAnalysis/Tokedex",
+   "website": "https://tokedex.artificialanalysis.ai/",
+   "cat": "ai_router",
+   "desc": "Open-source LLM gateway from Artificial Analysis for routing requests by benchmark scores, latency and cost, tracking token usage and managing model fallbacks.",
+   "free": "oss",
+   "license": "MIT",
+   "tags": [
+    "LLM gateway",
+    "token management",
+    "Artificial Analysis"
+   ],
+   "id": "it_28548015cdb83c4d1f25"
   }
  ]
 }

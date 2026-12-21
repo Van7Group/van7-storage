@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 1165**
+**Items in this section: 1167**
 
 ## Contents
 - [Agent Memory](#agent-memory) (75)
@@ -15,10 +15,10 @@
 - [AI Video](#ai-video) (58)
 - [API & MCP](#api--mcp) (181)
 - [Avatars & Deepfakes](#avatars--deepfakes) (11)
-- [CLI Tools](#cli-tools) (52)
+- [CLI Tools](#cli-tools) (53)
 - [Collections](#collections) (42)
 - [Local Models](#local-models) (97)
-- [Routers & Gateways](#routers--gateways) (34)
+- [Routers & Gateways](#routers--gateways) (35)
 - [Skills](#skills) (128)
 - [Voice & Transcription](#voice--transcription) (80)
 - [Other](#other) (15)
@@ -810,6 +810,7 @@
 - [OpenCode](https://opencode.ai) - Open source terminal AI coding agent supporting 75+ LLM providers.
 - [OpenCode for Termux](https://github.com/dextune/opencode-termux) - Installer: OpenCode AI coding agent on Android/Termux (aarch64); uses Android/Bionic build with pidfd_open shim, SHA-256-verified download, wrapper script; bash installer; MIT.
 - [Opencode Rune](https://github.com/anomalyco/opencode-rune) - Native desktop client (no Electron at startup) for running OpenCode AI coding sessions on macOS, Windows and Linux.
+- [Optima CLI](https://github.com/ArtificialAnalysis/optima) - Artificial Analysis CLI for building benchmarks from your own tasks, running model evaluations and comparing scores and costs from a terminal or coding agent.
 - [Pi](https://github.com/earendil-works/pi) - Minimal TypeScript coding-agent toolkit for the terminal with a TUI, branching persistent sessions and 30+ LLM providers.
 - [PiG](https://pi-in-go.dev/) - Faithful Go port of the Pi coding agent: one binary with no Node.js required, 15+ providers and Go/Rust/Python extensions.
 - [Playwright CLI](https://github.com/microsoft/playwright-cli) - CLI tool from Microsoft for controlling a browser (Playwright) from the terminal: open a page, click, fill in a form, take a screenshot, run a test. Built for AI agents
@@ -994,6 +995,7 @@
 - [Router](https://weaveos.com/products/router) - Open-source LLM router for coding agents that sends each request to the cheapest model clearing your quality bar, cutting costs 40-70%.
 - [Routerly](https://www.routerly.ai/) - Self-hosted LLM gateway routing across OpenAI, Anthropic, Gemini, Mistral and Ollama with 11 composable policies, cost tracking and no database.
 - [Switchyard](https://github.com/NVIDIA-NeMo/Switchyard) - Routes LLM traffic between OpenAI and Anthropic API formats with multi-backend routing for coding agents; Apache-2.0, Rust.
+- [Tokedex](https://github.com/ArtificialAnalysis/Tokedex) - Open-source LLM gateway from Artificial Analysis for routing requests by benchmark scores, latency and cost, tracking token usage and managing model fallbacks.
 - [treg (OpenRouter for Tools)](https://github.com/superdesigndev/treg) - OpenRouter for agent tools: one base URL and token to call thousands of pay-per-call endpoints (SEO, social, enrichment, scraping, media) plus team keys, skills and CLIs via CLI and MCP.
 - [UnoRouter](https://unorouter.com) - One key for 233+ AI models through a single OpenAI-compatible API; chat, agents and coding clients; free and paid models.
 - [WusRouter](https://wusrouter.com/) - WusRouter — free AI model gateway: access free models and integrate them into your apps through one endpoint.

@@ -5,9 +5,9 @@
 [Search the live catalog](https://van7-moldova.com/labs/catalog/) · [Import and metadata guide](docs/catalog.md)
 
 <!-- generated:summary -->
-Public catalog of **5,330 tools** across **122 categories** for AI agents and automation.
+Public catalog of **5,332 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-5330-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-5332-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 <!-- end:summary -->
 
 Catalog data: CC0-1.0.
@@ -40,7 +40,7 @@ Raw URLs to fetch:
 <!-- generated:sections -->
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1165 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1167 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 318 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 473 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 151 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
@@ -61,10 +61,10 @@ Raw URLs to fetch:
 ## Free and open-source picks
 
 <!-- generated:pricing -->
-[996 entries](catalog/free.md) have a tag based on their description.
+[997 entries](catalog/free.md) have a tag based on their description.
 
 - `free` (41) requires no key, account or payment card.
-- `oss` (818) covers open source, open weights and self-hosted tools.
+- `oss` (819) covers open source, open weights and self-hosted tools.
 - `freemium` (137) offers a free tier alongside paid plans.
 
 An untagged entry has no recorded pricing information.
@@ -82,6 +82,8 @@ An untagged entry has no recorded pricing information.
 ## Recently added
 
 <!-- generated:recent -->
+- [Tokedex](https://github.com/ArtificialAnalysis/Tokedex) - Open-source LLM gateway from Artificial Analysis for routing requests by benchmark scores, latency and cost, tracking token usage and managing model fallbacks.
+- [Optima CLI](https://github.com/ArtificialAnalysis/optima) - Artificial Analysis CLI for building benchmarks from your own tasks, running model evaluations and comparing scores and costs from a terminal or coding agent.
 - [deck.gl](https://github.com/visgl/deck.gl) - GPU-powered WebGL2/WebGPU framework for large-scale data visualization, with layers, views, and geospatial basemap integration; available as JS, React, and Python (pydeck).
 - [Image Toolbox](https://github.com/T8RIN/ImageToolbox) - Android image manipulation app with crop, filters, OCR, background removal, upscaling, and format conversion, built with Kotlin and Jetpack Compose.
 - [FilmCraft](https://github.com/storytold/filmcraft) - Nonlinear video editor written in Rust, part of the ArtCraft suite.
@@ -95,8 +97,6 @@ An untagged entry has no recorded pricing information.
 - [Marko](https://github.com/marko-js/marko) - HTML-based framework for building interactive web applications with server and client rendering.
 - [lsd](https://github.com/lsd-rs/lsd) - lsd is a Rust rewrite of GNU ls adding colors, icons, tree-view, and formatting options for terminal file listing.
 - [OpenIDEA](https://github.com/l0ng-ai/openidea) - OpenIDEA: a cross-platform IDE rebuilt in Rust (Tauri) with IntelliJ-style keymap, editor, debugger, Git, terminal, database and HTTP clients for 60+ languages.
-- [iii](https://github.com/iii-hq/iii) - Runtime and SDKs for connecting services and agents through event-driven functions. Engine and SDK licenses differ.
-- [frp](https://github.com/fatedier/frp) - Fast reverse proxy to expose local servers behind NAT or firewall to the internet; supports TCP, UDP, HTTP, HTTPS, and P2P connect mode.
 <!-- end:recent -->
 
 ## How to read an entry

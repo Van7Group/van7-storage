@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 5330,
+ "items_total": 5332,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 1165,
+   "count": 1167,
    "subsections": [
     {
      "id": "ai_memory",
@@ -53,7 +53,7 @@
     {
      "id": "ai_cli",
      "name": "CLI Tools",
-     "count": 52
+     "count": 53
     },
     {
      "id": "ai_lists",
@@ -68,7 +68,7 @@
     {
      "id": "ai_router",
      "name": "Routers & Gateways",
-     "count": 34
+     "count": 35
     },
     {
      "id": "ai_skills",

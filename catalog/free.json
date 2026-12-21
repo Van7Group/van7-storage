@@ -1,10 +1,10 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "count": 996,
+ "count": 997,
  "by_tag": {
   "free": 41,
-  "oss": 818,
+  "oss": 819,
   "freemium": 137
  },
  "items": [
@@ -8072,6 +8072,21 @@
    "cat": "design",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_28548015cdb83c4d1f25",
+   "name": "Tokedex",
+   "url": "https://github.com/ArtificialAnalysis/Tokedex",
+   "desc": "Open-source LLM gateway from Artificial Analysis for routing requests by benchmark scores, latency and cost, tracking token usage and managing model fallbacks.",
+   "cat": "ai_router",
+   "free": "oss",
+   "website": "https://tokedex.artificialanalysis.ai/",
+   "tags": [
+    "LLM gateway",
+    "token management",
+    "Artificial Analysis"
+   ],
+   "license": "MIT"
   },
   {
    "id": "it_17927071830885",
