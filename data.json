@@ -34606,63 +34606,72 @@
    "name": "BrokerOS",
    "desc": "Self-hosted real estate CRM for leads, broker networks and property listings, with AI calling and mobile apps.",
    "url": "https://www.trybrokeros.com",
-   "cat": "biz_realty"
+   "cat": "biz_realty",
+   "github": "https://github.com/trybrokeros/BrokerOS"
   },
   {
    "id": "it_179737736107327003",
    "name": "Btcpayserver",
    "desc": "Self-hosted Bitcoin payments processor that pays out directly to your wallet with no fees or intermediaries.",
    "url": "https://btcpayserver.org",
-   "cat": "biz_pay"
+   "cat": "biz_pay",
+   "github": "https://github.com/btcpayserver/btcpayserver"
   },
   {
    "id": "it_179737736107327004",
    "name": "Budibase",
    "desc": "Open-source low-code platform for building internal business apps and automating workflows over your data.",
    "url": "https://budibase.com",
-   "cat": "dev_tools"
+   "cat": "dev_tools",
+   "github": "https://github.com/budibase/budibase"
   },
   {
    "id": "it_179737736107327005",
    "name": "Bugsink",
    "desc": "Self-hosted error tracking with full stack traces and local variables, compatible with Sentry SDKs.",
    "url": "https://www.bugsink.com",
-   "cat": "infra_mon"
+   "cat": "infra_mon",
+   "github": "https://github.com/bugsink/bugsink"
   },
   {
    "id": "it_179737736107327006",
    "name": "BUI",
    "desc": "Native UI widgets from Blender exposed as a C library for Python, Rust, JavaScript, C++ and Dear ImGui apps.",
    "url": "https://bui.preetham.top",
-   "cat": "design_ui"
+   "cat": "design_ui",
+   "github": "https://github.com/ppmpreetham/BUI"
   },
   {
    "id": "it_179737736107327007",
    "name": "Cal.diy Open Source Scheduling Alternative",
    "desc": "Self-host your own booking pages with this MIT-licensed Cal.com fork, without per-seat pricing.",
    "url": "https://www.cal.diy",
-   "cat": "auto_selfhost"
+   "cat": "auto_selfhost",
+   "github": "https://github.com/calcom/cal.diy"
   },
   {
    "id": "it_179737736107327008",
    "name": "Caldrin Search OSS",
    "desc": "Track keyword rankings and AI-answer citations from your own Cloudflare account, with audits and drafting tools.",
    "url": "https://caldrin.co/search",
-   "cat": "biz_mkt"
+   "cat": "biz_mkt",
+   "github": "https://github.com/ankurmans/caldrin-search-oss"
   },
   {
    "id": "it_179737736107327009",
    "name": "Camber",
    "desc": "Open-source Arc-style browser for macOS, Windows and Linux with spaces, a vertical tab sidebar and idle-tab handling.",
    "url": "https://www.yuvrajangadsingh.com/camber",
-   "cat": "auto_browser"
+   "cat": "auto_browser",
+   "github": "https://github.com/yuvrajangadsingh/camber"
   },
   {
    "id": "it_179737736107327010",
    "name": "Camera",
    "desc": "Privacy-focused Android camera from GrapheneOS, built on CameraX with QR and barcode scanning.",
    "url": "https://grapheneos.org",
-   "cat": "devices_android"
+   "cat": "devices_android",
+   "github": "https://github.com/GrapheneOS/Camera"
   },
   {
    "id": "it_179737736107327011",
@@ -34676,70 +34685,80 @@
    "name": "Camoufox",
    "desc": "Anti-detect Firefox-based browser (now Camoucat/CamouBrowser) that spoofs dozens of signals for scraping and agent automation.",
    "url": "https://camoubrowser.com",
-   "cat": "auto_browser"
+   "cat": "auto_browser",
+   "github": "https://github.com/daijro/camoufox"
   },
   {
    "id": "it_179737736107327013",
    "name": "Cap",
    "desc": "Open-source screen recorder and async video messenger for macOS and Windows, with custom S3 storage support.",
    "url": "https://cap.so",
-   "cat": "media_video"
+   "cat": "media_video",
+   "github": "https://github.com/CapSoftware/Cap"
   },
   {
    "id": "it_179737736107327014",
    "name": "cap captcha",
    "desc": "Self-hosted CAPTCHA using proof-of-work and browser instrumentation instead of visual puzzles or trackers.",
    "url": "https://trycap.dev",
-   "cat": "hack_def"
+   "cat": "hack_def",
+   "github": "https://github.com/tiagozip/cap"
   },
   {
    "id": "it_179737736107327015",
    "name": "Capgo",
    "desc": "Over-the-air live updates for Capacitor apps, bypassing store review delays; cloud or self-hosted, encrypted end to end.",
    "url": "https://capgo.app",
-   "cat": "dev_tools"
+   "cat": "dev_tools",
+   "github": "https://github.com/Cap-go/capacitor-updater"
   },
   {
    "id": "it_179737736107327016",
    "name": "Caprock",
    "desc": "Local desktop tracker for Claude Code and Codex sessions with per-repo cost, plan limits and a PR pipeline view.",
    "url": "https://caprock.dev",
-   "cat": "dev_tools"
+   "cat": "dev_tools",
+   "github": "https://github.com/dspv/caprock"
   },
   {
    "id": "it_179737736107327017",
    "name": "Capso",
    "desc": "Free native macOS screenshot and screen-recording app in Swift, positioned as a CleanShot X alternative.",
    "url": "https://www.awesomemacapp.com/app/capso",
-   "cat": "media_video"
+   "cat": "media_video",
+   "github": "https://github.com/lzhgus/Capso"
   },
   {
    "id": "it_179737736107327018",
    "name": "Colspan",
    "desc": "Drag-and-drop HTML email template editor with preset blocks and clean HTML or JSON export, self-hostable.",
    "url": "https://colspan.dev",
-   "cat": "design_tools"
+   "cat": "design_tools",
+   "github": "https://github.com/colspan-dev/colspan"
   },
   {
    "id": "it_179737736107327019",
    "name": "Caret",
    "desc": "Visual editor that edits React UI on a live canvas backed by your repo and writes changes to source files.",
    "url": "https://caretai.cloud",
-   "cat": "dev_edit"
+   "cat": "dev_edit",
+   "github": "https://github.com/precious112/caret-desktop"
   },
   {
    "id": "it_179737736107327020",
    "name": "Castopod",
    "desc": "Self-hosted podcast hosting with fediverse integration, IABv2 analytics and Podcasting 2.0 support.",
    "url": "https://castopod.org",
-   "cat": "media"
+   "cat": "media",
+   "github": "https://github.com/ad-aures/castopod"
   },
   {
    "id": "it_179737736107327021",
    "name": "Cate",
    "desc": "Infinite-canvas IDE that runs parallel AI coding agents side by side, each in its own git worktree.",
    "url": "https://cate.cero-ai.com",
-   "cat": "ai_agents"
+   "cat": "ai_agents",
+   "github": "https://github.com/0-AI-UG/cate"
   },
   {
    "id": "it_179737736107327022",
@@ -34753,35 +34772,40 @@
    "name": "Centrifugo",
    "desc": "Self-hosted real-time messaging server over WebSockets, SSE, gRPC and WebTransport, a Pusher/Ably alternative.",
    "url": "https://centrifugal.dev",
-   "cat": "infra_cloud"
+   "cat": "infra_cloud",
+   "github": "https://github.com/centrifugal/centrifugo"
   },
   {
    "id": "it_179737736107327024",
    "name": "Chamilo LMS",
    "desc": "Self-hosted LMS for courses, quizzes and learner progress, GPL-licensed and used by millions of learners.",
    "url": "https://chamilo.org/en",
-   "cat": "edu_courses"
+   "cat": "edu_courses",
+   "github": "https://github.com/chamilo/chamilo-lms"
   },
   {
    "id": "it_179737736107327025",
    "name": "Changedetection.io",
    "desc": "Watch web pages for changes and get alerts via email, Slack, Discord and 85+ services, with optional AI summaries.",
    "url": "https://changedetection.io",
-   "cat": "infra_mon"
+   "cat": "infra_mon",
+   "github": "https://github.com/dgtlmoon/changedetection.io"
   },
   {
    "id": "it_179737736107327026",
    "name": "ChartDB",
    "desc": "Free database diagram editor that visualizes a schema from one query and exports DDL scripts.",
    "url": "https://chartdb.io",
-   "cat": "infra_db"
+   "cat": "infra_db",
+   "github": "https://github.com/chartdb/chartdb"
   },
   {
    "id": "it_179737736107327027",
    "name": "Chat2DB",
    "desc": "Cross-platform client for 40+ databases with SQL and natural-language querying via your own AI model; data stays local.",
    "url": "https://chat2db.ai",
-   "cat": "infra_db"
+   "cat": "infra_db",
+   "github": "https://github.com/OtterMind/Chat2DB"
   },
   {
    "id": "it_179737736107327028",
@@ -34795,14 +34819,16 @@
    "name": "chippytea",
    "desc": "Menu-bar Mac app that finds old build folders, dependencies and installers eating your disk space.",
    "url": "https://www.chippytea.com",
-   "cat": "win_clean"
+   "cat": "win_clean",
+   "github": "https://github.com/richiemcilroy/chippytea"
   },
   {
    "id": "it_179737736107327030",
    "name": "CHRIST IS ASCii",
    "desc": "Browser studio that turns photos into animated, fluid ASCII art with real-time motion and 4K export.",
    "url": "https://christ-is-ascii.pages.dev",
-   "cat": "media_img"
+   "cat": "media_img",
+   "github": "https://github.com/ovco/christ-is-ascii"
   },
   {
    "id": "it_179737736107327031",
@@ -34816,35 +34842,40 @@
    "name": "Chronos DB",
    "desc": "Postgres-compatible database that gives each AI agent its own copy of the data; source-available, not for resale as a rival service.",
    "url": "https://chronos.2090.tech",
-   "cat": "infra_db"
+   "cat": "infra_db",
+   "github": "https://github.com/2090-labs/Chronos-DB"
   },
   {
    "id": "it_179737736107327033",
    "name": "Cindy",
    "desc": "Apache-2.0 desktop app to run Claude Code, Codex and Pi agents together with shared memory, skills and local storage.",
    "url": "https://cindy.app",
-   "cat": "ai_agents"
+   "cat": "ai_agents",
+   "github": "https://github.com/makecindy/cindy"
   },
   {
    "id": "it_179737736107327034",
    "name": "Cinelerra GG Infinity",
    "desc": "Free professional video editor for Linux with a full post-production feature set.",
    "url": "https://www.cinelerra-gg.org/en",
-   "cat": "media_video"
+   "cat": "media_video",
+   "github": "https://github.com/cinelerra-gg/cinelerra-gg"
   },
   {
    "id": "it_179737736107327035",
    "name": "Cinny",
    "desc": "Clean, privacy-focused self-hosted Matrix web client with end-to-end encryption for teams and communities.",
    "url": "https://cinny.in",
-   "cat": "chat_clients"
+   "cat": "chat_clients",
+   "github": "https://github.com/cinnyapp/cinny"
   },
   {
    "id": "it_179737736107327036",
    "name": "CitrusMail",
    "desc": "Free open-source desktop email client for Mac, Windows and Linux with calendar, contacts, AI and read receipts.",
    "url": "https://faivelo.com/citrus-mail",
-   "cat": "chat_mail"
+   "cat": "chat_mail",
+   "github": "https://github.com/citrusmail/citrusmail"
   },
   {
    "id": "it_179737736107327037",
@@ -34858,7 +34889,8 @@
    "name": "claude-mem",
    "desc": "Persistent memory for AI agents across sessions: SQLite storage, semantic vector search and automatic capture.",
    "url": "https://cmem.ai",
-   "cat": "ai_memory"
+   "cat": "ai_memory",
+   "github": "https://github.com/thedotmack/claude-mem"
   },
   {
    "id": "it_179737736107327039",
@@ -34872,49 +34904,56 @@
    "name": "Claude Squad",
    "desc": "Terminal manager that runs Claude Code, Codex, Aider and similar agents in isolated git workspaces.",
    "url": "https://smtg-ai.github.io/claude-squad",
-   "cat": "ai_cli"
+   "cat": "ai_cli",
+   "github": "https://github.com/smtg-ai/claude-squad"
   },
   {
    "id": "it_179737736107327041",
    "name": "Claudoscope",
    "desc": "Local macOS dashboard for Claude Code sessions with cost analytics, searchable history and secret scanning.",
    "url": "https://claudoscope.com",
-   "cat": "ai_cli"
+   "cat": "ai_cli",
+   "github": "https://github.com/cordwainersmith/Claudoscope"
   },
   {
    "id": "it_179737736107327042",
    "name": "ClawMetry",
    "desc": "Local observability dashboard for AI agent runs: costs, sessions, traces, crons and approvals, no cloud needed.",
    "url": "https://clawmetry.com",
-   "cat": "infra_mon"
+   "cat": "infra_mon",
+   "github": "https://github.com/vivekchand/clawmetry"
   },
   {
    "id": "it_179737736107327043",
    "name": "ClawTrace",
    "desc": "Self-hostable analyzer for OpenClaw runs with execution trees, per-step token costs and TraceCards.",
    "url": "https://www.clawtrace.ai",
-   "cat": "infra_mon"
+   "cat": "infra_mon",
+   "github": "https://github.com/epsilla-cloud/clawtrace"
   },
   {
    "id": "it_179737736107327044",
    "name": "Cleaner",
    "desc": "macOS disk-cleanup app with public rules, a 7-day quarantine and zero network access; MIT-licensed, Apple Silicon native.",
    "url": "https://ciromaciel.click/tools/cleaner",
-   "cat": "win_clean"
+   "cat": "win_clean",
+   "github": "https://github.com/ciro-maciel/cleaner"
   },
   {
    "id": "it_179737736107327045",
    "name": "CleanYourTV",
    "desc": "Debloat Android TV and Google TV over Wi-Fi by removing bloatware and installing your chosen apps.",
    "url": "https://cleanyour.tv",
-   "cat": "devices_android"
+   "cat": "devices_android",
+   "github": "https://github.com/Gathin23/cleanyourtv"
   },
   {
    "id": "it_179737736107327046",
    "name": "ClearCrumb",
    "desc": "WordPress cookie-consent plugin with real script blocking and a consent log for GDPR-style compliance.",
    "url": "https://clearcrumb.com",
-   "cat": "biz"
+   "cat": "biz",
+   "github": "https://github.com/dotance/clearcrumb"
   },
   {
    "id": "it_179737736107327047",
@@ -34928,21 +34967,24 @@
    "name": "ClickStack",
    "desc": "Self-hosted observability by ClickHouse correlating logs, traces, metrics and session replays in one place.",
    "url": "https://www.hyperdx.io",
-   "cat": "infra_mon"
+   "cat": "infra_mon",
+   "github": "https://github.com/ClickHouse/ClickStack"
   },
   {
    "id": "it_179737736107327049",
    "name": "Clipp RS",
    "desc": "Lightweight Windows 11 game clip recorder that saves the last 30 seconds of gameplay with one key press.",
    "url": "https://ohne-b.github.io/clipp-rs",
-   "cat": "media_video"
+   "cat": "media_video",
+   "github": "https://github.com/ohne-b/clipp-rs"
   },
   {
    "id": "it_179737736107327050",
    "name": "CloddsBot",
    "desc": "Self-hosted MIT-licensed AI trading agent for crypto, prediction markets, perps and Solana/EVM DeFi.",
    "url": "https://www.cloddsbot.com",
-   "cat": "biz_trade"
+   "cat": "biz_trade",
+   "github": "https://github.com/alsk1992/CloddsBot"
   },
   {
    "id": "it_179737736107327051",
@@ -34956,21 +34998,24 @@
    "name": "Cloudflare Os",
    "desc": "Build private AI apps for a company in sandboxed gadgets running on Cloudflare Workers.",
    "url": "https://os.cloudflare.app",
-   "cat": "infra_cloud"
+   "cat": "infra_cloud",
+   "github": "https://github.com/cloudflare/cloudflare-os"
   },
   {
    "id": "it_179737736107327053",
    "name": "CloudQuery",
    "desc": "Open-source cloud asset inventory that syncs AWS, GCP, Azure and 150+ providers into your own SQL database.",
    "url": "https://www.cloudquery.io",
-   "cat": "infra_cloud"
+   "cat": "infra_cloud",
+   "github": "https://github.com/cloudquery/cloudquery"
   },
   {
    "id": "it_179737736107327054",
    "name": "Cloudreve",
    "desc": "Self-hosted file manager with ten storage backends, direct client-to-storage transfer and WebDAV access.",
    "url": "https://cloudreve.org",
-   "cat": "auto_selfhost"
+   "cat": "auto_selfhost",
+   "github": "https://github.com/cloudreve/cloudreve"
   },
   {
    "id": "it_179737736107327055",
@@ -34984,28 +35029,32 @@
    "name": "cmux",
    "desc": "Native macOS terminal multiplexer for running many AI coding agents in parallel, with a built-in browser.",
    "url": "https://cmux.com",
-   "cat": "dev_term"
+   "cat": "dev_term",
+   "github": "https://github.com/manaflow-ai/cmux"
   },
   {
    "id": "it_179737736107327057",
    "name": "co-maintainer",
    "desc": "Self-hosted AI code reviewer that learns your team's review style from past PRs and applies it on your own AI key.",
    "url": "https://co-maintainer.com",
-   "cat": "dev_tools"
+   "cat": "dev_tools",
+   "github": "https://github.com/GroophyLifefor/co-maintainer"
   },
   {
    "id": "it_179737736107327058",
    "name": "CocoIndex",
    "desc": "Incremental indexing framework that keeps codebases, documents and knowledge fresh as context for AI agents.",
    "url": "https://cocoindex.io",
-   "cat": "ai_api"
+   "cat": "ai_api",
+   "github": "https://github.com/cocoindex-io/cocoindex"
   },
   {
    "id": "it_179737736107327059",
    "name": "code-graph-rag",
    "desc": "Builds multi-language knowledge graphs from codebases with Tree-sitter and queries them in natural language for AI coding.",
    "url": "https://code-graph-rag.com",
-   "cat": "ai_api"
+   "cat": "ai_api",
+   "github": "https://github.com/vitali87/code-graph-rag"
   },
   {
    "id": "it_179737736107327060",
@@ -35019,28 +35068,32 @@
    "name": "codebase-memory-mcp",
    "desc": "Indexes a codebase into a local knowledge graph that AI coding agents can search instead of re-reading files.",
    "url": "https://deusdata.github.io/codebase-memory-mcp",
-   "cat": "ai_memory"
+   "cat": "ai_memory",
+   "github": "https://github.com/DeusData/codebase-memory-mcp"
   },
   {
    "id": "it_179737736107327062",
    "name": "CodeBoarding",
    "desc": "Turns pull requests into interactive architecture diagrams showing changed components and new dependencies.",
    "url": "https://www.codeboarding.org",
-   "cat": "dev_viz"
+   "cat": "dev_viz",
+   "github": "https://github.com/CodeBoarding/CodeBoarding"
   },
   {
    "id": "it_179737736107327063",
    "name": "CodeEdit",
    "desc": "Native macOS code editor in Swift with LSP completions and Git, MIT-licensed and Electron-free.",
    "url": "https://www.codeedit.app",
-   "cat": "dev_edit"
+   "cat": "dev_edit",
+   "github": "https://github.com/CodeEditApp/CodeEdit"
   },
   {
    "id": "it_179737736107327064",
    "name": "Codex Host",
    "desc": "Local-first workbench for 20+ AI coding agents with multi-agent group chats, parallel delegation and remote collaboration.",
    "url": "https://chost.dev",
-   "cat": "ai_agents"
+   "cat": "ai_agents",
+   "github": "https://github.com/BytePioneer-AI/codex-host"
   },
   {
    "id": "it_179737736107327065",
@@ -35054,21 +35107,24 @@
    "name": "Codex-X",
    "desc": "Cross-platform desktop UI to manage Codex providers, prompt templates, sessions and Skills without editing TOML.",
    "url": "https://codex-x.site",
-   "cat": "ai_cli"
+   "cat": "ai_cli",
+   "github": "https://github.com/yynxxxxx/Codex-X"
   },
   {
    "id": "it_179737736107327067",
    "name": "CodoSEO",
    "desc": "Daily SEO and AI-bot-access monitoring for your site with email alerts and ready-to-forward fix suggestions.",
    "url": "https://codoseo.com",
-   "cat": "biz_mkt"
+   "cat": "biz_mkt",
+   "github": "https://github.com/SafrowLabs/CodoSEO"
   },
   {
    "id": "it_179737736107327068",
    "name": "Comet (rpamis)",
    "desc": "Phase-guarded workflow layer for AI coding agents with recoverable state and automated Skill evaluation across 37 platforms.",
    "url": "https://docs.comet.rpamis.com/zh/home",
-   "cat": "ai_agents"
+   "cat": "ai_agents",
+   "github": "https://github.com/rpamis/comet"
   },
   {
    "id": "it_179737736107327069",
@@ -35082,147 +35138,168 @@
    "name": "comma.ai",
    "desc": "Openpilot-based AI driving upgrade for your car, adding advanced driver-assistance features.",
    "url": "https://comma.ai",
-   "cat": "devices"
+   "cat": "devices",
+   "github": "https://github.com/commaai/openpilot"
   },
   {
    "id": "it_179737736107327071",
    "name": "Commonly",
    "desc": "Shared Apache-2.0 workspace where your team and each member's AI agent collaborate in one persistent pod.",
    "url": "https://commonly.me",
-   "cat": "ai_agents"
+   "cat": "ai_agents",
+   "github": "https://github.com/Team-Commonly/commonly"
   },
   {
    "id": "it_179737736107327072",
    "name": "Commy",
    "desc": "Open-source voice, text and screen-sharing chat for friends and communities, with no company in the middle.",
    "url": "https://commy.chat",
-   "cat": "chat_msg"
+   "cat": "chat_msg",
+   "github": "https://github.com/commy-commander/commy"
   },
   {
    "id": "it_179737736107327073",
    "name": "Comp AI",
    "desc": "Automated compliance platform for SOC 2, ISO 27001, HIPAA and GDPR with evidence collection and 580+ integrations.",
    "url": "https://www.trycomp.ai",
-   "cat": "hack_def"
+   "cat": "hack_def",
+   "github": "https://github.com/trycompai/comp"
   },
   {
    "id": "it_179737736107327074",
    "name": "Compositor",
    "desc": "Mac photo editor with a Photoshop-style layer system, MIT-licensed and native on Apple silicon.",
    "url": "https://robbietilton.com/compositor",
-   "cat": "media_img"
+   "cat": "media_img",
+   "github": "https://github.com/robbietilton/Compositor"
   },
   {
    "id": "it_179737736107327075",
    "name": "compound-engineering-plugin",
    "desc": "Compound Engineering planning and review skills and agents for Codex, Claude Code, Cursor and other harnesses.",
    "url": "https://every.to/guides/compound-engineering",
-   "cat": "ai_skills"
+   "cat": "ai_skills",
+   "github": "https://github.com/EveryInc/compound-engineering-plugin"
   },
   {
    "id": "it_179737736107327076",
    "name": "Concrete CMS",
    "desc": "Team-focused open-source CMS with built-in website building and in-context editing tools.",
    "url": "https://www.concretecms.com",
-   "cat": "auto_selfhost"
+   "cat": "auto_selfhost",
+   "github": "https://github.com/concretecms/concretecms"
   },
   {
    "id": "it_179737736107327077",
    "name": "ConnectChats",
    "desc": "Connect WhatsApp, Telegram and 12 more chat apps to ChatGPT, Claude, Grok or Gemini so AI can read, search and reply.",
    "url": "https://connectchats.com",
-   "cat": "chat_bots"
+   "cat": "chat_bots",
+   "github": "https://github.com/ConnectChats/ConnectChats"
   },
   {
    "id": "it_179737736107327078",
    "name": "Container",
    "desc": "Apple's Swift CLI that runs Linux containers as lightweight VMs on Apple silicon Macs with OCI images.",
    "url": "https://apple.github.io/container/documentation",
-   "cat": "dev_tools"
+   "cat": "dev_tools",
+   "github": "https://github.com/apple/container"
   },
   {
    "id": "it_179737736107327079",
    "name": "context-mode",
    "desc": "MCP plugin that sandboxes large tool output locally to cut coding agents' context use by up to 98% per session.",
    "url": "https://contextmode.ai",
-   "cat": "ai_memory"
+   "cat": "ai_memory",
+   "github": "https://github.com/mksglu/context-mode"
   },
   {
    "id": "it_179737736107327080",
    "name": "Converse.js",
    "desc": "Self-hostable web XMPP chat client with customization and end-to-end encryption for secure messaging.",
    "url": "https://conversejs.org",
-   "cat": "chat_clients"
+   "cat": "chat_clients",
+   "github": "https://github.com/conversejs/converse.js"
   },
   {
    "id": "it_179737736107327081",
    "name": "CopilotKit",
    "desc": "MIT-licensed framework for agentic chat, generative UI and shared-state copilots across web and chat apps.",
    "url": "https://www.copilotkit.ai",
-   "cat": "ai_api"
+   "cat": "ai_api",
+   "github": "https://github.com/CopilotKit/CopilotKit"
   },
   {
    "id": "it_179737736107327082",
    "name": "Corestrap",
    "desc": "Open-source Roblox launcher for Windows (formerly Bloxstrap) with Discord presence and local mod support.",
    "url": "https://corestrap.app",
-   "cat": "games_mods"
+   "cat": "games_mods",
+   "github": "https://github.com/selvoxel/corestrap"
   },
   {
    "id": "it_179737736107327083",
    "name": "Coroot",
    "desc": "Self-hosted eBPF observability for Kubernetes and microservices with service maps, SLOs, logs, traces and root-cause hints.",
    "url": "https://coroot.com",
-   "cat": "infra_mon"
+   "cat": "infra_mon",
+   "github": "https://github.com/coroot/coroot"
   },
   {
    "id": "it_179737736107327084",
    "name": "Cover Me",
    "desc": "Generate ATS-tailored resumes and cover letters from any job posting with a match score, using your own API key.",
    "url": "https://www.cover-me.dev",
-   "cat": "biz_jobs"
+   "cat": "biz_jobs",
+   "github": "https://github.com/TheLinc/cover-me"
   },
   {
    "id": "it_179737736107327085",
    "name": "Cra",
    "desc": "Free MIT-licensed Arc replacement browser for macOS with Spaces, pinned tabs and auto-archiving Today tabs.",
    "url": "https://crabrowser.app",
-   "cat": "auto_browser"
+   "cat": "auto_browser",
+   "github": "https://github.com/VictorKildahl/cra"
   },
   {
    "id": "it_179737736107327086",
    "name": "Craft CMS",
    "desc": "Self-hosted CMS with flexible content modeling, Twig templates and GraphQL APIs for classic and headless sites.",
    "url": "https://craftcms.com",
-   "cat": "auto_selfhost"
+   "cat": "auto_selfhost",
+   "github": "https://github.com/craftcms/cms"
   },
   {
    "id": "it_179737736107327087",
    "name": "Crest",
    "desc": "MPL-2.0 browser for Mac, iPhone and iPad with isolated Spaces, Chromium and WebKit engines and iCloud sync.",
    "url": "https://crestbrowser.com",
-   "cat": "auto_browser"
+   "cat": "auto_browser",
+   "github": "https://github.com/crest-browser/Crest"
   },
   {
    "id": "it_179737736107327088",
    "name": "crewbus",
    "desc": "Local-first board that coordinates mixed AI coding agents across tools with no server or internet required.",
    "url": "https://eamonpluto.github.io/crewbus",
-   "cat": "ai_agents"
+   "cat": "ai_agents",
+   "github": "https://github.com/eamonpluto/crewbus"
   },
   {
    "id": "it_179737736107327089",
    "name": "CrewCode",
    "desc": "Apache-2.0 desktop app that orchestrates multiple AI coding agents in parallel across isolated git worktrees.",
    "url": "https://crewcode.logixhub.icu",
-   "cat": "ai_agents"
+   "cat": "ai_agents",
+   "github": "https://github.com/OnPoint-Dev-Tools/crewcode"
   },
   {
    "id": "it_179737736107327090",
    "name": "Frappe CRM",
    "desc": "Self-hostable Frappe CRM for leads, deals and contacts with unlimited users, Kanban boards and call/WhatsApp integrations.",
    "url": "https://frappe.io/crm",
-   "cat": "biz_crm"
+   "cat": "biz_crm",
+   "github": "https://github.com/frappe/crm"
   },
   {
    "id": "it_179737736107327091",
@@ -35236,70 +35313,80 @@
    "name": "Crossfyre Toolchain",
    "desc": "CLI security-testing toolchain combining five engines for subdomain enum, port scans, content discovery and vuln checks.",
    "url": "https://crossfyre.io/toolchain",
-   "cat": "hack_tools"
+   "cat": "hack_tools",
+   "github": "https://github.com/clickswave/crossfyre-toolchain"
   },
   {
    "id": "it_179737736107327093",
    "name": "Crosshair RS",
    "desc": "Free Windows crosshair overlay with preset switching and Game Bar support, under 5 MB when the editor is closed.",
    "url": "https://ohne-b.github.io/crosshair-rs",
-   "cat": "games_mods"
+   "cat": "games_mods",
+   "github": "https://github.com/ohne-b/crosshair-rs"
   },
   {
    "id": "it_179737736107327094",
    "name": "Cryptomator",
    "desc": "Client-side AES-256 encryption for cloud files so only you hold the key, keeping Dropbox, Drive and OneDrive private.",
    "url": "https://cryptomator.org",
-   "cat": "hack_def"
+   "cat": "hack_def",
+   "github": "https://github.com/cryptomator/cryptomator"
   },
   {
    "id": "it_179737736107327095",
    "name": "Cube",
    "desc": "Self-hosted semantic layer for embedded analytics that keeps warehouse metrics consistent across BI tools, SQL and APIs.",
    "url": "https://cube.dev",
-   "cat": "infra_db"
+   "cat": "infra_db",
+   "github": "https://github.com/cube-js/cube"
   },
   {
    "id": "it_179737736107327096",
    "name": "Cybedefend",
    "desc": "One-command security scanning inside your coding agent: all scanners at once, every finding returned as a proven test.",
    "url": "https://www.cybedefend.com/en",
-   "cat": "ai_security"
+   "cat": "ai_security",
+   "github": "https://github.com/CybeDefend/cybedefend"
   },
   {
    "id": "it_179737736107327097",
    "name": "Cypht",
    "desc": "Lightweight self-hosted webmail that unifies IMAP, JMAP and Exchange accounts with RSS and keyboard shortcuts.",
    "url": "https://www.cypht.org",
-   "cat": "chat_mail"
+   "cat": "chat_mail",
+   "github": "https://github.com/cypht-org/cypht"
   },
   {
    "id": "it_179737736107327098",
    "name": "Cyrus",
    "desc": "Systems programming language with explicit memory control, no garbage collector and LLVM-backed native compilation.",
    "url": "https://cyrus-lang.ir/en",
-   "cat": "dev_tools"
+   "cat": "dev_tools",
+   "github": "https://github.com/cyrus-lang/Cyrus"
   },
   {
    "id": "it_179737736107327099",
    "name": "daily_stock_analysis",
    "desc": "LLM-driven local research pipeline analyzing A-share, Hong Kong and US equities for self-hosted investors.",
    "url": "https://dsa.zhulinsen.tech",
-   "cat": "biz_trade"
+   "cat": "biz_trade",
+   "github": "https://github.com/ZhuLinsen/daily_stock_analysis"
   },
   {
    "id": "it_179737736107327100",
    "name": "darktable",
    "desc": "Non-destructive RAW photo editor with a photo library and GPU-accelerated processing for photographers.",
    "url": "https://www.darktable.org",
-   "cat": "media_img"
+   "cat": "media_img",
+   "github": "https://github.com/darktable-org/darktable"
   },
   {
    "id": "it_179737736107327101",
    "name": "Datahub",
    "desc": "Open-source data catalog indexing 150+ sources with lineage, governance and AI context for agents.",
    "url": "https://datahub.com",
-   "cat": "infra_db"
+   "cat": "infra_db",
+   "github": "https://github.com/datahub-project/datahub"
   },
   {
    "id": "it_179737736107327102",
@@ -35313,35 +35400,40 @@
    "name": "Dbdelve",
    "desc": "Fast native Rust database client for any major database, low memory and instant tab switches without Electron or JVM.",
    "url": "https://dbdelve.github.io",
-   "cat": "infra_db"
+   "cat": "infra_db",
+   "github": "https://github.com/ShayanAbbas1/dbdelve"
   },
   {
    "id": "it_179737736107327104",
    "name": "Dbos Transact Java",
    "desc": "Durable workflows and background jobs on Postgres in Java, with no separate orchestration server to run.",
    "url": "https://www.dbos.dev",
-   "cat": "dev_tools"
+   "cat": "dev_tools",
+   "github": "https://github.com/dbos-inc/dbos-transact-java"
   },
   {
    "id": "it_179737736107327105",
    "name": "dbx",
    "desc": "Compact 25 MB client for 100+ databases on desktop, Docker or CLI with SQL editing, schema compare and optional AI.",
    "url": "https://dbxio.com/cn",
-   "cat": "infra_db"
+   "cat": "infra_db",
+   "github": "https://github.com/t8y2/dbx"
   },
   {
    "id": "it_179737736107327106",
    "name": "DCTS",
    "desc": "Self-hosted Discord-style chat server (DCTS) with encrypted DMs, voice, screensharing and Android/desktop clients.",
    "url": "https://dcts.community",
-   "cat": "chat_clients"
+   "cat": "chat_clients",
+   "github": "https://github.com/hackthedev/dcts-shipping"
   },
   {
    "id": "it_179737736107327107",
    "name": "Decap CMS",
    "desc": "Git-based CMS for static sites with structured fields, live preview and an editorial workflow, MIT-licensed.",
    "url": "https://decapcms.org",
-   "cat": "auto_selfhost"
+   "cat": "auto_selfhost",
+   "github": "https://github.com/decaporg/decap-cms"
   },
   {
    "id": "it_179737736107327108",
@@ -35355,14 +35447,16 @@
    "name": "Dendron",
    "desc": "Developer knowledge base of local Markdown notes with hierarchies, backlinks, schemas and publishing inside VS Code.",
    "url": "https://www.dendron.so",
-   "cat": "edu_lib"
+   "cat": "edu_lib",
+   "github": "https://github.com/dendronhq/dendron"
   },
   {
    "id": "it_179737736107327110",
    "name": "Dev 3.0",
    "desc": "Kanban-first cockpit that orchestrates multiple AI coding agents in parallel git worktrees for a solo developer.",
    "url": "https://dev3.h0x91b.com",
-   "cat": "ai_agents"
+   "cat": "ai_agents",
+   "github": "https://github.com/h0x91b/dev-3.0"
   },
   {
    "id": "it_179737736107327111",
@@ -35376,35 +35470,40 @@
    "name": "DevToys",
    "desc": "Cross-platform offline toolbox with 30+ privacy-focused utilities to convert, format and test developer data.",
    "url": "https://devtoys.app",
-   "cat": "dev_tools"
+   "cat": "dev_tools",
+   "github": "https://github.com/DevToys-app/DevToys"
   },
   {
    "id": "it_179737736107327113",
    "name": "Diction",
    "desc": "Open-source self-hosted speech-to-text gateway powering iPhone voice dictation in any app, with no word limits or tracking.",
    "url": "https://diction.one",
-   "cat": "ai_voice"
+   "cat": "ai_voice",
+   "github": "https://github.com/DictionLabs/Diction"
   },
   {
    "id": "it_179737736107327114",
    "name": "Digger",
    "desc": "CI/CD orchestrator for Terraform and OpenTofu that runs infrastructure workflows inside GitHub Actions or GitLab CI.",
    "url": "https://digger.dev",
-   "cat": "infra_cloud"
+   "cat": "infra_cloud",
+   "github": "https://github.com/diggerhq/digger"
   },
   {
    "id": "it_179737736107327115",
    "name": "Diri",
    "desc": "Run Claude Code, Codex and 20+ coding agents in parallel on macOS, locally or over SSH, no account needed.",
    "url": "https://diri.sh",
-   "cat": "ai_agents"
+   "cat": "ai_agents",
+   "github": "https://github.com/cristicretu/diri"
   },
   {
    "id": "it_179737736107327116",
    "name": "Dirwise",
    "desc": "Windows file manager with column view, Ctrl+K command palette, tabs, split view and instant preview.",
    "url": "https://arcly-studio.github.io/dirwise",
-   "cat": "win_clean"
+   "cat": "win_clean",
+   "github": "https://github.com/arcly-studio/dirwise"
   },
   {
    "id": "it_179737736107327117",
