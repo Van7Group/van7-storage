@@ -4,16 +4,16 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) ← | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 831**
+**Items in this section: 837**
 
 ## Contents
 - [3D](#3d) (654)
 - [Animations](#animations) (19)
 - [Fonts](#fonts) (17)
 - [Icons](#icons) (14)
-- [Maps](#maps) (12)
+- [Maps](#maps) (14)
 - [Tools](#tools) (52)
-- [UI Libraries](#ui-libraries) (58)
+- [UI Libraries](#ui-libraries) (62)
 - [Other](#other) (5)
 
 ## 3D
@@ -733,6 +733,7 @@
 ↑ [back to top](#)
 
 ## Maps
+- [CesiumJS](https://github.com/CesiumGS/cesium) - Open-source JavaScript library for creating 3D globes and 2D maps in the browser using WebGL, supporting 3D Tiles, CZML, and GLTF formats.
 - [ExportMyMap - Export Google Maps Saved Places](https://exportmymap.com) - Chrome extension: exports your saved Google Maps places as spreadsheets, data/map files, printable pages, PDFs or shareable links.
 - [Google Maps Extended Routes](https://chromewebstore.google.com/detail/google-maps-extended-rout/okeampldbdmpachkggljgpngbooaclal) - Chrome extension: extends Google Maps routes beyond 10 stops for cycling and motorbike trips, with route optimization, bookmarks and GPX/KML export.
 - [Google Maps Platform](https://mapsplatform.google.com/) - Google APIs and SDKs for maps, routing, places, geocoding, and geospatial analytics.
@@ -741,6 +742,7 @@
 - [Mapcn](https://www.mapcn.dev/) - Map components built on MapLibre GL and styled with Tailwind CSS, compatible with shadcn/ui and easy to theme.
 - [MapLibre](https://maplibre.org) - Open-source fork of Mapbox GL for rendering vector maps in web and mobile apps.
 - [OpenFreeMap](https://openfreemap.org/) - Free maps for the web with no limits or API keys: open-source stack, your own hosting or their CDN, MapLibre styles. A Mapbox alternative.
+- [Organic Maps](https://github.com/organicmaps/organicmaps) - Privacy-first offline maps and GPS navigation app for Android/iOS using OpenStreetMap data; no ads or tracking, with hiking/cycling routes and turn-by-turn navigation.
 - [QGIS](https://qgis.org/) - Free, open-source cross-platform GIS for creating, editing, visualizing and analyzing geographic and spatial data on Windows, macOS and Linux.
 - [Terrascope](https://github.com/a-shygun/Terrascope) - Interactive world map for the terminal: countries, place names, live aircraft, city weather, radar overlay, earthquakes and day/night bands; Python curses with Unicode Braille; pip or brew.
 - [Textomap: Generate maps from text in seconds](https://textomap.com) - Chrome extension: scans text on web pages, docs and social posts, locates mentioned places and builds an interactive map alongside your browsing to save and edit.
@@ -806,6 +808,7 @@
 - [21st.dev](https://21st.dev/) - Library of 12,000+ crafted React and Tailwind CSS components and templates from design engineers; browse, preview live, install free.
 - [A2UI](https://github.com/a2ui-project/a2ui) - Open standard letting agents generate rich user interfaces: agent sends declarative JSON describing UI intent, client renders with native Flutter, Angular or Lit components; Apache-2.0.
 - [Ant Design Vue](https://antdv.com/) - Enterprise-grade Ant Design component library for Vue 2/3 with SSR and Electron support.
+- [assistant-ui](https://github.com/assistant-ui/assistant-ui) - Open-source TypeScript/React library providing prebuilt, shadcn-style UI components (thread, composer, message primitives) for building AI chat interfaces in React apps.
 - [Astryx](https://github.com/meta/astryx) - Meta's open-source design system, fully customizable and built agent-ready: components and tokens an AI agent can understand and apply consistently.
 - [Awesome Design Tools](https://github.com/goabstract/Awesome-Design-Tools) - Curated list of 400+ design tools and plugins for UI, graphics, prototyping, testing and handoff.
 - [Base44](https://base44.com/) - No-code AI platform that turns prompts into working web apps and websites.
@@ -835,13 +838,16 @@
 - [Magic MCP](https://github.com/21st-dev/magic-mcp) - MCP server that puts v0-style UI generation inside Cursor, Claude Code or Windsurf: search 10000+ React/Tailwind components, generate UI and publish your own.
 - [Magic UI](https://github.com/magicuidesign/magicui) - UI library for design engineers: animated components and effects you copy and paste into React and Tailwind apps; free and open source.
 - [MagicUI Design](https://magicui.design/) - Animated React components and page templates for landing pages, built on Tailwind CSS and Motion.
+- [Marko](https://github.com/marko-js/marko) - HTML-based framework for building interactive web applications with server and client rendering.
 - [material-ui](https://mui.com/material-ui/) - React component library implementing Google Material Design (MUI), production-ready and MIT licensed.
 - [MotionSites Claude Skill](https://github.com/Motionsites-AI/claude-skill) - Free Claude skill from MotionSites that makes the agent build award-level, cinematic landing pages with motion instead of generic AI layouts.
 - [Opensource UI](https://opensourceui.in/) - Copy-paste React and Next.js component library: 200+ TypeScript + Tailwind CSS v4 components with device mockups and live previews, MIT.
 - [Penpot](https://penpot.app/) - Open-source design platform for UI/UX: prototypes, design systems, works in the browser, self-host — a Figma alternative.
 - [Puck](https://puckeditor.com/) - Drag-and-drop visual editor component for React apps that lets users build pages, emails and PDFs inside your product without extra dev cycles.
 - [QuickLiquid](https://github.com/amarnath3003/quickLiquid) - Apple-style liquid glass for React/vanilla JS: SVG background refraction, rim-lighting, chromatic dispersion, spring gestures, droplet merging. Map caching, CSS fallback for non-Chromium.
+- [Radix Primitives](https://github.com/radix-ui/primitives) - Radix Primitives: open-source, accessible React UI component library for building design systems and web apps, maintained by WorkOS.
 - [React Bits](https://github.com/DavidHDev/react-bits) - extensive collection of animated, interactive and fully customizable React components designed for creating memorable websites
+- [React Spectrum](https://github.com/adobe/react-spectrum) - React Spectrum: Adobe's React component libraries (React Spectrum, React Aria, React Stately) for building accessible, adaptive UI with WAI-ARIA support and internationalization.
 - [RetroUI](https://retroui.dev/) - Retro and neubrutalism UI component library for React and Next.js: components, blocks, templates and themes.
 - [Revyme](https://revyme.com/) - Open-source visual website builder on an infinite canvas with CMS, animations and translations, exporting clean Next.js code you own.
 - [Silex](https://www.silex.me/) - Free/libre open-source visual website builder by silexlabs for creating static sites with dynamic data, aimed at designers and no-code developers.

@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 317**
+**Items in this section: 318**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (12)
 - [Browser](#browser) (123)
 - [PC Control](#pc-control) (11)
 - [Scraping](#scraping) (38)
-- [Self-hosted Tools](#self-hosted-tools) (112)
+- [Self-hosted Tools](#self-hosted-tools) (113)
 - [Smart Home](#smart-home) (11)
 - [Other](#other) (10)
 
@@ -275,6 +275,7 @@
 - [Modoboa](https://modoboa.org/) - Modular mail hosting platform: admin, quarantine, DMARC reports on Postfix/Dovecot; free core plus paid.
 - [n8n](https://github.com/n8n-io/n8n) - Self-hosted automation platform: 400+ integrations, visual workflow builder, AI agents and code nodes. A Zapier alternative.
 - [Navidrome](https://www.navidrome.org/) - Lightweight streaming server for your own music: web player, Subsonic API, all clients, self-host in Go.
+- [nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) - Automated nginx reverse proxy for Docker using docker-gen to generate and reload proxy configs as containers start and stop.
 - [NocoDB](https://nocodb.com/) - Turns any database (MySQL/Postgres) into smart Airtable-style spreadsheets, API, self-host.
 - [Node-RED](https://nodered.org) - Flow-based low-code programming tool for wiring APIs, devices and services on Node.js.
 - [NodePilot](https://github.com/Sev7eNup/NodePilot) - Self-hosted agentless Windows workflow automation: design, schedule and run PowerShell, registry, service, REST and SQL jobs over WinRM from a browser UI; SCOrch runbook import; Apache-2.0.

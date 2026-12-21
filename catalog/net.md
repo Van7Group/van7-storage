@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) ← | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 151**
+**Items in this section: 152**
 
 ## Contents
 - [Hardware Monitoring](#hardware-monitoring) (22)
-- [Remote Access](#remote-access) (25)
+- [Remote Access](#remote-access) (26)
 - [Traffic & Firewall](#traffic--firewall) (86)
 - [Wi-Fi](#wi-fi) (16)
 - [Other](#other) (2)
@@ -45,6 +45,7 @@
 - [Cloudflared](https://github.com/cloudflare/cloudflared) - Cloudflare Tunnel client: expose local services without opening ports or a public IP, with Zero Trust access policies.
 - [Fenpo](https://fenpo.milvasoft.com/) - Connects an iPhone or Android phone to a Windows PC over Bluetooth and local Wi-Fi; no cloud, account or server.
 - [Fm Dx Webserver](https://fmdx.org/projects/webserver.php) - Self-managed web interface for remotely controlling FM/DX radio receivers; share access with other DXers in any browser.
+- [frp](https://github.com/fatedier/frp) - Fast reverse proxy to expose local servers behind NAT or firewall to the internet; supports TCP, UDP, HTTP, HTTPS, and P2P connect mode.
 - [KDE Connect](https://kdeconnect.kde.org/) - Connects phone and computer: shared notifications, clipboard, file transfer, remote input and media control over the local network.
 - [LinuxPlay](https://github.com/Techlm77/LinuxPlay) - This is a remote access program: you connect from your Windows computer to a Linux one, with the screen, sound and mouse transmitted with minimal latency, as for network gaming.
 - [mRemoteNG](https://mremoteng.org/) - Tabbed Windows remote-connection manager for RDP, VNC, SSH, Telnet and more; local data only, no subscription or cloud storage.

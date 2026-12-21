@@ -5,9 +5,9 @@
 [Search the live catalog](https://van7-moldova.com/labs/catalog/) · [Import and metadata guide](docs/catalog.md)
 
 <!-- generated:summary -->
-Public catalog of **5,304 tools** across **122 categories** for AI agents and automation.
+Public catalog of **5,330 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-5304-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-5330-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 <!-- end:summary -->
 
 Catalog data: CC0-1.0.
@@ -40,20 +40,20 @@ Raw URLs to fetch:
 <!-- generated:sections -->
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1161 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
-| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 317 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1165 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 318 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 473 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 151 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
-| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 831 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
-| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 412 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
-| 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 115 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
+| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 837 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
+| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 419 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
+| 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 117 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 98 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
 | 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 380 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
-| 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 352 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
+| 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 353 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
 | 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 310 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
 | 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 69 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
-| 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 235 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
-| 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 151 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
+| 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 239 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
+| 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 152 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
 | 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 161 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
 | 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 88 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
 <!-- end:sections -->
@@ -63,8 +63,8 @@ Raw URLs to fetch:
 <!-- generated:pricing -->
 [996 entries](catalog/free.md) have a tag based on their description.
 
-- `free` (42) requires no key, account or payment card.
-- `oss` (817) covers open source, open weights and self-hosted tools.
+- `free` (41) requires no key, account or payment card.
+- `oss` (818) covers open source, open weights and self-hosted tools.
 - `freemium` (137) offers a free tier alongside paid plans.
 
 An untagged entry has no recorded pricing information.
@@ -76,27 +76,27 @@ An untagged entry has no recorded pricing information.
 ## Top subcategories
 
 <!-- generated:top -->
-[3D / Design](catalog/design.md#3d) (654) · [AI Agents / AI & Agents](catalog/ai.md#ai-agents) (284) · [Developer Tools / Development](catalog/dev.md#developer-tools) (231) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (181) · [Courses / Knowledge](catalog/edu.md#courses) (161) · [Pentest / Hacking](catalog/hack.md#pentest) (154) · [Defense / Hacking](catalog/hack.md#defense) (153) · [Skills / AI & Agents](catalog/ai.md#skills) (129) · [Browser / Automation](catalog/auto.md#browser) (123) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (112) · [Trading / Business](catalog/biz.md#trading) (112) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (101)
+[3D / Design](catalog/design.md#3d) (654) · [AI Agents / AI & Agents](catalog/ai.md#ai-agents) (286) · [Developer Tools / Development](catalog/dev.md#developer-tools) (233) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (181) · [Courses / Knowledge](catalog/edu.md#courses) (161) · [Pentest / Hacking](catalog/hack.md#pentest) (154) · [Defense / Hacking](catalog/hack.md#defense) (153) · [Skills / AI & Agents](catalog/ai.md#skills) (128) · [Browser / Automation](catalog/auto.md#browser) (123) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (113) · [Trading / Business](catalog/biz.md#trading) (112) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (101)
 <!-- end:top -->
 
 ## Recently added
 
 <!-- generated:recent -->
-- [Agentic Awesome Skills](https://github.com/sickn33/agentic-awesome-skills) - Search reusable skills for Claude Code, Codex, Cursor and Gemini CLI through a catalog, CLI or MCP server.
-- [PDD Kit](https://github.com/itai-gendler/pdd-kit) - Keep product requirements and design decisions alongside code so coding agents can use them when planning and implementing changes.
-- [REA for Web](https://github.com/sulaimwn/REA-For-Web) - Explore a web application's architecture visually and ask an AI assistant how its components work.
-- [svgdiagram](https://github.com/tonyzedginidze/svgdiagram) - Generate SVG diagrams locally from JSON templates with a CLI, JavaScript SDK, MCP server or agent skill.
-- [Zorven](https://zorven.app/) - Self-hosted open-source reverse proxy and tunneling platform that publishes local services at a secure HTTPS address with one command, plus WAF and private networking.
-- [Zoneless](https://zoneless.com/) - Self-hosted open-source stablecoin payments platform with checkout, subscriptions and Stripe-like APIs for marketplace payouts.
-- [Znuny](https://github.com/znuny/Znuny) - Free open-source web ticketing and IT service desk for customer service and help-desk work, built as a community fork of OTRS.
-- [Ziwei Doushu](https://ouranic.cn/) - MIT-licensed TypeScript Zi Wei Dou Shu astrology engine with 1,100+ pattern rules and a 675K-chart interpretation dataset for charting apps.
-- [ZITADEL](https://zitadel.com/) - Open-source identity infrastructure with SSO, RBAC and multi-tenant auth, positioned for teams replacing Auth0 or Okta.
-- [Zettlr](https://zettlr.com/) - GPL-licensed Markdown workbench for researchers and long-form writers, producing citation-ready notes and papers locally.
-- [Zeroshot](https://zeroshot.sh/) - QA workflow engine that routes coding agents through enforced review graphs with independent reviewers and repair loops, run via Docker.
-- [Zeron](https://zeron.sh/) - Native local-first control plane to orchestrate Claude Code, Codex, Cursor, Devin and other coding agents from any device, with optional multi-device sync.
-- [Zephium](https://zephium.app/) - Fast private browser written in Rust (not a Chromium fork) with a Work canvas where AI agents browse, compare and plan alongside you.
-- [ZeldaWWHDRecomp](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp) - Native PC, Mac, Linux and Android port of The Legend of Zelda: Wind Waker HD recompiled to run without an emulator from your own Wii U disc dump.
-- [Zammad](https://zammad.org/) - Web-based open-source helpdesk for tickets from email, chat, phone and social channels, self-hosted on your own server.
+- [deck.gl](https://github.com/visgl/deck.gl) - GPU-powered WebGL2/WebGPU framework for large-scale data visualization, with layers, views, and geospatial basemap integration; available as JS, React, and Python (pydeck).
+- [Image Toolbox](https://github.com/T8RIN/ImageToolbox) - Android image manipulation app with crop, filters, OCR, background removal, upscaling, and format conversion, built with Kotlin and Jetpack Compose.
+- [FilmCraft](https://github.com/storytold/filmcraft) - Nonlinear video editor written in Rust, part of the ArtCraft suite.
+- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Agent platform for automating research, content and business workflows. The platform and AutoGPT Classic use different licenses.
+- [RocketRide](https://github.com/rocketride-org/rocketride-server) - Open source AI meta-harness for building, testing, and deploying durable single and multi-agent systems, with a C++ runtime, MCP support, observability, and self-hosting.
+- [Radix Primitives](https://github.com/radix-ui/primitives) - Radix Primitives: open-source, accessible React UI component library for building design systems and web apps, maintained by WorkOS.
+- [PCSX2](https://github.com/PCSX2/pcsx2) - PCSX2 is a free, open-source PlayStation 2 emulator for Windows, Linux, and macOS, using MIPS interpreters, recompilers, and a VM to run PS2 games on PC.
+- [Organic Maps](https://github.com/organicmaps/organicmaps) - Privacy-first offline maps and GPS navigation app for Android/iOS using OpenStreetMap data; no ads or tracking, with hiking/cycling routes and turn-by-turn navigation.
+- [OpenMetadata](https://github.com/open-metadata/OpenMetadata) - Open-source data catalog and metadata platform unifying data context, lineage, governance, and organizational memory for humans and AI agents via an MCP server.
+- [nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) - Automated nginx reverse proxy for Docker using docker-gen to generate and reload proxy configs as containers start and stop.
+- [Marko](https://github.com/marko-js/marko) - HTML-based framework for building interactive web applications with server and client rendering.
+- [lsd](https://github.com/lsd-rs/lsd) - lsd is a Rust rewrite of GNU ls adding colors, icons, tree-view, and formatting options for terminal file listing.
+- [OpenIDEA](https://github.com/l0ng-ai/openidea) - OpenIDEA: a cross-platform IDE rebuilt in Rust (Tauri) with IntelliJ-style keymap, editor, debugger, Git, terminal, database and HTTP clients for 60+ languages.
+- [iii](https://github.com/iii-hq/iii) - Runtime and SDKs for connecting services and agents through event-driven functions. Engine and SDK licenses differ.
+- [frp](https://github.com/fatedier/frp) - Fast reverse proxy to expose local servers behind NAT or firewall to the internet; supports TCP, UDP, HTTP, HTTPS, and P2P connect mode.
 <!-- end:recent -->
 
 ## How to read an entry

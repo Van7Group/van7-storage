@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) ← | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 115**
+**Items in this section: 117**
 
 ## Contents
-- [Android](#android) (59)
-- [Emulators](#emulators) (21)
+- [Android](#android) (60)
+- [Emulators](#emulators) (22)
 - [Operating Systems](#operating-systems) (24)
 - [Virtual Machines](#virtual-machines) (8)
 - [Other](#other) (3)
@@ -53,6 +53,7 @@
 - [OpenBoard](https://github.com/openboard-team/openboard) - Privacy keyboard based on AOSP LatinIME, offline, no telemetry; last upstream release 2024, actively developed fork HeliBoard; GPL-3.0.
 - [PakePlus](https://github.com/Sjj1024/PakePlus-Android?tab=readme-ov-file) - Package any website into a native app for Win/Mac/Linux/Android
 - [PCAPdroid](https://github.com/emanuele-f/PCAPdroid) - Android app capturing device traffic to PCAP without root: per-app filtering, DNS blocking, malware detection; GPL-3.0.
+- [PhoneBox](https://github.com/ersinkoc/phonebox) - Android app plus desktop agent that turns an old phone into a customizable desk panel with widgets for system stats, AI coding, media and automation; USB or Wi-Fi, no cloud.
 - [Proton VPN](https://protonvpn.com/) - Swiss VPN by Proton: no-logs audited, secure core servers; open-source apps; free tier plus paid.
 - [Read You](https://f-droid.org/packages/me.ash.reader/) - Material You RSS reader for Android with local and self-hosted accounts (FreshRSS, Google Reader API); GPL-3.0.
 - [Scrcpy](https://github.com/Genymobile/scrcpy) - Displays and controls Android devices from a computer over USB or Wi-Fi with keyboard and mouse, installing nothing on the phone. Apache-2.0.
@@ -89,6 +90,7 @@
 - [LD Player](https://www.ldplayer.net/) - Android emulator for Windows: run mobile games and apps on PC with key mapping, multi-instance support and high frame rates.
 - [MEmu](https://www.memuplay.com) - Android emulator for Windows with gaming controls, multi-instance and compatibility with most apps.
 - [NoxPlayer](https://www.bignox.com) - Android emulator for PC aimed at mobile games and apps, with root mode and multi-instance support.
+- [PCSX2](https://github.com/PCSX2/pcsx2) - PCSX2 is a free, open-source PlayStation 2 emulator for Windows, Linux, and macOS, using MIPS interpreters, recompilers, and a VM to run PS2 games on PC.
 - [Peanuts Native](https://github.com/igawa6/peanuts-native) - Runs Nintendo Switch games natively on Android by converting game dumps into apps that use the device's own CPU.
 - [RetroArch](https://www.retroarch.com/) - Multi-emulator of retro consoles: one interface for dozens of platforms (NES, SNES, PS1...), shaders, netplay.
 - [ScarletNX](https://scarletnx.github.io/) - Static ARM64-to-x86 recompiler (GPL-3.0) that runs Nintendo Switch, 3DS, GBA and Linux ARM programs as native apps on PC or phone.

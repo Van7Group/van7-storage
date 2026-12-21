@@ -1,24 +1,24 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 5304,
+ "items_total": 5330,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 1161,
+   "count": 1165,
    "subsections": [
     {
      "id": "ai_memory",
      "name": "Agent Memory",
-     "count": 74
+     "count": 75
     },
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 284
+     "count": 286
     },
     {
      "id": "ai_image",
@@ -38,7 +38,7 @@
     {
      "id": "ai_video",
      "name": "AI Video",
-     "count": 57
+     "count": 58
     },
     {
      "id": "ai_api",
@@ -73,12 +73,12 @@
     {
      "id": "ai_skills",
      "name": "Skills",
-     "count": 129
+     "count": 128
     },
     {
      "id": "ai_voice",
      "name": "Voice & Transcription",
-     "count": 79
+     "count": 80
     }
    ],
    "json": "catalog/ai.json",
@@ -89,7 +89,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 317,
+   "count": 318,
    "subsections": [
     {
      "id": "auto_acc",
@@ -114,7 +114,7 @@
     {
      "id": "auto_selfhost",
      "name": "Self-hosted Tools",
-     "count": 112
+     "count": 113
     },
     {
      "id": "auto_home",
@@ -232,7 +232,7 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 831,
+   "count": 837,
    "subsections": [
     {
      "id": "design_3d",
@@ -257,7 +257,7 @@
     {
      "id": "design_maps",
      "name": "Maps",
-     "count": 12
+     "count": 14
     },
     {
      "id": "design_tools",
@@ -267,7 +267,7 @@
     {
      "id": "design_ui",
      "name": "UI Libraries",
-     "count": 58
+     "count": 62
     }
    ],
    "json": "catalog/design.json",
@@ -278,12 +278,12 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 412,
+   "count": 419,
    "subsections": [
     {
      "id": "dev_api",
      "name": "API Catalogs",
-     "count": 22
+     "count": 23
     },
     {
      "id": "dev_backup",
@@ -293,12 +293,12 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 231
+     "count": 233
     },
     {
      "id": "dev_edit",
      "name": "Editors",
-     "count": 86
+     "count": 87
     },
     {
      "id": "dev_pkg",
@@ -308,12 +308,12 @@
     {
      "id": "dev_term",
      "name": "Terminals",
-     "count": 12
+     "count": 14
     },
     {
      "id": "dev_viz",
      "name": "Visualization",
-     "count": 18
+     "count": 19
     }
    ],
    "json": "catalog/dev.json",
@@ -324,17 +324,17 @@
    "id": "devices",
    "name": "Devices",
    "emoji": "📱",
-   "count": 115,
+   "count": 117,
    "subsections": [
     {
      "id": "devices_android",
      "name": "Android",
-     "count": 59
+     "count": 60
     },
     {
      "id": "devices_emu",
      "name": "Emulators",
-     "count": 21
+     "count": 22
     },
     {
      "id": "devices_os",
@@ -427,7 +427,7 @@
    "id": "infra",
    "name": "Infrastructure",
    "emoji": "🖥️",
-   "count": 352,
+   "count": 353,
    "subsections": [
     {
      "id": "infra_cloud",
@@ -437,7 +437,7 @@
     {
      "id": "infra_db",
      "name": "Databases",
-     "count": 66
+     "count": 67
     },
     {
      "id": "infra_domain",
@@ -535,7 +535,7 @@
    "id": "media",
    "name": "Media",
    "emoji": "🎬",
-   "count": 235,
+   "count": 239,
    "subsections": [
     {
      "id": "media_comp",
@@ -545,7 +545,7 @@
     {
      "id": "media_img",
      "name": "Images",
-     "count": 41
+     "count": 43
     },
     {
      "id": "media_ocr",
@@ -555,12 +555,12 @@
     {
      "id": "media_down",
      "name": "Torrents & Downloads",
-     "count": 30
+     "count": 31
     },
     {
      "id": "media_video",
      "name": "Video Editing",
-     "count": 94
+     "count": 95
     }
    ],
    "json": "catalog/media.json",
@@ -571,7 +571,7 @@
    "id": "net",
    "name": "Networks & Hardware",
    "emoji": "📡",
-   "count": 151,
+   "count": 152,
    "subsections": [
     {
      "id": "net_hw",
@@ -581,7 +581,7 @@
     {
      "id": "net_remote",
      "name": "Remote Access",
-     "count": 25
+     "count": 26
     },
     {
      "id": "net_traffic",

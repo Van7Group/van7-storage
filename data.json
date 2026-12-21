@@ -4680,13 +4680,18 @@
    "checked": "2026-12-14"
   },
   {
-   "cat": "ai_skills",
-   "desc": "Agentic HTML editor: 75 skills x 9 formats (magazine, deck, poster, tweet, prototype, report). Sandbox preview, one-click PNG/HTML/social export, no API key.",
+   "cat": "ai_video",
+   "desc": "Open-source video studio for turning reference videos into editable motion graphics with AI agents, brand assets and MP4 export. Formerly HTML Anything.",
    "id": 474,
-   "name": "HTML Anything",
-   "url": "https://github.com/nexu-io/html-anything",
-   "free": "free",
-   "checked": "2026-12-14"
+   "name": "OpenMotion",
+   "url": "https://github.com/nexu-io/openmotion",
+   "free": "oss",
+   "checked": "2026-12-21",
+   "aliases": [
+    "https://github.com/nexu-io/html-anything"
+   ],
+   "website": "https://open-design.ai/motion/",
+   "license": "Apache-2.0"
   },
   {
    "cat": "edu_res",
@@ -18121,7 +18126,8 @@
    "id": "it_1794671930221496840",
    "name": "OWASP Juice Shop",
    "url": "https://owasp.org/www-project-juice-shop/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-14",
+   "github": "https://github.com/juice-shop/juice-shop"
   },
   {
    "cat": "hack_def",
@@ -34137,7 +34143,8 @@
    "name": "Apache APISIX",
    "desc": "Self-hosted API gateway for routing, auth, rate limiting and AI proxying, as a Kong/Apigee-scale alternative.",
    "url": "https://apisix.apache.org/blog/",
-   "cat": "net_traffic"
+   "cat": "net_traffic",
+   "github": "https://github.com/apache/apisix"
   },
   {
    "id": "it_179737736107326052",
@@ -36399,7 +36406,8 @@
    "name": "gitdiagram",
    "desc": "Turns any GitHub repository into an interactive architecture diagram with AI explanations and Mermaid export.",
    "url": "https://gitdiagram.com/",
-   "cat": "dev_viz"
+   "cat": "dev_viz",
+   "github": "https://github.com/ahmedkhaleel2004/gitdiagram"
   },
   {
    "id": "it_179737736107329010",
@@ -37358,7 +37366,8 @@
    "name": "LangBot",
    "desc": "Self-hosted dashboard connecting AI agents to Slack, Discord, Telegram, WeChat, QQ and other messengers from one place.",
    "url": "https://space.langbot.app/cloud",
-   "cat": "chat_bots"
+   "cat": "chat_bots",
+   "github": "https://github.com/langbot-app/LangBot"
   },
   {
    "id": "it_179737736107330032",
@@ -37428,7 +37437,8 @@
    "name": "Leon",
    "desc": "Self-hosted open-source personal assistant with voice, text and automation skills running on your own infrastructure.",
    "url": "https://getleon.ai/",
-   "cat": "ai"
+   "cat": "ai",
+   "github": "https://github.com/leon-ai/leon"
   },
   {
    "id": "it_179737736107330042",
@@ -37652,7 +37662,8 @@
    "name": "Logto",
    "desc": "Open-source auth infrastructure for SaaS and AI apps with multi-tenancy, enterprise SSO and role-based access control.",
    "url": "https://logto.io/",
-   "cat": "dev_api"
+   "cat": "dev_api",
+   "github": "https://github.com/logto-io/logto"
   },
   {
    "id": "it_179737736107330074",
@@ -38954,7 +38965,8 @@
    "name": "OpenSRE",
    "desc": "AI SRE agent that investigates alerts, correlates evidence across Datadog, Grafana and Slack, and proposes incident remediations.",
    "url": "https://www.opensre.com/",
-   "cat": "ai_agents"
+   "cat": "ai_agents",
+   "github": "https://github.com/Tracer-Cloud/opensre"
   },
   {
    "id": "it_179737736107332023",
@@ -39241,7 +39253,8 @@
    "name": "Paradev",
    "desc": "macOS workspace to run multiple CLI coding agents in parallel on separate git worktrees, with diff review and automations.",
    "url": "https://paradev.com/",
-   "cat": "ai_agents"
+   "cat": "ai_agents",
+   "github": "https://github.com/ParadevAI/Paradev"
   },
   {
    "id": "it_179737736107332064",
@@ -39906,7 +39919,8 @@
    "name": "Rea Video",
    "desc": "Open-source CLI that reverse-engineers any video shot by shot, classifying footage and extracting prompts plus a remake plan (VIDEO.md).",
    "url": "https://reavideo.ai/en/",
-   "cat": "ai_video"
+   "cat": "ai_video",
+   "github": "https://github.com/JuneYaooo/rea-video"
   },
   {
    "id": "it_179737736107333041",
@@ -41096,7 +41110,8 @@
    "name": "Termix",
    "desc": "Self-hosted, plugin-based server manager for SSH, remote desktop, files and Docker containers from one web interface.",
    "url": "https://termix.site/",
-   "cat": "infra_vps_mgmt"
+   "cat": "infra_vps_mgmt",
+   "github": "https://github.com/Termix-SSH/Termix"
   },
   {
    "id": "it_179737736107334095",
@@ -41558,7 +41573,8 @@
    "name": "Unsloth",
    "desc": "Run local LLM training and inference with an open-source Studio UI and optimized Python library.",
    "url": "https://unsloth.ai/",
-   "cat": "ai_local"
+   "cat": "ai_local",
+   "github": "https://github.com/unslothai/unsloth"
   },
   {
    "id": "it_179737736107335044",
@@ -42245,6 +42261,209 @@
    "desc": "Search reusable skills for Claude Code, Codex, Cursor and Gemini CLI through a catalog, CLI or MCP server.",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "cat": "ai_skills"
+  },
+  {
+   "name": "ast-grep",
+   "url": "https://github.com/ast-grep/ast-grep",
+   "cat": "dev_tools",
+   "desc": "ast-grep is a Rust CLI tool for structural code search, linting, and rewriting using abstract syntax trees, with wildcard pattern matching and codemod support.",
+   "license": "MIT",
+   "id": "it_cc6c0fc57827e0f3f75a"
+  },
+  {
+   "name": "sherpa-onnx",
+   "url": "https://github.com/k2-fsa/sherpa-onnx",
+   "cat": "ai_voice",
+   "desc": "Offline speech toolkit (ASR, TTS, diarization, VAD, enhancement) using onnxruntime; runs on embedded devices, mobile, and servers with bindings for 12 languages.",
+   "license": "Apache-2.0",
+   "id": "it_a481929d5d30c8d08a20"
+  },
+  {
+   "name": "Pillow",
+   "url": "https://github.com/python-pillow/Pillow",
+   "cat": "media_img",
+   "desc": "Pillow is the friendly PIL fork: a Python imaging library for opening, manipulating, and saving many image file formats.",
+   "id": "it_eb4687cddd0a1b25cfec"
+  },
+  {
+   "name": "Scalar",
+   "url": "https://github.com/scalar/scalar",
+   "cat": "dev_api",
+   "desc": "Open-source API platform providing a modern REST API client and interactive API references with first-class OpenAPI/Swagger support.",
+   "license": "MIT",
+   "id": "it_c39034b59645fbcaed20"
+  },
+  {
+   "name": "Windows Terminal",
+   "url": "https://github.com/microsoft/terminal",
+   "cat": "dev_term",
+   "desc": "Microsoft's Windows Terminal: open-source terminal emulator and console host (conhost.exe) for Windows, with tabs, GPU acceleration, and WSL support.",
+   "license": "MIT",
+   "id": "it_d3e09e7a1d42abf7d3a9"
+  },
+  {
+   "name": "assistant-ui",
+   "url": "https://github.com/assistant-ui/assistant-ui",
+   "cat": "design_ui",
+   "desc": "Open-source TypeScript/React library providing prebuilt, shadcn-style UI components (thread, composer, message primitives) for building AI chat interfaces in React apps.",
+   "license": "MIT",
+   "id": "it_fd3f8d7dadaad4f4144c"
+  },
+  {
+   "name": "Zvec",
+   "url": "https://github.com/alibaba/zvec",
+   "cat": "ai_memory",
+   "desc": "Zvec is an open-source, in-process vector database by Alibaba for similarity search, with HNSW/IVF/DiskANN indexes, full-text search, and RAG/LLM memory use cases.",
+   "license": "Apache-2.0",
+   "id": "it_876fe30bd083a895de58"
+  },
+  {
+   "name": "PhoneBox",
+   "url": "https://github.com/ersinkoc/phonebox",
+   "cat": "devices_android",
+   "desc": "Android app plus desktop agent that turns an old phone into a customizable desk panel with widgets for system stats, AI coding, media and automation; USB or Wi-Fi, no cloud.",
+   "license": "MIT",
+   "id": "it_2426de4bc39a87cb3750"
+  },
+  {
+   "name": "React Spectrum",
+   "url": "https://github.com/adobe/react-spectrum",
+   "cat": "design_ui",
+   "desc": "React Spectrum: Adobe's React component libraries (React Spectrum, React Aria, React Stately) for building accessible, adaptive UI with WAI-ARIA support and internationalization.",
+   "license": "Apache-2.0",
+   "id": "it_3ff75c9aee4fa0b8a28d"
+  },
+  {
+   "name": "AB Download Manager",
+   "url": "https://github.com/amir1376/ab-download-manager",
+   "cat": "media_down",
+   "desc": "Desktop download manager with browser integration, queues and scheduling.",
+   "license": "Apache-2.0",
+   "id": "it_1cbae4040703f1206f84"
+  },
+  {
+   "name": "CesiumJS",
+   "url": "https://github.com/CesiumGS/cesium",
+   "cat": "design_maps",
+   "desc": "Open-source JavaScript library for creating 3D globes and 2D maps in the browser using WebGL, supporting 3D Tiles, CZML, and GLTF formats.",
+   "license": "Apache-2.0",
+   "id": "it_07856b3c2bf5eb265499"
+  },
+  {
+   "name": "frp",
+   "url": "https://github.com/fatedier/frp",
+   "cat": "net_remote",
+   "desc": "Fast reverse proxy to expose local servers behind NAT or firewall to the internet; supports TCP, UDP, HTTP, HTTPS, and P2P connect mode.",
+   "license": "Apache-2.0",
+   "id": "it_41625f18fc3dc480761e"
+  },
+  {
+   "name": "iii",
+   "url": "https://github.com/iii-hq/iii",
+   "cat": "dev_tools",
+   "desc": "Runtime and SDKs for connecting services and agents through event-driven functions. Engine and SDK licenses differ.",
+   "id": "it_9cf6175f640438d5d27f"
+  },
+  {
+   "name": "OpenIDEA",
+   "url": "https://github.com/l0ng-ai/openidea",
+   "cat": "dev_edit",
+   "desc": "OpenIDEA: a cross-platform IDE rebuilt in Rust (Tauri) with IntelliJ-style keymap, editor, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+   "license": "Apache-2.0",
+   "id": "it_7f060f6a9fb8b0332287"
+  },
+  {
+   "name": "lsd",
+   "url": "https://github.com/lsd-rs/lsd",
+   "cat": "dev_term",
+   "desc": "lsd is a Rust rewrite of GNU ls adding colors, icons, tree-view, and formatting options for terminal file listing.",
+   "license": "Apache-2.0",
+   "id": "it_4b4c1b523270db575c8a"
+  },
+  {
+   "name": "Marko",
+   "url": "https://github.com/marko-js/marko",
+   "cat": "design_ui",
+   "desc": "HTML-based framework for building interactive web applications with server and client rendering.",
+   "license": "MIT",
+   "id": "it_9ebfbc6b7b2ec64c848b"
+  },
+  {
+   "name": "nginx-proxy",
+   "url": "https://github.com/nginx-proxy/nginx-proxy",
+   "cat": "auto_selfhost",
+   "desc": "Automated nginx reverse proxy for Docker using docker-gen to generate and reload proxy configs as containers start and stop.",
+   "license": "MIT",
+   "id": "it_5964d7f92a89d48ddb83"
+  },
+  {
+   "name": "OpenMetadata",
+   "url": "https://github.com/open-metadata/OpenMetadata",
+   "cat": "infra_db",
+   "desc": "Open-source data catalog and metadata platform unifying data context, lineage, governance, and organizational memory for humans and AI agents via an MCP server.",
+   "license": "Apache-2.0",
+   "id": "it_2a3ed1b92adafedfa46b"
+  },
+  {
+   "name": "Organic Maps",
+   "url": "https://github.com/organicmaps/organicmaps",
+   "cat": "design_maps",
+   "desc": "Privacy-first offline maps and GPS navigation app for Android/iOS using OpenStreetMap data; no ads or tracking, with hiking/cycling routes and turn-by-turn navigation.",
+   "id": "it_a7578859d8e4c86e9816"
+  },
+  {
+   "name": "PCSX2",
+   "url": "https://github.com/PCSX2/pcsx2",
+   "cat": "devices_emu",
+   "desc": "PCSX2 is a free, open-source PlayStation 2 emulator for Windows, Linux, and macOS, using MIPS interpreters, recompilers, and a VM to run PS2 games on PC.",
+   "license": "GPL-3.0",
+   "id": "it_367a3b9048cb6849e0bf"
+  },
+  {
+   "name": "Radix Primitives",
+   "url": "https://github.com/radix-ui/primitives",
+   "cat": "design_ui",
+   "desc": "Radix Primitives: open-source, accessible React UI component library for building design systems and web apps, maintained by WorkOS.",
+   "license": "MIT",
+   "id": "it_69a7d23f78c19fd07da5"
+  },
+  {
+   "name": "RocketRide",
+   "url": "https://github.com/rocketride-org/rocketride-server",
+   "cat": "ai_agents",
+   "desc": "Open source AI meta-harness for building, testing, and deploying durable single and multi-agent systems, with a C++ runtime, MCP support, observability, and self-hosting.",
+   "license": "MIT",
+   "id": "it_39a304da450777c63465"
+  },
+  {
+   "name": "AutoGPT",
+   "url": "https://github.com/Significant-Gravitas/AutoGPT",
+   "cat": "ai_agents",
+   "desc": "Agent platform for automating research, content and business workflows. The platform and AutoGPT Classic use different licenses.",
+   "id": "it_99b67986787eeb727a73"
+  },
+  {
+   "name": "FilmCraft",
+   "url": "https://github.com/storytold/filmcraft",
+   "cat": "media_video",
+   "desc": "Nonlinear video editor written in Rust, part of the ArtCraft suite.",
+   "id": "it_9cbee82d189f9c3dd4b4"
+  },
+  {
+   "name": "Image Toolbox",
+   "url": "https://github.com/T8RIN/ImageToolbox",
+   "cat": "media_img",
+   "desc": "Android image manipulation app with crop, filters, OCR, background removal, upscaling, and format conversion, built with Kotlin and Jetpack Compose.",
+   "license": "Apache-2.0",
+   "id": "it_53d90cbc14e74193533e"
+  },
+  {
+   "name": "deck.gl",
+   "url": "https://github.com/visgl/deck.gl",
+   "cat": "dev_viz",
+   "desc": "GPU-powered WebGL2/WebGPU framework for large-scale data visualization, with layers, views, and geospatial basemap integration; available as JS, React, and Python (pydeck).",
+   "license": "MIT",
+   "id": "it_c886bc92556a4af67651"
   }
  ]
 }

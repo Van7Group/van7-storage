@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) ← | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 235**
+**Items in this section: 239**
 
 ## Contents
 - [Compression](#compression) (28)
-- [Images](#images) (41)
+- [Images](#images) (43)
 - [OCR](#ocr) (24)
-- [Torrents & Downloads](#torrents--downloads) (30)
-- [Video Editing](#video-editing) (94)
+- [Torrents & Downloads](#torrents--downloads) (31)
+- [Video Editing](#video-editing) (95)
 - [Other](#other) (18)
 
 ## Compression
@@ -57,6 +57,7 @@
 - [GoFullPage](https://gofullpage.com) - Takes a screenshot of an entire scrolling webpage in one click and exports it as PNG, JPEG or PDF.
 - [Hover Zoom+](https://chromewebstore.google.com/detail/hover-zoom+/pccckmaobkjjboncdfnnofkonhgpceea) - Chrome extension: enlarges images and videos on hover to full-size on sites like Facebook and Amazon; open-source clean version with no spyware or tracking by default.
 - [Image downloader - Imageye](https://imageye.net) - Chrome extension: find, filter by size/URL, preview and bulk download all images on a web page; convert WebP/JPG/PNG, copy URLs, side panel.
+- [Image Toolbox](https://github.com/T8RIN/ImageToolbox) - Android image manipulation app with crop, filters, OCR, background removal, upscaling, and format conversion, built with Kotlin and Jetpack Compose.
 - [ImageMagick](https://imagemagick.org/) - Open-source suite for creating, editing, converting and manipulating images in 200+ formats, usable from the command line and many languages.
 - [imgur Uploader](https://chromewebstore.google.com/detail/imgur-uploader/lcpkicdemehhmkjolekhlglljnkggfcf) - Chrome extension: right-click upload images and screenshots to Imgur anonymously or to your Imgur account, with area-capture upload.
 - [Krita](https://krita.org) - Open-source digital painting application for illustrators, with brush engines and 2D animation support.
@@ -70,6 +71,7 @@
 - [Pexels](https://www.pexels.com) - Free stock photos and videos under a permissive licence, with search and collections.
 - [Phosphor Cam](https://phosphor.aroy.site/) - In-browser webcam/photo filter rendering five retro effects: ASCII art, dithering, halftone, voxel and line art in realtime.
 - [Photopea](https://www.photopea.com) - Browser-based image editor supporting PSD, XD, Sketch and Figma files without installation.
+- [Pillow](https://github.com/python-pillow/Pillow) - Pillow is the friendly PIL fork: a Python imaging library for opening, manipulating, and saving many image file formats.
 - [Pinta](https://www.pinta-project.com/) - Simple free painting and image editor for Linux, macOS, Windows and BSD, modeled on Paint.NET-style workflows.
 - [Piwigo](https://piwigo.org/) - Self-hosted photo gallery with album hierarchies, access controls and a plugin ecosystem, GPL-licensed.
 - [Pixabay](https://pixabay.com) - Free stock photos, illustrations, vectors and video clips with a permissive licence, plus a public API for developers.
@@ -117,6 +119,7 @@
 ↑ [back to top](#)
 
 ## Torrents & Downloads
+- [AB Download Manager](https://github.com/amir1376/ab-download-manager) - Desktop download manager with browser integration, queues and scheduling.
 - [Adobe After Effects 2025](https://rutracker.org/forum/viewtopic.php?t=6680652) - Professional motion design and visual effects (free, rutracker)
 - [AliSave Plus - Download AliExpress Images](https://alisaveplus.com) - Chrome extension: bulk-download AliExpress product images and videos, including variations and description photos, for dropshipping listings.
 - [Awesome Piracy](https://github.com/Igglybuff/awesome-piracy) - Curated list of piracy and warez resources for media, software and books, grouped by category.
@@ -177,6 +180,7 @@
 - [Equalizer for Chrome browser](https://chromewebstore.google.com/detail/equalizer-for-chrome-brow/abikfbojmghmfjdjlbagiamkinbmbaic) - Chrome extension: 10-band browser audio equalizer with 21 genre presets, editable saved profiles, bass boost and preamp volume control.
 - [FFmpeg](https://ffmpeg.org) - Command-line toolkit to record, convert, stream and filter audio and video in any format.
 - [ffmpeg-webCLI](https://github.com/tejaswigowda/ffmpeg-webCLI) - A video editor right in the browser on ffmpeg.wasm: trimming, encoding and video processing without uploading to a server; everything is computed locally on WebAssembly.
+- [FilmCraft](https://github.com/storytold/filmcraft) - Nonlinear video editor written in Rust, part of the ArtCraft suite.
 - [Flowblade](https://jliljebl.github.io/flowblade/index.html) - Free multitrack non-linear video editor for Linux with compositing tools, built for cutting video without a subscription.
 - [FreeTube](https://freetubeapp.io/) - Private YouTube client for Windows, Mac and Linux with no ads or Google tracking; subscriptions and history stay local.
 - [FunClip](https://github.com/modelscope/FunClip) - Open-source local video clipping tool: FunASR/Paraformer speech recognition with timestamps and speaker labels, LLM-assisted clip selection, SRT subtitles, Gradio UI; Python; MIT.

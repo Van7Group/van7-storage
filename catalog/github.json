@@ -225,7 +225,7 @@
   "471": "kagisearch/ask",
   "472": "hkuds/vimax",
   "473": "zfinix/another",
-  "474": "nexu-io/html-anything",
+  "474": "nexu-io/openmotion",
   "475": "inkeep/open-knowledge",
   "476": "donkeycut/donkey",
   "477": "zhouxiaoka/autoclip",
@@ -320,6 +320,7 @@
   "93": "garrytan/gbrain",
   "94": "vectorize-io/hindsight",
   "95": "corentinj/real-time-voice-cloning",
+  "it_07856b3c2bf5eb265499": "cesiumgs/cesium",
   "it_17897407730300": "killbill/killbill",
   "it_17897407730302": "google/artemis",
   "it_17897407730306": "career-ops-hq/career-ops",
@@ -963,6 +964,7 @@
   "it_1794671930221496665": "openai/whisper",
   "it_1794671930221496666": "systran/faster-whisper",
   "it_1794671930221496769": "googleapis/release-please",
+  "it_1794671930221496840": "juice-shop/juice-shop",
   "it_1794671930221496846": "anchore/grype",
   "it_1794671930221496847": "anchore/syft",
   "it_1794671930221496859": "facebookresearch/dinov2",
@@ -1340,6 +1342,7 @@
   "it_179737736107326039": "saddam213/amuseai",
   "it_179737736107326044": "castorini/anserini",
   "it_179737736107326048": "apekshik/anyscene",
+  "it_179737736107326051": "apache/apisix",
   "it_179737736107326066": "tristenlammi/arrmada",
   "it_179737736107326068": "markmini1234/artex-ultra",
   "it_179737736107326069": "artisan-roaster-scope/artisan",
@@ -1494,6 +1497,7 @@
   "it_179737736107328117": "twinksoftware/gearslip",
   "it_179737736107329001": "lsdefine/genericagent",
   "it_179737736107329002": "genlayerlabs/genlayer-project-boilerplate",
+  "it_179737736107329009": "ahmedkhaleel2004/gitdiagram",
   "it_179737736107329010": "deeeeone/gitdrive",
   "it_179737736107329013": "jetbrains/go-modern-guidelines",
   "it_179737736107329014": "aldinokemal/go-whatsapp-web-multidevice",
@@ -1525,8 +1529,10 @@
   "it_179737736107330019": "koreader/koreader",
   "it_179737736107330020": "quer3q/kraken-mount",
   "it_179737736107330021": "pythops/kudu",
+  "it_179737736107330031": "langbot-app/langbot",
   "it_179737736107330032": "langflow-ai/langflow",
   "it_179737736107330039": "jia-gao/leanctx",
+  "it_179737736107330041": "leon-ai/leon",
   "it_179737736107330047": "libretranslate/libretranslate",
   "it_179737736107330048": "kenix3/libultraship",
   "it_179737736107330054": "robbyant/lingbot-map",
@@ -1539,6 +1545,7 @@
   "it_179737736107330070": "lobehub/lobehub",
   "it_179737736107330071": "generated-computers/locals",
   "it_179737736107330072": "mbillow/localthings",
+  "it_179737736107330073": "logto-io/logto",
   "it_179737736107330078": "lightricks/ltx-desktop",
   "it_179737736107330081": "bino5150/lumina",
   "it_179737736107330085": "willfaust/madeira",
@@ -1591,6 +1598,7 @@
   "it_179737736107332011": "opennavo/opennavo",
   "it_179737736107332013": "librepdf/openpdf",
   "it_179737736107332021": "openspout/openspout",
+  "it_179737736107332022": "tracer-cloud/opensre",
   "it_179737736107332030": "andrewyng/openworker",
   "it_179737736107332035": "optiscaler/optiscaler",
   "it_179737736107332041": "maurdekye/orgtree",
@@ -1598,6 +1606,7 @@
   "it_179737736107332048": "rotheross/otobo",
   "it_179737736107332049": "dim13/otpauth",
   "it_179737736107332054": "oxynote/oxynote",
+  "it_179737736107332063": "paradevai/paradev",
   "it_179737736107332069": "handsomestwei/patent-disclosure-skill",
   "it_179737736107332076": "igawa6/peanuts-native",
   "it_179737736107332085": "earendil-works/pi",
@@ -1617,6 +1626,7 @@
   "it_179737736107333028": "phreda4/r3",
   "it_179737736107333030": "hkuds/rag-anything",
   "it_179737736107333031": "sensai-pt/ragmeup",
+  "it_179737736107333040": "juneyaooo/rea-video",
   "it_179737736107333044": "koljab/realtimestt",
   "it_179737736107333048": "redmineup/redmine_access_filters",
   "it_179737736107333049": "team-reflect/reflect-open",
@@ -1648,6 +1658,7 @@
   "it_179737736107334085": "anomalyco/tear",
   "it_179737736107334086": "huskerminion/techo5",
   "it_179737736107334088": "sfumato-ai/tela",
+  "it_179737736107334094": "termix-ssh/termix",
   "it_179737736107334101": "kusule1351-hue/thought-desk",
   "it_179737736107334108": "makiisthenes/tiktokautouploader",
   "it_179737736107334114": "jzhang38/tinyllama",
@@ -1658,6 +1669,7 @@
   "it_179737736107335030": "bergside/typeui",
   "it_179737736107335032": "kilowatch/ultimate-file-manager-pro",
   "it_179737736107335042": "erkamyaman/unslop-anything",
+  "it_179737736107335043": "unslothai/unsloth",
   "it_179737736107335051": "itzcrazykns/vane",
   "it_179737736107335057": "likely7/veyra-nrvideo",
   "it_179737736107335064": "nicobailon/visual-explainer",
@@ -1680,7 +1692,32 @@
   "it_179737736107337001": "tonyzedginidze/svgdiagram",
   "it_179737736107337002": "sulaimwn/rea-for-web",
   "it_179737736107337003": "itai-gendler/pdd-kit",
-  "it_179737736107337004": "sickn33/agentic-awesome-skills"
+  "it_179737736107337004": "sickn33/agentic-awesome-skills",
+  "it_1cbae4040703f1206f84": "amir1376/ab-download-manager",
+  "it_2426de4bc39a87cb3750": "ersinkoc/phonebox",
+  "it_2a3ed1b92adafedfa46b": "open-metadata/openmetadata",
+  "it_367a3b9048cb6849e0bf": "pcsx2/pcsx2",
+  "it_39a304da450777c63465": "rocketride-org/rocketride-server",
+  "it_3ff75c9aee4fa0b8a28d": "adobe/react-spectrum",
+  "it_41625f18fc3dc480761e": "fatedier/frp",
+  "it_4b4c1b523270db575c8a": "lsd-rs/lsd",
+  "it_53d90cbc14e74193533e": "t8rin/imagetoolbox",
+  "it_5964d7f92a89d48ddb83": "nginx-proxy/nginx-proxy",
+  "it_69a7d23f78c19fd07da5": "radix-ui/primitives",
+  "it_7f060f6a9fb8b0332287": "l0ng-ai/openidea",
+  "it_876fe30bd083a895de58": "alibaba/zvec",
+  "it_99b67986787eeb727a73": "significant-gravitas/autogpt",
+  "it_9cbee82d189f9c3dd4b4": "storytold/filmcraft",
+  "it_9cf6175f640438d5d27f": "iii-hq/iii",
+  "it_9ebfbc6b7b2ec64c848b": "marko-js/marko",
+  "it_a481929d5d30c8d08a20": "k2-fsa/sherpa-onnx",
+  "it_a7578859d8e4c86e9816": "organicmaps/organicmaps",
+  "it_c39034b59645fbcaed20": "scalar/scalar",
+  "it_c886bc92556a4af67651": "visgl/deck.gl",
+  "it_cc6c0fc57827e0f3f75a": "ast-grep/ast-grep",
+  "it_d3e09e7a1d42abf7d3a9": "microsoft/terminal",
+  "it_eb4687cddd0a1b25cfec": "python-pillow/pillow",
+  "it_fd3f8d7dadaad4f4144c": "assistant-ui/assistant-ui"
  },
  "repos": {
   "0-ai-ug/cate": {
@@ -2023,6 +2060,16 @@
    "stars": 2226,
    "url": "https://github.com/adobe/leonardo"
   },
+  "adobe/react-spectrum": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://react-spectrum.adobe.com",
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T18:45:10Z",
+   "stars": 16164,
+   "url": "https://github.com/adobe/react-spectrum"
+  },
   "aeon-7/qwen3.6-27b-aeon-ultimate-uncensored-dflash": {
    "archived": false,
    "checked": "2026-12-21",
@@ -2215,6 +2262,16 @@
    "stars": 837,
    "url": "https://github.com/ahmadawais/chartli"
   },
+  "ahmedkhaleel2004/gitdiagram": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://gitdiagram.com",
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed": "2026-12-21T11:07:34Z",
+   "stars": 20440,
+   "url": "https://github.com/ahmedkhaleel2004/gitdiagram"
+  },
   "ahujasid/mcp-for-blender": {
    "archived": false,
    "checked": "2026-12-21",
@@ -2385,6 +2442,16 @@
    "stars": 59753,
    "url": "https://github.com/alibaba/open-code-review"
   },
+  "alibaba/zvec": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://zvec.org",
+   "language": "C++",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T17:33:21Z",
+   "stars": 16362,
+   "url": "https://github.com/alibaba/zvec"
+  },
   "alikarami/mikromcp": {
    "archived": false,
    "checked": "2026-12-21",
@@ -2490,6 +2557,16 @@
    "pushed": "2026-12-09T17:04:21Z",
    "stars": 2457,
    "url": "https://github.com/AminForou/mcp-gsc"
+  },
+  "amir1376/ab-download-manager": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://abdownloadmanager.com",
+   "language": "Kotlin",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-14T07:22:45Z",
+   "stars": 19992,
+   "url": "https://github.com/amir1376/ab-download-manager"
   },
   "amruth-sn/kong": {
    "archived": false,
@@ -2775,6 +2852,16 @@
    "pushed": "2026-12-21T17:24:37Z",
    "stars": 281,
    "url": "https://github.com/AOMediaCodec/avm"
+  },
+  "apache/apisix": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://apisix.apache.org/blog/",
+   "language": "Lua",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T11:49:06Z",
+   "stars": 17463,
+   "url": "https://github.com/apache/apisix"
   },
   "apache/casbin": {
    "archived": false,
@@ -3063,6 +3150,26 @@
    "pushed": "2026-12-19T09:31:54Z",
    "stars": 31275,
    "url": "https://github.com/assafelovic/gpt-researcher"
+  },
+  "assistant-ui/assistant-ui": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://www.assistant-ui.com",
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed": "2026-12-21T17:50:35Z",
+   "stars": 13715,
+   "url": "https://github.com/assistant-ui/assistant-ui"
+  },
+  "ast-grep/ast-grep": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://ast-grep.github.io/",
+   "language": "Rust",
+   "license": "MIT",
+   "pushed": "2026-12-21T01:26:29Z",
+   "stars": 17158,
+   "url": "https://github.com/ast-grep/ast-grep"
   },
   "asymalwali/ominibridge": {
    "archived": false,
@@ -4094,6 +4201,16 @@
    "pushed": "2026-12-21T08:48:04Z",
    "stars": 4696,
    "url": "https://github.com/cerbos/cerbos"
+  },
+  "cesiumgs/cesium": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://cesium.com/cesiumjs/",
+   "language": "JavaScript",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T18:46:38Z",
+   "stars": 16105,
+   "url": "https://github.com/CesiumGS/cesium"
   },
   "chamilo/chamilo-lms": {
    "archived": false,
@@ -6147,6 +6264,16 @@
    "stars": 4928,
    "url": "https://github.com/erkamyaman/unslop-anything"
   },
+  "ersinkoc/phonebox": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://ersinkoc.github.io/phonebox/",
+   "language": "JavaScript",
+   "license": "MIT",
+   "pushed": "2026-12-21T19:07:41Z",
+   "stars": 18898,
+   "url": "https://github.com/ersinkoc/phonebox"
+  },
   "ettercap/ettercap": {
    "archived": false,
    "checked": "2026-12-21",
@@ -6320,6 +6447,15 @@
    "pushed": "2026-11-16T10:23:21Z",
    "stars": 13430,
    "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c"
+  },
+  "fatedier/frp": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "language": "Go",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T03:23:57Z",
+   "stars": 111231,
+   "url": "https://github.com/fatedier/frp"
   },
   "ferretdb/ferretdb": {
    "archived": false,
@@ -8328,6 +8464,15 @@
    "stars": 26916,
    "url": "https://github.com/Igglybuff/awesome-piracy"
   },
+  "iii-hq/iii": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://iii.dev",
+   "language": "Rust",
+   "pushed": "2026-12-21T18:45:45Z",
+   "stars": 19001,
+   "url": "https://github.com/iii-hq/iii"
+  },
   "ilektrojohn/creepy": {
    "archived": false,
    "checked": "2026-12-21",
@@ -8949,6 +9094,16 @@
    "stars": 28944,
    "url": "https://github.com/jub0t/Concat"
   },
+  "juice-shop/juice-shop": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://owasp-juice.shop",
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed": "2026-12-21T12:48:45Z",
+   "stars": 14832,
+   "url": "https://github.com/juice-shop/juice-shop"
+  },
   "jujumilk3/leaked-system-prompts": {
    "archived": false,
    "checked": "2026-12-21",
@@ -8965,6 +9120,16 @@
    "pushed": "2026-12-16T05:14:27Z",
    "stars": 128037,
    "url": "https://github.com/JuliusBrussee/caveman"
+  },
+  "juneyaooo/rea-video": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://www.reavideo.ai/",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-19T02:03:40Z",
+   "stars": 20864,
+   "url": "https://github.com/JuneYaooo/rea-video"
   },
   "justrach/codegraff": {
    "archived": false,
@@ -8993,6 +9158,16 @@
    "pushed": "2024-05-03T20:21:20Z",
    "stars": 8996,
    "url": "https://github.com/jzhang38/TinyLlama"
+  },
+  "k2-fsa/sherpa-onnx": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://k2-fsa.github.io/sherpa/onnx/index.html",
+   "language": "C++",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T15:34:10Z",
+   "stars": 16755,
+   "url": "https://github.com/k2-fsa/sherpa-onnx"
   },
   "k9i-0/ccpocket": {
    "archived": false,
@@ -9383,6 +9558,16 @@
    "stars": 13155,
    "url": "https://github.com/KytyPS5/KytyPS5"
   },
+  "l0ng-ai/openidea": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://openidea.sh",
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T19:12:32Z",
+   "stars": 16162,
+   "url": "https://github.com/l0ng-ai/openidea"
+  },
   "lakr233/vphone-cli": {
    "archived": false,
    "checked": "2026-12-21",
@@ -9418,6 +9603,16 @@
    "pushed": "2026-12-07T13:33:24Z",
    "stars": 285,
    "url": "https://github.com/lanes-sh/app"
+  },
+  "langbot-app/langbot": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://space.langbot.app/cloud",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T18:33:31Z",
+   "stars": 26530,
+   "url": "https://github.com/langbot-app/LangBot"
   },
   "langchain-ai/agents-from-scratch": {
    "archived": true,
@@ -9616,6 +9811,16 @@
    "pushed": "2026-12-08T07:44:01Z",
    "stars": 706,
    "url": "https://github.com/lencx/Minke"
+  },
+  "leon-ai/leon": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://getleon.ai",
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed": "2026-12-21T18:49:45Z",
+   "stars": 17793,
+   "url": "https://github.com/leon-ai/leon"
   },
   "leonxlnx/taste-skill": {
    "archived": false,
@@ -9934,6 +10139,16 @@
    "stars": 363,
    "url": "https://github.com/log2timeline/dftimewolf"
   },
+  "logto-io/logto": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://logto.io",
+   "language": "TypeScript",
+   "license": "MPL-2.0",
+   "pushed": "2026-12-21T15:25:46Z",
+   "stars": 15077,
+   "url": "https://github.com/logto-io/logto"
+  },
   "longsizhuo/openinvest": {
    "archived": false,
    "checked": "2026-12-21",
@@ -9996,6 +10211,15 @@
    "pushed": "2024-12-07T16:37:21Z",
    "stars": 22,
    "url": "https://github.com/lrq3000/save-page-we-browser-extension"
+  },
+  "lsd-rs/lsd": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T16:03:26Z",
+   "stars": 16411,
+   "url": "https://github.com/lsd-rs/lsd"
   },
   "lsdefine/genericagent": {
    "archived": false,
@@ -10266,6 +10490,16 @@
    "pushed": "2026-12-14T14:17:34Z",
    "stars": 1208,
    "url": "https://github.com/markmini1234/ARTEX-Ultra"
+  },
+  "marko-js/marko": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://markojs.com",
+   "language": "JavaScript",
+   "license": "MIT",
+   "pushed": "2026-12-21T18:57:31Z",
+   "stars": 14493,
+   "url": "https://github.com/marko-js/marko"
   },
   "marqo-ai/marqo": {
    "archived": true,
@@ -10780,6 +11014,15 @@
    "pushed": "2026-12-18T19:39:13Z",
    "stars": 28901,
    "url": "https://github.com/microsoft/semantic-kernel"
+  },
+  "microsoft/terminal": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "language": "C++",
+   "license": "MIT",
+   "pushed": "2026-12-21T18:26:13Z",
+   "stars": 105709,
+   "url": "https://github.com/microsoft/terminal"
   },
   "microsoft/trellis": {
    "archived": false,
@@ -11444,16 +11687,6 @@
    "stars": 166408,
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
   },
-  "nexu-io/html-anything": {
-   "archived": false,
-   "checked": "2026-12-21",
-   "homepage": "https://open-design.ai/motion/",
-   "language": "TypeScript",
-   "license": "Apache-2.0",
-   "pushed": "2026-12-21T04:51:30Z",
-   "stars": 20555,
-   "url": "https://github.com/nexu-io/openmotion"
-  },
   "nexu-io/looper": {
    "archived": false,
    "checked": "2026-12-21",
@@ -11472,6 +11705,25 @@
    "pushed": "2026-12-21T18:04:24Z",
    "stars": 113014,
    "url": "https://github.com/nexu-io/open-design"
+  },
+  "nexu-io/openmotion": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://open-design.ai/motion/",
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T04:51:30Z",
+   "stars": 20556,
+   "url": "https://github.com/nexu-io/openmotion"
+  },
+  "nginx-proxy/nginx-proxy": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "language": "Python",
+   "license": "MIT",
+   "pushed": "2026-12-21T04:41:47Z",
+   "stars": 19961,
+   "url": "https://github.com/nginx-proxy/nginx-proxy"
   },
   "ni-c/healthchecks-mcp": {
    "archived": false,
@@ -11939,6 +12191,16 @@
    "stars": 4335,
    "url": "https://github.com/Open-Less/openless"
   },
+  "open-metadata/openmetadata": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://open-metadata.org",
+   "language": "Java",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T19:13:03Z",
+   "stars": 16141,
+   "url": "https://github.com/open-metadata/OpenMetadata"
+  },
   "openai/codex": {
    "archived": false,
    "checked": "2026-12-21",
@@ -12231,6 +12493,15 @@
    "stars": 2976,
    "url": "https://github.com/orailnoor/cross-platform-llm-client"
   },
+  "organicmaps/organicmaps": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://organicmaps.app",
+   "language": "C++",
+   "pushed": "2026-12-21T18:46:06Z",
+   "stars": 16400,
+   "url": "https://github.com/organicmaps/organicmaps"
+  },
   "osintshifu/awesome-osint-repos": {
    "archived": false,
    "checked": "2026-12-21",
@@ -12488,6 +12759,16 @@
    "stars": 49515,
    "url": "https://github.com/paperless-ngx/paperless-ngx"
   },
+  "paradevai/paradev": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://paradev.com",
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed": "2026-12-21T19:11:16Z",
+   "stars": 17612,
+   "url": "https://github.com/ParadevAI/Paradev"
+  },
   "paramchoudhary/resumeskills": {
    "archived": false,
    "checked": "2026-12-21",
@@ -12563,6 +12844,16 @@
    "pushed": "2026-12-21T17:34:47Z",
    "stars": 129196,
    "url": "https://github.com/pbakaus/impeccable"
+  },
+  "pcsx2/pcsx2": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://pcsx2.net",
+   "language": "C++",
+   "license": "GPL-3.0",
+   "pushed": "2026-12-21T17:35:16Z",
+   "stars": 16309,
+   "url": "https://github.com/PCSX2/pcsx2"
   },
   "peass-ng/peass-ng": {
    "archived": false,
@@ -13177,6 +13468,15 @@
    "stars": 21853,
    "url": "https://github.com/pydantic/pydantic-ai"
   },
+  "python-pillow/pillow": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://python-pillow.org",
+   "language": "Python",
+   "pushed": "2026-12-21T16:41:49Z",
+   "stars": 14111,
+   "url": "https://github.com/python-pillow/Pillow"
+  },
   "pythops/kudu": {
    "archived": false,
    "checked": "2026-12-21",
@@ -13279,6 +13579,16 @@
    "pushed": "2026-12-21T18:28:06Z",
    "stars": 25694,
    "url": "https://github.com/radareorg/radare2"
+  },
+  "radix-ui/primitives": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://radix-ui.com/primitives",
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed": "2026-12-17T23:42:27Z",
+   "stars": 19851,
+   "url": "https://github.com/radix-ui/primitives"
   },
   "rafmacalaba/armada": {
    "archived": false,
@@ -13677,6 +13987,16 @@
    "pushed": "2026-08-18T17:23:53Z",
    "stars": 685,
    "url": "https://github.com/robzilla1738/supergoal"
+  },
+  "rocketride-org/rocketride-server": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://rocketride.ai",
+   "language": "Python",
+   "license": "MIT",
+   "pushed": "2026-12-21T19:07:33Z",
+   "stars": 19822,
+   "url": "https://github.com/rocketride-org/rocketride-server"
   },
   "rohitg00/agentmemory": {
    "archived": false,
@@ -14090,6 +14410,16 @@
    "stars": 501,
    "url": "https://github.com/savannahfeder/agentbox"
   },
+  "scalar/scalar": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://scalar.com",
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed": "2026-12-21T18:15:09Z",
+   "stars": 16583,
+   "url": "https://github.com/scalar/scalar"
+  },
   "sciphi-ai/r2r": {
    "archived": false,
    "checked": "2026-12-21",
@@ -14486,6 +14816,15 @@
    "pushed": "2026-12-21T12:18:41Z",
    "stars": 49,
    "url": "https://github.com/SignalEngine/PipeVoice"
+  },
+  "significant-gravitas/autogpt": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://agpt.co",
+   "language": "Python",
+   "pushed": "2026-12-21T19:05:28Z",
+   "stars": 188668,
+   "url": "https://github.com/Significant-Gravitas/AutoGPT"
   },
   "signoz/signoz": {
    "archived": false,
@@ -15011,6 +15350,16 @@
    "stars": 11292,
    "url": "https://github.com/StockSharp/StockSharp"
   },
+  "storytold/filmcraft": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://getartcraft.com/apps/filmcraft",
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T11:14:18Z",
+   "stars": 20188,
+   "url": "https://github.com/storytold/filmcraft"
+  },
   "strands-agents/sdk-python": {
    "archived": false,
    "checked": "2026-12-21",
@@ -15304,6 +15653,15 @@
    "stars": 2009,
    "url": "https://github.com/t6x/reaver-wps-fork-t6x"
   },
+  "t8rin/imagetoolbox": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "language": "Kotlin",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T15:31:31Z",
+   "stars": 16191,
+   "url": "https://github.com/T8RIN/ImageToolbox"
+  },
   "t8y2/dbx": {
    "archived": false,
    "checked": "2026-12-21",
@@ -15518,6 +15876,16 @@
    "pushed": "2026-02-19T16:21:00Z",
    "stars": 7375,
    "url": "https://github.com/tensortrade-org/tensortrade"
+  },
+  "termix-ssh/termix": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://termix.site/",
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T12:07:49Z",
+   "stars": 16313,
+   "url": "https://github.com/Termix-SSH/Termix"
   },
   "tesseract-ocr/tesseract": {
    "archived": false,
@@ -15883,6 +16251,16 @@
    "stars": 7589,
    "url": "https://github.com/traceloop/openllmetry"
   },
+  "tracer-cloud/opensre": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://opensre.com",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T01:09:50Z",
+   "stars": 18451,
+   "url": "https://github.com/Tracer-Cloud/opensre"
+  },
   "trailbaseio/trailbase": {
    "archived": false,
    "checked": "2026-12-21",
@@ -16171,6 +16549,16 @@
    "pushed": "2026-12-21T12:30:23Z",
    "stars": 5951,
    "url": "https://github.com/unslothai/notebooks"
+  },
+  "unslothai/unsloth": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://unsloth.ai",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-21T18:46:17Z",
+   "stars": 84882,
+   "url": "https://github.com/unslothai/unsloth"
   },
   "unstructured-io/unstructured": {
    "archived": false,
@@ -16496,6 +16884,16 @@
    "pushed": "2026-12-05T19:00:35Z",
    "stars": 10123,
    "url": "https://github.com/VirusTotal/yara"
+  },
+  "visgl/deck.gl": {
+   "archived": false,
+   "checked": "2026-12-21",
+   "homepage": "https://deck.gl",
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed": "2026-12-21T16:57:54Z",
+   "stars": 14910,
+   "url": "https://github.com/visgl/deck.gl"
   },
   "vistyy/nopus": {
    "archived": false,

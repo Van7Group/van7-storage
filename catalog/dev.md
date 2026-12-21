@@ -4,16 +4,16 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 412**
+**Items in this section: 419**
 
 ## Contents
-- [API Catalogs](#api-catalogs) (22)
+- [API Catalogs](#api-catalogs) (23)
 - [Data Recovery](#data-recovery) (21)
-- [Developer Tools](#developer-tools) (231)
-- [Editors](#editors) (86)
+- [Developer Tools](#developer-tools) (233)
+- [Editors](#editors) (87)
 - [Package Managers](#package-managers) (12)
-- [Terminals](#terminals) (12)
-- [Visualization](#visualization) (18)
+- [Terminals](#terminals) (14)
+- [Visualization](#visualization) (19)
 - [Other](#other) (10)
 
 ## API Catalogs
@@ -36,6 +36,7 @@
 - [Public APIS](https://github.com/public-apis/public-apis) - Collective list of free public APIs across dozens of categories, with auth and HTTPS flags for each entry.
 - [RapidAPI](https://rapidapi.com/) - API marketplace to discover, test and subscribe to thousands of APIs from one account; freemium.
 - [REST Countries](https://restcountries.com/) - REST Countries is a country data API: 250+ countries, 90+ fields each, with 99.995% uptime.
+- [Scalar](https://github.com/scalar/scalar) - Open-source API platform providing a modern REST API client and interactive API references with first-class OpenAPI/Swagger support.
 - [Svix](https://www.svix.com/) - Open-source webhooks platform handling delivery, retries, signing and a developer portal for managing webhook endpoints; MIT.
 - [Swagger](https://swagger.io/) - OpenAPI toolset: spec editor, codegen, UI documentation for REST APIs; free open-source tools plus paid hub.
 - [Yaak](https://yaak.app/) - Local-first desktop API client for HTTP, GraphQL, gRPC, SSE and WebSockets, with requests kept on your machine and versioned with Git.
@@ -78,6 +79,7 @@
 - [ASC](https://github.com/MG1937/ASC) - Fast stateless Android decompiler front-end: analyze APKs and find code references in milliseconds, agents welcome.
 - [asdf](https://asdf-vm.com) - Single CLI version manager for many runtimes and tools, driven by per-project .tool-versions files.
 - [Aspire](https://aspire.dev/) - Code-first .NET app orchestration with an AppHost, built-in OpenTelemetry observability; C#, TypeScript, Python, Go and more.
+- [ast-grep](https://github.com/ast-grep/ast-grep) - ast-grep is a Rust CLI tool for structural code search, linting, and rewriting using abstract syntax trees, with wildcard pattern matching and codemod support.
 - [Auth.js](https://authjs.dev) - Authentication library for web frameworks: OAuth providers, sessions, JWT and database adapters for Next.js and others.
 - [AWS Emulator](https://github.com/aws/aws-emulator) - Local emulator of AWS APIs for offline development and testing without calling AWS.
 - [axe DevTools - Web Accessibility Testing](https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) - Chrome extension for developers, testers and designers: automated accessibility checks powered by axe-core run in the browser to find and fix WCAG issues page by page.
@@ -157,6 +159,7 @@
 - [Humanizer](https://github.com/humanizr/humanizer) - .NET library for manipulating and displaying strings, enums, dates, times, numbers, and quantities.
 - [IBM Aspera CLI](https://github.com/IBM/aspera-cli) - ascli: open-source automation CLI for IBM Aspera with MCP server: high-speed FASP transfers, packages, file management and admin across Faspex, HSTS, Node, Shares and Orchestrator.
 - [IE Tab](https://chromewebstore.google.com/detail/ie-tab/hehijbfgiekmjfkfjpbkbammjbdenadd) - Chrome extension: run web pages in Chrome using the Internet Explorer engine (IE7-IE11) for legacy Java, ActiveX, Silverlight and SharePoint apps, with URL lists and enterprise policy support.
+- [iii](https://github.com/iii-hq/iii) - Runtime and SDKs for connecting services and agents through event-driven functions. Engine and SDK licenses differ.
 - [il.ly Tools](https://il.ly/tools) - Curated collection of free developer, SEO, and AI tools including generators, trackers, and calculators.
 - [ipatool](https://github.com/majd/ipatool) - Command-line tool to search and download iOS, iPadOS, tvOS and visionOS app packages from the Apple App Store.
 - [IPvFoo](https://github.com/pmarks-net/ipvfoo) - Chrome extension: shows whether each page element loaded over IPv4 or IPv6 plus HTTPS details in a per-hostname table, with one-click copy and bgp.he.net lookups.
@@ -357,6 +360,7 @@
 - [Notepad++](https://notepad-plus-plus.org/) - Windows text and source code editor with tabs, macros and plugin library; free, GPL.
 - [Octotree](https://www.octotree.io/) - Browser extension: a file tree of a GitHub repository on the side — navigate someone else's code without cloning.
 - [Onlook](https://www.onlook.com/) - Free local-first editor where designers craft experiences in code.
+- [OpenIDEA](https://github.com/l0ng-ai/openidea) - OpenIDEA: a cross-platform IDE rebuilt in Rust (Tauri) with IntelliJ-style keymap, editor, debugger, Git, terminal, database and HTTP clients for 60+ languages.
 - [phpMyAdmin](https://www.phpmyadmin.net/) - Web UI to manage MySQL and MariaDB: tables, SQL, imports, users; free, GPL.
 - [Playwright (testing)](https://playwright.dev/) - Microsoft cross-browser end-to-end testing and automation library: traces, codegen, parallel workers; free, Apache-2.0.
 - [PostgreSQL](https://www.postgresql.org/) - Advanced open-source relational database with rich types and extensions; free, PostgreSQL license.
@@ -409,6 +413,7 @@
 - [Fastsh](https://github.com/qwinkletee/fastsh) - Keeps one persistent shell process on Windows so AI coding agents skip per-command process startup delays.
 - [Lazyrsync](https://lazyrsync.westpoint.io/) - Terminal UI for rsync with saved profiles, dry-run diff preview, live progress bars and SSH support.
 - [lpm](https://lpm.cx/) - Workspace app to run dev servers and AI coding agents side by side in one window and see which one needs you; free, no account.
+- [lsd](https://github.com/lsd-rs/lsd) - lsd is a Rust rewrite of GNU ls adding colors, icons, tree-view, and formatting options for terminal file listing.
 - [MXterm Pro](https://mxterm.net/) - Terminal workspace combining AI agent CLIs, SSH and SFTP in one desktop app
 - [Nushell](https://www.nushell.sh/) - Cross-platform shell where every command outputs typed structured data, removing text-parsing with awk/sed pipelines.
 - [Tabby](https://tabby.sh/) - Free open-source terminal emulator with SSH, serial and Telnet sessions, split panes, plugins and themes.
@@ -416,6 +421,7 @@
 - [Termux App](https://f-droid.org/en/packages/com.termux/) - Terminal emulator for Android with a full Linux package ecosystem (bash, zsh, SSH, apt) that runs without root.
 - [Warp](https://warp.dev) - AI-powered terminal and agentic development environment for software teams.
 - [Wave Terminal](https://www.waveterm.dev/) - Open source AI-native terminal with file previews, remote file editing and built-in browser
+- [Windows Terminal](https://github.com/microsoft/terminal) - Microsoft's Windows Terminal: open-source terminal emulator and console host (conhost.exe) for Windows, with tabs, GPU acceleration, and WSL support.
 ↑ [back to top](#)
 
 ## Visualization
@@ -423,6 +429,7 @@
 - [APITable](https://github.com/apitable/apitable) - Open-source Airtable alternative: a visual database table with an API interface, dashboards, automations. Can be self-hosted.
 - [chartli](https://github.com/ahmadawais/chartli) - CLI by Ahmad Awais: terminal charts from numeric text (file/stdin): ASCII lines, sparklines, bars, columns, heatmaps, Unicode/Braille, SVG. TypeScript; npx chartli/npm; agent skill. Apache-2.0.
 - [CodeBoarding](https://www.codeboarding.org) - Turns pull requests into interactive architecture diagrams showing changed components and new dependencies.
+- [deck.gl](https://github.com/visgl/deck.gl) - GPU-powered WebGL2/WebGPU framework for large-scale data visualization, with layers, views, and geospatial basemap integration; available as JS, React, and Python (pydeck).
 - [Flint Chart](https://github.com/microsoft/flint-chart) - Microsoft library for ASCII/Unicode diagrams: draws graphs and charts right in the terminal.
 - [gitdiagram](https://gitdiagram.com/) - Turns any GitHub repository into an interactive architecture diagram with AI explanations and Mermaid export.
 - [google-timeline-visualizer](https://github.com/mahlernim/google-timeline-visualizer) - Turns Google Location History exports into animated travel videos rendered on-device on Android and iPhone.

@@ -3,8 +3,8 @@
  "source": "data.json",
  "count": 996,
  "by_tag": {
-  "free": 42,
-  "oss": 817,
+  "free": 41,
+  "oss": 818,
   "freemium": 137
  },
  "items": [
@@ -3533,15 +3533,6 @@
    "checked": "2026-12-14"
   },
   {
-   "id": 474,
-   "name": "HTML Anything",
-   "url": "https://github.com/nexu-io/html-anything",
-   "desc": "Agentic HTML editor: 75 skills x 9 formats (magazine, deck, poster, tweet, prototype, report). Sandbox preview, one-click PNG/HTML/social export, no API key.",
-   "cat": "ai_skills",
-   "free": "free",
-   "checked": "2026-12-14"
-  },
-  {
    "id": "it_179268501308543",
    "name": "httpx",
    "url": "https://github.com/projectdiscovery/httpx",
@@ -5967,6 +5958,20 @@
    "cat": "media_video",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": 474,
+   "name": "OpenMotion",
+   "url": "https://github.com/nexu-io/openmotion",
+   "desc": "Open-source video studio for turning reference videos into editable motion graphics with AI agents, brand assets and MP4 export. Formerly HTML Anything.",
+   "cat": "ai_video",
+   "free": "oss",
+   "checked": "2026-12-21",
+   "website": "https://open-design.ai/motion/",
+   "aliases": [
+    "https://github.com/nexu-io/html-anything"
+   ],
+   "license": "Apache-2.0"
   },
   {
    "id": "it_1793399693896032",

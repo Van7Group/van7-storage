@@ -4,23 +4,23 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 1161**
+**Items in this section: 1165**
 
 ## Contents
-- [Agent Memory](#agent-memory) (74)
-- [AI Agents](#ai-agents) (284)
+- [Agent Memory](#agent-memory) (75)
+- [AI Agents](#ai-agents) (286)
 - [AI Images](#ai-images) (43)
 - [AI Search](#ai-search) (32)
 - [AI Security](#ai-security) (31)
-- [AI Video](#ai-video) (57)
+- [AI Video](#ai-video) (58)
 - [API & MCP](#api--mcp) (181)
 - [Avatars & Deepfakes](#avatars--deepfakes) (11)
 - [CLI Tools](#cli-tools) (52)
 - [Collections](#collections) (42)
 - [Local Models](#local-models) (97)
 - [Routers & Gateways](#routers--gateways) (34)
-- [Skills](#skills) (129)
-- [Voice & Transcription](#voice--transcription) (79)
+- [Skills](#skills) (128)
+- [Voice & Transcription](#voice--transcription) (80)
 - [Other](#other) (15)
 
 ## Agent Memory
@@ -98,6 +98,7 @@
 - [Weaviate](https://weaviate.io/) - Open-source AI-native vector database with hybrid search, built-in modules, and a GraphQL API.
 - [Zep](https://github.com/getzep/zep) - Memory layer for AI agents: stores conversations and business data in a temporal knowledge graph and serves fast, relevant context at runtime.
 - [Zilliz Cloud](https://zilliz.com) - Managed vector database service built on Milvus for semantic search and RAG workloads.
+- [Zvec](https://github.com/alibaba/zvec) - Zvec is an open-source, in-process vector database by Alibaba for similarity search, with HNSW/IVF/DiskANN indexes, full-text search, and RAG/LLM memory use cases.
 ↑ [back to top](#)
 
 ## AI Agents
@@ -134,6 +135,7 @@
 - [Augment Code](https://www.augmentcode.com/) - Enterprise AI coding assistant with context engine for large codebases.
 - [Autoevals](https://github.com/braintrustdata/autoevals) - Library of automatic eval methods: LLM-as-a-judge, heuristic (Levenshtein), statistical (BLEU); fact-check and safety scorers adapted from OpenAI evals, custom model-graded evals; TypeScript/Python; MIT.
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft framework for multi-agent systems: LLM assistant agents, autonomous interaction, human-in-the-loop, group chats and code execution.
+- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Agent platform for automating research, content and business workflows. The platform and AutoGPT Classic use different licenses.
 - [AWS Strands Agents](https://github.com/strands-agents/sdk-python) - AWS open-source SDK for model-driven agents in Python: minimal loop, tool calling, multi-agent patterns and observability hooks.
 - [berd](https://github.com/block/berd) - Self-hosted desktop app by Block for running AI agent workflows with any model; Apache-2.0, enterprise distribution.
 - [Bloks](https://bloks.dev/) - Personal AI agent team running on your own machine using AI subscriptions and keys you already pay for.
@@ -341,6 +343,7 @@
 - [RD-Agent](https://github.com/microsoft/rd-agent) - Microsoft open-source R&D agent that automates research-to-code loops with AI; Python, data-driven R&D.
 - [Reef](https://github.com/Human-Agent-Society/reef) - Open environment framework for AI agents (Human Agent Society): sandbox environments, tools, evaluation.
 - [Remodex](https://www.remodex.site/) - Open-source bridge and iOS app for controlling Codex agents from your iPhone, with end-to-end encrypted pairing to your Mac.
+- [RocketRide](https://github.com/rocketride-org/rocketride-server) - Open source AI meta-harness for building, testing, and deploying durable single and multi-agent systems, with a C++ runtime, MCP support, observability, and self-hosting.
 - [Roo Code](https://github.com/RooCodeInc/Roo-Code) - Open-source AI coding agent for VS Code, a Cline fork with multiple modes and a whole virtual dev team.
 - [RuFlo](https://github.com/ruvnet/ruflo) - Open-source multi-agent harness and MCP platform for Claude Code, Codex and RAG workflows, with adaptive memory and self-hosted agent fleets.
 - [SAM (Google)](https://github.com/google/sam) - Sovereign Agent Mesh from Google: a P2P network for AI agents based on MCP; agents find each other and interact directly, without a central server.
@@ -541,6 +544,7 @@
 - [Open-Sora](https://github.com/hpcaitech/Open-Sora) - Open-source video production model: text-to-video generation up to 1080p with training and inference pipeline, model weights and datasets; Python; Apache-2.0.
 - [OpenCreator](https://github.com/krillinai/OpenCreator) - Open-source AI creator workspace (ex-KrillinAI): video translation and dubbing, image and video generation, TTS, scripts, agent chat, Skills, MCP, local runtime; TypeScript; Apache-2.0.
 - [Openfilm](https://openfilm.dev/) - AI video agent that turns any coding agent into a film studio: videos as local web folders, edited live in Studio, no account.
+- [OpenMotion](https://github.com/nexu-io/openmotion) - Open-source video studio for turning reference videos into editable motion graphics with AI agents, brand assets and MP4 export. Formerly HTML Anything.
 - [Pika](https://experiment.pika.art/directors-suite) - AI tool for creating videos that works as an agent. You just write by text or voice, and it comes up with the concept, characters, storyboard on its own and generates clips that can then be assembled on a timeline
 - [Pixelle-Video](https://ath-maas.github.io/Pixelle-Video/) - One-prompt short video generator that automates script, scene images, voice narration and music in a Streamlit app.
 - [Popost](https://popost.ai/en) - Recreates viral TikTok, Instagram and YouTube videos and image posts from a link using your AI agent, with open-source skills.
@@ -1054,7 +1058,6 @@
 - [Herk Edit Kit](https://github.com/nateherkai/herk-edit-kit) - 15 agent skills for Codex and Claude Code to edit videos and Shorts on HyperFrames and GSAP: cut dead air, captions, B-roll, motion graphics, 406 template cards; markdown; MIT.
 - [Hermes DaVinci Resolve Plugin](https://github.com/wassermanproductions/hermes-davinci-resolve-plugin) - Hermes Agent plugin for DaVinci Resolve on macOS: Studio live control of media, timelines, markers and renders, or FCPXML/CSV interchange for free Resolve; Python; MIT.
 - [HOLA](https://github.com/blackrock/HOLA) - Black-box hyperparameter optimization library (Python/Rust): define a parameter space and objective, get trial suggestions; local or distributed ask/tell server.
-- [HTML Anything](https://github.com/nexu-io/html-anything) - Agentic HTML editor: 75 skills x 9 formats (magazine, deck, poster, tweet, prototype, report). Sandbox preview, one-click PNG/HTML/social export, no API key.
 - [HyperFrames Motion Reel Skill](https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill) - Claude Code skill that turns a one-line theme into a beat-synced, render-ready HyperFrames+GSAP video (120 BPM / 60 FPS presets); English and Japanese docs; MIT.
 - [i-have-adhd](https://github.com/ayghri/i-have-adhd) - a skill for coding agents: action first, numbered steps, no fluff or preamble
 - [Impeccable](https://github.com/pbakaus/impeccable) - Design vocabulary skill for coding agents: steer output with polish and bolder commands, audit and catch AI slop before shipping.
@@ -1176,6 +1179,7 @@
 - [RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) - Low-latency real-time speech-to-text library for Python with voice activity detection, wake-word activation and multi-engine transcription. MIT licensed.
 - [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) - Voice conversion toolkit: train a voice model from under 10 minutes of audio and convert singing or speech while keeping the performance.
 - [SenseVoice](https://huggingface.co/spaces/FunAudioLLM/SenseVoice) - Open-source ASR model family for Mandarin, Cantonese, English, Japanese and Korean with language ID, emotion and sound-event recognition; 15x faster than Whisper-Large.
+- [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) - Offline speech toolkit (ASR, TTS, diarization, VAD, enhancement) using onnxruntime; runs on embedded devices, mobile, and servers with bindings for 12 languages.
 - [Speech To Text](https://ciromaciel.click/tools/speech-to-text) - macOS dictation with on-device whisper.cpp: hold a hotkey, speak, and text is pasted at the cursor with no upload.
 - [Speechmatics](https://www.speechmatics.com) - Speech-to-text APIs for real-time and batch transcription with broad language and accent coverage.
 - [Splashdown](https://splashdown.app/) - Private offline voice dictation for Mac and Windows with no account and no servers; speech models run locally.

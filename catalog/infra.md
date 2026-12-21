@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) ← | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 352**
+**Items in this section: 353**
 
 ## Contents
 - [Cloud](#cloud) (92)
-- [Databases](#databases) (66)
+- [Databases](#databases) (67)
 - [Domains](#domains) (15)
 - [Hosting](#hosting) (42)
 - [Monitoring](#monitoring) (91)
@@ -153,6 +153,7 @@
 - [Neo4j](https://neo4j.com) - Graph database with Cypher query language, vector indexes and graph analytics.
 - [Neon](https://neon.com/) - Serverless Postgres: git-like database branching (a copy of the database for each branch/preview), autoscale to zero, generous free tier. A foundation for modern SaaS.
 - [Omnigraph](https://github.com/ModernRelay/omnigraph) - Object-storage native graph database for long-horizon agents: typed ontology schemas, Git-style branching and unified vector/BM25/graph retrieval; open Lance data format.
+- [OpenMetadata](https://github.com/open-metadata/OpenMetadata) - Open-source data catalog and metadata platform unifying data context, lineage, governance, and organizational memory for humans and AI agents via an MCP server.
 - [OrientDB](https://orientdb.dev/) - Multimodel database combining graph and document storage in one self-hosted system, with SQL-like and graph queries.
 - [Pgbot](https://pgbot.dev/) - Read-only PostgreSQL monitor for the command line covering health, slow queries and indexes with no extra services to run.
 - [PlanetScale](https://planetscale.com) - Managed MySQL-compatible database with branching, schema change workflows and zero-downtime migrations.

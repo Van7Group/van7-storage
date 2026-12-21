@@ -9,7 +9,7 @@ description: `oss` (open source, open weights or self-hostable), `free` (usable 
 account or card) or `freemium` (a free tier exists next to paid plans). Entries without a tag
 are not listed — the catalog does not know their price, and guessing would be worse than saying so.
 
-**Items: 996** — free 42 · oss 817 · freemium 137
+**Items: 996** — free 41 · oss 818 · freemium 137
 
 ## 🤖 AI & Agents (309)
 - [9router](https://github.com/decolua/9router) `oss` - Self-hosted MIT router for coding CLIs (Claude Code, Codex, Cursor, Cline, Copilot): one OpenAI-compatible endpoint over 40+ providers with automatic fallback to cheap or free tiers.
@@ -133,7 +133,6 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Hermes DaVinci Resolve Plugin](https://github.com/wassermanproductions/hermes-davinci-resolve-plugin) `oss` - Hermes Agent plugin for DaVinci Resolve on macOS: Studio live control of media, timelines, markers and renders, or FCPXML/CSV interchange for free Resolve; Python; MIT.
 - [Higgsfield MCP](https://higgsfield.ai/mcp) `free` - Official Higgsfield MCP server for image and video generation from Claude, OpenClaw, and other MCP clients; no API key required.
 - [Himalaya](https://github.com/pimalaya/himalaya) `oss` - CLI to manage emails: read, write, send, search and organize mail over IMAP and SMTP, scriptable output for humans and agents; Rust; Apache-2.0.
-- [HTML Anything](https://github.com/nexu-io/html-anything) `free` - Agentic HTML editor: 75 skills x 9 formats (magazine, deck, poster, tweet, prototype, report). Sandbox preview, one-click PNG/HTML/social export, no API key.
 - [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) `oss` - Tencent's open-source video generation model and inference code for text-to-video and image-to-video.
 - [Hy-MT2](https://github.com/Tencent-Hunyuan/Hy-MT2) `oss` - Multilingual translation model family: 1.8B, 7B and 30B-A3B MoE, 33 languages, instruction following, GGUF/FP8, on-device quantization; HuggingFace/ModelScope; Apache-2.0.
 - [HydraDB](https://hydradb.com/) `oss` - Graph database for AI context on top of object storage: agent memory, company knowledge graph, LongMemEval 90%+. Rust, open-source, OpenCypher, Bolt-compatible.
@@ -240,6 +239,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [OpenLore](https://github.com/clay-good/OpenLore) `oss` - Deterministic code memory and guardrails for AI coding agents: static-analysis call graph in SQLite, task context lookup, unsafe-change gate; no API key; npm install openlore; MIT.
 - [OpenManus](https://github.com/FoundationAgents/OpenManus) `oss` - Open-source implementation of Manus: autonomous agents that perform tasks on a computer.
 - [OpenMausBot](https://github.com/milind-soni/OpenMausBot) `oss` - Open-source Grok Bot alternative: chat app where every bot is a local Claude/Codex/Grok agent with its own VM, apps and approval dialogs; Apache-2.0.
+- [OpenMotion](https://github.com/nexu-io/openmotion) `oss` - Open-source video studio for turning reference videos into editable motion graphics with AI agents, brand assets and MP4 export. Formerly HTML Anything.
 - [OpenReview (Vercel)](https://github.com/vercel-labs/openreview) `oss` - An open-source self-hosted AI bot for code review from Vercel: automatic reviews on PRs, runs on the AI SDK.
 - [OpenSearch](https://opensearch.org/) `oss` - Open-source search and analytics suite with vector search, dashboards, and log observability.
 - [OpenShell](https://github.com/NVIDIA/OpenShell) `oss` - Safe private runtime for autonomous AI agent fleets: kernel-enforced sandbox, formally verified policy changes, gateway, secrets only for approved endpoints; Docker; Rust; Apache-2.0.
