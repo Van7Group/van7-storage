@@ -18,6 +18,8 @@ A machine-readable, login-free catalog of tools, scripts, skills and templates f
 
 ## Quick start for AI agents
 
+[Connect the read-only MCP server](docs/mcp.md) · [Review discovery candidates](docs/candidates.md)
+
 Copy-paste this into your agent:
 
 ```
