@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 351**
+**Items in this section: 380**
 
 ## Contents
 - [Brute Force](#brute-force) (11)
 - [DDoS](#ddos) (2)
-- [Defense](#defense) (129)
-- [Pentest](#pentest) (152)
+- [Defense](#defense) (153)
+- [Pentest](#pentest) (154)
 - [Phishing](#phishing) (10)
-- [Tools](#tools) (34)
+- [Tools](#tools) (37)
 - [Other](#other) (13)
 
 ## Brute Force
@@ -48,6 +48,7 @@
 - [auditd](https://github.com/linux-audit/audit-userspace) - Linux audit system userspace: syscall and file-access auditing to log files; free, GPL/LGPL.
 - [Autopsy](https://www.autopsy.com/) - Digital forensics platform GUI for The Sleuth Kit: timeline, keyword search, file analysis; free, Apache-2.0.
 - [Bandit](https://bandit.readthedocs.io/) - PyCQA static analyzer finding common security issues in Python code; free, Apache-2.0.
+- [Bitdefender Web Sage - Browser Security](https://chromewebstore.google.com/detail/bitdefender-web-sage-brow/cfnpidifppmenkapgihekkeednfoenal) - Chrome extension: Bitdefender browser security that checks pages in real time and blocks phishing, malware and scam sites, with premium AI threat explanations.
 - [Blue Team Labs Online](https://blueteamlabs.online/) - Blue Team Labs Online - A gamified platform for cyber defenders to test and showcase their skills.
 - [BPF-LSM](https://kernel.org/doc/html/latest/bpf/prog_lsm.html) - Attaching eBPF programs to Linux security module hooks for custom policy; free, GPL.
 - [Bubblewrap](https://github.com/containers/bubblewrap) - Low-overhead sandboxing tool using Linux user namespaces, used by Flatpak; free, LGPL.
@@ -55,6 +56,7 @@
 - [BunkerWeb](https://www.bunkerweb.io/) - Next-gen open-source WAF built on nginx: OWASP rules, bot mitigation, Let's Encrypt; free plus paid.
 - [CAINE](https://www.caine-live.net/) - Italian GNU/Linux live distribution for digital forensics: write-blocking, evidence collection tools; free.
 - [Calico](https://projectcalico.docs.tigera.io/) - Networking and network policy for Kubernetes and containers with eBPF dataplane option; free, Apache-2.0.
+- [cap captcha](https://trycap.dev) - Self-hosted CAPTCHA using proof-of-work and browser instrumentation instead of visual puzzles or trackers.
 - [chkrootkit](http://www.chkrootkit.org/) - Locally checks system binaries for signs of rootkits; classic UNIX tool; free, BSD-like.
 - [Cilium](https://cilium.io/) - eBPF networking, observability and security for Kubernetes: service mesh, network policy; free, Apache-2.0.
 - [Clair](https://github.com/quay/clair) - Static analysis of container vulnerabilities against CVE databases; Quay project; free, Apache-2.0.
@@ -63,12 +65,15 @@
 - [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/) - CAPTCHA-free human verification widget: privacy-preserving bot checks that stay invisible to most visitors, with server-side validation.
 - [CloudSploit](https://github.com/aquasecurity/cloudsploit) - Cloud security posture management scanner with hundreds of plugins detecting risky configuration in AWS, Azure, GCP and more.
 - [CodeQL](https://codeql.github.com) - GitHub's semantic code analysis engine that finds security bugs with queryable databases.
+- [Comp AI](https://www.trycomp.ai) - Automated compliance platform for SOC 2, ISO 27001, HIPAA and GDPR with evidence collection and 580+ integrations.
 - [Coraza](https://www.coraza.io/) - Web application firewall written in Go, compatible with OWASP Coraza CoreRuleSet and Caddy; free, Apache-2.0.
 - [Cowrie](https://github.com/cowrie/cowrie) - Medium-interaction SSH and Telnet honeypot that logs brute-force attempts, commands and uploaded files from attackers.
 - [CrowdSec](https://www.crowdsec.net/) - Collaborative IPS: behavior detection with agent plus community blocklist; free plus paid tiers.
 - [CryFS](https://www.cryfs.org/) - Encrypted filesystem for cloud folders: chunks, hides file sizes and directory structure; free, BSD.
+- [Cryptomator](https://cryptomator.org) - Client-side AES-256 encryption for cloud files so only you hold the key, keeping Dropbox, Drive and OneDrive private.
 - [Curiefense](https://www.curiefense.io/) - Open-source WAF integrated with Envoy: policies, rate limiting, bot defense; free, Apache-2.0.
 - [CyberDefenders](https://cyberdefenders.org/) - Upskill and benchmark SOC teams with real-world cyber range labs and hands-on blue team training.
+- [Dashlane - Password Manager](https://dashlane.com) - Chrome extension: password manager to save logins, generate strong passwords and autofill forms and payments, with a web app for sharing and password health checks.
 - [DenyHosts](https://denyhosts.sourceforge.net/) - Python tool blocking SSH brute-force IPs via /etc/hosts.deny from log parsing; free, GPL.
 - [DFTimewolf](https://github.com/log2timeline/dftimewolf) - Google framework to coordinate multi-host forensic workflows: collect, process and export evidence with Timesketch; free, Apache-2.0.
 - [dm-crypt](https://gitlab.com/cryptsetup/cryptsetup/) - Linux kernel device-mapper crypto target: transparent block or disk encryption via LUKS/cryptsetup; free, GPL.
@@ -76,8 +81,10 @@
 - [Dockle](https://github.com/goodwithtech/dockle) - Container image linter: Dockerfile best practices, credentials, CIS benchmarks; free, MIT.
 - [eCryptfs](https://launchpad.net/ecryptfs) - POSIX-compliant stacked cryptographic filesystem for Linux, used for encrypted home dirs; free, GPL.
 - [EncFS](https://vgough.github.io/encfs/) - Encrypted virtual filesystem in userspace (FUSE) storing files encrypted individually; free, GPL.
+- [F Ck Data Brokers](https://agent.garrettstimpson.ca/remove) - Automates opt-out and deletion requests to 800+ data brokers from your own computer; no account or subscription.
 - [Falco](https://falco.org/) - Cloud-native runtime security: eBPF syscall rules and alerts (CNCF); free, Apache-2.0.
 - [Firejail](https://firejail.wordpress.com/) - SUID sandbox for Linux programs using namespaces, seccomp and capabilities; free, GPL.
+- [FlowCrypt: Encrypt Gmail with PGP](https://flowcrypt.com) - Chrome extension: OpenPGP encryption inside Gmail - Secure Compose button, encrypted attachments up to 25 MB, signing and password-protected mail for non-PGP recipients.
 - [Foremost](https://sourceforge.net/projects/foremost/) - Carves files (images, docs) from disk images or data streams by headers/footers; free, GPL.
 - [fscrypt](https://github.com/google/fscrypt) - Tool for native Linux filesystem encryption (ext4/f2fs) per-directory with keys; Google; free, Apache-2.0.
 - [gitleaks](https://github.com/gitleaks/gitleaks) - Tool for detecting secrets (passwords, API keys, tokens) in git repos, files and stdin with rules and entropy scanning; git/cron integration; Docker, Homebrew, Go installs; MIT.
@@ -95,42 +102,57 @@
 - [Katello](https://katello.org/) - Foreman-based content and lifecycle management: RPM repos, errata, provisioning; free, GPL.
 - [KeePass](https://keepass.info/) - Windows password manager with kdbx database, plugins, TOTP; free, GPL.
 - [KeePassXC](https://keepassxc.org/) - Cross-platform KeePass client: encrypted database, browser integration, TOTP; free, GPL-3.0.
+- [Keeper Password Manager & Digital Vault](https://keepersecurity.com) - Chrome extension: zero-knowledge password manager and digital vault to generate strong passwords, autofill credentials and store confidential information securely.
 - [kube-bench](https://github.com/aquasecurity/kube-bench) - Checks whether Kubernetes is deployed according to CIS benchmark best practices, with automated jobs and JSON reports.
 - [Landlock](https://landlock.io/) - Unprivileged sandboxing LSM: processes self-restrict filesystem and network access; in-kernel; free, GPL.
 - [LetsDefend](https://letsdefend.io/) - Online soc analyst and incident response training platform for blue team members.
 - [Linux Malware Detect](https://www.rfxn.com/projects/linux-malware-detect/) - Malware scanner for Linux hosts: signature-based detection from threat data, inotify monitoring; free, GPL-like.
 - [LMD](https://github.com/rfxn/linux-malware-detect) - Linux malware detector that scans files with MD5, hex pattern, YARA and ClamAV engines and quarantines hits.
+- [Location Guard (V3)](https://chromewebstore.google.com/detail/location-guard-v3/hhnhplojcganfmfimkeboiipphklcbih) - Chrome extension privacy tool: reports a fake, noise-added or fixed location to websites through the JavaScript geolocation API instead of your accurate location; does not mask IP location.
 - [logwatch](https://sourceforge.net/projects/logwatch/) - Perl log analyzer sending daily summaries of system logs by mail; free, GPL-like.
 - [Lynis](https://cisofy.com/lynis/) - Security auditing and hardening tool for UNIX-like systems: compliance checks, suggestions; free, GPL-3.0.
+- [Mailvelope - Secure your email with PGP](https://mailvelope.com/en) - Chrome extension: OpenPGP end-to-end encryption for Gmail, Outlook, Nextcloud and other webmail - encrypted email and attachments with guided key setup.
+- [Matano](https://github.com/matanolabs/matano) - Open-source security data lake and serverless SIEM on AWS for cloud-scale telemetry, threat hunting and detections.
 - [MinerSearch](https://github.com/BlendLog/MinerSearch) - Windows utility that finds and kills silent crypto miners, checking running processes, scheduler tasks and known miner signatures.
 - [MISP](https://www.misp-project.org) - Open-source threat intelligence platform for sharing indicators, correlations and reports between organisations.
 - [ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) - Web application firewall engine (v2 Apache, v3 lib) with SecRules; trustwave->OWASP; free, Apache-2.0.
 - [Mozilla Monitor](https://monitor.mozilla.org/) - Mozilla Monitor: free breach checker from Mozilla - see if your email turned up in known data breaches and get clear steps to fix exposed accounts.
+- [mvt](https://docs.mvt.re/en/latest/) - Mobile Verification Toolkit: forensic extraction and indicator scanning to check Android/iOS devices for spyware compromise.
 - [Nessus](https://www.tenable.com/products/nessus) - Tenable vulnerability scanner: 100k+ plugins, config audits; free Essentials for home, paid Pro.
 - [NetworkMiner](https://www.netresec.com/?page=NetworkMiner) - Network forensic analysis tool parsing PCAP: files, credentials, sessions, OS fingerprint; free community plus paid pro.
 - [Nexpose](https://www.rapid7.com/products/nexpose/) - Rapid7 vulnerability management: scan, prioritize with risk scores; paid, free community time-limited.
+- [NordPass Password Manager & Digital Vault](https://chromewebstore.google.com/detail/nordpass-password-manage/eiaeiblijfjekdanodkjadfinkhbfgcd) - Chrome extension: password manager and digital vault to generate, autosave and autofill strong passwords and passkeys, plus cards, notes and secure document storage.
 - [OpenEDR](https://github.com/ComodoSecurity/openedr) - Comodo open-source EDR agent for Windows: process, file and network telemetry to backend; free, Apache-2.0.
 - [OpenSCAP](https://www.open-scap.org/) - Open-source SCAP compliance scanner: vulnerabilities and policy checks with SCAP content; free, LGPL.
 - [OpenVAS / GVM](https://www.greenbone.net/) - Open-source vulnerability scanner by Greenbone (GVM framework): authenticated scans, CVE feeds, web UI; free; for authorized testing.
+- [OpenVireo](https://openvireo.com/) - KeePass (.kdbx) compatible password manager with end-to-end encrypted sync and browser autofill; a KeePassXC fork with optional self-hosted sync.
 - [Osquery](https://osquery.io/) - Query OS state as SQL tables: processes, sockets, registry; agents and fleet management; free, Apache-2.0/GPL.
 - [OSS Scanner](https://github.com/anthropics/oss-scanner) - Anthropic model-driven vuln scanning for critical OSS: PR adds project.yaml+Dockerfile, built/scanned in VM, findings with reproducers/patches emailed. Not human-reviewed. Apache-2.0.
 - [OSSEC](https://www.ossec.net/) - Open-source host intrusion detection: log analysis, rootkit detection, file integrity, active response; free, GPL.
 - [OSSIM](https://cybersecurity.att.com/products/ossim) - Open Source SIM by AT&T AlienVault: asset discovery, vulnerability and event correlation in one server; free.
 - [OSV](https://osv.dev) - Google-run open vulnerability database with an API for matching dependencies to advisories.
+- [Osv Scanner](https://google.github.io/osv-scanner/) - Google vulnerability scanner for project dependencies across 11+ languages and containers, using the open OSV database.
 - [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) - Application security verification standard: a checklist of requirements for testing web apps.
 - [OWASP Cheatsheets](https://github.com/OWASP/CheatSheetSeries) - OWASP Cheat Sheet Series — proven application security checklists: authentication, sessions, SQLi, XSS, cryptography and dozens of other topics.
 - [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) - Software composition analysis tool that flags known vulnerable dependencies.
 - [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/) - Deliberately insecure web app for practising web security and CTF-style challenges.
 - [Passbolt](https://www.passbolt.com/) - Open-source password manager for teams: browser extension, shared folders, self-hosted; free CE plus paid.
+- [Password Safe](https://pwsafe.org/) - Offline password manager storing credentials in a locally encrypted database unlocked by one master password; originally by Bruce Schneier.
+- [Passwordcockpit](https://passwordcockpit.com/) - Self-hosted web vault for team passwords, certificates and files with folder permissions, LDAP support and Docker deployment.
 - [PhoneHackScan](https://github.com/UCYBERS/PhoneHackScan) - Android/iPhone spyware check: USB quick scan, androidqf + MVT full scan, iOS backup analysis, optional VirusTotal hashes; Python 3.10+; GPL-3.0.
+- [Pocket ID](https://pocket-id.org/) - Self-hosted OpenID Connect provider using passkeys instead of passwords, certified and simple to deploy for your apps.
+- [Pocket Universe](https://pocketuniverse.app) - Chrome extension: Web3 transaction security that shows what you are signing, warns about scam transactions before your wallet pops up; coverage optional.
 - [Privacy Guides](https://www.privacyguides.org) - Non-profit site with recommendations for privacy-respecting tools, browsers and services.
 - [PrivacyTools.io](https://privacytools.io/apps) - Curated privacy app directory: 350+ reviewed tools and services with filters, ratings and alternatives for encryption, VPN, browsers and self-hosting; web directory.
 - [Proton Pass](https://proton.me/pass) - End-to-end encrypted password manager from Proton with email aliases and browser extensions.
 - [Prowler](https://github.com/prowler-cloud/prowler) - Open-source cloud security platform with hundreds of checks for AWS, Azure, GCP and Kubernetes, mapped to CIS and compliance standards.
+- [Psono](https://psono.com/) - Self-hosted, open-source password manager for companies with shared team vaults, SAML and LDAP sign-in, audit logs and compliance policies.
 - [pwgen](https://pwgen.sourceforge.io/) - CLI password generator with configurable character policies and pronounceable mode; free, GPL.
 - [Retina](https://www.beyondtrust.com/products/retina-network-security-scanner) - Beyondtrust network vulnerability scanner for on-prem Windows environments; paid with free trial.
 - [rkhunter](https://sourceforge.net/projects/rkhunter/) - Rootkit Hunter: scans for rootkits, backdoors and local exploits via signatures; free, GPL.
+- [RoboForm Password Manager](https://www.roboform.com) - Chrome extension: password manager with AES-256 zero-knowledge vault to generate and autofill passwords and passkeys, manage authenticator codes and check breaches.
 - [Rspamd](https://rspamd.com/) - Fast spam filtering system: Bayesian, fuzzy lists, SPF/DKIM/DMARC checks, web UI; free, Apache-2.0.
+- [SafeLine](https://cyberserval.tech/landing/safeline) - Self-hosted WAF and reverse proxy by Chaitin that uses semantic analysis to block SQL injection, XSS, DDoS and bot attacks with near-zero false positives.
 - [Samhain](https://www.la-samhna.de/samhain/) - File integrity and host intrusion detection for multi-host setups, signed logs to central server; free, GPL.
 - [Scapy](https://scapy.net/) - Python packet crafting and sniffing library: forge, decode, send, capture; for authorized testing; free, GPL.
 - [Seccomp](https://github.com/seccomp/libseccomp) - High-level library for Linux seccomp syscall filtering; free, LGPL.
@@ -159,9 +181,11 @@
 - [Velociraptor](https://docs.velociraptor.app/) - Endpoint visibility and DFIR tool: VQL queries, artifact collection, hunt across thousands of hosts; free, AGPL.
 - [Veracode](https://www.veracode.com/) - Commercial static and dynamic application security testing platform; paid, vendor pricing.
 - [VeraCrypt](https://www.veracrypt.fr/) - Disk encryption software, TrueCrypt successor: containers, system encryption, hidden volumes; free, Apache-2.0/TrueCrypt.
+- [Virtru Email for Gmail](https://www.virtru.com) - Chrome extension for Gmail: end-to-end encryption for messages and attachments with expiration, forwarding controls, watermarking and instant access revocation.
 - [Volatility](https://volatilityfoundation.org/) - Memory forensics framework: process lists, network artifacts, rootkit detection from RAM dumps; free, GPL.
 - [Vuurmuur](https://vuurmuur.org/) - Firewall manager for Linux iptables: rule building, traffic logging, SSH traffic shaping; free, GPL.
 - [Wazuh](https://wazuh.com/) - Open-source XDR/SIEM: endpoint agents, log analysis, FIM, vulnerability detection; free self-hosted plus cloud.
+- [WebRTC Control](https://chromewebstore.google.com/detail/webrtc-control/fjkmabmdepjfammlpliljpnbhleegehm) - Chrome extension: toggles WebRTC on and off to prevent WebRTC IP leaks that expose your real IP address even when using a VPN or proxy.
 - [Yama](https://kernel.org/doc/html/latest/admin-guide/LSM/Yama.html) - Linux security module restricting ptrace and scoped process relationships; free, GPL.
 - [Zeek](https://zeek.org/) - Network analysis framework: protocol analyzers produce structured connection logs; free, BSD.
 ↑ [back to top](#)
@@ -175,7 +199,9 @@
 - [Amass (OWASP)](https://github.com/owasp-amass/amass) - Powerful reconnaissance of domains and subdomains: passive sources, DNS brute force, scraping, building a map of external infrastructure.
 - [Arjun](https://github.com/s0md3v/Arjun) - HTTP parameter discovery suite that finds hidden GET and POST parameters of a web application by fuzzing responses.
 - [ARTEX](https://github.com/BaaRai/ARTEX) - AI autonomous penetration testing system: multi-agent framework for authorized security testing, asset discovery and vulnerability management; AGPL-3.0.
+- [ARTEX-Ultra](https://github.com/markmini1234/artex-ultra) - Autonomous AI penetration testing on your own servers, gated by policy with a full audit log of every tool call.
 - [Assetfinder](https://github.com/tomnomnom/assetfinder) - Finds domains and subdomains related to a target domain using several passive sources, with a simple CLI for recon pipelines.
+- [Bbot](https://www.blacklanternsecurity.com/bbot/) - Recursive internet scanner for subdomains, emails and attack surface, finding more subdomains than comparable tools.
 - [BeEF](https://github.com/beefproject/beef) - Browser Exploitation Framework: hooks browsers and uses them as beachheads to run modules and map client-side attack surface.
 - [Bettercap](https://www.bettercap.org/) - Swiss-army network attacks and monitoring framework: MITM, spoofing, WiFi/Bluetooth recon, HTTP proxy; for authorized testing; free, GPL.
 - [BloodHound](https://github.com/specterops/bloodhound) - Graph analysis of an Active Directory domain: collects relationships between users/groups/hosts and finds hidden escalation paths to domain admin. SpecterOps.
@@ -342,6 +368,7 @@
 - [Capstone](https://www.capstone-engine.org) - Disassembly framework that turns machine code into readable instructions for many architectures, used in RE tools.
 - [CFF Explorer](https://ntcore.com/explorer-suite) - Suite for editing PE files: inspect and modify headers, imports, resources and .NET metadata of Windows executables.
 - [ConfuserEx](https://github.com/mkaring/ConfuserEx) - Open-source protector and obfuscator for .NET applications, used to test how well a tool resists reverse engineering.
+- [Crossfyre Toolchain](https://crossfyre.io/toolchain) - CLI security-testing toolchain combining five engines for subdomain enum, port scans, content discovery and vuln checks.
 - [Cutter](https://github.com/rizinorg/cutter) - Free reverse engineering platform built on rizin with a Qt GUI, decompiler, debugger and graph view for binaries.
 - [CyberChef](https://gchq.github.io/CyberChef/) - CyberChef: GCHQ's cyber Swiss army knife - decode, encrypt and analyze data with hundreds of operations running entirely in your browser; no server involved.
 - [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) - Identifies file types, packers, compilers and protectors of executables on Windows, Linux and macOS with signatures.
@@ -352,6 +379,7 @@
 - [Ghidra](https://github.com/NationalSecurityAgency/ghidra) - A legendary reverse engineering framework from the NSA: disassembler + decompiler, analysis of binaries of any architecture, scripts in Java/Python. A standard for RE and malware analysis. Current version 12.1.3.
 - [IDA Free](https://hex-rays.com/ida-free) - Free edition of the IDA disassembler: static analysis and decompilation of binaries for x86, ARM and other architectures, for learning reverse engineering.
 - [JD-GUI](https://github.com/java-decompiler/jd-gui) - Standalone Java decompiler GUI that reconstructs readable source from class and jar files.
+- [Keytremor](https://github.com/ds-kimi/keytremor) - Research project showing how a MacBook leaks keystrokes via motion sensors, with a browser demo, full results and experimental defenses.
 - [Kong RE](https://github.com/amruth-sn/kong) - “Agentic reverse engineer”: LLM orchestration of binary analysis via Ghidra — recovers names/types/structures in obfuscated binaries in minutes instead of days.
 - [libFuzzer](https://llvm.org/docs/LibFuzzer.html) - LLVM coverage-guided fuzzing library: link it into a C or C++ target and it mutates inputs in-process to maximise coverage and surface crashes fast.
 - [mitmproxy](https://github.com/mitmproxy/mitmproxy) - Interactive intercepting HTTPS proxy in Python: TLS cert spoofing, replay, scripting, mitmdump CLI and mitmweb UI, HAR export; TLS-capable debugging of HTTP traffic; MIT.
@@ -359,6 +387,7 @@
 - [pestudio](https://www.winitor.com) - Static analysis tool for Windows executables: imports, strings, resources, entropy and indicators of malicious behaviour.
 - [pwndbg](https://github.com/pwndbg/pwndbg) - GDB and LLDB plugin for exploit development and reverse engineering with memory views, heap analysis and context displays.
 - [Pwntools](https://github.com/Gallopsled/pwntools) - CTF framework and exploit development library in Python: remote tubes, ELF and ROP helpers, shellcode assembly and GDB integration.
+- [PyMemoryEditor](https://pymemoryeditor.readthedocs.io/en/latest/) - Pure-Python library, app and MCP server for inspecting, searching and modifying the memory of running processes across multiple backends.
 - [PyREBox](https://github.com/Cisco-Talos/pyrebox) - Python-scriptable reverse engineering sandbox built on QEMU for instrumenting and inspecting running virtual machines.
 - [REA](https://github.com/morluto/rea) - AI agent for reverse engineering: connects to Hopper/Ghidra via MCP and analyzes apps without source code — native binaries, Electron, .NET, websites. Shows evidence and helps rebuild a feature for your own project.
 - [REMnux](https://remnux.org) - Free Linux toolkit and virtual appliance preloaded with tools for analysing malicious documents, binaries and scripts.

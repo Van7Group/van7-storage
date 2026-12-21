@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) ← | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 224**
+**Items in this section: 310**
 
 ## Contents
-- [Collections](#collections) (14)
-- [Courses](#courses) (133)
+- [Collections](#collections) (17)
+- [Courses](#courses) (161)
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (19)
-- [Libraries](#libraries) (21)
-- [Research](#research) (30)
+- [Libraries](#libraries) (52)
+- [Research](#research) (54)
 - [Other](#other) (1)
 
 ## Collections
@@ -24,10 +24,13 @@
 - [Awesome Reversing](https://github.com/tylerha97/awesome-reversing) - Curated list of awesome reversing resources: books, courses, YouTube channels, practice sites, hex editors, disassemblers, binary analysis, debugging and Android tooling.
 - [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) - Curated tutorials that teach programming by rebuilding databases, shells and other tools from scratch.
 - [Definitive Open Source](https://github.com/mustbeperfect/definitive-opensource) - Curated list of 840+ of the best open-source applications (desktop, CLI, selfhosted) with platform tags, development status and stars. Has a web client.
+- [FckSignups](https://nosignups.net/) - Curated directory of in-browser open-source tools that work instantly, with no account, email or registration.
 - [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) - Community-maintained list of free learning resources in many languages: programming books, courses, podcasts and interactive tutorials; searchable website; huge GitHub classic.
 - [KnowledgeFXG](https://en.knowledgefxg.com/) - Mega-catalog of resources for learning English: podcasts, series, YouTube, books, games — all by level.
+- [List-of-OpenSource-Programs](https://yashisrani.github.io/List-of-OpenSource-Programs/) - Searchable directory of 22 paid open-source internship and fellowship programs with stipends, timelines and eligibility details in one place.
 - [Project-Based Learning](https://github.com/practical-tutorials/project-based-learning) - Project-Based Learning: curated list of project-based tutorials sorted by language - learn by building real projects in Python, JavaScript and more.
 - [Remade](https://remade.wiki/) - Independent software directory of open-source reimplementations: discover projects that replace commercial software (Photoshop, Fusion, Animate), plus community project requests; catalog JSON export.
+- [smallweb](https://kagi.com/smallweb) - Kagi's free discovery feed of personal blogs, independent YouTube channels and webcomics from the small web, MIT-licensed.
 - [Start.me](https://start.me/) - a builder of personal start pages: bookmarks, widgets, RSS in one place
 - [Teach Yourself CS](https://teachyourselfcs.com/) - All the resources you need to give yourself a world class computer science education.
 ↑ [back to top](#)
@@ -37,6 +40,7 @@
 - [Advent of Code](https://adventofcode.com/) - Advent of Code: a new coding puzzle every day in December, in any language and at any level; every past year is free to play, mark your calendar.
 - [Agents From Scratch](https://github.com/langchain-ai/agents-from-scratch) - LangChain course that builds an email assistant agent from scratch: tool calling, human-in-the-loop interrupts, memory and LangGraph deployment; free materials; MIT.
 - [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - AI Agents for Beginners: Microsoft's free 18-lesson, 11-week GitHub course on building AI agents - tool use, agentic RAG, planning and multi-agent systems.
+- [AI Grammar Checker & Paraphraser - LanguageTool](https://languagetool.org) - Chrome extension: AI grammar and style checker in 25+ languages - catches grammar, punctuation and confused-word errors and suggests paraphrases on almost any website, including Gmail.
 - [Algorithm Visualizer](https://algorithm-visualizer.org/) - Algorithm Visualizer is an interactive online platform that visualizes algorithms from code.
 - [Android Basics with Compose](https://developer.android.com/courses/android-basics-compose/course) - Learn the basics of building Android apps with Jetpack Compose, the recommended UI toolkit for building Android apps.
 - [Anthropic Academy](https://anthropic.skilljar.com/) - Anthropic's free official courses on Claude: prompt engineering, API and tool use, agents, MCP and building with the Claude Developer Platform.
@@ -52,12 +56,17 @@
 - [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/) - Beej's Guide to Network Programming: famous free guide to programming with sockets in C - how the internet actually talks, in code.
 - [Berkeley CS188 AI](https://inst.eecs.berkeley.edu/~cs188/) - UC Berkeley CS188 Introduction to AI: search, probabilistic reasoning and machine learning foundations, taught with Pac-Man projects; course materials are public online.
 - [Berkeley CS61B](https://cs61b.org/) - UC Berkeley CS61B: data structures built from scratch in Java - lists, hash maps, trees and graphs; lectures, homeworks and projects are all on the public course site.
+- [BetterCampus (prev. BetterCanvas)](https://bettercampus.com) - Chrome extension for Canvas and other LMS: dark mode, themes, GPA calculator, assignment to-do list, calendar sync, and AI notes, flashcards and quizzes.
 - [BetterExplained](https://betterexplained.com/) - BetterExplained teaches math the intuitive way: clear, visual lessons on imaginary numbers, exponents, calculus, trigonometry and more, with an Aha! moment before the details.
 - [Big Think](https://bigthink.com/) - short interviews and essays by leading scientists and thinkers about the future and ideas
+- [Brisk Teaching - AI that Works Where Teachers Work](https://www.briskteaching.com) - Chrome extension: AI tools for teachers inside Google Docs, Classroom and YouTube to create and differentiate materials, lessons, quizzes, IEPs and student feedback.
 - [Build AI Agent Harness (Vercel Academy)](https://vercel.com/academy/build-ai-agent-harness) - A 38-lesson course from Vercel: build your own AI coding agent harness from scratch: tool loop, sandboxes, security gates, context trimming, subagents, skills. All on the AI SDK.
+- [Chamilo LMS](https://chamilo.org/en) - Self-hosted LMS for courses, quizzes and learner progress, GPL-licensed and used by millions of learners.
 - [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer) - Cisco Packet Tracer is computer networking simulation software for teaching and learning networking, IoT, and cybersecurity skills in a virtual lab.
 - [Class Central](https://classcentral.com/collection/top-free-online-courses) - an aggregator of free online courses from all platforms, ratings and reviews
 - [Claude Code in Action](https://anthropic.skilljar.com/claude-code-in-action) - Anthropic Academy course on running long, hands-off Claude Code sessions you can trust: steer, configure, automate and verify; 9 lessons in about 1 hour.
+- [Claude Howto](https://github.com/luongnv89/claude-howto) - Ten-module visual tutorial for Claude Code covering commands, memory, hooks, subagents, MCP and plugins, with templates.
+- [Clouds-Against-Humanity](https://github.com/chiefgyk3d/clouds-against-humanity) - Free hands-on lab that teaches cloud security and zero-trust networking by building a locked-down cloud homelab.
 - [CMU 11-785 Deep Learning](https://deeplearning.cs.cmu.edu/) - CMU 11-785 Deep Learning: Carnegie Mellon's full deep learning course with tough homeworks where you implement Adam, dropout and LayerNorm yourself.
 - [CMU 15-112](https://www.cs.cmu.edu/~112/) - CMU 15-112: Carnegie Mellon's fast-paced introduction to programming and computer science assuming no prior experience; course page and materials are public.
 - [CMU 15-445 Database Systems](https://15445.courses.cs.cmu.edu/) - This is Carnegie Mellon University's best course on the design and implementation of database management systems. We will go through through data models (relational, document, key/value), storage.
@@ -65,6 +74,7 @@
 - [Codecademy](https://www.codecademy.com/) - Interactive platform for learning programming in the browser with hands-on lessons, projects and career paths.
 - [CodeCrafters](https://codecrafters.io/) - Build Redis, Git, SQLite, and more from scratch. Advanced programming challenges used by engineers at Google, OpenAI, and Vercel.
 - [Codewars](https://www.codewars.com/) - A coding practice website for all programming levels - Join a community of over 3 million developers and improve your coding skills in over 55 programming languages!.
+- [Compose AI: AI-powered Writing Tool](https://www.compose.ai) - Chrome extension: AI writing autocomplete anywhere you type - press // to generate text, Tab to accept completions, rephrase or draft email replies in one click.
 - [Computational Finance Course](https://github.com/LechGrzelak/Computational-Finance-Course) - Course on computational finance with code examples and numerical methods; free open educational material.
 - [Coursera](https://www.coursera.org/) - courses and certificates from Stanford, Google, IBM and hundreds of universities
 - [CP-Algorithms](https://cp-algorithms.com/) - CP-Algorithms: deep free explanations of competitive programming algorithms - graphs, strings, data structures - ad-free and volunteer-run.
@@ -72,10 +82,13 @@
 - [CS50 Cybersecurity](https://cs50.harvard.edu/cybersecurity/) - An introduction to cybersecurity for technical and non-technical audiences alike. Learn how to secure your accounts, data, systems, and software against.
 - [CSSBattle](https://cssbattle.dev/) - Compete in fun CSS games and challenges. Recreate target images in the shortest CSS code possible - daily CSS practice, real-time CSS battles, and shape/layout challenges. Free to play.
 - [DeepLearning.AI ChatGPT Prompt Engineering](https://www.deeplearning.ai/courses/chatgpt-prompt-eng) - Learn the fundamentals of prompt engineering for ChatGPT. Learn effective prompting, and how to use LLMs for summarizing, inferring, transforming, and expanding.
+- [DeepTutor](https://github.com/HKUDS/DeepTutor) - Multi-agent AI tutoring system with adaptive learning paths and citation-grounded feedback for students at scale.
 - [Digital Defynd](https://digitaldefynd.com/best-free-certification-course-training-online/) - a catalog of the best free courses with certificates from Google, Harvard and others
 - [Duolingo](https://www.duolingo.com) - Language learning app that teaches through short game-like lessons and streaks in dozens of languages.
+- [edpuzzle](https://edpuzzle.com) - Chrome extension: turn YouTube videos into interactive lessons with embedded questions and AI assistance, ad-free playback, plus a screen recording tool for teachers.
 - [edX](https://www.edx.org/) - courses from MIT, Harvard and other top universities, free, with certificates for a fee
 - [Elements of AI](https://www.elementsofai.com/) - Learn more about MinnaLearn's and the University of Helsinki's AI course - no programming or complicated math required.
+- [everyone-can-use-english](https://1000h.org/) - English learning app with AI pronunciation scoring, audio/video shadowing drills and spaced repetition; GPL-3.0, self-hostable.
 - [Exercism](https://exercism.org/) - Learn, practice and get world-class mentoring in over 50 languages. 100% free.
 - [Falstad Circuit Simulator](https://www.falstad.com/circuit/) - This is an electronic circuit simulator. When the applet starts up you will see an animated schematic of a simple LRC circuit. The green color indicates positive voltage. The gray color indicates.
 - [Financial Models Numerical Methods](https://github.com/cantaro86/Financial-Models-Numerical-Methods) - Numerical methods for financial modeling; course repository with code examples; free/open.
@@ -85,8 +98,11 @@
 - [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) - Generative AI for Beginners: Microsoft's free 21-lesson GitHub course on building with generative AI, from prompts to responsible AI apps.
 - [GitHub Skills](https://skills.github.com/) - GitHub Skills: short interactive courses that run inside GitHub itself - Git, GitHub Pages, Actions and more - with automated checks as you learn.
 - [GitHub Student Developer Pack](https://education.github.com/pack) - GitHub Education program giving students free developer tools, services, and credits from partner companies.
+- [Google Input Tools](https://chromewebstore.google.com/detail/google-input-tools/mclkkofklkfljcocdinagocijmpgbhab) - Chrome extension by Google: type in over 90 languages with virtual keyboards, IMEs and transliteration for 30+ scripts and handwriting input for 40+ languages, switched from the toolbar.
+- [Google Meet Attendance List](https://meetlist.io) - Chrome extension: automatically save Google Meet attendance lists with time in call and speaking time per participant, exportable to CSV, XLSX or PDF for Classroom.
 - [Google Skills](https://www.skills.google/) - Google Skills: Google's own cloud and AI training platform - learn with hands-on labs and embedded Google Cloud projects, earn skill badges and certificates.
 - [Google Skillshop](https://skillshop.exceedlms.com/) - Google Skillshop: free official Google certifications and courses for Google Ads, Google Analytics and the Marketing Platform, with guided exam prep paths.
+- [GPTZero: AI Detection & Writing Replay](https://gptzero.me) - Chrome extension: AI detection, citation and fact checks, live feedback in Google Docs, and writing-process replay showing how a document was typed, edited and pasted.
 - [Grammarly](https://www.grammarly.com) - AI writing assistant that checks grammar, tone and clarity across apps and websites.
 - [Harvard CS50 AI with Python](https://cs50.harvard.edu/ai/) - This course explores the concepts and algorithms at the foundation of modern artificial intelligence, diving into the ideas that give rise to technologies.
 - [Harvard CS50 Python](https://cs50.harvard.edu/python/) - An introduction to programming using a language called Python. Learn how to read and write code as well as how to test and "debug" it. Designed for students.
@@ -101,11 +117,15 @@
 - [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1) - Hugging Face LLM Course: free course from Hugging Face on transformers, tokenizers, fine-tuning and how LLMs actually work, chapter by chapter, with no ads.
 - [IBM Quantum Learning](https://quantum.cloud.ibm.com/learning) - Kickstart your quantum learning journey with a selection of courses designed to help you learn the basics or explore more focused topics.
 - [IBM SkillsBuild](https://skillsbuild.org/) - Build in-demand skills in AI, cybersecurity, data, and more. Whether you're starting your career or pivoting to something new, IBM SkillsBuild offers 100% free learning from a global leader in.
+- [InsertLearning](https://insertlearning.com) - Chrome extension for teachers: overlay questions, discussions, videos and notes on any web page so students respond and take notes in place.
 - [Kaggle Learn](https://www.kaggle.com/learn) - Kaggle Learn: free micro-courses on practical data skills - Python, pandas, ML, SQL and visualization - with hands-on exercises in the browser and free certificates.
 - [Kahoot](https://kahoot.com) - Game-based learning platform for live quizzes in classrooms, meetings and training sessions.
+- [Kami for Google Chrome](https://chromewebstore.google.com/detail/kami-for-google-chrome/ecnphlgnajanjnkcmbpancdjoidceilk) - Chrome extension: Kami interactive learning platform to annotate PDFs and assignments, give feedback, and work inside Canvas, Classroom, Teams and other LMS tools.
 - [Khan Academy](https://www.khanacademy.org/) - free lessons in math, programming and natural sciences with exercises
 - [Killercoda](https://killercoda.com/) - Killercoda: real Linux and Kubernetes machines in your browser; the free plan lets you use all free scenarios as often as you like, no setup needed.
+- [Knowt: Quizlet Import, AI Notes & Flashcards](https://knowt.com) - Chrome extension: import Quizlet sets, videos, PDFs and articles into Knowt to generate AI notes, flashcards, practice questions and study modes.
 - [Kurzgesagt](https://kurzgesagt.org/) - popular science animation: space, biology, existential questions
+- [Language Reactor](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm) - Chrome extension: learn languages on Netflix and YouTube with dual subtitles, popup dictionary, playback controls, plus translation and text-to-speech for books and sites.
 - [Learn Git Branching](https://learngitbranching.js.org/) - Learn Git Branching: interactive levels like a game where you type real git commands and watch the commit tree change live; finally makes branching click.
 - [Learn Prompting](https://learnprompting.org/) - Learn Prompting is the largest and most comprehensive course in prompt engineering available on the internet, with over 60 content modules, translated into 9 languages, and a thriving community.
 - [LLM Visualization](https://bbycroft.net/llm) - LLM Visualization: a 3D, step-by-step walkthrough of a real GPT - watch every layer turn text into the next word; LLMs finally make sense.
@@ -114,6 +134,7 @@
 - [Machine Learning Projects](https://github.com/shsarv/machine-learning-Projects) - Collection of ML projects with code and videos: computer vision, NLP, regressions — with step-by-step explanations for practice.
 - [Made With ML](https://github.com/GokuMohandas/Made-With-ML) - Practical course on production ML/MLOps: design, development, deployment and iteration of ML systems in production. Teaches you to write like in a company.
 - [Memrise](https://www.memrise.com) - Language learning app focused on real-world phrases, native speaker videos and spaced repetition.
+- [MerciApp - AI Writing Assistant](https://www.merci-app.com) - Chrome extension: AI writing assistant for emails and CRMs - real-time correction with explanations, rephrasing and translation, strong on French grammar.
 - [Microsoft Learn](https://learn.microsoft.com/) - Microsoft Learn: free official learning paths and modules on AI, Azure and coding from Microsoft, with badges and trophies for your profile; all free.
 - [Microsoft ML for Beginners](https://github.com/microsoft/ml-for-beginners) - 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all - microsoft/ML-For-Beginners.
 - [MIT 18.06 Linear Algebra](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/) - This is a basic subject on matrix theory and linear algebra. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants.
@@ -124,6 +145,7 @@
 - [MIT App Inventor](https://appinventor.mit.edu/) - MIT App Inventor: build real phone apps with blocks in the browser, free from MIT; test your app on your own phone, no coding experience needed.
 - [MIT OpenCourseWare](https://ocw.mit.edu) - MIT's free archive of course materials: lecture notes, videos, assignments and exams.
 - [mlcourse.ai](https://github.com/Yorko/mlcourse.ai) - Classic open machine learning course from Open Data Science: articles, assignments, Kaggle inboxes. Russian/English.
+- [Mote for Google Chrome](https://mote.com) - Chrome extension: reading and writing support on webpages, Google Docs and PDFs - read aloud, speech to text, word prediction, picture dictionary and translation.
 - [Nand2Tetris](https://www.nand2tetris.org/) - Nand2Tetris: build a whole computer from basic logic gates, all the way up to running Tetris; free and open source project-based course.
 - [NVIDIA Deep Learning Institute](https://www.nvidia.com/en-us/training/self-paced-courses/) - NVIDIA Deep Learning Institute: free short courses from NVIDIA on agentic AI, robotics and Omniverse, 1 to 4 hours each; the GPU company's own training.
 - [Oh My Git!](https://github.com/git-learning-game/oh-my-git) - Interactive Git learning game: play cards to run real Git commands and see the repository graph change, for beginners and teams.
@@ -131,19 +153,24 @@
 - [OpenVim](https://openvim.com/) - OpenVim: interactive Vim tutorial in your browser - learn the keys step by step with guided exercises, nothing to install.
 - [Oracle Agentic AI Foundations Associate](https://mylearn.oracle.com/ou/learning-path/become-an-oracle-agentic-ai-foundations-associate/163239) - Oracle learning path for the Agentic AI Foundations Associate certification: agentic AI fundamentals, LangChain and OpenAI Agents SDK, MCP, multi-agent systems, guardrails and OCI AI Agents.
 - [OSSU Computer Science](https://github.com/ossu/computer-science) - Free self taught computer science curriculum using online courses from leading universities
+- [Padlet Mini](https://chromewebstore.google.com/detail/padlet-mini/kcljbbiddpoeaknnjaminoceoojdbikp) - Chrome extension: clip web content to Padlet boards to collect, organize and present links, files and ideas, for lessons, brainstorming and collaboration.
 - [PostgreSQL Exercises](https://pgexercises.com/) - Welcome to PostgreSQL Exercises! This site was born when I noticed that there's a load of material out there to help people learn about SQL, but not a great deal to make it easy to learn by doing.
 - [PostNauka](https://postnauka.org/) - Russian-language lectures and articles by scientists: science, society, philosophy
 - [Practical Deep Learning for Coders](https://course.fast.ai/) - A free course designed for people with some coding experience, who want to learn how to apply deep learning and machine learning to practical problems.
+- [Private Grammar & Spell Checker - Harper](https://writewithharper.com) - Chrome extension: private grammar and spell checker for English that runs on your device - no text sent to servers, unlike cloud writing assistants.
 - [Project Euler](https://projecteuler.net/) - Project Euler: hundreds of maths and programming puzzles that get seriously hard, solved by writing code in any language; for math fans and big brains.
 - [Prompting Guide](https://www.promptingguide.ai/) - Prompting Guide: comprehensive free guide to prompt engineering techniques, from basics to advanced methods, each with worked examples.
 - [Quantum Flytrap](https://quantumflytrap.com/) - Virtual Lab is a free, browser-based optical table for learning and teaching quantum physics.
 - [Quirk](https://algassert.com/quirk) - Quirk is an open-source drag-and-drop quantum circuit simulator for exploring and understanding small quantum circuits.
 - [Quizlet](https://quizlet.com) - Flashcards and study tools with spaced repetition, practice tests and shared decks.
 - [Raspberry Pi Projects](https://projects.raspberrypi.org/) - Raspberry Pi Projects: over 200 free step-by-step projects from the Raspberry Pi Foundation - games, music, space and robots for young creators.
+- [Rememberry - Translate and Memorize with Flashcards](https://www.rememberry.in) - Chrome extension: translate words and phrases while browsing, then turn them into spaced-repetition flashcards with audio, highlights on visited pages and 100+ languages.
+- [Revision History: Writing Process Visibility for Google Docs & Slides](https://revisionhistory.com) - Chrome extension: teachers replay the writing process in Google Docs and Slides, with timeline, paste detection, unusual-pattern flags and Classroom integration.
 - [roadmap.sh](https://roadmap.sh/) - interactive developer roadmaps: frontend, backend, DevOps, AI and 50+ more paths
 - [SadServers](https://sadservers.com/) - SadServers: LeetCode for Linux - fix broken servers in real troubleshooting scenarios in the browser; try it free, no sign-up required.
 - [Salesforce Trailhead](https://trailhead.salesforce.com/) - Salesforce Trailhead: learn Salesforce and AI with hands-on practice in real environments; 100% free, with badges and trails for your profile.
 - [Seeing Theory](https://seeing-theory.brown.edu/) - Seeing Theory: Brown University's visual introduction to probability and statistics, in six chapters of interactive charts you can actually play with.
+- [Sprigo](https://mehmetozer.dev/sprigo) - Local-first language-learning desktop app with an AI tutor running on your own machine; no account or subscription.
 - [SQLBolt](https://sqlbolt.com/) - SQLBolt provides a set of interactive lessons and exercises to help you learn SQL.
 - [SQLZoo](https://sqlzoo.net/wiki/SQL_Tutorial) - SQLZoo: learn SQL step by step with tutorials and exercises on real data like countries and World Cup games; a classic that runs entirely in the browser.
 - [Stanford CS106B](https://web.stanford.edu/class/cs106b/) - Stanford CS106B: C++ programming course right after intro coding - recursion, data structures and Big-O; slides and assignments are online.
@@ -152,6 +179,7 @@
 - [Stanford CS229 Machine Learning](https://cs229.stanford.edu/) - Stanford CS229: broad introduction to machine learning and statistical pattern recognition, Andrew Ng's legendary course; lecture videos are free on YouTube.
 - [Stanford CS234 Reinforcement Learning](https://cs234.stanford.edu/) - Stanford CS234: reinforcement learning - how AI learns by trial and error, from MDPs to deep RL; lectures and assignments are public online.
 - [System Design Primer](https://github.com/donnemartin/system-design-primer) - Open-source study guide for designing large-scale systems: scalable architecture principles, system design interview prep, flashcards and organized resources; multi-language.
+- [Talk & Comment: Voice Feedback & Audio Comments for Teachers](https://talkandcomment.com) - Chrome extension: record voice feedback on student work in Google Docs, Classroom, Canvas or any page, and share one link students can play without installing anything.
 - [Teachable Machine](https://teachablemachine.withgoogle.com/) - Train a computer to recognize your own images, sounds, & poses. A fast, easy way to create machine learning models for your sites, apps, and more - no expertise or coding required.
 - [TensorFlow Playground](https://playground.tensorflow.org/) - TensorFlow Playground: add neurons, change the learning rate and watch a real neural network learn in your browser; by Google, you literally cannot break it.
 - [The Algorithms](https://github.com/TheAlgorithms/Python) - The Algorithms: the largest open-source algorithm library on GitHub, implementations in 30+ languages; see real code for any classic algorithm.
@@ -159,7 +187,10 @@
 - [The Odin Project](https://www.theodinproject.com/) - The Odin Project empowers aspiring web developers to learn together for free.
 - [The School of Life](https://www.theschooloflife.com/) - Educational company teaching emotional intelligence through courses, books and videos on relationships and work.
 - [Tinkercad](https://www.tinkercad.com/) - Tinkercad is a free, easy-to-use app for 3D design, electronics, and coding.
+- [Torollo](https://torollo.app/) - Build real backend architectures on a local canvas where every node is a live Docker container, with roadmaps that grade each step against your running system.
 - [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) - An interactive visualization tool showing you how transformer models work in large language models (LLM) like GPT.
+- [Transpose: pitch - speed - loop](https://transpose.video) - Chrome extension: practice music on YouTube and Spotify by changing pitch and speed (25%-400%), A-B looping sections, separating stems, and detecting chords, key and tempo.
+- [TypeWords](https://typewords.cc/) - Learn English vocabulary through typing, with FSRS spaced repetition, 7 practice modes, and 50+ built-in word lists. GPL-3.0 licensed, self-hostable.
 - [Udemy](https://www.udemy.com/) - the largest online course platform: from programming to design, frequent sales
 - [USFCA Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html) - University of San Francisco algorithm visualizations: animated data structures and algorithms - stacks, trees, heaps, hashing, sorting and graphs.
 - [VimGolf](https://www.vimgolf.com/) - VimGolf: edit text in the fewest keystrokes possible and compare your score with Vim pros; a competitive way to build Vim muscle memory.
@@ -200,27 +231,58 @@
 ↑ [back to top](#)
 
 ## Libraries
+- [Alexandrie](https://github.com/smaug6739/alexandrie) - Self-hosted offline-first knowledge base: advanced Markdown, multi-tenant teams, OIDC/SSO, Docker deployment; Confluence alternative.
+- [Andesine](https://andesine.app/) - Self-hosted workspace for docs, team wikis and structured content; publish a docs site or sync content out to GitHub/websites.
 - [Anki](https://apps.ankiweb.net/) - Spaced-repetition flashcard program that schedules reviews so you remember more with less study time; shared decks and sync.
+- [Anytype](https://anytype.io/) - Local-first workspace for notes, tasks, databases and wikis with end-to-end encryption and peer-to-peer sync, no server needed.
 - [Automate the Boring Stuff](https://automatetheboringstuff.com/) - Automate the Boring Stuff with Python: learn Python by automating real tasks - files, spreadsheets, email and PDFs; free to read on the website.
 - [Booklist](https://basecase.vc/booklist) - more than 11 thousand books that are most often recommended around the world
+- [Bookorbit](https://bookorbit.app/) - Self-hosted reading library for ebooks, audiobooks, comics and PDFs, syncing to Kobo, KOReader and mobile apps.
+- [BookStack](https://www.bookstackapp.com/) - Self-hosted MIT wiki organized as Books, Chapters and Pages, with WYSIWYG editing and full-text search.
 - [Crafting Interpreters](https://craftinginterpreters.com/) - Crafting Interpreters: build your own programming language from scratch step by step; the book is free to read online in four formats.
+- [Dendron](https://www.dendron.so) - Developer knowledge base of local Markdown notes with hierarchies, backlinks, schemas and publishing inside VS Code.
+- [Docmost](https://docmost.com/) - Self-hosted team wiki with nested pages and real-time collaborative editing; AGPL-3.0 source code you can run on your own server.
+- [DokuWiki](https://github.com/dokuwiki/dokuwiki) - Wiki that stores pages as plain text files with no database, built-in access control and 1200+ community plugins.
 - [Eloquent JavaScript](https://eloquentjavascript.net/) - Eloquent JavaScript: the classic JavaScript book, now in its 4th edition, free to read online with code you can run right in the page.
+- [Emerald](https://getemerald.de/) - Markdown notes kept as plain files on your own computer, no account needed, with optional self-hosted sync.
+- [Folio](https://foliowiki.online/) - Self-hosted team wiki where every page is a plain file in Git, with real-time editing and AI-agent support.
 - [Game Programming Patterns](https://gameprogrammingpatterns.com/) - Game Programming Patterns: free online book on how real games are structured - the game loop, spatial partitions, object pools and more.
+- [Google Dictionary (by Google)](https://chromewebstore.google.com/detail/google-dictionary-by-goog/mgijmajocgfcbeboacabfgobmjgjcoja) - Chrome extension by Google: double-click any word for its definition in a pop-up, look up phrases in the toolbar dictionary, translate foreign words and export lookup history as CSV.
+- [Gramps Web](https://www.grampsweb.org/) - Self-hosted web app for family trees with collaborative editing, privacy controls and sync with Gramps Desktop.
 - [Gutenberg](https://gutenberg.org) - Project Gutenberg: over 70,000 free ebooks in many languages, including Russian classics, in plain text and EPUB.
+- [HedgeDoc](https://hedgedoc.org/) - Real-time collaborative markdown editor with diagrams and presentations, run on your own server.
+- [Inkrail](https://aaryanverma.github.io/inkrail/) - Offline typewriter app for letters with textured paper, wax seals and a customizable desk; no account needed.
+- [itsnotes](https://try.itsnotes.app/) - Google Keep-style notes with self-hosted storage, timeline view, folders, Markdown sync and Keep imports.
 - [javascript.info](https://javascript.info/) - Modern JavaScript Tutorial: simple, but detailed explanations with examples and tasks, including: closures, document and events, object oriented programming and more.
+- [Koreader](https://github.com/koreader/koreader) - Open-source document reader for Kindle, Kobo, PocketBook, reMarkable and Android supporting PDF, EPUB, DjVu, FB2, CBZ and more.
 - [Lastbook](https://lastbook.org/) - Free open-source survival library that works offline on Mac, Windows and Linux: how-to videos, maps and a local AI assistant for rebuilding the basics.
 - [LibGen](https://libgen.is) - Shadow library with millions of books, comics and scientific articles available for direct download in several formats.
 - [Logseq](https://logseq.com/) - Local knowledge base with an outliner structure and backlinks (an analog of Roam/later Obsidian). Markdown files, graphs, daily notes, plugins.
 - [Mathematics for Machine Learning](https://mml-book.github.io/) - Mathematics for Machine Learning: the real textbook behind ML - linear algebra, analytic geometry, calculus and probability, with a free PDF from the authors.
+- [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) - Open-source wiki platform that powers Wikipedia, available in 350+ languages and self-hostable for collaborative knowledge bases.
+- [Notesnook](https://notesnook.com/) - End-to-end encrypted private notes app with sync across desktop, mobile and web; open-source Evernote alternative.
+- [Okular](https://okular.kde.org/) - KDE's universal document viewer for PDFs, EPUBs, comics and Markdown on Linux, Windows and macOS.
 - [Open Library](https://openlibrary.org) - Internet Archive project to catalogue every book, with borrowing and an open API.
 - [OpenCulture](https://openculture.com) - Directory of free educational media: online courses, audiobooks, textbooks, language lessons and films from universities and archives.
 - [OpenStax](https://openstax.org) - Free peer-reviewed college textbooks from Rice University, downloadable as PDF and readable online.
+- [Outline](https://www.getoutline.com/) - Fast collaborative team knowledge base with realtime editing and Markdown, self-hostable on your own infrastructure.
+- [Oxynote](https://github.com/oxynote/oxynote) - Self-hosted technical wiki with live Prometheus and SQL charts inline, PR-style doc reviews and realtime collaborative editing.
 - [Pro Git Book](https://git-scm.com/book/en/v2) - Pro Git: the official book about Git, free on git-scm.com - branches, merges and undoing mistakes explained properly; every dev needs it.
+- [Project NOMAD](https://www.projectnomad.us/) - Offline-first knowledge server for running Wikipedia, books, courses, maps and optional local AI on your own hardware with no internet and no subscriptions.
+- [Readeck](https://readeck.org/en/) - Self-hosted read-later app that archives web articles, pictures and videos locally with full-text search and EPUB export, no cloud dependency.
 - [Readwise](https://readwise.io/) - Resurfaces your highlights and annotations from books, articles and podcasts, with daily review and export to your note tools.
+- [Reverso - Translation, dictionary](https://context.reverso.net) - Chrome extension: select text, subtitles or articles to get Reverso translations with corpus examples, definitions and pronunciation, and save words for quizzes and flashcards.
+- [rikaikun](https://chromewebstore.google.com/detail/rikaikun/jipdnfibhldikgcjhfnomkfpcebammhp) - Chrome extension: hover over Japanese text to see readings and English definitions, with kanji lookup, optional text-to-speech and copy-to-clipboard for flashcards.
 - [Sci Hub](https://sci-hub.se) - Free access to scientific papers: paste a DOI, URL or title and read the full text of paywalled articles.
 - [Smithsonian](https://www.si.edu/) - encyclopedias, exhibitions and 5 million educational resources of the Smithsonian Institution
 - [Think Python](https://greenteapress.com/wp/think-python-2e/) - Think Python, 2nd edition: an introduction to Python programming for beginners. Free PDF and HTML, with translations; the third edition is now available.
+- [Thought Desk](https://github.com/kusule1351-hue/thought-desk) - Fast local-first Notion alternative in Rust+Tauri: block editor, nested pages, flashcards and full-text search, works fully offline.
+- [Tolaria](https://tolaria.md/) - Local-first desktop app for Markdown knowledge bases with native relationships, Git version history, block editing and AI providers.
+- [Trilium](https://triliumnotes.org/) - Build and organize a hierarchical personal knowledge base with Trilium Notes, a self-hosted, AGPL-licensed note-taking app with scripting and sync.
+- [Wiki.js](https://js.wiki/) - Host a team wiki on Node.js and PostgreSQL, with real-time collaboration, two-way Git sync, and granular path-level permissions.
 - [Wikisource](https://wikisource.org) - Free library of source texts transcribed and maintained by volunteers.
+- [Word Smith](https://github.com/sadsnake1/word-smith) - Write and organize long-form content inside Obsidian with an outliner, writing modes, and multi-format export. MIT licensed, local-first, no account required.
+- [Ziwei Doushu](https://ouranic.cn/) - MIT-licensed TypeScript Zi Wei Dou Shu astrology engine with 1,100+ pattern rules and a 675K-chart interpretation dataset for charting apps.
 ↑ [back to top](#)
 
 ## Research
@@ -232,25 +294,49 @@
 - [DeepL](https://www.deepl.com) - Machine translation service with high quality text and document translation plus an API.
 - [DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) - Deep AI research: autonomous search and analysis from Alibaba NLP
 - [DevDocs](https://devdocs.io/) - Fast searchable interface combining API documentation for many languages and frameworks in one place; free, MIT.
+- [EasyBib Toolbar](https://www.easybib.com) - Chrome extension: EasyBib Toolbar cites websites in one click into a formatted bibliography (MLA, APA, Chicago) and advises on the credibility of the site being cited.
 - [Elicit](https://elicit.org) - AI research assistant that finds relevant papers, extracts findings into tables and helps synthesise evidence for reviews.
+- [Evernote Web Clipper](https://evernote.com) - Chrome extension: Evernote Web Clipper saves web pages, articles and PDFs to an Evernote account, with full-page or partial screen capture and clipping for later reference.
+- [ExCITATION - Journal Ranking & Impact Factor for Google Scholar](https://excitation.tech) - Chrome extension: adds SJR, ABS and ABDC journal rankings and predatory-journal warnings to Google Scholar results, with citation sorting and abstract previews.
+- [Google Translate](https://translate.google.com) - Chrome extension: highlight or right-click text on any page to translate it with Google Translate, with romanization and listen support for some languages.
+- [Ground News - Bias Checker](https://ground.news) - Chrome extension: Ground News bias checker - see how 50,000+ outlets cover the same story, with bias and factuality ratings for each source.
 - [Horizon](https://github.com/Thysrael/Horizon) - Python news radar: HN, RSS, Reddit, Telegram, X, GitHub, OpenBB to dedupes, LLM scores/filters, daily EN/CN briefings (Pages, email, Slack/Discord/Feishu, MCP). OpenAI/Gemini/DeepSeek/Ollama. uv+Docker. MIT.
 - [Hugging Face Papers](https://huggingface.co/papers) - Hugging Face Daily Papers: trending AI research papers curated daily, weekly and monthly by AK and the community, with upvotes, discussions and an optional email digest of trending papers.
+- [Hypothesis - Web & PDF Annotation](https://hypothes.is) - Chrome extension: collaboratively annotate, highlight and tag web pages, PDFs and EPUBs - hold discussions, organize research and take notes.
+- [Immersive Translate: AI Web, PDF & Video Translator](https://immersivetranslate.com) - Chrome extension: bilingual AI translation of web pages, PDF and eBook files, video subtitles, images and manga, with hover translation and engines including DeepL, ChatGPT and Gemini.
+- [Inoreader: Read-later and RSS extension](https://inoreader.com) - Chrome extension: Inoreader read-later and RSS - save articles, follow websites/blogs/podcasts/newsletters, preview feeds and track unread counts.
+- [JabRef](https://www.jabref.org/) - Reference manager for research papers with collections and BibTeX, Word and LibreOffice citation styles.
+- [Just Read](https://justread.link) - Chrome extension: customizable reader mode that strips ads, popups and page styling into a clean article view with themes, AI summaries and auto-run rules per site.
+- [LibKey Nomad](https://thirdiron.com) - Chrome extension: one-click access to scholarly articles from your library subscriptions and open-access sources, on publisher sites, PubMed, Wikipedia and databases.
+- [LimeSurvey](https://www.limesurvey.org/) - Self-hosted multilingual survey platform with branching logic and deep questionnaire features for research and enterprise teams.
+- [Linguist - web page translator](https://linguister.io) - Chrome extension: translate web pages, selected text and subtitles in 130+ languages - personal dictionary and history, text-to-speech, offline dictionary.
 - [Literati](https://literati.ai/) - Free IDE for writing papers in LaTeX: live compilation as you type, MCP for agents, searchable citations with real BibTeX and real-time collaboration.
 - [Matplotlib](https://matplotlib.org/) - Classic Python library for 2D plots and visualization: full control over rendering, the basis of seaborn and others.
 - [MDN Web Docs](https://developer.mozilla.org/) - Mozilla reference for web standards: HTML, CSS, JavaScript, HTTP with browser compat tables; free.
+- [Mouse Tooltip Translator - PDF & Netflix YouTube dual subs](https://chromewebstore.google.com/detail/mouse-tooltip-translator/hmigninkgibhdckiaphhmbgcghochdjc) - Chrome extension: hover-translate text using Google or Bing, with OCR for images and manga, PDF tooltip translation, text-to-speech and YouTube dual subtitles. Open source.
+- [MyBib: Free Citation Generator](https://www.mybib.com) - Chrome extension: generate APA, MLA, Harvard, Chicago and 10,000+ style citations for webpages and PDFs, copy them or export to Zotero, Mendeley or BibTeX.
+- [Nedo](https://zhoujingyu.com/nedo/) - NeDO neural cloth simulator: trains in under two hours on a GPU and simulates cloth in real time with zero intersections.
+- [nodus](https://nodusresearch.com/) - Local-first academic research workspace that links sources, evidence, notes and ideas, with Zotero integration and offline AI.
 - [NumPy](https://numpy.org/) - The core of scientific Python: fast N-dimensional arrays, linear algebra, vectorized computation — the foundation of pandas/sklearn/PyTorch.
+- [OneNote Web Clipper](https://onenote.com) - Chrome extension: OneNote Web Clipper saves web pages, articles, images, PDFs and videos to OneNote without clutter, with highlighting and notes, synced to all devices for offline access.
 - [Open Knowledge](https://github.com/inkeep/open-knowledge) - An AI-native markdown IDE and LLM wiki from Inkeep: a second memory for the team, documentation and a knowledge base that both people and agents read.
 - [Open News](https://github.com/alphap365/open-news) - An open-source news aggregator: your own sources, filters, self-host digests.
+- [open-notebook](https://www.open-notebook.ai/) - Self-hosted NotebookLM-style research workspace: sources, chats, semantic search and podcast generation, private by default.
+- [open-science](https://aipoch.com/open-science) - Local-first model-agnostic AI research workbench with scientific agents, Python/R execution, data connectors and provenance.
 - [OpenResearch](https://github.com/alphaXiv/OpenResearch) - Local-first research agent workspace (alphaXiv): turns Claude Code/Codex/OpenCode/Cursor into research agents; lit review, hypotheses, experiments in isolated worktrees, git experiment tree.
 - [OpenScholar](https://openscholar.ai/) - AI assistant for scientific literature from AI2: search across 300M+ papers, synthesis, citations with verification. Open models and dataset.
+- [OrbitNote](https://orbit.texthelp.com) - Chrome extension: read, annotate, listen to and collaboratively mark up PDFs and documents with text, highlights, comments, drawing and synchronized TTS highlighting.
 - [pandas](https://pandas.pydata.org/) - The main Python library for tabular data: DataFrame, reading CSV/Excel, cleaning, grouping, merge — the foundation of data science.
 - [PubMed](https://pubmed.ncbi.nlm.nih.gov) - NCBI database of biomedical and life-science literature with an E-utilities API.
+- [RSS Feed Reader](https://feeder.co) - Chrome extension: Feeder RSS and Atom reader for the toolbar - track feeds, mark all read, organize folders, export backups and get update notifications.
 - [SciPy](https://scipy.org/) - Fundamental Python library for scientific computing: optimization, integration, statistics, signals, sparse matrices.
+- [Scrible Extension](https://www.scrible.com) - Chrome extension: save webpages and PDFs to Scrible, highlight and annotate them, then search, tag and cite your sources from the Scrible research library.
 - [Semantic Scholar](https://www.semanticscholar.org) - AI-powered academic search engine with an API for papers, citations and authors.
 - [SparkNotes](https://www.sparknotes.com) - Study guides with literature summaries, chapter analysis and test prep for students.
 - [Stack Overflow](https://stackoverflow.com/) - Largest Q&A site for programmers: searchable answers with voting and tags; free, public archive.
 - [statsmodels](https://www.statsmodels.org/stable/index.html) - Python statistics library: regressions, time series (ARIMA), hypothesis tests, econometrics.
 - [TimesFM](https://github.com/google-research/timesfm) - Google Research pretrained foundation model for time-series forecasting that predicts without task-specific training.
+- [Unpaywall](https://unpaywall.org) - Chrome extension: Unpaywall finds free, legal full-text copies of scholarly articles (20M+ index of author-posted manuscripts on university and government servers) while you browse.
 - [W3Schools](https://www.w3schools.com/) - Web development tutorials with try-it-yourself editors for HTML, CSS, JS, SQL, Python; free with paid certificates.
 - [Wikipedia](https://www.wikipedia.org) - Free online encyclopedia with millions of articles written and edited by volunteers, available in hundreds of languages.
 - [Zotero](https://www.zotero.org/) - Free reference manager: collect, organise, cite and share research sources, with browser connectors and Word/LaTeX integration.

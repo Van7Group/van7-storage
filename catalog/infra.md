@@ -4,20 +4,23 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) ← | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 227**
+**Items in this section: 352**
 
 ## Contents
-- [Cloud](#cloud) (69)
-- [Databases](#databases) (24)
-- [Domains](#domains) (13)
-- [Hosting](#hosting) (26)
-- [Monitoring](#monitoring) (62)
-- [VPS](#vps) (33)
+- [Cloud](#cloud) (92)
+- [Databases](#databases) (66)
+- [Domains](#domains) (15)
+- [Hosting](#hosting) (42)
+- [Monitoring](#monitoring) (91)
+- [VPS](#vps) (45)
+- [Other](#other) (1)
 
 ## Cloud
 - [Airbyte](https://airbyte.com) - Open-source data integration platform with connectors for moving data into warehouses.
 - [Aiven](https://aiven.io) - Managed open-source data services: PostgreSQL, Kafka, Redis, OpenSearch and ClickHouse.
 - [Akamai](https://www.akamai.com) - CDN and cloud security; content delivery and edge computing, web.
+- [Aks Desktop](https://github.com/azure/aks-desktop) - Desktop GUI for Azure Kubernetes Service built on Headlamp: guided deployments, RBAC team access, workload management.
+- [Alchemy (alchemy.run)](https://alchemy.run/) - Infrastructure-as-code in one typed TypeScript program: resources, app logic, local emulation and per-PR preview stages.
 - [Algolia](https://www.algolia.com) - Hosted search and retrieval API with typo tolerance, faceting and vector search.
 - [Alibaba Cloud Free](https://www.alibabacloud.com/en/free) - Alibaba Cloud free trial program with trial credits and free usage of selected cloud products.
 - [AMD AI Developer Program](https://developer.amd.com/ai-developer-program/) - Free AMD developer program for building AI on AMD hardware: complimentary Instinct cloud credits, ROCm training and certification, AI playbooks, one-click notebooks and expert support.
@@ -32,26 +35,31 @@
 - [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/) - Official Microsoft command-line tool to manage Azure resources; free tool, Azure usage costs apply.
 - [Bitdeer AI](https://bitdeer.ai) - GPU cloud for training and deploying AI workloads on NVIDIA hardware, with managed clusters and scheduling.
 - [BunnyCDN](https://bunnycdn.com) - Pay-as-you-go CDN with edge storage, video streaming, optimiser and DNS, focused on low prices.
+- [Centrifugo](https://centrifugal.dev) - Self-hosted real-time messaging server over WebSockets, SSE, gRPC and WebTransport, a Pusher/Ably alternative.
 - [Clerk](https://clerk.com) - Authentication and user management platform for React, Next.js and other frameworks with prebuilt UI components.
 - [Cloudflare](https://www.cloudflare.com) - CDN, DDoS protection and developer platform; free and paid tiers, web.
 - [Cloudflare Durable Objects](https://developers.cloudflare.com/durable-objects/) - Stateful serverless primitives: single-instance coordination, storage and WebSockets for AI agents and real-time apps on the edge.
 - [CloudFlare ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed) - Serverless file and image hosting built on Cloudflare: personal cloud drive, direct links and Telegram bot uploads, no server needed.
 - [Cloudflare KV](https://developers.cloudflare.com/kv/) - Global low-latency key-value store for Workers: read-heavy config and session data replicated across Cloudflare's edge network.
+- [Cloudflare Os](https://os.cloudflare.app) - Build private AI apps for a company in sandboxed gadgets running on Cloudflare Workers.
 - [Cloudflare Queues](https://developers.cloudflare.com/queues/) - Message queue with guaranteed delivery for Workers: decouple producers and consumers, batch messages and retry failures.
 - [Cloudflare R2](https://www.cloudflare.com/products/r2/) - S3-compatible object storage with no egress fees (egress = $0). Images, backups, static files — cheap and fast all over the world.
 - [Cloudflare Workers](https://www.cloudflare.com/products/workers/) - Serverless code on Cloudflare edge nodes worldwide: JS/TS/Python/WASM, no cold starts, KV/R2/D1 nearby. 100k requests/day free.
 - [CloudFront](https://aws.amazon.com/cloudfront/) - Amazon CDN: caching static files/video across 600+ points of presence, lambda@edge for logic at the edge. The basis of content delivery in AWS.
 - [Cloudinary](https://cloudinary.com) - Cloud image and video management and delivery; API and web platform.
+- [CloudQuery](https://www.cloudquery.io) - Open-source cloud asset inventory that syncs AWS, GCP, Azure and 150+ providers into your own SQL database.
 - [CoreWeave](https://coreweave.com) - AI cloud platform with NVIDIA GPU infrastructure for training and inference
 - [Dagster](https://dagster.io) - Data orchestrator for building, scheduling and observing asset-based pipelines.
 - [dbt](https://www.getdbt.com) - SQL transformation framework for analytics engineering with tests, docs and lineage.
 - [DCDATA](https://www.dcdata.ai/) - Decentralized decarbonized compute cloud built from solar plus battery compute nodes
+- [Digger](https://digger.dev) - CI/CD orchestrator for Terraform and OpenTofu that runs infrastructure workflows inside GitHub Actions or GitLab CI.
 - [DigitalOcean](https://digitalocean.com) - Cloud platform with compute, GPU instances and managed services
 - [Docker](https://www.docker.com/) - Container platform: build, ship and run containers locally and on registries; free Docker Engine, paid plans.
 - [DriveBase](https://github.com/drivebase/drivebase) - Cloud-agnostic file manager for people and teams using several storage providers: browse, search and move files between clouds.
 - [Fastly](https://www.fastly.com) - Edge cloud platform for content delivery, caching, image optimisation and web application security.
 - [Flux CD](https://fluxcd.io) - GitOps toolkit that keeps Kubernetes clusters in sync with Git and OCI artifacts.
 - [Flux CD (fluxcd)](https://github.com/fluxcd/flux2) - GitOps continuous delivery for Kubernetes: reconciles cluster state from Git and OCI artifacts with automatic drift correction.
+- [Forkbase](https://forkbase.tech/) - Self-hosted backend for AI agent apps where every write lands on its own data fork, merged by policy and undoable per row.
 - [GMI Cloud](https://gmicloud.ai) - AI cloud for GPU compute, inference and agents on NVIDIA infrastructure
 - [Google Cloud Free](https://cloud.google.com/free) - Google Cloud free trial and always-free tier with credits and limited usage of core products.
 - [Google Cloud SDK](https://cloud.google.com/sdk) - CLI tools and libraries for Google Cloud (gcloud, gsutil, bq); free tool, GCP usage costs apply.
@@ -61,56 +69,114 @@
 - [IBM Cloud Free Tier](https://www.ibm.com/products/cloud/free) - IBM Cloud account tier with always-free products and a starting credit for paid services.
 - [Jenkins](https://www.jenkins.io/) - Self-hosted automation server: CI/CD pipelines with plugin ecosystem; free, MIT.
 - [K3s](https://k3s.io) - Lightweight certified Kubernetes distribution packaged as a single binary for edge and small servers.
+- [Keda](https://keda.sh/) - Kubernetes event-driven autoscaler using 70+ built-in scalers (queues, databases, cloud metrics) with scale-to-zero for workloads.
 - [Kubernetes](https://kubernetes.io/) - Container orchestration: scheduling, scaling, self-healing, service discovery; free, CNCF project.
 - [Lightning AI](https://lightning.ai) - AI cloud for building, training and deploying models with on-demand GPUs
 - [MEGA](https://mega.io/ru/) - Encrypted cloud storage with 20GB free: file sync and sharing, chat and video meetings, end-to-end encrypted and usable in the browser.
+- [meshery](https://meshery.io/) - Cloud-native management plane for Kubernetes with visual GitOps, policy checks and multi-cluster operations; Apache-2.0 CNCF project.
 - [Microsoft Azure](https://azure.microsoft.com/en-us) - Microsoft's public cloud platform: compute, storage, databases, AI services, networking; free account with always-free services and 12-month credits.
+- [Minikube](https://minikube.sigs.k8s.io/docs/) - Runs a single-node Kubernetes cluster locally on macOS, Linux and Windows so you can develop and test against Kubernetes.
+- [Minimal Containers](https://minimalcontainers.com/) - Hardened container base images rebuilt daily from Wolfi: cosign-signed, SBOM-attested, SLSA provenance; MIT-licensed image set.
+- [Modelence](https://modelence.com/) - Full-stack TypeScript app platform: React frontend, MongoDB, auth, deployment and monitoring in one workflow; Firebase alternative.
 - [NATS](https://nats.io) - Cloud-native messaging system with pub-sub, request-reply and JetStream persistence.
 - [Nextcloud](https://nextcloud.com/) - Open-source personal cloud: files, calendars, contacts, office, sync — self-host.
+- [Nhost](https://nhost.io/) - Open-source Firebase alternative: Postgres with GraphQL, auth, storage and serverless functions, self-hosted or cloud; MIT.
+- [Nvke](https://docs.nvidia.com/nvke/documentation/overview/what-is-nvke) - NVIDIA Kubernetes Engine: open-source Kubernetes management plane to provision GPU bare-metal clusters through an API.
 - [Oblien](https://oblien.com/) - Full cloud computers for humans and AI agents: Linux VMs with runtime API, SSH and browser desktops; start one from the dashboard or run agent fleets via API and TypeScript SDK.
 - [OnlyDrive](https://github.com/yava-code/OnlyDrive) - Single Go binary (gd) mounts Google Drive as local drive without Cloud project/API keys; pools accounts, exposes S3/WebDAV/MCP. Wraps rclone, local web panel. Not for live DBs. Apache-2.0.
+- [OpenCloud](https://opencloud.eu/en) - Open-source file sync and sharing platform for organizations needing data sovereignty: self-hosted, S3-compatible storage; Apache-2.0.
 - [OpenTofu](https://opentofu.org) - Open-source Terraform fork for infrastructure as code, under the Linux Foundation.
 - [Oracle Cloud Free Tier](https://www.oracle.com/cloud/free/) - Oracle program with always-free cloud services and starting credits for compute, storage, and databases.
 - [Oracle OCI AI Services](https://www.oracle.com/artificial-intelligence/) - Oracle Cloud AI services and GPU infrastructure: model training, inference and AI agents.
 - [Prefect](https://www.prefect.io) - Python workflow orchestration platform for data pipelines and AI agents with observability.
 - [Pulumi](https://www.pulumi.com) - Infrastructure as code in TypeScript, Python, Go and C# with real programming constructs.
 - [RabbitMQ](https://www.rabbitmq.com) - Message broker supporting AMQP, MQTT and STOMP with queues, routing and clustering.
+- [Radar](https://radarhq.io/) - Open-source Kubernetes UI with live topology, Helm, GitOps and traffic maps, plus a built-in MCP server so AI agents can diagnose clusters.
 - [Rancher](https://www.rancher.com) - Kubernetes management platform for provisioning and operating clusters across providers.
 - [Ray](https://github.com/ray-project/ray) - Distributed AI compute engine: core distributed runtime plus libraries for training, serving, tuning and RL workloads, scales Python from laptop to cluster; Apache-2.0.
 - [Redpanda](https://www.redpanda.com) - Kafka-compatible streaming platform in C++ with no JVM or ZooKeeper dependency.
+- [RustFS](https://rustfs.com/download/) - Open-source, S3-compatible distributed object storage written in Rust under Apache-2.0, for self-hosting on Kubernetes or bare metal.
 - [SAP BTP Trial](https://www.sap.com/products/technology-platform/trial.html) - Free trial of SAP Business Technology Platform for building and testing enterprise applications and integrations.
+- [SeaweedFS](https://seaweedfs.com/) - Distributed storage system for billions of files/object and Iceberg buckets with S3, POSIX and Iceberg interfaces, on bare metal or Kubernetes.
+- [Shenyu](https://shenyu.apache.org/) - Apache ShenYu is a Java-native, multi-protocol API gateway for proxying, protocol conversion and API governance with an extensible plugin system.
+- [Shlink](https://getshlink.org/) - Self-hosted URL shortener (PHP) with custom domains, CLI and REST API, and visit analytics stored in your own database.
+- [Spinifex](https://mulgadc.com/) - AWS-compatible cloud on your own hardware: EC2, S3, EBS, VPC and IAM via the same AWS CLI and Terraform; AGPL-3.0.
+- [Storj](https://www.storj.io/) - Decentralized cloud storage network with S3-compatible, end-to-end encrypted object storage across a global node network.
 - [TeleDrive](https://github.com/Mahmud0808/TeleDrive) - Turns a private Telegram channel into a personal cloud drive on Android, Windows, Linux and macOS, with auto backup, E2E encryption and a file manager.
 - [Temporal](https://temporal.io) - Durable execution platform for long-running workflows with retries, timers and state.
 - [TeraBox](https://www.terabox.com/russian) - Cloud storage with a free 1TB tier: upload, back up and share large files from phone or desktop, plus online file transfer.
 - [Terraform](https://developer.hashicorp.com/terraform) - HashiCorp infrastructure-as-code: declarative resources for clouds and services; free core, paid cloud.
+- [Twake Drive](https://twake-drive.com/) - Manage file trees, uploads, sharing, search, and Drive workflows in a Twake or Cozy environment.
 - [Vultr](https://vultr.com) - Cloud platform with compute, GPU instances and managed services
 ↑ [back to top](#)
 
 ## Databases
 - [Amazon S3](https://aws.amazon.com/s3) - AWS object storage with lifecycle policies, versioning and SDKs for every language.
+- [Anserini](https://github.com/castorini/anserini) - Lucene-based toolkit for reproducible information-retrieval research, from academic benchmarks to production search.
+- [Apache AsterixDB](https://asterixdb.apache.org/) - Distributed database for querying semi-structured data at scale with SQL++ analytics workloads.
+- [Apache CouchDB](https://couchdb.apache.org/) - Multi-primary NoSQL database that syncs JSON documents between servers and devices over HTTP APIs.
 - [Apache Iceberg](https://iceberg.apache.org) - Open table format for huge analytic datasets with schema evolution and time travel.
 - [Appwrite](https://github.com/appwrite/appwrite) - Open-source backend cloud for agents and developers: auth, databases, storage, functions, messaging, hosting, realtime, MCP server; Docker self-host; TypeScript; BSD-3-Clause.
+- [Azimutt](https://azimutt.app/) - Open-source database schema visualizer: explore and document complex schemas with interactive ER diagrams; MIT.
 - [Backblaze B2](https://www.backblaze.com/cloud-storage) - S3-compatible object storage with a CDN and predictable pricing for backups and media.
+- [BigchainDB](https://github.com/bigchaindb/bigchaindb) - Blockchain database server for tamper-evident records and asset histories; decentralized data prototypes. GitHub repo.
+- [ChartDB](https://chartdb.io) - Free database diagram editor that visualizes a schema from one query and exports DDL scripts.
+- [Chat2DB](https://chat2db.ai) - Cross-platform client for 40+ databases with SQL and natural-language querying via your own AI model; data stays local.
+- [Chronos DB](https://chronos.2090.tech) - Postgres-compatible database that gives each AI agent its own copy of the data; source-available, not for resale as a rival service.
 - [ClickHouse](https://clickhouse.com/) - Open columnar database for real-time analytics: very fast aggregation over billions of rows, used for logs, metrics and product telemetry.
 - [Cloudflare D1](https://developers.cloudflare.com/d1/) - Serverless SQLite database on Cloudflare's edge, readable from Workers.
 - [CockroachDB](https://www.cockroachlabs.com) - Distributed SQL database with PostgreSQL compatibility, serializable transactions and multi-region survival.
 - [Convex](https://www.convex.dev) - Backend platform with database, functions, and authentication.
+- [Cube](https://cube.dev) - Self-hosted semantic layer for embedded analytics that keeps warehouse metrics consistent across BI tools, SQL and APIs.
+- [Datahub](https://datahub.com) - Open-source data catalog indexing 150+ sources with lineage, governance and AI context for agents.
+- [Dbdelve](https://dbdelve.github.io) - Fast native Rust database client for any major database, low memory and instant tab switches without Electron or JVM.
+- [dbx](https://dbxio.com/cn) - Compact 25 MB client for 100+ databases on desktop, Docker or CLI with SQL editing, schema compare and optional AI.
+- [Dolt](https://www.dolthub.com/) - SQL database with Git-style branching, merging and pull requests for your data; Apache-2.0 and MySQL-compatible.
+- [Duckle](https://duckle.org/) - Visual ETL pipelines on DuckDB with 385 components, dbt support and a canvas editor; deploy on your own infra, no per-row billing.
 - [DynamoDB](https://aws.amazon.com/dynamodb/) - Amazon non-relational DB: key-value and document model, millisecond latency at any scale, serverless with autoscale, has a forever free tier (25GB).
+- [Etcd](https://etcd.io/) - Strongly consistent distributed key-value store using Raft consensus, built to coordinate clusters through partitions and failures.
+- [FerretDB](https://github.com/FerretDB/FerretDB) - MongoDB-compatible database on PostgreSQL speaking the MongoDB wire protocol, so existing apps run without code changes.
 - [Firebase](https://firebase.google.com) - Google platform for building and running mobile and web applications.
 - [Firestore](https://cloud.google.com/firestore/pricing) - Google non-relational document DB: realtime updates on clients, offline mode, serverless. The Firebase stack for apps. Pricing with a free quota.
+- [Fluss](https://fluss.apache.org/) - Streaming storage layer for real-time analytics that keeps live and historical data in one table; works with Apache Flink.
+- [FyroDB](https://fyrodb.vercel.app/) - Redis-compatible in-memory database written in Rust, with built-in vector search and a PostgreSQL query-cache proxy mode.
+- [Grist](https://www.getgrist.com/) - Relational spreadsheet-database with Python formulas and granular access rules; self-hostable on SQLite.
+- [InsForge](https://insforge.dev/) - Agent-ready open-source backend with Postgres, auth, storage, functions, hosting and MCP workflows; Supabase alternative.
+- [JanusGraph](https://janusgraph.org/) - Distributed open-source graph database built to scale across multi-machine clusters for large graphs.
+- [Juicefs](https://juicefs.com/en/) - POSIX distributed file system on top of object storage, with Kubernetes, Hadoop and S3 support for AI and big-data workloads.
+- [KeyDB](https://docs.keydb.dev/) - Multithreaded Redis-compatible database you can self-host with full source access, positioned as an alternative to managed Redis Cloud.
+- [libredb-studio](https://libredb.org/) - Open-source database IDE running next to your data in one browser tab: PostgreSQL, MySQL, Oracle, SQL Server, Redis, SQLite and more.
 - [LiteFS](https://github.com/superfly/litefs) - FUSE filesystem that replicates SQLite databases across a cluster of machines, giving read replicas and failover for SQLite apps.
+- [Manticore Search](https://manticoresearch.com/) - Open-source full-text search engine speaking the MySQL protocol, with faceted filtering and realtime indexing for self-hosted apps.
+- [MariaDB Server](https://mariadb.org/) - MySQL-compatible open-source database server for self-hosted apps, clustering and analytics; a migration path off commercial SQL stacks.
 - [Meilisearch](https://www.meilisearch.com) - Open-source search engine with instant, typo-tolerant results, run as a single binary.
 - [Neo4j](https://neo4j.com) - Graph database with Cypher query language, vector indexes and graph analytics.
 - [Neon](https://neon.com/) - Serverless Postgres: git-like database branching (a copy of the database for each branch/preview), autoscale to zero, generous free tier. A foundation for modern SaaS.
 - [Omnigraph](https://github.com/ModernRelay/omnigraph) - Object-storage native graph database for long-horizon agents: typed ontology schemas, Git-style branching and unified vector/BM25/graph retrieval; open Lance data format.
+- [OrientDB](https://orientdb.dev/) - Multimodel database combining graph and document storage in one self-hosted system, with SQL-like and graph queries.
+- [Pgbot](https://pgbot.dev/) - Read-only PostgreSQL monitor for the command line covering health, slow queries and indexes with no extra services to run.
 - [PlanetScale](https://planetscale.com) - Managed MySQL-compatible database with branching, schema change workflows and zero-downtime migrations.
+- [portabase](https://portabase.io/) - Centralized database backup and restore for PostgreSQL, MySQL, MongoDB, SQLite, Redis and Docker volumes with S3 storage.
+- [PouchDB](https://github.com/apache/pouchdb) - Pocket-sized JavaScript database inspired by CouchDB, running in the browser with offline-first sync between peers.
 - [Prisma Postgres](https://www.prisma.io/postgres) - Serverless PostgreSQL with type-safe ORM access, connection pooling and query caching.
+- [QoreDB](https://www.qoredb.com/en) - Local-first database client in Rust unifying SQL and NoSQL queries with safety guards, notebooks and encrypted credential vault storage.
 - [QuestDB](https://questdb.com) - Open-source time-series database with SQL, high ingest throughput and low-latency queries.
+- [Redash](https://redash.io/) - Open-source dashboard and querying tool connecting PostgreSQL, MySQL, BigQuery, MongoDB and more for SQL-based reports, alerts and sharing.
+- [Renart](https://getrenart.com/) - Open-source data platform (public alpha) defining SQL and Python pipelines, notebooks and dashboards as code in a Git-native self-hosted workspace.
+- [RethinkDB](https://rethinkdb.com/) - Open-source distributed document database built for real-time web apps, with push notifications as a first-class feature instead of polling.
 - [Supabase](https://supabase.com/) - Open-source Firebase alternative: Postgres, realtime subscriptions, auth, storage, edge functions, auto-generated API. Has a generous free tier.
+- [tabularis](https://tabularis.dev/) - Open-source desktop SQL workspace for PostgreSQL, MySQL, SQLite and 15+ databases with notebooks, MCP server and text-to-SQL.
+- [TDengine](https://tdengine.com/) - Time-series database built for industrial IoT ingestion, SQL analytics and high-volume edge-to-cloud workloads, self-hosted.
+- [TiDB](https://www.pingcap.com/) - MySQL-compatible distributed SQL database with ACID transactions, vector search and analytics in one elastically scalable engine.
 - [Tiger Data (TimescaleDB)](https://www.tigerdata.com) - Time-series database built on PostgreSQL for high-ingest metrics and analytics.
+- [TiKV](https://tikv.org/) - Distributed transactional key-value database with strong consistency, originally created to complement TiDB; highly scalable.
+- [Trench](https://www.trench.dev/) - Track product events with self-hosted ClickHouse and Kafka analytics.
+- [Trino](https://trino.io/) - Query data across your databases, data lakes, and cloud stores at once, using a single SQL query. Apache-2.0 licensed and self-hosted.
+- [turbovec](https://github.com/RyanCodrai/turbovec) - Vector index built on TurboQuant, written in Rust with Python bindings, positioned as a fast local alternative to Pinecone or Qdrant.
 - [Turso](https://turso.tech) - Managed SQLite database platform with embedded replicas and per-tenant databases.
 - [Typesense](https://typesense.org) - Open-source typo-tolerant search engine and vector store, self-hostable or cloud.
 - [Valkey](https://valkey.io) - Open-source Redis fork under the Linux Foundation, in-memory key-value store.
+- [YugabyteDB](https://www.yugabyte.com/) - Cloud-native distributed SQL database compatible with PostgreSQL, running across zones, regions and clouds with zero-data-loss failover.
 ↑ [back to top](#)
 
 ## Domains
@@ -118,8 +184,10 @@
 - [Domain Searcher App](https://github.com/vasilytrofimchuk/domainsearcher-app) - AI domain name generator: describe your startup idea, get available names rated by length, sound, memorability.
 - [Dynadot](https://www.dynadot.com/ru) - ICANN-accredited registrar with 800+ TLDs, transparent pricing, a clean API and an active domain auction marketplace.
 - [FreeDNS](https://freedns.afraid.org/) - Free dynamic DNS and subdomains from afraid.org: point your own hostname at a home server or dynamic IP address.
+- [Freedns (freedns-my)](https://github.com/freedns-my/freedns) - Run your own free subdomain registry: visitors request names under your domain, with an admin review queue and DNS console.
 - [FreeDomains](https://github.com/stackryze/FreeDomains) - Free domain and subdomain giveaway from Stackryze: claim a free hostname for a personal project, portfolio or test site.
 - [GoDaddy](https://www.godaddy.com/en-ph) - Large domain registrar and hosting provider: domains, websites, email and SSL with frequent first-year discounts.
+- [Kutt](https://kutt.to/) - Self-hosted URL shortener with custom domains, click analytics, password-protected links and expiration; MIT licensed.
 - [NameCheap](https://www.namecheap.com/) - Domain registrar with DNS hosting, email, SSL and VPN add-ons, known for cheap first-year and student offers.
 - [Namesilo](https://www.namesilo.com/) - ICANN-accredited domain registrar with low renewal prices, free WHOIS privacy and DNS management tools.
 - [Nicnames](https://nicnames.com/en) - Domain registrar with search for available names, brand alternatives and straightforward DNS management.
@@ -130,6 +198,8 @@
 ↑ [back to top](#)
 
 ## Hosting
+- [1Panel](https://1panel.pro/) - Linux server panel with web UI for Docker apps, sites, databases, SSL and backups; GPL-3.0, for self-hosters replacing cPanel/Plesk.
+- [Arcane](https://getarcane.app/) - Self-hosted web UI for Docker: containers, images, volumes, networks, Compose stacks and remote hosts.
 - [Azure Static Web Apps](https://azure.microsoft.com/en-us/products/app-service/static) - Azure hosting for static frontends with integrated APIs, auth and global distribution.
 - [Caddy](https://caddyserver.com) - Web server and reverse proxy with automatic HTTPS and a Caddyfile configuration format.
 - [Cloudflare Pages](https://pages.cloudflare.com/) - Cloudflare's platform for full-stack frontend apps: static assets on the edge, preview deployments and Workers integration.
@@ -137,57 +207,89 @@
 - [Coolify](https://github.com/coollabsio/coolify) - Self-host PaaS: deploy apps and databases on your own server with one button — an open-source alternative to Vercel/Heroku/Netlify.
 - [Deno Deploy](https://deno.com/deploy) - Edge hosting for JavaScript and TypeScript with global distribution and zero config.
 - [DevPush](https://github.com/hunvreus/devpush) - Self-hosted deployment tool that works like Vercel but for Docker Compose stacks: push and get HTTPS, logs and rollbacks on your own box.
+- [Dokku](https://dokku.com/) - Mini Heroku on your own server: deploy apps with a git push; MIT-licensed Docker PaaS without managed-hosting bills.
+- [dyrector.io](https://dyrector.io/) - Self-hosted container release management with a low-code CD workflow as an open alternative to Octopus Deploy.
 - [Fly.io](https://fly.io) - Platform for running apps and databases as hardware-isolated VMs close to users.
+- [Frankenphp](https://frankenphp.dev/) - Modern PHP app server in a single Go binary on Caddy: automatic HTTPS, HTTP/3 and worker mode, no PHP-FPM needed.
 - [GitHub Actions](https://github.com/features/actions) - CI/CD right in GitHub: build/test/deploy on push and on a schedule, thousands of ready-made actions, 2000 min/month free in private repos.
 - [Github Pages](https://pages.github.com/) - Static site hosting straight from a GitHub repository: push and your HTML, CSS and assets are published with HTTPS.
 - [GitHub Pages (docs)](https://docs.github.com/en/pages) - Official GitHub Pages documentation: setting up Jekyll, custom domains, HTTPS and deploying via Actions.
 - [Google Cloud Run](https://cloud.google.com/run) - Google's serverless container platform that scales to zero and supports any language.
 - [Heroku](https://www.heroku.com) - Managed application platform with buildpacks, add-ons and git-based deploys.
+- [Homeio](https://homeio.app/) - Browser-based home server desktop with Docker app management, file browsing, live metrics and Tailscale remote access.
 - [Hugging Face Spaces](https://huggingface.co/spaces) - Free hosting platform for ML and AI demos (Spaces): run community apps like image generators; CPU free, GPU paid.
+- [Ingrest](https://ingrest.com/) - Single-panel Linux server management: sites, Docker apps, PostgreSQL, backups, firewall and vulnerability scanning.
+- [Kamal](https://kamal-deploy.org/) - Deploy containerized web apps to bare metal or cloud VMs over Docker and SSH with zero downtime, no vendor lock-in.
 - [Koyeb](https://www.koyeb.com) - Deployment platform for containers, GPU workloads and databases with global edge routing.
+- [Levelrail](https://levelrail.com/) - Self-hosted PaaS to deploy apps, databases and AI tools on your own server: git-push deploys, free HTTPS, backups, 660+ templates.
 - [Netlify](https://www.netlify.com/) - Frontend platform for building and deploying sites and apps: Git or agent based workflows, serverless functions, edge CDN and previews.
 - [NGINX](https://nginx.org) - High-performance web server, reverse proxy and load balancer with a module ecosystem.
 - [NGrok](https://ngrok.com/) - Tunnel a local port to a public HTTPS URL in seconds: webhooks, demos and remote access to services behind NAT or a firewall.
+- [openship](https://openship.io/) - Self-hosted deployment platform with built-in CI/CD: push code and get automatic builds, routing and free SSL on your own infrastructure.
+- [OpsCrew](https://opscrew.dev/) - AI-guided deployment of your app to your own server, with approval required before any change is applied; CLI and MCP server.
+- [Portainer](https://www.portainer.io/) - Self-hosted web console to deploy and manage Docker, Kubernetes, Swarm and Podman containers from one interface.
 - [Railway](https://railway.com) - Cloud platform for deploying apps and databases from a repo or Docker image.
 - [Rathole](https://github.com/rathole-org/rathole) - A lightweight and very fast reverse proxy for bypassing NAT, written in Rust; an open alternative to frp and ngrok. Minimal resources, encryption via the Noise protocol.
 - [Render](https://render.com) - Unified cloud for web services, static sites, cron jobs and managed databases.
+- [Srs](https://ossrs.io/lts/en-us/) - Self-hosted real-time media server with RTMP, WebRTC, HLS, SRT and MPEG-DASH on a coroutine architecture; MIT-licensed.
 - [Traefik](https://traefik.io) - Cloud-native reverse proxy and ingress controller with automatic service discovery.
+- [Tunnelmole](https://tunnelmole.com/) - Connect local HTTP or HTTPS servers to a public URL for webhook testing, client demos, and cross-device debugging.
 - [tunnl.gg](https://tunnl.gg/) - Free localhost tunnel exposing a local port over HTTPS via SSH, with stable URLs tied to an SSH key.
 - [Val Town](https://www.val.town) - Platform for writing and deploying small TypeScript or Python functions with cron and HTTP triggers.
 - [Vercel](https://vercel.com/) - Hosting for frontend and serverless functions with auto-deploy from Git
+- [Void Cloud](https://void.cloud/) - Deploy full-stack Vite apps to Cloudflare Workers with a unified CLI, SDK, and self-hosted team platform. MIT-licensed and TypeScript-native.
 - [Wispbyte](https://wispbyte.com/client/) - Free game server hosting for Minecraft, Rust, ARK and other games, with a web panel and scheduled restarts.
+- [WordPress](https://wordpress.org/) - WordPress is the self-hosted open source CMS powering over 40% of the web, with a block editor, thousands of themes, and 60,000+ plugins for any site type.
 ↑ [back to top](#)
 
 ## Monitoring
 - [AKIPS](https://www.akips.com/) - Network monitoring at scale: 1-second polling, traps, syslog, no-charge for small networks; paid tiers.
+- [Apache SkyWalking](https://skywalking.apache.org/) - Observability for distributed systems and AI agents: traces, metrics, logs, profiling and topology maps.
 - [AppDynamics](https://www.appdynamics.com/) - Application performance monitoring, now part of Cisco; paid enterprise with free trial.
 - [Argus](https://github.com/release-argus/Argus) - Software release monitoring: tracks new versions on GitHub/Docker/GitLab and notifies via Apprise/webhooks. Self-hosted.
+- [Beszel](https://beszel.dev/) - Lightweight server and Docker monitoring hub with history, alerts and multi-user support; a self-hosted monitoring alternative.
 - [Better Stack](https://betterstack.com) - Uptime monitoring, on-call alerting and log management platform with status pages.
+- [Breadcrumb](https://breadcrumb.sh/) - Open-source LLM tracing you own: end-to-end agent observability with automatic issue detection, self-hosted for Vercel AI SDK teams.
+- [Bugsink](https://www.bugsink.com) - Self-hosted error tracking with full stack traces and local variables, compatible with Sentry SDKs.
 - [Cacti](https://www.cacti.net/) - RRDtool-based network graphing and monitoring with templates and polling; free, GPL.
+- [Changedetection.io](https://changedetection.io) - Watch web pages for changes and get alerts via email, Slack, Discord and 85+ services, with optional AI summaries.
 - [Checkmate](https://github.com/bluewave-labs/Checkmate) - Self-hosted uptime and infrastructure monitor: tracks server hardware, response times, incidents and status pages with notifications.
 - [Checkmk](https://checkmk.com/) - Comprehensive IT monitoring: agents, auto-discovery, dashboards; free Raw edition plus paid tiers.
+- [ClawMetry](https://clawmetry.com) - Local observability dashboard for AI agent runs: costs, sessions, traces, crons and approvals, no cloud needed.
+- [ClawTrace](https://www.clawtrace.ai) - Self-hostable analyzer for OpenClaw runs with execution trees, per-step token costs and TraceCards.
+- [ClickStack](https://www.hyperdx.io) - Self-hosted observability by ClickHouse correlating logs, traces, metrics and session replays in one place.
+- [Coroot](https://coroot.com) - Self-hosted eBPF observability for Kubernetes and microservices with service maps, SLOs, logs, traces and root-cause hints.
 - [Datadog](https://www.datadoghq.com/) - Cloud monitoring and security platform: APM, logs, infrastructure metrics; paid with free tier.
 - [Domotz](https://www.domotz.com/) - Remote network monitoring and management: device discovery, SNMP, remote access; paid with free trial.
 - [Dynatrace](https://www.dynatrace.com/) - Observability platform with AI-driven root cause analysis, Davis; paid enterprise.
 - [Elasticsearch (ELK)](https://www.elastic.co/elasticsearch) - Distributed search and analytics engine at the core of the ELK stack (Elasticsearch, Logstash, Kibana); free basic tier plus paid.
 - [Gatus](https://github.com/TwiN/gatus) - Developer health dashboard: monitors services via HTTP, ICMP, TCP and DNS with conditions on status code, response time, certificate expiry; alerts to Slack, Teams, PagerDuty; Go, Docker.
 - [Globalping MCP](https://github.com/jsdelivr/globalping-mcp-server) - Ping/traceroute/DNS from global probes: free, no key; official jsDelivr, active.
+- [GoatCounter](https://github.com/arp242/goatcounter) - Privacy-friendly web analytics without cookies or personal data; self-host it or use the hosted tier, no consent banner needed.
 - [Grafana](https://grafana.com/) - Open observability platform: dashboards and alerts over metrics, logs, traces and profiles from one UI, self-hosted or cloud.
 - [Grafana Alloy](https://github.com/grafana/alloy) - Open source OpenTelemetry Collector distribution with built-in Prometheus pipelines and support for metrics, logs, traces and profiles; single binary; successor to Promtail.
 - [Grafana Loki](https://grafana.com/oss/loki/) - Horizontally scalable log aggregation system designed for Grafana, indexes labels only; free, AGPL.
 - [Grafana Mimir](https://grafana.com/oss/mimir/) - Horizontally scalable Prometheus-compatible long-term metrics storage.
 - [Grafana Pyroscope](https://github.com/grafana/pyroscope) - Continuous profiling database from Grafana: stores and queries CPU, memory and other profiles at scale; v2 writes profiles straight to object storage; integrates with Grafana dashboards.
 - [Grafana Tempo](https://grafana.com/oss/tempo/) - Distributed tracing backend that stores traces in object storage and integrates with Grafana.
+- [GSmartControl](https://gsmartcontrol.shaduri.dev/) - GUI front-end for smartctl to inspect drive SMART health and run diagnostic tests on disks and SSDs.
+- [Healthchecks](https://healthchecks.io/) - Monitoring for cron jobs and scheduled tasks: ping-URL checks that alert when background jobs miss their schedule.
 - [Healthchecks MCP](https://github.com/ni-c/healthchecks-mcp) - Cron/heartbeat liveness monitoring MCP: agent sees when a bot stops reporting; free, self-hostable; community, active.
+- [Hitkeep](https://hitkeep.com/) - Cookieless self-hosted web analytics in a single Go binary, tracking traffic, conversions and AI crawler visibility.
 - [HomeDashboard](https://github.com/demencia89/HomeDashboard) - Lightweight self-hosted dashboard that monitors Linux servers over SSH and shows CPU, memory, disk and services.
+- [HomeLab Monitor](https://sikamikanikobg.github.io/homelab-monitor/) - One-container monitoring for GPU, Docker containers and systemd services across a homelab, with a read-only MCP server.
 - [Homelable](https://github.com/Pouzor/homelable) - Homelab visualizer: network diagram, live status (ping, HTTP, TCP, SSH, Prometheus), nmap, Zigbee2MQTT, Z-Wave JS UI, Proxmox imports, canvas, Live View + MCP. Docker/LXC. MIT.
 - [Honeycomb](https://www.honeycomb.io) - Observability platform for high-cardinality traces, metrics and logs with query-driven debugging.
 - [Icinga](https://icinga.com/) - Open-source monitoring system: checks, notifications, Icinga DB, director config; free, GPL.
+- [Icinga2](https://icinga.com/docs/icinga-2/latest/doc/01-about/) - Self-hosted infrastructure monitoring server that checks availability, collects performance data and alerts on outages.
 - [InfluxDB](https://www.influxdata.com) - Time-series database and platform for metrics, events and sensor data with Flux queries.
 - [Jaeger](https://www.jaegertracing.io) - Open-source distributed tracing system with a UI for inspecting request flows.
+- [Kener](https://kener.ing/) - Self-hosted status page and uptime monitoring: publish incidents, maintenance windows and service health from your own server.
+- [Kwatch](https://kwatch.dev/) - Kubernetes monitoring that traces failures to a root cause and posts one clear incident alert to Slack or 50+ other channels.
 - [LibreNMS](https://www.librenms.org/) - Auto-discovering network monitoring: SNMP, alerts, billing, API; free, GPL-3.0.
 - [LogicMonitor](https://www.logicmonitor.com/) - SaaS observability for infrastructure and apps: dashboards, alerts, AIOps; paid.
 - [Monitorix](https://www.monitorix.org/) - Lightweight system monitoring with per-service graphs, alerts, web UI; free, GPL-2.0.
+- [Monoscope](https://monoscopehq.com/) - Open-source observability for logs, traces and metrics in S3-backed storage, with an AI agent that finds causes and opens fixes.
 - [MRTG](https://oss.oetiker.ch/mrtg/) - Multi Router Traffic Grapher: classic tool monitoring traffic load on network links via SNMP, generating HTML pages with live PNG graphs; ancestor of Cacti.
 - [Nagios](https://www.nagios.com/) - Industry-standard monitoring of hosts/services with alerts and plugins; Nagios Core free, XI paid.
 - [netcheck](https://github.com/m1/netcheck) - Checks availability of a list of network targets and exports Prometheus metrics for Alertmanager; Docker container and Helm chart for Kubernetes, pingdom alternative; Rust; GPL-3.0.
@@ -197,16 +299,20 @@
 - [New Relic](https://newrelic.com/) - Observability platform: APM, logs, metrics and dashboards; free tier plus usage-based paid plans.
 - [ntfy MCP](https://github.com/ni-c/ntfy-mcp) - Push notifications to phone via self-hosted ntfy: pairs with Healthchecks; free, self-hostable; community, active.
 - [Observium](https://www.observium.org/) - Network monitoring platform with auto-discovery and clean graphs; free Community edition plus paid Professional.
+- [OneUptime](https://oneuptime.com/) - Open-source observability and incident platform: monitoring, on-call schedules, incidents and status pages in one self-hosted stack.
 - [openITCOCKPIT](https://openitcockpit.io/) - Nagios-based monitoring with web GUI, maps, reporting, Grafana integration; free open edition plus paid.
 - [OpenNMS](https://www.opennms.com/) - Enterprise-grade open network management: discovery, polling, flows, Meridian/Horizon streams; free, AGPL.
 - [OpenObserve](https://openobserve.ai) - Open-source observability platform for logs, metrics and traces with S3-based storage.
 - [OpenPanel](https://github.com/Openpanel-dev/openpanel) - Open-source product/web analytics, an alternative to Mixpanel: funnels, cohorts, user profiles, session replay, A/B tests, real-time dashboards. Cookieless and GDPR-friendly, can be self-hosted (Docker).
+- [OpenStatus](https://www.openstatus.dev/) - Uptime monitoring from 28 regions plus a branded status page on your own domain, with incidents manageable from Slack or an AI agent.
 - [OpenTelemetry](https://opentelemetry.io) - Vendor-neutral standard and SDKs for traces, metrics and logs across languages.
 - [Pingdom](https://www.pingdom.com/) - Website uptime and speed monitoring with alerts and root-cause pages; paid with free trial.
 - [Plausible](https://plausible.io/) - Lightweight open-source web analytics: cookieless page views, referrers and goals with a clean dashboard and full data ownership.
 - [PostHog](https://posthog.com/) - Product analytics in one project: event analytics, feature flags, A/B tests, session recordings, surveys, warehouse. Open-source, can be self-hosted.
+- [Prisme Analytics](https://www.prismeanalytics.com/) - Privacy-friendly, self-hosted web analytics in Go with customizable dashboards and GDPR compliance, positioned as a Google Analytics alternative.
 - [Prometheus](https://prometheus.io/) - Open-source time-series monitoring and alerting with PromQL and exporters ecosystem; free, Apache-2.0.
 - [PRTG Network Monitor](https://www.paessler.com/prtg) - Paessler all-in-one monitoring: SNMP, WMI, netflow, maps; free up to 100 sensors, paid above.
+- [Pug](https://pug.sh/) - Open-source, self-hostable product analytics with unified user profiles, autocapture, funnels, retention and flows, cookieless until consent.
 - [Reserve](https://github.com/Apiruck-Corp/reserve) - macOS menu-bar app showing reported subscription capacity for OpenAI Codex, Claude, Grok, Cursor, Copilot, Gemini, Z.ai GLM coding plan and Kimi; local-only, no accounts or telemetry; Swift, MIT.
 - [Rybbit](https://rybbit.com/) - Open-source cookieless web/product analytics (GA alt): events, session replay, funnels, journeys, Core Web Vitals, error tracking, API/MCP. ~11KB script, AGPL-3.0; self-host Docker or EU cloud.
 - [Sentry](https://sentry.io/) - Error tracking and performance monitoring for apps with stack-trace grouping; free developer tier plus paid.
@@ -214,29 +320,45 @@
 - [SigNoz](https://github.com/SigNoz/signoz) - Open-source observability: traces, metrics, logs in one — a Datadog replacement, self-host.
 - [socktop](https://github.com/jasonwitty/socktop) - Tool for remote monitoring of Linux systems with a convenient TUI interface in the style of top and btop
 - [SolarWinds](https://www.solarwinds.com/) - IT management software: network, server monitoring, observability; paid commercial suite.
+- [Stakpak](https://stakpak.dev/) - Open-source DevOps agent that lives on your infrastructure 24/7, keeps apps running and pings a human only when needed.
+- [Statlite](https://pvrlabs.xyz/statlite/) - Lightweight self-hosted monitoring for Spring Boot, Quarkus and Micronaut apps with SQLite history and built-in charts.
+- [Swetrix](https://swetrix.com/) - Cookieless, privacy-first web analytics with real-time dashboards and custom events, GDPR-friendly and self-hostable via Docker.
+- [Traccar](https://www.traccar.org/) - Track vehicles, assets, and people with an open source GPS server supporting 200+ protocols, real-time alerts, and a REST API.
+- [Traffic Source](https://github.com/mddanishyusuf/traffic-source) - Open-source, self-hosted web analytics you deploy in one click: pageviews, referrers and conversions without cookies.
 - [TrailBase](https://github.com/trailbaseio/trailbase) - self-hosted monitoring of databases, authorizations and APIs of my own projects, an alternative to Google Firebase
 - [Umami](https://github.com/umami-software/umami) - Simple private self-hosted web analytics: a Google Analytics alternative without cookies and tracking. Lightweight, open-source, has a cloud plan.
 - [UpTime Kuma](https://github.com/louislam/uptime-kuma) - Self-hosted uptime monitor with beautiful status pages: HTTP, TCP and ping checks, notifications and history for all your services.
+- [Uptrace](https://uptrace.dev/get/hosted/open-source-apm) - Monitor distributed systems with unified traces, metrics, and logs on a self-hosted APM built on OpenTelemetry and ClickHouse.
 - [VictoriaMetrics](https://victoriametrics.com) - Fast, cost-efficient Prometheus-compatible time-series database and monitoring stack.
+- [Watchlog](https://watchlog.io/) - Monitor Kubernetes clusters, Docker hosts and Linux servers with one agent that finds your services, tells you why something broke, and sends alerts on day one.
 - [Zabbix](https://www.zabbix.com/) - Enterprise-class open-source monitoring for networks and applications: agents and agentsless checks, triggers, alerts and dashboards.
 - [Zenoss](https://www.zenoss.com/) - Enterprise IT monitoring with application-aware analytics; paid SaaS (service moved to Virtana).
 - [Zipkin](https://zipkin.io/) - Distributed tracing system: collects timing data to troubleshoot latency in service architectures; jump from trace ID in logs, query by service, operation, tags and duration.
 ↑ [back to top](#)
 
 ## VPS
+- [2FAuth](https://docs.2fauth.app/) - Self-hosted manager for 2FA codes, accessible from any browser; your codes stay on a server you control instead of a phone app.
 - [Agent Vault](https://github.com/Infisical/agent-vault) - Credential broker by Infisical: agents route HTTP through it and never hold real secrets; placeholders swapped on outbound requests, egress filtering, request logging, pluggable stores; Go.
+- [AliasVault](https://www.aliasvault.com/) - End-to-end encrypted vault for passwords, passkeys and email aliases, self-hosted with a built-in email server.
 - [Apache Casbin](https://github.com/apache/casbin) - Access control library: enforces authorization across ACL, RBAC, ABAC models via a model+policy config; production-ready ports for Go, Java, Node, PHP, Python, .NET, C++, Rust; Apache-2.0.
 - [Authentik](https://goauthentik.io) - Open-source identity provider with SSO, LDAP/SCIM sync and proxy auth for self-hosted apps.
 - [Better Auth](https://github.com/better-auth/better-auth) - Framework-agnostic TypeScript authentication framework: email/social auth, 2FA, multi-tenant, sessions, plugin ecosystem; npm; MIT.
+- [Biopass](https://phucvinh57.dev/biopass/) - Face and fingerprint sign-in for Linux desktops with a local app that keeps biometric data on your own machine.
 - [Bitwarden](https://github.com/bitwarden) - Open-source password manager: clients for web, browser, desktop, CLI (GPL-3.0) and self-hostable server (AGPL-3.0), secrets manager, passkeys, Docker image, SDKs.
 - [Cerbos](https://github.com/cerbos/cerbos) - Authorization layer (PDP): context-aware access rules in YAML policies, gitops deployment, RBAC/ABAC, CheckResources and PlanResources APIs, SDKs; Go, self-hosted; Apache-2.0.
+- [Dopbase](https://dopbase.com/) - Secrets manager by project and environment; AI agents get token names but never secret values; ships as one self-hosted binary.
 - [Fail2Ban](https://github.com/fail2ban/fail2ban) - This is a protective program for servers: it watches the logs and, if someone repeatedly fails to log in (for example, guessing an SSH password), it blocks their IP address through the firewall on its own.
+- [Gopass](https://www.gopass.pw/) - Terminal password manager using GPG encryption and git versioning, with team sharing and browser integration.
 - [gVisor](https://github.com/google/gvisor) - Sandbox container runtime from Google (application kernel in Go): container isolation stronger than regular Docker, for untrusted code.
 - [How to Secure a Linux Server](https://github.com/imthenachoman/how-to-secure-a-linux-server) - Community maintained guide to securing Linux servers including sysctl and nginx hardening
+- [Keestash](https://github.com/keestash/server) - Self-hosted open-source password manager with a web interface for shared vaults and team access control; GPL-3.0 licensed.
 - [Keycloak](https://github.com/keycloak/keycloak) - Identity and access management server: SSO, user federation (LDAP/AD), strong auth (2FA, passkeys), fine-grained authorization, admin console; Java, self-hosted; Apache-2.0.
+- [Kupass](https://kupass.nielcode.com/) - Offline Android password manager with no account and no cloud: the encrypted vault never leaves your phone.
+- [openbao](https://openbao.org/) - Linux Foundation fork of HashiCorp Vault (MPL-2.0) to manage secrets, certificates and encryption keys without vendor lock-in.
 - [OpenFGA](https://github.com/openfga/openfga) - Fine-grained authorization engine based on Google Zanzibar: HTTP/gRPC APIs, PostgreSQL/MySQL/SQLite storage, multi-language SDKs, CLI, playground; CNCF project, Go; Apache-2.0.
 - [SpiceDB](https://github.com/authzed/spicedb) - Authorization database inspired by Google Zanzibar: scalable fine-grained permissions, relationships as data, consistent permission checks; Go; Apache-2.0.
 - [Vaultwarden](https://github.com/dani-garcia/vaultwarden) - Lightweight self-hosted Bitwarden server (Rust): passwords, TOTP, syncing across all clients.
+- [ZITADEL](https://zitadel.com/) - Open-source identity infrastructure with SSO, RBAC and multi-tenant auth, positioned for teams replacing Auth0 or Okta.
 - [Contabo](https://contabo.com/en/) - Budget European and US hosting: VPS, VDS and dedicated servers with generous resources and low monthly prices.
 - [Detalix.eu](https://datalix.eu/) - German KVM and dedicated server rental with hourly billing, DDoS protection and hardware in Frankfurt.
 - [Euronodes](https://euronodes.com/) - Budget VPS provider in Europe aimed at personal projects and small services, with simple monthly plans.
@@ -254,7 +376,14 @@
 - [Dashy](https://github.com/Lissy93/dashy) - Self-hosted personal dashboard: status checks, widgets, themes and an icon editor to keep every service and link on one page.
 - [Foreman](https://github.com/theforeman/foreman) - Open-source server lifecycle management platform: configuration, orchestration, provisioning (Puppet), auditing. A classic for fleets of Linux machines.
 - [Homelab Hub](https://github.com/RaidOwl/homelab-hub) - Self-hosted homelab tracker: hardware, VMs, services, storage, networks, shares (NFS/SMB/iSCSI) with auto paths. Interactive graph (Cytoscape.js), tree, markdown docs, JSON export/import.
+- [kudu](https://github.com/pythops/kudu) - Terminal UI for creating and managing local QEMU/KVM virtual machines on Linux without libvirt; written in Rust, GPL-3.0.
 - [MobaXTerm](https://mobaxterm.mobatek.net/download-home-edition.html) - Windows toolbox for admins: tabbed SSH and SFTP, X11 forwarding, RDP and VNC clients plus a remote file browser in one app.
 - [PatchMon](https://github.com/PatchMon/PatchMon) - Linux patch management and automation platform that tracks pending updates and packages across your fleet.
 - [RS top](https://github.com/ruiiiijiiiiang/rs-top) - Terminal UI that monitors CPU, memory, disks, network and processes on remote Linux servers in real time over SSH.
+- [Spug](https://ops.spug.cc/) - Agent-free SSH operations platform for host management, deployments, monitoring and alarms on a single self-hosted console.
+- [Termix](https://termix.site/) - Self-hosted, plugin-based server manager for SSH, remote desktop, files and Docker containers from one web interface.
+↑ [back to top](#)
+
+## Other
+- [Warrant](https://github.com/warrant-dev/warrant) - Centralized authorization service based on Google's Zanzibar model for defining and enforcing access permissions; now deprecated in favor of WorkOS FGA, repo kept as reference.
 ↑ [back to top](#)

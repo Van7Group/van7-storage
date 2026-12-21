@@ -4,63 +4,160 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 152**
+**Items in this section: 317**
 
 ## Contents
-- [Accounts & Mail](#accounts--mail) (6)
-- [Browser](#browser) (33)
-- [PC Control](#pc-control) (9)
-- [Scraping](#scraping) (34)
-- [Self-hosted Tools](#self-hosted-tools) (59)
-- [Smart Home](#smart-home) (3)
-- [Other](#other) (8)
+- [Accounts & Mail](#accounts--mail) (12)
+- [Browser](#browser) (123)
+- [PC Control](#pc-control) (11)
+- [Scraping](#scraping) (38)
+- [Self-hosted Tools](#self-hosted-tools) (112)
+- [Smart Home](#smart-home) (11)
+- [Other](#other) (10)
 
 ## Accounts & Mail
+- [agentic-inbox](https://github.com/cloudflare/agentic-inbox) - Self-hosted email client on Cloudflare Workers with an AI agent that drafts replies and searches your conversations.
+- [Ansa](https://helpansa.com/) - Shared support inbox hosted on your own server or Cloudflare, priced flat per mailbox with no per-person fees.
 - [Auto Gmail Creator](https://github.com/ai-to-ai/Auto-Gmail-Creator) - Selenium bot that creates Gmail accounts in bulk, useful for automation testing of signup flows rather than personal use.
+- [Checker Plus for Gmail](https://chromewebstore.google.com/detail/checker-plus-for-gmail/oeopbcgkkoapgobdbedcemjljbihmemj) - Chrome extension: Checker Plus for Gmail shows notifications and lets you read, listen to or delete email and manage multiple Gmail accounts without opening Gmail.
 - [Grok Register](https://github.com/xinxinshuhao-create/grok-register) - Automatic registration of x.ai (Grok) accounts: SSO extraction, OAuth Device Flow and an account auto-replenishment daemon.
 - [HStora](https://hstora.com/) - Digital-goods marketplace: social media accounts, software keys, gift cards, subscriptions and AI accounts from verified sellers with secure checkout and buyer protection.
+- [Mail Archiver](https://github.com/s1t5/mail-archiver) - Email archiver for multiple accounts with scheduled sync, full-text search and export to mbox or EML files.
+- [MailRules](https://github.com/TurtleByte-IN/mailrules) - Background service sorting incoming IMAP email from Gmail, iCloud, Fastmail and others by rules you write in plain English.
+- [Notifier for Gmail](https://github.com/inbasic/ignotifier) - Chrome extension: open-source Gmail notifier for multiple accounts and labels - unread alerts and read/archive/spam actions from the toolbar, no credentials stored.
 - [Proton Mail](https://proton.me/mail) - Encrypted email service by Proton: end-to-end encryption on web/iOS/Android, paid plans add custom domains and storage.
 - [SimpleLogin](https://simplelogin.io/) - Email alias service by Proton: random aliases forwarding to your inbox with blocking rules; open source, free plan, paid unlimited.
 - [Synca](https://github.com/bryanrafaelbueno/Synca) - Sync client that keeps local folders mirrored to Google Drive automatically on Linux and Windows, built in Go with a Tauri desktop app and a small footprint.
 ↑ [back to top](#)
 
 ## Browser
+- [Adobe Acrobat: PDF edit, convert, sign tools](https://chromewebstore.google.com/detail/adobe-acrobat-pdf-edit-co/efaidnbmnnnibpcajpcglclefindmkaj) - Chrome extension: Adobe Acrobat PDF tools in Chrome - view, fill and comment on PDFs with sticky notes and highlights, sign forms, and convert, merge, compress or export PDFs.
 - [agent-browser](https://github.com/vercel-labs/agent-browser) - Browser automation CLI from Vercel Labs built for AI agents: the agent opens a page, clicks through it and verifies the design itself.
 - [AIPex](https://github.com/AIPexStudio/AIPex) - Open-source AI browser automation agent as an extension: lives in your Chrome without separate browsers and subscriptions, BYOK keys, MCP bridge for Claude Code/Cursor. An alternative to Claude Chrome/Atlas.
+- [Allow Copy +](https://allowcopyplus.pidevex.com) - Chrome extension: removes copy protection on websites - re-enables text selection, right-click menu and copy, force-paste where sites block Ctrl+V, with per-site on/off toggle.
+- [Aplica](https://eurafaeldecarvalho.github.io/aplica/) - Claude Code plugin that applies to jobs in your own browser: scores roles, fills forms from your profile, stops at risky steps.
+- [Arc Next](https://arcnext.cc/) - Chrome extension bringing Arc-style favorites, Spaces and import to Chrome vertical tabs, without a separate sidebar.
 - [Archify](https://github.com/tt-a1i/archify) - An archive of browser history and open tabs into a local database, search through the past.
+- [Arcmark](https://geek-1001.github.io/arcmark/) - Native macOS bookmark manager living in a browser sidebar, as an Anybox/Raindrop alternative.
+- [Ardia](https://ardia.dev/) - Mac browser with Arc sidebar layout on real Chromium, built-in ad blocking and end-to-end encrypted iCloud sync; GPL-3.0.
+- [Auto Refresh Plus | Page Monitor](https://autorefresh.io) - Chrome extension: Auto Refresh Plus auto-reloads pages on timers and monitors pages for keyword, content or area changes, with notifications, email/webhook alerts and auto-click actions.
+- [Auto Tab Discard](https://chromewebstore.google.com/detail/auto-tab-discard/jhnleheckmknfcgijgkadoemagpecfol) - Chrome extension: automatically discards inactive tabs to cut memory and battery use, with hostname exclusions, pinned and media-tab protections and scroll-state restore.
+- [Automa](https://www.goautoma.com/) - No-code browser automation extension: scrape pages, fill forms, schedule workflows, runs locally in your browser.
 - [Bardeen](https://www.bardeen.com) - Browser automation extension that scrapes pages and runs repetitive workflows across web apps.
+- [Blanc](https://blanc.day/) - Minimal open-source browser with a floating Island UI, built-in ad/tracker blocking and tab Spaces; macOS, Windows, Linux.
+- [BlockSite Block Websites & Stay Focused](https://blocksite.co) - Chrome extension: block distracting websites with a custom blocklist, scheduled blocking and password protection to stay focused and boost productivity.
 - [Brave](https://brave.com/) - Privacy browser with Shields ad/tracker blocking and optional Brave Rewards; free, Chromium-based.
 - [Browser Use](https://github.com/browser-use/browser-use) - This is a tool that gives AI hands to control a browser: it opens sites, clicks, fills in forms and extracts data on its own, just from a text command.
 - [Browserbase](https://www.browserbase.com) - Cloud browser infrastructure for agents: headless Chrome sessions, proxies, stealth and session replay.
 - [BrowserCode](https://github.com/browser-use/browsercode) - A browser-native agent framework from browser-use: the agent lives right in the browser and writes/runs code in the context of the page.
 - [BrowserWing](https://github.com/browserwing/browserwing) - browser automation platform built for AI agents. You record your actions in the browser (clicks, text input, navigation), and it turns them into ready-made commands that the agent can call directly
+- [Camber](https://www.yuvrajangadsingh.com/camber) - Open-source Arc-style browser for macOS, Windows and Linux with spaces, a vertical tab sidebar and idle-tab handling.
+- [camofox-browser](https://github.com/jo-inc/camofox-browser) - Stealth browser for AI agents with native fingerprint spoofing to pass Cloudflare and bot checks, no JS shims.
+- [Camoufox](https://camoubrowser.com) - Anti-detect Firefox-based browser (now Camoucat/CamouBrowser) that spoofs dozens of signals for scraping and agent automation.
+- [Cat Gatekeeper](https://cat-gatekeeper.app) - Chrome extension: set a usage limit and break time for social media sites; when time is up, a cat takes over the screen until your break ends.
+- [Click to Remove Element](https://chromewebstore.google.com/detail/click-to-remove-element/jcgpghgjhhahcefnfpbncdmhhddedhnk) - Chrome extension: removes any page element with one click - temporarily or permanently per site - with undo, import/export and customizable CSS selectors.
 - [CloackBrowser](https://github.com/CloakHQ/CloakBrowser) - Anti-detect browser with isolated profiles for multi-accounting
 - [Clon1X](https://clon1x.com/) - Clone-phishing platform: build and monitor cloned login pages to test protections, real-time credential capture with notifications and tracking; SaaS; proprietary.
+- [coffeelings](https://chromewebstore.google.com/detail/coffeelings/hcbddpppkcnfjifbcfnhmelpemdoepkk) - Chrome extension: a mini local journal and mood tracker in the browser - pick a coffee roast for your mood, write entries and keep a calendar.
+- [Cra](https://crabrowser.app) - Free MIT-licensed Arc replacement browser for macOS with Spaces, pinned tabs and auto-archiving Today tabs.
+- [Crest](https://crestbrowser.com) - MPL-2.0 browser for Mac, iPhone and iPad with isolated Spaces, Chromium and WebKit engines and iCloud sync.
 - [Detect Expert](https://github.com/vektort13/Detect.Expert) - Chrome and Firefox extension that shows which browser checks a site runs and controls 158 APIs, Canvas, WebGL and WebGPU fingerprints, proxies and cookies; MIT, local-first.
+- [Donut Browser](https://donutbrowser.com/) - Isolated browser profiles with fingerprint, proxy and automation controls for privacy research, QA and approved multi-account work.
 - [EGO Lite](https://github.com/citrolabs/ego-lite) - Desktop browser for AI agents: web automation runs with your logged-in browser state shared with the agent; Mac/Windows app; MIT; 20k+ stars.
 - [Epic Privacy Browser](https://www.epicbrowser.com/) - Privacy-focused Chromium build: always-on private proxy option, no browsing history, tracker fingerprinting protection; free.
+- [Everything Metric - Auto Unit Converter](https://chromewebstore.google.com/detail/everything-metric-auto-un/hknjpaididhfgeocegbacehlnkofjoni) - Chrome extension: automatically converts US/British units on web pages (length, weight, volume, temperature, mpg/mph) to metric/SI brackets.
+- [Extensity](https://extensity.sergiokas.com) - Chrome extension: Extensity lists all installed Chrome extensions in one short list to enable or disable them with one click, individually, all at once, or via named profiles.
+- [Falkon](https://www.falkon.org/) - Lightweight open-source browser on QtWebEngine with built-in ad-blocking and deep KDE Plasma integration.
 - [Figranium](https://github.com/figranium/figranium) - A visual builder of browser automations: you assemble a workflow from blocks and then trigger it via API. Playwright under the hood, no code.
+- [Firefox](https://www.firefox.com/en-US/) - Mozilla's open-source browser that blocks trackers by default and never sells personal data.
+- [Floorp](https://floorp.app/) - Firefox-based browser with stronger privacy controls and deep interface customization, without Chromium at its core.
+- [Fluff Busting Purity](https://www.fbpurity.com) - Chrome extension: cleans up Facebook by hiding ads, sponsored and game posts and other feed junk, with filters you choose in options.
+- [Focus To-Do: Pomodoro Timer & To Do List](https://www.focustodo.cn) - Chrome extension: Focus To-Do combines a Pomodoro timer with a task organiser - capture tasks, run focus sessions, set reminders, track time spent and plan the schedule.
+- [G App Launcher (Shortcuts for Google)](https://apps.jeurissen.co/g-app-launcher) - Chrome extension: launcher replacing the Google app waffle with 1,000+ shortcuts to Google services and your own sites, customizable with dark theme and sync support.
+- [GoodPlan: Your Everyday Note-Taking Companion](https://goodplan.app) - Chrome extension: new-tab daily journal and planner with auto-rollover tasks, daily and permanent notes, calendar navigation, web clipper and quick popup.
+- [Helium](https://helium.computer/) - Privacy-focused Chromium browser with Google services removed, no ads or trackers, and fingerprint protection built in.
+- [Helperbird: Dyslexia & Accessibility Tools](https://helperbird.com) - Chrome extension accessibility suite for reading, writing and dyslexia: Immersive Reader, text-to-speech, reading mode, OCR text extraction, summarize, reword, rulers and font controls.
+- [Highlight This: finds and marks words](https://highlightthis.net) - Chrome extension: automatically find and highlight your own word and phrase lists (with regex) on every webpage, color-coded by list and stored locally.
+- [Iridium Browser](https://github.com/iridium-browser/iridium-browser) - Secure Chromium fork with privacy-first defaults, auditable builds and reduced Google service connections.
 - [IronFox](https://github.com/ironfox-oss/IronFox) - Privacy-focused hardened Firefox fork for Android with telemetry stripped, built as a user-first browser; read-only mirror of the GitLab repo.
+- [Konqueror](https://apps.kde.org/konqueror/) - KDE browser and file manager in one: open web pages, local files and remote locations through a single native interface.
+- [Ladybird](https://ladybird.org/) - Independent web browser built from scratch with its own rendering engine and no Chrome/Firefox code, under nonprofit governance.
+- [LeechBlock NG](https://chromewebstore.google.com/detail/leechblock-ng/blaaajhemilngeeffpbfkdjjoefldkok) - Chrome extension: LeechBlock NG blocks time-wasting websites on schedules you set - up to 30 site sets with different times and days, any number of disposable passwords allowed per block.
 - [LibreWolf](https://librewolf.net/) - Firefox fork focused on privacy, security and freedom with telemetry and data collection removed
 - [Lightpanda](https://github.com/lightpanda-io/browser) - headless browser written from scratch in Zig specifically for AI agents and automation, not a fork of Chrome/WebKit
+- [Local Explorer - Open Local File Links](https://chromewebstore.google.com/detail/local-explorer-open-local/eokekhgpaakbkfkmjjcbffibkencdfkl) - Chrome extension for Windows intranets: opens file:/// links, local folders, mapped drives and network shares from any web page via a small native helper module.
+- [Magical: Text Expander & Autofill](https://chromewebstore.google.com/detail/magical-text-expander-aut/iibninhmiggehlcdolcilmhacighjamp) - Chrome extension: text expander and autofill - insert saved templates and fill forms, spreadsheets and messages with contact or lead data in any web app.
+- [Meridian Browser](https://github.com/Undermove/meridian-browser) - Open-source Chromium browser for macOS and Windows with Arc-style spaces, split view and a built-in MCP server for AI coding agents.
+- [Midori Browser](https://astian.org/midori-browser/) - Lightweight privacy-focused browser for Windows, Linux and Android with ad/tracker blocking, DNS-over-HTTPS and no telemetry; GPL-3.0.
 - [Midscene](https://github.com/web-infra-dev/midscene) - AI-vision E2E testing: natural-language steps and assertions for web, Android and desktop UIs, YAML cases and Agent APIs, Playwright/Puppeteer support; npm @midscene/web; MIT.
+- [Monochromate - The Best Grayscale Extension](https://chromewebstore.google.com/detail/monochromate-the-best-gra/hafcajcllbjnoolpfngclfmmgpikdhlm) - Chrome extension: one-click grayscale filter for web pages with adjustable intensity, site blacklists/whitelists, keyboard shortcuts and scheduling to cut doomscrolling.
+- [Mouseless Stack-Calculator Ext](https://www.stack-calculator.com) - Chrome extension: keyboard-driven RPN and stack-mode calculator with currency converter, complex numbers and arbitrary-precision decimals.
+- [Mullvad Browser](https://mullvad.net/en/browser) - Privacy browser built with the Tor Project: anti-fingerprinting defaults and no tracking; usable with or without a VPN.
+- [MYNT: Material You New Tab](https://prem-k-r.github.io/MaterialYouNewTab) - Chrome extension: Material You styled new-tab dashboard with customizable themes, integrated search, to-do list, bookmarks, shortcuts and clock widgets.
+- [Nook](https://github.com/nook-browser/nook) - macOS browser with sidebar-first vertical tabs, content blocking and on-device Apple Intelligence; GPL-3.0 open source.
+- [Nordstjernen Sol Browser](https://nordstjernen.org/) - Independent web browser written from scratch in C with per-tab sandboxes and no telemetry or advertising.
+- [Note Board - Sticky Notes App](https://www.noteboardapp.com) - Chrome extension: Note Board creates sticky notes on any website that reappear on revisit, with web clipping, screenshots, Kanban boards and real-time collaboration.
+- [Office Editing for Docs, Sheets & Slides](https://chromewebstore.google.com/detail/office-editing-for-docs-s/gbkeegbaiigmenfmjfclcdgdpimamgkj) - Chrome extension: opens Microsoft Word, Excel and PowerPoint files in Google Docs, Sheets and Slides for viewing and editing, saving back to the original Office format.
+- [Old Twitter Layout (2026)](https://chromewebstore.google.com/detail/old-twitter-layout-2026/jgejdcdoeeabklepnkdbglgccjpdgpmf) - Chrome extension: replaces the current Twitter/X client with the old 2015/2018 layout - chronological timeline, no ads or tracking, video downloads.
+- [OneTab](https://www.one-tab.com) - Chrome extension: converts all open tabs into a single list to save up to 95% of memory and cut tab clutter; restore tabs individually or all at once.
+- [Open incognito tab](https://chromewebstore.google.com/detail/open-incognito-tab/ebgmlfdcgihhfheckfdmhnmedjigogmm) - Chrome extension: opens the current tab in an incognito window from the toolbar, context menu or Alt+I, with automatic history clearance options.
+- [OpenDyslexic for Chrome](https://chromewebstore.google.com/detail/opendyslexic-for-chrome/cdnapgfjopgaggbmfgbiinmmbdcglnam) - Chrome extension: reformats webpages with the OpenDyslexic font and low-contrast styling designed to make reading easier for people with dyslexia.
 - [Opera](https://www.opera.com/) - Chromium browser with built-in ad blocker, free VPN and messengers; free with paid features.
+- [Oya Browser](https://oyabrowser.com/) - Browser automation for healthcare workflows: a real browser that passes bot checks, records tasks once and replays them with no model calls.
+- [Page Marker - Draw on Web](https://pagemarker.org) - Chrome extension: Page Marker lets you draw, highlight, write text and add lines or shapes on any website or PDF in real time, with undo/redo and saving the marked page.
+- [Perch](https://chromewebstore.google.com/detail/perch-arc-style-sidebar-w/gjcbiohhoapmmaigfjnoacbjnbbkbegi) - Chrome browser extension with an Arc-style sidebar, Spaces and vertical tabs, fully local with no data sent off your computer.
 - [PinchTab](https://github.com/pinchtab/pinchtab) - Browser automation bridge and multi-instance orchestrator with stealth injection and a real-time dashboard for controlling many tabs.
+- [Plugins](https://singleclickapps.com) - Chrome extension: extension manager to view, enable, disable or remove extensions and apps, with a scanner that lists granted permissions by sensitivity.
 - [Polar](https://polarbrowser.com/) - AI browser for macOS and Windows where tasks like research, recruiting, sales, ops and running a business run automatically, including quick and hours-long scheduled workflows; commercial.
+- [Popup Tab Switcher](https://chromewebstore.google.com/detail/popup-tab-switcher/cehdjppppegalmaffcdffkkpmoflfhkc) - Chrome extension: Alt+Y popup lists most-recently-used tabs and switches by holding Alt and tapping Y, like Alt+Tab for apps; places you sensibly when you close the active tab.
+- [PostureMinder](https://postureminder.app) - Chrome extension: pop-up reminders at set intervals to sit up straight and take walk breaks, with optional sounds and settings sync across devices.
+- [Prayer Times - Salah Times & Adhan](https://prayer-times.com) - Chrome extension: prayer times for 14,000+ cities with next-salah countdown, Hijri date, toolbar badge, adhan recordings and pre-prayer reminders in 14 languages.
+- [PrintFriendly: Print, PDF Editor & Full Page Screenshot](https://www.printfriendly.com) - Chrome extension: print web pages without ads or clutter, save pages as PDF, edit and convert PDFs, capture full-page screenshots and save AI chats as PDFs.
 - [Puppeteer](https://github.com/puppeteer/puppeteer) - JavaScript API to control Chrome and Firefox: automation, scraping, screenshots and PDF generation over the DevTools protocol.
+- [QR Code Generator](https://high-qr-code-generator.com) - Chrome extension: create QR codes for the current page, links or text with custom colors, sizes and download, and scan QR codes on web pages or with your camera.
+- [Raindrop.io](https://raindrop.io) - Chrome extension: Raindrop.io saves articles, photos, videos, PDFs and pages into collections with tags and filters, keeps a permanent searchable library, and manages tabs and highlights.
+- [Read Aloud: A Text to Speech Voice Reader](https://chromewebstore.google.com/detail/read-aloud-a-text-to-spee/hdhinadidafjejdhmfkjgnolgimiaplp) - Chrome extension: reads web pages, PDFs, Google Docs and ebooks aloud with text-to-speech in 40+ languages; browser voices plus cloud AI voices via your own API keys, open source.
+- [Reader View](https://chromewebstore.google.com/detail/reader-view/ecabifbgmdmgdllomnfinbmaellmclnh) - Chrome extension reader mode based on Mozilla Readability: strips clutter, ads and buttons with adjustable fonts, colours and layout; fullscreen, text-to-speech, save, print and notes.
+- [Reboost - Track Water Intake and Set Reminders](https://reboost.fyi) - Chrome extension: hydration tracker with custom drinks, daily water goals and logs, plus custom wellness break reminders for eyes, posture and hydration.
+- [Reddit Enhancement Suite](https://redditenhancementsuite.com) - Chrome extension: Reddit Enhancement Suite adds modules for old Reddit - never-ending feed, inline media expansion, keyboard navigation and customisable browsing tools.
 - [Reverse API Engineer](https://github.com/kalil0321/reverse-api-engineer) - Records your browser network traffic while you click a site, then AI writes ready-to-use client code for the hidden API.
+- [Reynard Browser](https://github.com/minh-ton/reynard-browser) - Web browser for iPhone and iPad built on Firefox Gecko engine instead of Apple WebKit, with Firefox add-ons and tracking protection.
 - [Selenium Chrome](https://hub.docker.com/r/selenium/standalone-chrome) - A ready standalone container: Chrome + Selenium Grid + VNC/noVNC. For autotests, scraping and browser automation.
+- [SeleniumBase](https://seleniumbase.io/) - Complete Python framework for browser automation, end-to-end testing and stealth scraping, with CDP mode, pytest integration and driver management.
+- [Session Buddy - Tab & Bookmark Manager](https://sessionbuddy.com) - Chrome extension: Session Buddy saves open tabs as sessions, restores previous sessions exactly as they were and organises tabs and bookmarks in a privacy-first manager.
+- [SimpleUndoClose](https://chromewebstore.google.com/detail/simpleundoclose/plmkckmepaemlbdcihcfiffecmmnofil) - Chrome extension: popup listing recently closed tabs so you can reopen one in a click, with keyboard navigation and entry deletion.
+- [Speed Dial [FVD] - New Tab Page, 3D, Sync...](https://fvdspeeddial.com) - Chrome extension new-tab page: 3D visual speed-dial bookmarks with most-visited sites, custom groups, preset dial images, backup and sync across devices.
 - [Stagehand](https://github.com/browserbase/stagehand) - SDK to extract data and interact with websites using natural language actions on top of Playwright, with caching and self-healing selectors.
+- [StayFree - Website Blocker, Web Usage Stats, Shorts Blocker](https://stayfreeapps.com) - Chrome extension: StayFree tracks website and app usage with charts, sets smart usage limits and blocks distracting sites and Shorts to cut screen time and improve focus.
 - [Stealth Browser MCP](https://github.com/vibheksoni/stealth-browser-mcp) - Open-source Python MCP for AI-driven Chrome/Edge (nodriver, CDP, FastMCP): 98 tools + 21-tool minimal. Passes Cloudflare challenges (varies). Python 3.10+. MIT.
 - [Steel Browser](https://github.com/steel-dev/steel-browser) - Headless browser with a built-in API for automation and agents
 - [Swell](https://github.com/ivantacca/swell) - Minimal Gecko browser with fully isolated spaces (own cookies, passwords, extensions per space) in one window; alpha, macOS/Linux; MPL-2.0.
+- [Tab Manager by Workona](https://workona.com) - Chrome extension: tab manager that organises tabs into project Spaces with drag-and-drop, auto-save, tab suspension and shared cloud workspaces for teams.
+- [Tab Manager Plus for Chrome](https://chromewebstore.google.com/detail/tab-manager-plus-for-chro/cnkdjjdmfiffagllbiiilooaoofcoeff) - Chrome extension: fast tab manager to find, filter, switch and close tabs across windows; highlights duplicates and recent tabs, supports grouping and multi-select.
+- [Tab Reloader (page auto refresh)](https://chromewebstore.google.com/detail/tab-reloader-page-auto-re/dejobinhdiimklegodgbmbifijpppopn) - Chrome extension: auto-reloads individual tabs on custom randomized intervals, with URL rules, badge countdown, session restore and per-job repetition limits.
+- [Tab Resize - split screen layouts](https://chromewebstore.google.com/detail/tab-resize-split-screen-l/bkpenclhmiealbebdopglffmfdiilejc) - Chrome extension: Tab Resize splits the current tab and tabs to the right into separate windows and resizes them into side-by-side split-screen layouts with keyboard shortcuts.
+- [Tab Session Manager](https://chromewebstore.google.com/detail/tab-session-manager/iaiomicjabeggjcfkbimgmglanimpnae) - Chrome extension: saves and restores window and tab sessions with names, tags, auto-save on close or at intervals, workspaces and import/export.
 - [Tandem Browser](https://github.com/hydro13/tandem-browser) - An AI-Human symbiotic browser: the human and the agent (Claude Code/Codex) surf the web as one entity; the agent sees the same page and helps in real time. Electron, local.
+- [Tarn](https://tarnbrowser.com/) - Open-source Chromium browser with tracker blocking and no account or telemetry, keyboard-first Arc/Dia-style workspace.
+- [terminal-browser](https://terminal-browser.com/) - A real Chromium-rendering browser that runs inside your terminal, with SSH support and an agent-compatible CLI.
+- [Text Blaze: Templates and Snippets](https://blaze.today) - Chrome extension: save smart text-expansion templates and insert them anywhere with keyboard shortcuts, including formatted snippets, signatures, calendar links and team libraries.
+- [Tile Tabs WE](https://chromewebstore.google.com/detail/tile-tabs-we/lbnnfjfjdijcnaakaebgcoemmlicjbnl) - Chrome extension: takes tabs from a window and arranges them in tiled sub-window layouts (horizontal, vertical, grid) for side-by-side monitoring and comparison.
+- [Time Tracker - Web Habit Builder, Website Blocker & Focus Timer](https://time-tracker-4-browser.app) - Chrome extension: open-source local screen-time tracker and website blocker with focus timer, per-site and category reports, timeline audit and habit charts; no account.
+- [Todoist for Chrome: Planner & Calendar](https://www.todoist.com) - Chrome extension: Todoist for Chrome adds tasks from any page with Quick Add, saves websites and selected text as tasks, and syncs with the Todoist planner and calendar.
+- [UnDistracted - Hide Facebook, YouTube Feeds](https://undistracted.app) - Chrome extension: selectively hide attention-grabbing feeds and sections on Facebook, Instagram, YouTube, X and LinkedIn, or block sites entirely; settings sync via Google account.
 - [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) - Chromium with Google integration removed: no background calls to Google services, hardened defaults, still a normal browser build for desktop.
+- [Vertical Tabs in Side Panel](https://chromewebstore.google.com/detail/vertical-tabs-in-side-pan/akahnknmcbmgodngfjcflnaljdbhnlfo) - Chrome extension: shows and manages tabs vertically in the browser side panel with search, tab groups, collapse/expand, drag-and-drop and light/dark themes.
 - [Vivaldi](https://vivaldi.com/) - Highly customizable Chromium browser: tabs, notes, built-in ad blocker and mail; free on desktop, Android.
+- [VK Next](https://vknext.net) - Chrome extension: enhances VKontakte with ad and recommendation filtering, feed customization, themes, media downloads and message tools.
+- [Volume Master](https://chromewebstore.google.com/detail/volume-master/jghecgabfgfdldnmbfkhmffcabddioke) - Chrome extension: boosts audio up to 600% with fine-grained 0-600% per-tab volume control, and jumps in one click to any open tab that is playing sound.
+- [Waterfox](https://www.waterfox.com/) - A privacy-focused web browser engineered for speed, control, and peace of mind, offering built-in tracking protection and customization.
+- [Word Replacer Max](https://wordreplacermax.com) - Chrome extension: open-source text replacement rules for web pages - whole-word, case-sensitive or regex matching, domain allow/block lists, styling and import/export.
 - [Zen Browser](https://zen-browser.app/) - Firefox-based privacy browser with vertical tabs, workspaces and compact mode; free, MPL-2.0.
+- [Zephium](https://zephium.app/) - Fast private browser written in Rust (not a Chromium fork) with a Work canvas where AI agents browse, compare and plan alongside you.
 ↑ [back to top](#)
 
 ## PC Control
+- [AutoCua](https://github.com/computeruseagent/autocua) - Computer-use agent ecosystem driving desktop apps, browsers, terminals and iOS with real OS-level input events.
 - [BunDeck](https://github.com/mikelgmh/BunDeck) - Free local-first Stream Deck alternative for Windows, macOS and Linux: a button grid on the desktop or in the browser that fires macros, scripts, OBS and Home Assistant actions.
 - [ClickClickClick](https://github.com/instavm/clickclickclick) - Autonomous control of Android and a computer through any LLM (local or cloud): the agent clicks, types and works with the UI by itself.
 - [Listary](https://www.listary.com) - Windows file search and app launcher that finds files and folders instantly from any window.
@@ -69,10 +166,12 @@
 - [PowerToys](https://github.com/microsoft/PowerToys) - Microsoft's set of Windows utilities: window layouts, launcher, colour picker, OCR and bulk rename.
 - [Screen Pipe](https://github.com/screenpipe/screenpipe) - Continuous screen recording with AI search across everything seen
 - [ShareX](https://getsharex.com) - Open-source Windows tool for screenshots, screen recording, annotation and one-click sharing.
+- [TwinDesk](https://twin-desk.vercel.app/) - Connect Mac, Windows, Linux, and Android with one mouse, keyboard, clipboard, and file transfer. GPL-3.0, no account, no cloud.
 - [UI Tars Desktop](https://github.com/bytedance/UI-TARS-desktop) - GUI agent from ByteDance: AI controls the computer with eyes and a mouse
 ↑ [back to top](#)
 
 ## Scraping
+- [Ai Goofish Monitor](https://github.com/Usagi-org/ai-goofish-monitor) - AI-powered monitor for Xianyu second-hand listings: concurrent scheduled tasks, AI analysis of finds, multi-channel alerts.
 - [Apify](https://fluyeporlaweb.com/herramientas/apify/) - Web scraping and browser automation platform: Actors store, cloud runs, residential/datacenter proxies, API; free plan with $5 usage, paid from $19/month; hosted.
 - [Awesome Web Scraping](https://github.com/lorien/awesome-web-scraping) - Curated list of libraries, tools and API services for web scraping, parsing and data processing in many languages.
 - [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/) - Classic Python library for parsing HTML and XML: navigates, searches and extracts data from markup, forgiving of broken pages.
@@ -87,6 +186,7 @@
 - [Firecrawl](https://www.firecrawl.dev/) - Web data API for AI agents: search, scrape, map, crawl, interact; Markdown, JSON, screenshots; Python/Node/CLI SDKs; hosted free tier; AGPL-3.0.
 - [Firecrawl Local](https://github.com/firecrawl/firecrawl#firecrawl-local) - Single-binary Firecrawl on your own machine: clean Markdown, an MCP server for your agent and the Firecrawl API on localhost, with no cloud account needed.
 - [Google Map Scraper](https://github.com/zohaibbashir/Google-Maps-Scrapper) - Scraping businesses, addresses and phone numbers from Google Maps
+- [Google Maps Scraper](https://gmapsleadfinder.com/) - Finds business leads on Google Maps and exports phones, emails and social profiles to CSV, with SDKs in seven languages.
 - [Google News Scraper](https://github.com/oxylabs/google-news-scraper) - API that pulls recent Google News results for any query: headlines, sources, links and publication times in JSON.
 - [Instant Data Scraper](https://chromewebstore.google.com/detail/instant-data-scraper/ofaokhiedipichpaobibbnahnkdoiiah) - Browser extension that extracts tables and lists from any page into a spreadsheet with one click, no code needed.
 - [katana](https://github.com/projectdiscovery/katana) - Next-generation crawling and spidering framework: standard and headless modes, JavaScript rendering, automatic form filling, scope control, ML page classification, JSON output; Go 1.26+; MIT.
@@ -97,12 +197,14 @@
 - [Oxylabs](https://oxylabs.io/) - Web data APIs and premium proxy network with 177M+ IPs: scraping, SERP and ecommerce data for AI agents and applications at scale.
 - [Proxy Pool](https://github.com/jhao104/proxy_pool) - A Python proxy pool for scraping: automatically collects free proxies, checks them and serves the working ones via API. A classic for Scrapy crawlers.
 - [proxy-scraper](https://github.com/maximilianfeix/proxy-scraper) - Python CLI and MCP server that collects public HTTP/SOCKS proxies, runs up to four live checks and keeps per-check results; uvx/pip; Python 3.9-3.14; MIT.
+- [PyScrappy](https://pyscrappy.vercel.app/) - Adaptive Python web scraping toolkit and MCP server for AI agents, with self-healing selectors, stealth mode and 24 built-in scrapers.
 - [Reddrix](https://github.com/Coding-Doctor-Omar/reddrix) - Async Python Reddit scraper, no API key: posts, comments, profiles, keyword and domain search, 24+ fields, proxy rotation, optional Camoufox. pip install reddrix, MIT.
 - [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) - AI scraping: an LLM builds scraping pipelines from a prompt, supports many sources.
 - [Scrapling](https://github.com/D4Vinci/Scrapling) - Web scraping framework with self-healing selectors that adapt when a site layout changes, from a single request to a full crawl.
 - [Scrapy](https://github.com/scrapy/scrapy) - A powerful Python framework for industrial-scale website scraping
 - [Thunderbit](https://thunderbit.com) - AI browser extension that turns any webpage into a spreadsheet or structured data without writing selectors.
 - [Trafilatura](https://github.com/adbar/trafilatura) - Python and CLI tool to gather text and metadata from the web: crawling, scraping, boilerplate removal and clean plain text extraction.
+- [Trawl](https://trawltools.com/) - Run a self-hosted scraping engine that bypasses Cloudflare, CAPTCHAs, and browser challenges, with MCP tools, session caching, and a live dashboard.
 - [TrendShift](https://trendshift.io/) - Tracks trending GitHub repositories as they start rising, an alternative to GitHub Trending with earlier signals.
 - [Twikit](https://github.com/d60/twikit) - Twitter/X scraper in Python without the official API: tweets, profiles, search — via internal endpoints.
 - [Video Scraping APIs](https://github.com/cporter202/video-scraping-apis) - A set of APIs for video scraping: metadata, engagement stats and public data from YouTube, TikTok, Instagram and other platforms.
@@ -113,72 +215,135 @@
 - [Activepieces](https://github.com/activepieces/activepieces) - Open source no-code automation, Zapier replacement: flow builder, 280+ integrations, pieces in TypeScript, MCP support, self-host or cloud; MIT core.
 - [AFFiNE](https://affine.pro/) - Open-source workspace with docs, whiteboard canvas and databases; self-host or cloud; the closest open Miro alternative
 - [Airtable](https://airtable.com) - Spreadsheet-database hybrid with views, automations, forms and a REST API for apps and agents.
+- [All In One](https://nextcloud.com/blog/how-to-install-the-nextcloud-all-in-one-on-linux/) - Nextcloud All-in-One: full Nextcloud stack (PostgreSQL, Redis, TLS, backups, optional Office) in one Docker container, self-hosted.
 - [AppFlowy](https://appflowy.com/) - Open-source Notion alternative: documents, databases, AI, local data.
 - [Apprise](https://github.com/caronc/apprise) - A Python library for push notifications to ~100 services (Telegram, Discord, Slack, ntfy, email, SMS...) through a single URL syntax. pip install apprise, has a CLI.
+- [Arrmada](https://github.com/tristenlammi/arrmada) - One self-hosted app for a home media library: movies, TV, books, audiobooks, requests and subtitles; qBittorrent built in.
+- [Audiobookshelf](https://audiobookshelf.org/) - Self-hosted server for audiobook and podcast libraries with per-user progress, multi-format streaming and mobile apps.
 - [Authelia](https://github.com/authelia/authelia) - Authelia: self-hosted SSO and multi-factor authentication portal for web apps via reverse proxy; OpenID Connect, WebAuthn passkeys, TOTP. Apache-2.0.
 - [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - Huge curated list of free software that you can host on your own servers, grouped by category with alternatives to SaaS.
 - [Bagisto](https://bagisto.com/en/) - Open-source Laravel eCommerce platform for building marketplaces, mobile apps, blockchain, and headless commerce.
 - [Brightbean Studio](https://github.com/brightbeanxyz/brightbean-studio) - Open-source self-hostable social media management platform: schedule, publish, and manage content across platforms from one dashboard.
 - [Browsery Tools](https://github.com/aghyad97/browserytools) - Collection of 152 browser tools in 17 languages: images, text, converters and utilities processed locally with no uploads or accounts.
 - [Cal.com](https://cal.com/) - Open-source meeting scheduler: slot links, calendar integrations, self-host.
+- [Cal.diy Open Source Scheduling Alternative](https://www.cal.diy) - Self-host your own booking pages with this MIT-licensed Cal.com fork, without per-seat pricing.
 - [CapRover](https://github.com/caprover/caprover) - Scalable PaaS on top of Docker and nginx: one-click apps, automatic HTTPS, clustering and a CLI, a Heroku-like server you own.
+- [Cloudreve](https://cloudreve.org) - Self-hosted file manager with ten storage backends, direct client-to-storage transfer and WebDAV access.
+- [Concrete CMS](https://www.concretecms.com) - Team-focused open-source CMS with built-in website building and in-context editing tools.
 - [Convert X](https://github.com/C4illin/ConvertX) - Self-hosted online file converter supporting 1000+ formats for images, documents, audio, video and archives with no upload limits.
+- [Craft CMS](https://craftcms.com) - Self-hosted CMS with flexible content modeling, Twig templates and GraphQL APIs for classic and headless sites.
+- [Decap CMS](https://decapcms.org) - Git-based CMS for static sites with structured fields, live preview and an editorial workflow, MIT-licensed.
 - [Directus](https://directus.com) - Open-source headless CMS and data platform that puts REST and GraphQL APIs over any SQL database.
 - [Dokploy](https://github.com/dokploy/dokploy) - Self-hosted alternative to Vercel, Netlify and Heroku: deploy Docker apps and databases with Git integration, TLS and monitoring.
 - [Dovecot](https://www.dovecot.org/) - Open-source IMAP/POP3 mail server with high performance, full-text search, Sieve; free, MIT/LGPL mix.
 - [ejabberd](https://www.ejabberd.im/) - Erlang-based XMPP server used by WhatsApp early on: clustering, MQTT and SIP support, a web admin panel and a long record in production deployments.
 - [Ente](https://ente.com/) - End-to-end encrypted photo storage that is open source and self-hostable: cross-platform apps, 10GB free tier, no plaintext on the server.
 - [Exim](https://www.exim.org/) - Flexible message transfer agent with rich routing/rewrite configuration, Debian default MTA; free, GPL.
+- [Fizzy](https://www.fizzy.do/) - Kanban board for bugs, ideas and small projects from 37signals; free and open source with a self-hosting option.
+- [Flowplan](https://flowplan.org/) - All-in-one workspace with documents, databases, whiteboards and a daily journal in a single Docker container; no tracking.
+- [Focalboard](https://github.com/mattermost-community/focalboard) - Self-hosted Kanban and project workspace for teams moving from Trello, Asana or Notion; open-source Mattermost project.
 - [FreshRSS](https://freshrss.org/index.html) - Self-hosted RSS and Atom feed aggregator: lightweight, fast, with API, mobile clients and multi-user support.
+- [Ghost](https://ghost.org/) - Open-source publishing platform for blogs, newsletters and paid memberships, self-hosted via Docker or Ghost CLI.
 - [Gitea](https://github.com/go-gitea/gitea) - Painless self-hosted all-in-one software development service: Git hosting, code review, team collaboration, package registry and CI/CD in one lightweight Go binary; MIT.
+- [Gotify](https://gotify.net/) - Self-managed push notification server with REST API, WebSocket delivery, web UI and an official Android client.
+- [Grav](https://getgrav.org/) - Fast flat-file CMS that builds content-driven websites from files and pages, with no database required.
 - [Haraka](https://haraka.github.io/) - High-performance extensible SMTP server written in Node.js with plugin architecture; free, MIT.
+- [HeyForm](https://github.com/heyform/heyform) - Conversational form, survey and quiz builder with conditional logic, AI generation and integrations; Typeform alternative.
 - [Huginn](https://github.com/huginn/huginn) - Agents that monitor and act on your behalf; self-hosted, GitHub repo.
+- [HyScribe](https://hyscribe.com/) - Drop-in WordPress runtime in a single Rust binary, running self-hosted sites without PHP or data migration.
 - [Immich](https://immich.app/) - Self-hosted photo hosting — a Google Photos replacement: auto-upload from the phone, face recognition, search, ML.
 - [Inngest](https://www.inngest.com) - Durable execution platform for background jobs, workflows and step functions with retries and scheduling.
 - [iRedMail](https://iredmail.org/) - Shell script installing a full mail server (Postfix, Dovecot, SOGo, Rspamd) on major distros; free core plus paid Pro.
+- [iShortn](https://ishortn.ink/) - Self-hosted URL shortener with per-link analytics, custom domains, QR codes and link-in-bio pages.
 - [It's a Plan](https://itsaplan.dev/) - Self-hosted open-source issue tracker where people and AI agents share the same board, AGPL-3.0.
 - [Jellyfin](https://jellyfin.org/) - Volunteer-built free media server: stream your films, shows, music and photos to any device from your own hardware, no accounts or fees.
+- [Kanri](https://www.kanriapp.com/) - Offline personal Kanban boards for Windows, macOS and Linux; all data stays in a local file, no account needed.
+- [Karakeep](https://karakeep.com/) - Self-hosted bookmark manager for links, notes and images with AI auto-tagging, full-text search and browser saving; AGPL-3.0, Docker-ready.
 - [Kestra](https://kestra.io) - Declarative, language-agnostic orchestration platform for scheduled data and automation workflows.
+- [Leantime](https://leantime.io/) - Self-hosted project management tool centred on goals and timeboxes, designed to feel comfortable for neurodivergent teams.
+- [LibreSign](https://libresign.coop/) - Open-source electronic signature app for Nextcloud, so documents are signed under your own control instead of a third-party service.
+- [LinkBreeze](https://linkbreeze.omnirise.dev/) - Self-hosted link-in-bio pages with privacy-respecting analytics and unlimited pages, deployed with one Docker command; MIT licensed.
+- [Linkding](https://linkding.link/) - Self-hosted bookmark manager with tags, automatic archiving of saved pages and Firefox/Chrome browser extensions.
+- [Linkwarden](https://linkwarden.app/) - Self-hosted collaborative bookmark manager that preserves saved pages as screenshots, PDFs and HTML archives.
+- [LittleLink](https://littlelink.io/) - DIY link-in-bio page template in plain HTML/CSS that you host on any basic web host instead of Linktree; MIT licensed.
+- [Macro](https://macro.com/) - Open-source unified workspace combining email, chat, docs, tasks, calls and AI agents so a team self-hosts one app instead of many.
 - [Mail-in-a-Box](https://mailinabox.email/) - Turn-key mail server on Ubuntu: Postfix, Dovecot, Nextcloud, DNS, TLS automation in one script; free, CC0/code public domain.
 - [Mailcow](https://mailcow.email/) - Dockerized mail server suite: Postfix, Dovecot, Rspamd, SOGo webmail, admin UI; free, GPL.
 - [Mailu](https://mailu.io/) - Docker-based full-featured mail server: webmail, admin, antispam, web antispam training; free, MIT.
 - [Make](https://www.make.com) - Visual automation platform for connecting apps and APIs in multi-step scenarios with an HTTP module.
+- [Miniflux](https://miniflux.app/) - Minimalist self-hosted RSS/Atom/JSON feed reader that strips trackers and keeps subscriptions private; runs on your own server.
 - [Modoboa](https://modoboa.org/) - Modular mail hosting platform: admin, quarantine, DMARC reports on Postfix/Dovecot; free core plus paid.
 - [n8n](https://github.com/n8n-io/n8n) - Self-hosted automation platform: 400+ integrations, visual workflow builder, AI agents and code nodes. A Zapier alternative.
 - [Navidrome](https://www.navidrome.org/) - Lightweight streaming server for your own music: web player, Subsonic API, all clients, self-host in Go.
 - [NocoDB](https://nocodb.com/) - Turns any database (MySQL/Postgres) into smart Airtable-style spreadsheets, API, self-host.
 - [Node-RED](https://nodered.org) - Flow-based low-code programming tool for wiring APIs, devices and services on Node.js.
 - [NodePilot](https://github.com/Sev7eNup/NodePilot) - Self-hosted agentless Windows workflow automation: design, schedule and run PowerShell, registry, service, REST and SQL jobs over WinRM from a browser UI; SCOrch runbook import; Apache-2.0.
+- [Nogon](https://nogon.eu/) - Private full-text search across every page you visit and file you keep, self-hosted with no telemetry or cloud.
 - [Notion](https://www.notion.com) - Workspace for docs, databases and wikis with an official REST API for pages and data sources.
 - [Obsidian](https://obsidian.md) - Local-first markdown knowledge base with graph view, plugins and plain-file storage.
+- [Omicron](https://omicron.blog/) - Federated ActivityPub blogging platform with Tiptap editor and one-command Docker deployment; AGPL-3.0, Ghost-style.
+- [OpenInvento](https://openinvento.github.io/landingpage/) - Self-hosted inventory tracker for households and small teams with QR and barcode scanning, custom fields and multi-user sharing via Docker.
 - [OpenSign](https://www.opensignlabs.com/) - Open-source e-signature for PDFs (DocuSign alt): multi-signer, completion cert with access logs, API, OpenSign Drive. Free unlimited e-signatures or self-host from GitHub.
+- [OpenTodo](https://open-todo.app/) - Self-hosted task and project manager with offline sync, shared lists, optional end-to-end encryption and bring-your-own-AI support.
+- [OpnForm](https://opnform.com/) - Self-hosted form builder with unlimited submissions, conditional logic and multi-page forms, AGPL-3.0 licensed.
+- [Orbit Workspace](https://orbit.so/) - Self-hosted team workspace with tasks, docs and chat in one Rust binary on SQLite or Postgres, Apache-2.0 licensed, still in alpha.
+- [Orgnise](https://orgnise.in/) - Self-hosted workspace for wikis, docs and project tasks for small teams, AGPL-3.0, built on Next.js and MongoDB.
+- [ownCloud](https://owncloud.com/) - Self-hosted file sharing and content collaboration platform for on-premises or SaaS deployment with data sovereignty.
 - [Pabbly](https://www.pabbly.com/) - Affordable automation and marketing platform: multi-step workflows, email marketing and subscription billing, with lifetime pricing instead of subscriptions.
 - [Paperless NGX](https://github.com/paperless-ngx/paperless-ngx) - system for turning paper documents into a smart searchable archive
 - [Payload CMS](https://payloadcms.com) - Open-source headless CMS and app framework for Next.js with code-first schema and REST/GraphQL APIs.
 - [Pipedream](https://github.com/PipedreamHQ/pipedream) - Event-driven workflow platform: triggers (HTTP, row, GitHub, Slack) + prebuilt/custom Node/Python/Go/Bash steps, 1000+ integrations. Hosted free tier; repo holds components, roadmap, docs.
+- [Planify](https://useplanify.com/) - Native GTK4 task manager for GNU/Linux with Todoist, Nextcloud and Google Tasks sync, offline mode and recurring tasks.
 - [Plex](https://www.plex.tv/) - Media server and streaming hub: organise your own library, stream to any device with transcoding, plus free ad-supported channels.
 - [PocketBase](https://pocketbase.io) - Single-binary open-source backend: SQLite database, auth, file storage, realtime API and admin UI.
 - [Poste.io](https://poste.io/) - Complete mail server in a single Docker container: web administration, webmail, antivirus, antispam; free tier plus paid.
 - [Postfix](https://www.postfix.org/) - Standard open-source SMTP mail transfer agent: routing, aliases, policy filters; free, IBM Public License.
 - [Prosody](https://prosody.im/) - Lightweight XMPP server written in Lua: a single config file, runs on a tiny VPS and supports OMEMO, multi-user chat, HTTP upload and external components.
 - [Retool](https://retool.com) - Low-code builder for internal tools that connects to databases and APIs with a drag-and-drop UI.
+- [Sanctum Daemon](https://sanctumd.dpdns.org/) - Native Android dashboard for your self-hosted media stack: Jellyfin plus Sonarr, Radarr, Lidarr, Prowlarr, Seerr, NZBGet and ntfy in one GPL-3.0 app.
+- [Scryer](https://www.scryer.media/) - Self-hosted media manager in a single Rust binary replacing Sonarr/Radarr, with automated quality upgrades, subtitle sync and indexer search.
+- [Seafile](https://www.seafile.com/en/home/) - Open-source self-hosted file sync and share server with client-side encryption, team libraries, file versioning and private cloud deployment.
 - [SearXNG](https://github.com/searxng/searxng) - Tracking-free metasearch engine: aggregates search engines, self-host, API for automation.
+- [Self Host](https://self-host.fyi/) - Single Go binary CLI that installs and runs 100+ self-hosted apps on your own computer with an inspect-plan-approve flow and agent-ready JSON output.
 - [Simple NixOS Mailserver](https://gitlab.com/simple-nixos-mailserver/nixos-mailserver) - Declarative full-featured mail server module for NixOS (Rspamd, DKIM, sieve); free, MIT.
+- [Sleek](https://github.com/ransome1/sleek) - Desktop todo.txt manager for Linux, macOS and Windows with filtering, full-text search and automatic file watching.
+- [Spacebin](https://spaceb.in/) - Self-hosted pastebin with server-side syntax highlighting, encrypted pastes, collections and SQLite/MySQL/PostgreSQL support.
 - [Stalwart](https://stalw.com/) - All-in-one Rust mail server: SMTP, IMAP, JMAP, built-in spam filters and DKIM; open-source community edition plus paid.
 - [Strapi](https://strapi.io) - Open-source headless CMS in TypeScript with a content-type builder and REST/GraphQL APIs.
+- [Sulu](https://sulu.io/) - Enterprise CMS built on Symfony with headless API, multi-site management and content workflows; self-hosted Contentful alternative.
+- [Super Productivity](https://super-productivity.com/) - Offline-first task manager with time tracking and day planning, integrating Jira, GitHub and GitLab.
+- [Syncthing](https://syncthing.net/) - Continuous peer-to-peer file synchronization that securely syncs folders across devices in real time, with no cloud server.
+- [Taiga](https://taiga.io/) - Self-hosted agile project management with Scrum and Kanban boards for teams leaving Jira, Asana, Trello or Linear.
+- [Tasks.org](https://tasks.org/) - Android to-do app with CalDAV, EteSync and Google Tasks sync, keeping task data on servers you own instead of a paid cloud.
+- [Teeny](https://teenycms.github.io/) - File-based CMS/website builder with no database, a visual click-to-edit interface and page versioning on any shared hosting.
 - [Trigger.dev](https://trigger.dev) - Open-source platform for long-running background jobs and durable AI agent workflows in TypeScript.
+- [Tududi](https://tududi.com/) - Manage tasks, projects, habits, and goals in a self-hosted life management system with AI day planning and an MCP server for AI agents.
+- [Tuff](https://usetuff.com/) - Manage projects, tasks, chat and docs in one self-hosted workspace. One flat price covers the whole team, however large.
 - [VFlow](https://vflow.live/) - Visual workflows without code: automations, integrations, dashboards.
+- [Vikunja](https://vikunja.io/) - Manage tasks and projects across list, Kanban, Gantt, and table views on your own server, with built-in migration from Todoist and Trello.
+- [WeKan](https://wekan.fi/) - Open-source kanban board for teams, self-hosted with Meteor: lists, cards, due dates and access controls, with Trello import.
 - [Windmill](https://www.windmill.dev) - Code-first platform to turn scripts into workflows, internal apps and scheduled jobs.
+- [Windshift](https://windshift.sh/) - Manage sprints, milestones, and test runs on your own infrastructure with no per-seat fees. Self-hosted Jira alternative, single Go binary, AGPL-3.0.
 ↑ [back to top](#)
 
 ## Smart Home
+- [Copy Me That](https://www.copymethat.com) - Chrome extension: copy any recipe from any website in one click into a recipe manager with collections, shopping lists and a meal planner.
+- [Donetick](https://donetick.com/) - Shared household chores app for families and roommates, with rotating assignees, natural-language schedules and Home Assistant sync.
+- [Eat This Much Recipe Clipper](https://www.eatthismuch.com) - Chrome extension: clip recipes from the web into Eat This Much, which builds nutrition-target meal plans with grocery lists (premium weekly plans).
 - [ESPHome](https://esphome.io/) - Turns ESP32, ESP8266 and RP2040 boards into smart home devices from YAML configs, with OTA updates and native Home Assistant integration.
+- [Frigate](https://frigate.video/) - Local NVR for security cameras with AI object detection on your own hardware; no cloud uploads of your footage.
+- [HA-MCP](https://homeassistant-ai.github.io/ha-mcp/) - MCP server that lets AI assistants manage Home Assistant devices, automations, dashboards and scripts by natural language.
 - [Home assistant](https://github.com/home-assistant) - Self-hosted home automation hub with thousands of device integrations, local control, automations and dashboards.
+- [Localthings](https://github.com/mbillow/localthings) - Home Assistant integration connecting Samsung appliances over your local network, with no Samsung account or cloud dependency.
 - [Mealie](https://github.com/mealie-recipes/mealie) - Self-hosted recipe manager and meal planner: import recipes from URLs, plan weeks, build shopping lists, REST API and multi-user support.
+- [RecipeTables - recipe to prep table](https://recipetables.com) - Chrome extension: turns the recipe on the page into a prep table at recipetables.com - ingredients as rows, steps as columns.
+- [Techo5](https://github.com/huskerminion/techo5) - Open firmware for Echo Show 5 and Dot hardware: Alpine Linux instead of Fire OS/Alexa as a local Home Assistant voice satellite.
 ↑ [back to top](#)
 
 ## Other
 - [1C Enterprise Agent Toolkit](https://github.com/Muredsa/1C-Enterprise-Agent-Toolkit) - an AI agent and toolkit for 1C: automation of configuration, customization and data exchange of 1C:Enterprise through agent scenarios
+- [AI-Flow](https://ai-flow.net/) - Visual canvas builder for self-hosted AI workflows connecting multiple models, prompts and APIs; MIT core, optional cloud add-ons.
+- [Automatisch](https://automatisch.io/) - Self-hosted workflow automation (Zapier alternative) for teams that need full control over their integration data.
 - [Calendly](https://calendly.com/) - Scheduling automation: share a link instead of emailing back and forth, with routing, payments, reminders and calendar sync.
 - [IFTTT](https://ifttt.com) - Automation service that connects 1000+ apps with simple if-this-then-that applets and webhooks.
 - [opencode-notifier](https://www.npmjs.com/package/opencode-notifier) - OpenCode plugin for desktop/sound alerts on permission, completion, errors; free, no key; community.

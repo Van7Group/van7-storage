@@ -4,36 +4,47 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 241**
+**Items in this section: 412**
 
 ## Contents
-- [API Catalogs](#api-catalogs) (13)
-- [Data Recovery](#data-recovery) (17)
-- [Developer Tools](#developer-tools) (104)
-- [Editors](#editors) (72)
-- [Package Managers](#package-managers) (9)
-- [Terminals](#terminals) (5)
-- [Visualization](#visualization) (11)
+- [API Catalogs](#api-catalogs) (22)
+- [Data Recovery](#data-recovery) (21)
+- [Developer Tools](#developer-tools) (231)
+- [Editors](#editors) (86)
+- [Package Managers](#package-managers) (12)
+- [Terminals](#terminals) (12)
+- [Visualization](#visualization) (18)
 - [Other](#other) (10)
 
 ## API Catalogs
 - [Api Mega List](https://github.com/cporter202/API-mega-list?tab=readme-ov-file) - Collection of hundreds of public APIs grouped by category, ready to plug into automations, prototypes and side projects.
 - [APIVault](https://apivault.dev/) - Catalog of free public APIs by category: search, testing, collections.
 - [Fiddler](https://www.telerik.com/fiddler) - Telerik HTTP debugging proxy: capture, inspect and replay traffic; free classic edition plus paid Pro.
+- [Frankfurter](https://frankfurter.dev/) - Free exchange-rate API covering 219 currencies from 111 central banks, with daily history back to 1948 and no API key.
+- [GrowthBook](https://www.growthbook.io/) - Open-core platform for feature flags and warehouse-native A/B experiments tied to product impact metrics.
 - [Insomnia](https://insomnia.rest/) - Desktop REST and GraphQL API client by Kong with environments and code generation; free tier plus paid.
+- [jsreport](https://jsreport.net/) - JavaScript reporting service generating PDF, Excel and DOCX from templates, with designer, REST API and scheduling.
+- [Kuzzle](https://kuzzle.io/kuzzle-backend/) - Self-hosted open-source backend platform with real-time API, database abstraction, authentication and permissions; a Firebase alternative.
+- [limen](https://limenauth.dev/) - Plugin-first authentication library for Go composing credential auth, OAuth, 2FA and sessions without unused dependencies.
+- [Logto](https://logto.io/) - Open-source auth infrastructure for SaaS and AI apps with multi-tenancy, enterprise SSO and role-based access control.
 - [NASA Open APIs](https://api.nasa.gov/) - NASA Open APIs: real space photos and data straight from NASA, including the Astronomy Picture of the Day; free demo key, works in minutes.
 - [Open Library API](https://openlibrary.org/developers/api) - Open Library is an open, editable library catalog, building towards a web page for every book ever published. Read, borrow, and discover more than 3M books for free.
+- [Open Wearables](https://openwearables.io/) - Open-source platform that unifies wearable health data from devices into one developer-ready API for health apps.
 - [Open-Meteo](https://open-meteo.com/) - Open-Meteo: open-source weather API with free access for non-commercial use; forecasts and historical weather back to 1940 for any location, no API key required.
 - [PokeAPI](https://pokeapi.co/) - PokeAPI: every Pokemon, move and type in one free REST API, no key needed; perfect data source for your first Pokedex project.
 - [Postman](https://www.postman.com/) - API platform: request builder, collections, automated testing, mock servers; free tier plus paid plans.
 - [Public APIS](https://github.com/public-apis/public-apis) - Collective list of free public APIs across dozens of categories, with auth and HTTPS flags for each entry.
 - [RapidAPI](https://rapidapi.com/) - API marketplace to discover, test and subscribe to thousands of APIs from one account; freemium.
 - [REST Countries](https://restcountries.com/) - REST Countries is a country data API: 250+ countries, 90+ fields each, with 99.995% uptime.
+- [Svix](https://www.svix.com/) - Open-source webhooks platform handling delivery, retries, signing and a developer portal for managing webhook endpoints; MIT.
 - [Swagger](https://swagger.io/) - OpenAPI toolset: spec editor, codegen, UI documentation for REST APIs; free open-source tools plus paid hub.
+- [Yaak](https://yaak.app/) - Local-first desktop API client for HTTP, GraphQL, gRPC, SSE and WebSockets, with requests kept on your machine and versioned with Git.
 ↑ [back to top](#)
 
 ## Data Recovery
+- [Android-DataBackup](https://databackupofficial.github.io/) - Full app-data backup and restore for rooted Android (Magisk, KernelSU, APatch) with data-integrity checks.
 - [Backblaze](https://www.backblaze.com) - Cloud backup and storage; B2 storage and computer backup, web.
+- [Backrest](https://garethgeorge.github.io/backrest/) - Browser UI and scheduler for restic backups: encrypted backups managed without touching the command line.
 - [Barman](https://pgbarman.org) - Backup and recovery manager for PostgreSQL: base backups, WAL archiving and point-in-time recovery.
 - [BorgBackup](https://www.borgbackup.org) - Deduplicating, compressing and encrypted backup tool for the command line, with local and remote repositories.
 - [CrashPlan](https://www.crashplan.com) - Enterprise backup and recovery for endpoints, Microsoft 365, Google Workspace and servers.
@@ -41,6 +52,8 @@
 - [Duplicacy](https://github.com/gilbertchen/duplicacy) - Cross-platform backup with deduplication: incremental snapshots, encryption, lots of backends (S3, Mega, clouds).
 - [Duplicati](https://www.duplicati.com) - Backup software; encrypted backups to cloud and local, desktop.
 - [FreeFileSync](https://freefilesync.org) - Open-source folder comparison and synchronisation tool for local drives, network shares and cloud folders.
+- [Gitdrive](https://github.com/deeeeone/gitdrive) - Mounts private GitHub repos as a macOS Finder drive with on-demand downloads, real git history and optional encryption.
+- [GitSync](https://gitsync.viscouspotenti.al/) - Phone app that syncs folders with GitHub, GitLab or self-hosted git repos in the background, with conflict handling.
 - [iDrive](https://www.idrive.com) - Cloud backup and storage for PCs, phones and servers with one account and multiple device seats.
 - [Kopia](https://kopia.io) - Fast open-source backup tool for Windows, macOS and Linux with encryption, snapshots and many cloud destinations.
 - [Rclone](https://rclone.org) - Command-line tool that syncs and mounts files across 70+ cloud storage providers with encryption and checksums.
@@ -53,110 +66,237 @@
 ↑ [back to top](#)
 
 ## Developer Tools
+- [Amplication](https://overcut.ai/) - Automates backend generation for platform teams with live templates and AI assistance; product now continues as Overcut.
+- [Angular](https://angular.dev/) - TypeScript web framework for large apps: components, dependency injection, signals, SSR, routing and forms built in.
+- [Angular DevTools](https://chromewebstore.google.com/detail/angular-devtools/ienfalfjdbdpebioblfackkekamfmbnh) - Chrome extension: extends Chrome DevTools with Angular-specific debugging - component tree inspection, change-detection profiler and dependency-injection tree.
 - [Apache Bench](https://httpd.apache.org/docs/2.4/programs/ab.html) - ab: classic command-line load testing and benchmarking tool from Apache HTTP server: sends concurrent requests and reports throughput, latency percentiles and failures.
 - [Apache JMeter](https://jmeter.apache.org) - Apache load testing tool for web, API and database performance tests with GUI and CLI modes.
+- [Apache PDFBox](https://pdfbox.apache.org/) - Java library to create, edit, sign, validate and extract text from PDFs without proprietary PDF APIs.
+- [App-Store-Connect-CLI](https://asccli.sh/) - Single Go binary to automate App Store Connect: TestFlight, builds, metadata, signing, analytics and Apple Ads; CI-ready.
+- [Appsmith](https://www.appsmith.com/) - Open-source low-code builder for internal tools, admin panels and dashboards wired to your databases and APIs.
 - [ArcticDB](https://github.com/man-group/ArcticDB) - High-performance serverless DataFrame database for the Python data science ecosystem.
+- [ASC](https://github.com/MG1937/ASC) - Fast stateless Android decompiler front-end: analyze APKs and find code references in milliseconds, agents welcome.
 - [asdf](https://asdf-vm.com) - Single CLI version manager for many runtimes and tools, driven by per-project .tool-versions files.
+- [Aspire](https://aspire.dev/) - Code-first .NET app orchestration with an AppHost, built-in OpenTelemetry observability; C#, TypeScript, Python, Go and more.
 - [Auth.js](https://authjs.dev) - Authentication library for web frameworks: OAuth providers, sessions, JWT and database adapters for Next.js and others.
 - [AWS Emulator](https://github.com/aws/aws-emulator) - Local emulator of AWS APIs for offline development and testing without calling AWS.
+- [axe DevTools - Web Accessibility Testing](https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) - Chrome extension for developers, testers and designers: automated accessibility checks powered by axe-core run in the browser to find and fix WCAG issues page by page.
+- [Baseline Studio](https://baselinestudio.design/) - Agent-native product workspace in Claude Code: research, PRDs and sprint planning as MIT-licensed workflows in your repo.
 - [Bazel](https://bazel.build) - Google's open-source build and test system for large multi-language monorepos with caching.
 - [Better-T-Stack](https://www.better-t-stack.dev/) - CLI for scaffolding end-to-end type-safe TypeScript projects with best practices and customizable stacks.
 - [Biome](https://biomejs.dev) - Rust-based formatter and linter for JavaScript, TypeScript, JSON and CSS.
+- [BMAD-METHOD](https://github.com/bmad-code-org/bmad-method) - Structured agile AI-delivery framework taking software from idea to production with durable context across sessions.
 - [BrowserStack](https://www.browserstack.com) - Cloud testing platform for real browsers and mobile devices with automation APIs.
 - [Bruno](https://www.usebruno.com) - Git-friendly API client for REST, GraphQL, gRPC and WebSocket with local collections.
+- [Budibase](https://budibase.com) - Open-source low-code platform for building internal business apps and automating workflows over your data.
 - [Buildkite](https://buildkite.com) - CI/CD platform that runs builds on your own agents with pipelines defined in YAML.
+- [Capgo](https://capgo.app) - Over-the-air live updates for Capacitor apps, bypassing store review delays; cloud or self-hosted, encrypted end to end.
+- [Caprock](https://caprock.dev) - Local desktop tracker for Claude Code and Codex sessions with per-repo cost, plan limits and a PR pipeline view.
 - [Carbon](https://carbon.now.sh/) - Carbon: turn your code into beautiful images to share; tweak fonts, themes and backgrounds in the browser, perfect for posts and portfolio pages.
 - [Chapar](https://github.com/chapar-rest/chapar) - Fast native API client for REST, gRPC, WebSocket, and GraphQL; local-first Postman alternative.
 - [CircleCI](https://circleci.com) - Cloud CI/CD service with configurable pipelines, parallelism and Docker support.
+- [Clear Cache](https://clearcache.io) - Chrome extension: one-click browser cache and data clearing from the toolbar, with preview, per-domain and per-time-period control and scheduling options.
+- [co-maintainer](https://co-maintainer.com) - Self-hosted AI code reviewer that learns your team's review style from past PRs and applies it on your own AI key.
 - [Codacy](https://www.codacy.com/) - Automated code review platform: static analysis, security checks, coverage and quality gates on every pull request.
 - [Codeberg](https://codeberg.org) - Non-profit Git forge built on Forgejo, hosting free and open-source projects with CI and pages.
 - [CodeRabbit](https://www.coderabbit.ai/) - Independent AI code review with PR triage, change explanations, and continuous security monitoring.
+- [ColorZilla](https://colorzilla.com) - Chrome extension: advanced eyedropper, color picker, CSS gradient generator and webpage color analyzer with palettes and color history for designers and developers.
 - [Compiler Explorer](https://godbolt.org/) - Compiler Explorer is an interactive online compiler which shows the assembly output of compiled C++, Rust, Go (and many more) code.
+- [Container](https://apple.github.io/container/documentation) - Apple's Swift CLI that runs Linux containers as lightweight VMs on Apple silicon Macs with OCI images.
 - [csp](https://github.com/Point72/csp) - High-performance reactive stream processing library in C++ and Python for event-driven realtime and simulation workloads.
+- [Cyrus](https://cyrus-lang.ir/en) - Systems programming language with explicit memory control, no garbage collector and LLVM-backed native compilation.
 - [Dagger](https://dagger.io) - Programmable CI/CD engine that builds pipelines as code in containers, locally or in CI.
 - [Dark Reader](https://darkreader.org/) - Dark Reader: free open-source extension that enables dark mode on every website; easier on your eyes for late-night coding, with per-site controls.
+- [Dbos Transact Java](https://www.dbos.dev) - Durable workflows and background jobs on Postgres in Java, with no separate orchestration server to run.
 - [Deno](https://deno.com) - JavaScript/TypeScript runtime with permissions, built-in tooling and npm compatibility.
 - [Dependabot](https://docs.github.com/en/code-security/dependabot) - GitHub's dependency update and security alert service that opens automated pull requests.
+- [DevToys](https://devtoys.app) - Cross-platform offline toolbox with 30+ privacy-focused utilities to convert, format and test developer data.
 - [direnv](https://direnv.net) - Shell extension that loads and unloads environment variables automatically when you enter a directory.
+- [Docmd](https://docmd.io/) - One command turns Markdown folders into a documentation site with search and AI-ready context files; MIT, framework-free, static hosting.
 - [Docusaurus](https://docusaurus.io) - React-based documentation site generator with versioning, search and i18n.
 - [Drizzle ORM](https://drizzle.team) - TypeScript ORM for SQL databases with a SQL-like query builder, migrations and zero dependencies at runtime.
+- [Drupal](https://github.com/drupal/drupal) - Open-source CMS for complex self-hosted websites and portals, with granular permissions, structured content and long-term control.
 - [dsh-go-usage](https://github.com/shsr07/dsh-go-usage) - dsh-go-usage: DeepSeek Harness web plugin showing OpenCode GO subscription usage (rolling, weekly, monthly) as a corner widget. MIT.
+- [Dyad](https://www.dyad.sh/) - Desktop AI app builder using any model you bring, exporting clean Next.js code; no account or subscription needed.
 - [E2B](https://e2b.dev/) - Isolated cloud machines for AI agents to run code, browse, and use tools.
+- [Echolon](https://echolon.app/) - Local API client with Git-friendly workspaces for REST, HTTP and GraphQL testing; no cloud account required.
+- [Effect](https://effect.website/) - TypeScript toolkit with typed errors, dependency injection, structured concurrency, scheduling and OpenTelemetry tracing.
 - [EmailJS](https://www.emailjs.com/) - Send email directly from your code - no server side code required. Add static or dynamic attachments, dynamic parameters, captcha code and more. Start with our free tier!.
+- [EmDash CMS](https://emdashcms.com/) - Self-hosted CMS built on Astro with sandboxed plugins, WordPress import and a built-in MCP server for agent content work.
+- [Encore](https://encore.dev/) - Backend framework for TypeScript and Go that derives infrastructure from code, with built-in CI/CD, observability and local dev tools.
 - [ESLint](https://eslint.org) - Pluggable linter for JavaScript and TypeScript with configurable rules and autofix.
+- [Excelize](https://xuri.me/excelize/) - Pure-Go library for reading and writing Excel files, with streaming APIs, charts and no external dependencies; BSD-3-Clause.
+- [Fablo](https://github.com/hyperledger-labs/fablo) - Generates and runs a Hyperledger Fabric network on your machine from one config file; handy for local development and tests.
+- [Fake Filler](https://fakefiller.com) - Chrome extension: fills all form inputs on a page with randomly generated fake data (names, emails, phones) for testing forms, with custom field rules.
 - [fast-anything](https://github.com/EL4CTEO/fast-anything) - Profiles a Python, Node, Ruby or Go app, has your coding agent port only the hot functions to Rust, verifies the port on recorded calls, then swaps it in reversibly.
+- [Fastapi](https://fastapi.tiangolo.com/) - Python web framework using type hints for automatic OpenAPI docs (Swagger UI/ReDoc), async support and Pydantic validation.
 - [Firecracker](https://firecracker-microvm.github.io/) - Open-source microVM virtualization (KVM) for secure, fast serverless workloads; underlies AWS Lambda microVMs. Apache 2.0.
+- [Flagsmith](https://www.flagsmith.com/) - Open-source feature flags and remote config for safer rollouts and targeted releases; BSD-3-Clause with SDKs, self-hostable.
+- [Flipt](https://www.flipt.io/) - Self-hosted feature flags defined in Git and evaluated on your infrastructure; no evaluation data leaves your servers.
+- [fmt](https://fmt.dev/12.0/) - Type-safe C++ string formatting library with Unicode support, implementing the ideas behind C++20 std::format; MIT.
 - [Forgejo](https://forgejo.org) - Lightweight self-hosted Git forge with issues, pull requests, packages, actions and easy upgrades.
 - [free-for-dev](https://github.com/ripienaar/free-for-dev) - Large list of SaaS, PaaS and IaaS offerings with free tiers, organised for developers and DevOps engineers.
+- [Fusio](https://github.com/apioo/fusio) - Open-source API management platform covering API creation, docs, access control, rate limiting, monetization and a developer portal.
+- [genlayer-project-boilerplate](https://github.com/genlayerlabs/genlayer-project-boilerplate) - Starter template for GenLayer intelligent contracts with LLM calls, web access, linting and a Next.js 15 frontend; MIT licensed.
+- [Git Cliff](https://git-cliff.org/) - Changelog generator that reads Git history and conventional commits with regex parsers and configurable templates.
 - [GitHub CLI](https://cli.github.com) - GitHub CLI: work with issues, pull requests, releases and Actions from the terminal, with scripting support.
 - [GitKraken](https://www.gitkraken.com) - Git client for desktop with a visual commit graph, merge tools and team collaboration features.
 - [GitLab CI/CD](https://docs.gitlab.com/ci/) - GitLab's built-in pipelines: YAML jobs, runners, environments and deployment controls.
 - [GitLens](https://www.gitlens.com) - Git extension for VS Code; blame, history, file explorer, web.
+- [Goboscript](https://aspiz.uk/goboscript/docs/install.html) - Text-based language that compiles Scratch projects to .sb3 files, so they work with git and any code editor.
+- [Google Colab Cli](https://github.com/googlecolab/google-colab-cli) - CLI that runs local Python scripts and notebooks on Google Colab GPU and TPU runtimes from the terminal.
 - [Google Workspace CLI](https://github.com/googleworkspace/cli) - Command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, and Admin, built from Google Discovery Service.
+- [googletest](https://google.github.io/googletest/) - Google's C++ xUnit testing framework with automatic discovery, rich assertions, mocking and parameterized tests.
 - [Gradio](https://github.com/gradio-app/gradio) - Build and share machine learning apps in Python: turn a function into a web UI with inputs, outputs and sharing links; the standard for model demos.
 - [Grafana k6](https://k6.io) - Open-source load testing tool where test scenarios are written in JavaScript.
+- [Grit](https://docs.grit.io/) - Codebase migration tool driven by GritQL queries for framework upgrades, refactors and API cleanups at scale.
+- [Hearth](https://hearth.moduix.dev/) - Native desktop app to manage Docker containers, Kubernetes clusters, local databases and AI agent quotas in one place.
 - [HF Datasets](https://github.com/huggingface/datasets) - Library and hub of ready-to-use datasets for AI models, with fast memory-mapped loading, streaming and efficient data manipulation tools.
 - [Hoppscotch](https://hoppscotch.io) - Open-source web and desktop API client for REST, GraphQL, WebSocket and SSE.
 - [HTTPie](https://httpie.io) - Command-line and desktop HTTP client with readable output for testing APIs.
 - [Humanizer](https://github.com/humanizr/humanizer) - .NET library for manipulating and displaying strings, enums, dates, times, numbers, and quantities.
 - [IBM Aspera CLI](https://github.com/IBM/aspera-cli) - ascli: open-source automation CLI for IBM Aspera with MCP server: high-speed FASP transfers, packages, file management and admin across Faspex, HSTS, Node, Shares and Orchestrator.
+- [IE Tab](https://chromewebstore.google.com/detail/ie-tab/hehijbfgiekmjfkfjpbkbammjbdenadd) - Chrome extension: run web pages in Chrome using the Internet Explorer engine (IE7-IE11) for legacy Java, ActiveX, Silverlight and SharePoint apps, with URL lists and enterprise policy support.
 - [il.ly Tools](https://il.ly/tools) - Curated collection of free developer, SEO, and AI tools including generators, trackers, and calculators.
+- [ipatool](https://github.com/majd/ipatool) - Command-line tool to search and download iOS, iPadOS, tvOS and visionOS app packages from the Apple App Store.
+- [IPvFoo](https://github.com/pmarks-net/ipvfoo) - Chrome extension: shows whether each page element loaded over IPv4 or IPv6 plus HTTPS details in a per-hostname table, with one-click copy and bgp.he.net lookups.
+- [It Tools](https://it-tools.tech/) - 80+ browser-based developer utilities for encoding, crypto, conversions and networking; self-hostable via Docker.
 - [itty.dev](https://itty.dev/) - Ultra-small JavaScript libraries for web development including a router, fetcher, and packaging CLI.
 - [Jam Dev Utilities](https://jam.dev/utilities) - Free ad-free developer utilities for format and conversion tasks such as JSON, JWT, Base64, and CSS.
+- [jaq](https://github.com/01mf02/jaq) - Fast Rust jq clone to query and transform JSON, YAML, TOML and XML from the command line; MIT licensed.
 - [jq](https://jqlang.org/) - Lightweight command line JSON processor for slicing, filtering and mapping JSON data
 - [JSFiddle](https://jsfiddle.net/) - JSFiddle: write HTML, CSS and JavaScript and see the result instantly in your browser; free code playground with nothing to install.
+- [JSON Viewer Pro](https://chromewebstore.google.com/detail/json-viewer-pro/eifflpmocdbdmepbjaopkkhbfmdgijcc) - Chrome extension: JSON viewer and formatter with tree and chart views, JSON Path navigation, built-in JSON/YAML/XML editor and download support.
 - [k9s](https://k9scli.io) - Terminal UI to browse and manage Kubernetes clusters, pods, logs and events.
 - [kiri](https://github.com/libracoder/kiri) - Lightweight Rust replacement for Docker Desktop that runs Docker images with the docker CLI, Compose and buildx, plus a free Ngrok alternative.
+- [Labelme](https://labelme.io/) - Local image annotation tool with offline SAM2/SAM3/YOLO-World assistance, exporting YOLO/VOC datasets without uploading your data.
+- [Languine](https://languine.ai/en) - AI localization tool for CLI/CI that automatically translates new and changed strings so translation files stay in sync with code; Apache-2.0.
 - [LazyGit](https://github.com/jesseduffield/lazygit) - Terminal UI for git commands: stage, commit, branch, rebase and resolve conflicts without typing commands.
 - [Lens](https://lenshq.io) - Kubernetes IDE for managing clusters, workloads and logs, now with AI agent controls.
+- [Lighthouse](https://chromewebstore.google.com/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk) - Chrome extension: open-source Lighthouse audits web pages for performance, quality and correctness and generates an actionable improvement report.
 - [Linear](https://linear.app/) - Issue tracker and product planning tool built for speed and keyboard-first workflows, with cycles, roadmaps and AI-assisted triage.
 - [Litestar](https://github.com/litestar-org/litestar) - High-performance opinionated ASGI framework for Python focused on APIs: fast data validation, dependency injection, ORM integration, auth primitives and plugins.
+- [LiveReview](https://hexmos.com/livereview/) - Self-hosted risk-aware AI code reviewer that scores each diff by blast radius, auto-approves low-risk PRs and flags risky changes.
+- [Llvm Project](https://github.com/llvm/llvm-project) - Modular compiler infrastructure (LLVM IR and toolchains) powering Clang, Rust and Swift; Apache-2.0 with LLVM exceptions.
 - [Locust](https://locust.io/) - Open-source load testing tool: define user behaviour in Python and swarm your system with millions of simulated users, with a web UI.
+- [Lowcoder](https://www.lowcoder.cloud/) - Open-source low-code builder with 120+ drag-and-drop components for internal tools and customer-facing apps, self-hostable; AGPL-3.0.
+- [Luciole](https://docs.noctalia.dev/) - Wayland-native file manager for Linux with GPU rendering, tabs, split view and previews that load in the background.
+- [MarkItDown](https://github.com/microsoft/markitdown) - Microsoft lightweight Python utility converting PDFs, Office documents, images, audio and more to Markdown for LLM pipelines.
+- [Milvaion](https://portal.milvasoft.com/docs/milvaion/1.6/milvaion-doc-guide) - Self-hosted dashboard and scheduler for distributed .NET background jobs, with decoupled workers and drop-in Hangfire monitoring.
 - [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) - Material Design theme for MkDocs documentation sites with search, tabs and plugins.
+- [MuPDF](https://mupdf.com/) - Fast PDF/XPS/EPUB library and viewer engine for rendering, conversion and text extraction inside your own apps.
+- [Nanolize](https://nvlabs.github.io/nanolize/) - Rewrites any code repository into a version using roughly half the tokens while preserving selected behaviors; NVIDIA Labs project.
+- [nava](https://github.com/openscilab/nava) - Zero-dependency cross-platform audio playback library for Python apps on Windows, macOS and Linux.
 - [Next.js](https://nextjs.org) - Full-stack React framework from Vercel with routing, server rendering, API routes and edge deployment.
 - [Nix](https://nixos.org) - Purely functional package manager and reproducible build system behind NixOS.
+- [no-mistakes](https://kunchenguid.github.io/no-mistakes/) - Gates git pushes through review in a disposable worktree before opening a clean PR; CLI, TUI and agent-skill entry points; MIT.
 - [Node.js](https://nodejs.org) - Cross-platform JavaScript runtime on the V8 engine for servers, CLI tools and web applications.
+- [Novu](https://www.novu.co/) - Open-source notification infrastructure with one unified API for multi-channel notifications and an in-app inbox.
 - [NVM](https://github.com/nvm-sh/nvm) - Node Version Manager: POSIX bash script to install and switch between multiple active Node.js versions per user and shell.
 - [Nx](https://nx.dev) - Monorepo build system with task graph caching, generators and affected-project runs.
+- [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) - Single-binary CLI to create and edit Word, Excel and PowerPoint files without Office installed; built for developers and AI agents.
+- [Onefetch](https://onefetch.dev/) - Rust CLI that shows a Git repository summary in your terminal: languages, contributors, churn and stats, fully offline.
+- [OpenFlags](https://openflags.dev/) - Self-hosted feature flags for React/Bun/Node with local evaluation and SQLite storage for zero-latency flag checks.
+- [OpenPDF](https://github.com/LibrePDF/OpenPDF) - Java library to create, edit, render and encrypt PDFs, including HTML-to-PDF and form workflows, under LGPL/MPL licenses.
+- [OpenSpec](https://openspec.dev/) - Lightweight spec-driven framework that keeps software specifications and AI coding agents aligned, MIT-licensed.
+- [Openspout](https://github.com/openspout/openspout) - PHP library to read and write CSV, XLSX and ODS spreadsheets streaming with under 3MB memory, even for million-row files.
 - [OpenWiki](https://github.com/langchain-ai/openwiki) - CLI that writes and maintains agent documentation for your codebase.
+- [Otpauth](https://github.com/dim13/otpauth) - Decodes Google Authenticator otpauth-migration export links into standard otpauth URIs, with QR generation and live OTP codes.
+- [Oxreact](https://project-oxreact.github.io/oxreact/) - Builds native desktop apps from a React codebase without bundling a browser or relying on the system WebView.
+- [pdfcn](https://www.pdfcn.dev/) - React components for generating polished, accessible PDFs on Takumi/Forme, shadcn/ui compatible and MIT-licensed.
+- [Phone Simulator - Free Mobile View](https://webmobilefirst.com) - Chrome extension: preview and test websites on 100+ phones, tablets and other devices with multi-device comparison, touch scrolling and one-click MP4/WebM/GIF recording for demos.
+- [Php Src](https://www.php.net/) - Source code of the PHP interpreter (BSD-licensed) that powers a large share of the web, for building server-side web applications.
 - [PlatformIO](https://platformio.org/) - Cross-platform embedded development ecosystem: build, test and upload firmware for hundreds of boards with a unified CLI and IDE integration.
+- [Ploomber](https://github.com/ploomber/ploomber) - Builds reproducible Python data pipelines from notebooks and scripts with cached DAG runs, Apache-2.0 licensed.
 - [Poetry](https://python-poetry.org) - Python dependency management and packaging tool with lock files and virtualenv handling.
+- [Poo](https://poo.morajabi.com/) - Mac disk cleanup that finds unused build output, caches, simulators and agent worktrees and frees space safely.
+- [portless](https://portless.sh/) - Gives dev servers named .localhost HTTPS URLs instead of port numbers, with automatic certificate trust and HTTP/2 by default.
 - [pre-commit](https://pre-commit.com) - Framework for managing and running git hooks defined in a YAML config.
 - [Prettier](https://prettier.io) - Opinionated code formatter for JavaScript, TypeScript, CSS, Markdown and more.
 - [Prisma](https://www.prisma.io) - TypeScript ORM for Node.js: type-safe queries, migrations, introspection and a visual data browser for SQL databases.
 - [ProjectAtlas](https://github.com/styler-ai/ProjectAtlas) - Local repository map CLI and MCP server giving coding agents purposes, sources, symbols, and dependencies.
 - [Publii](https://getpublii.com/) - Free open-source desktop CMS for static websites; write locally, publish to any host.
+- [Pyrefly](https://pyrefly.org/) - Fast Python type checker and language server from Meta that analyzes large codebases for type errors with IDE integration.
 - [Quarkdown](https://quarkdown.com/) - Markdown superset with LaTeX power for authoring documents, reports, wikis, and slides.
+- [r3](https://github.com/phreda4/r3) - Minimalist ColorForth-inspired programming language with a tiny self-contained VM, aimed at games and systems programming. MIT licensed.
+- [Rails](https://rubyonrails.org/) - Full-stack Ruby web framework following MVC, bundling routing, Active Record ORM, mailer, WebSockets and background jobs out of the box.
+- [Ramulus](https://a-ahandani.github.io/ramulus/) - Local-first Git GUI with a visual branch graph, editor-grade diffs and your AI coding agent in one window. No account, cloud or telemetry.
+- [Rataflow](https://rataflow.furkankly.dev/) - Rust library for building interactive node-based flow graph editors in the terminal on top of ratatui, with pan, zoom and drag support.
+- [Ratatui](https://ratatui.rs/) - Fast Rust library for rich terminal user interfaces with a widget toolkit, constraint-based layouts and sub-millisecond rendering. MIT licensed.
+- [REA for Web](https://github.com/sulaimwn/REA-For-Web) - Explore a web application's architecture visually and ask an AI assistant how its components work.
 - [React](https://react.dev) - JavaScript library for building user interfaces from reusable components, the base of most modern web frontends.
 - [React Developer Tools](https://react.dev/learn/react-developer-tools) - React Developer Tools: inspect React component trees, props and state live in the browser; essential once you start building with React.
+- [react-doctor](https://www.react.doctor/) - Deterministic static analysis CLI that scans React apps for state, performance, architecture, security and accessibility issues with a health score.
 - [readme.so](https://readme.so/) - Use readme.so's markdown editor and templates to easily create a ReadMe for your projects.
 - [Redis Insight](https://redis.io/insight/) - Free GUI and CLI for browsing Redis keys, running queries and inspecting memory usage.
+- [Redmine](https://www.redmine.org/) - Self-hosted project management web app in Ruby on Rails with issue tracking, Gantt charts, wiki, SCM integration and role-based access control.
+- [Redmine Access Filters](https://github.com/redmineup/redmine_access_filters) - Redmine plugin that denies web and REST API access from specific IP addresses for individual users and groups.
+- [Redux DevTools](https://chromewebstore.google.com/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd) - Chrome extension: Redux DevTools for debugging application state changes, time-travel inspection and action/state diffing in Redux and similar architectures.
 - [regex101](https://regex101.com/) - Build, test, debug and convert regex with live matches, railroad diagrams, explanations and AI assistance. Supports JavaScript, Python, Java, PCRE2 and more.
 - [release-please](https://github.com/googleapis/release-please) - Google tool that automates release pull requests and changelogs from conventional commits.
+- [Renderdoc](https://renderdoc.org/) - Stand-alone graphics debugger for capturing and inspecting GPU frames, shaders and API calls across Vulkan, D3D11/12, OpenGL and OpenGL ES. MIT licensed.
 - [Renovate](https://docs.renovatebot.com) - Automated dependency update bot that opens pull requests across many package managers.
 - [Repomix](https://github.com/yamadashy/repomix) - Packs an entire repository into a single AI-friendly file for feeding codebases to LLMs and AI tools.
+- [Repowise](https://repowise.dev/) - Open-source codebase index that gives AI agents pre-built context via MCP and teams a defect-validated health score, wiki and decision records.
+- [Responsive Viewer](https://responsiveviewer.org) - Chrome extension: shows multiple screen sizes at once in one view to test responsive layouts across phones, tablets and desktops while developing.
 - [Ruff](https://docs.astral.sh/ruff/) - Python linter and formatter written in Rust, with autofix and a large rule set.
+- [Rust](https://rust-lang.org/) - Systems programming language focused on memory safety, thread safety and no garbage collector, with a compiler that catches concurrency bugs early.
 - [Rust Playground](https://play.rust-lang.org/) - Rust Playground: run Rust code in your browser with one click - the easiest way to try Rust, with stable, beta and nightly channels.
 - [rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite an app in Rust one piece at a time, checking each step against the original's recorded behavior; works for CLIs, HTTP servers and libraries in TS, Python, C, Go.
+- [Salesforce Inspector Reloaded](https://chromewebstore.google.com/detail/salesforce-inspector-relo/hpijlohoihegkfehhibggnkbjhoemldh) - Chrome extension: productivity tools for Salesforce admins and developers to inspect data and metadata, export data, view logs and explore APIs from the Salesforce UI.
 - [Sauce Labs](https://saucelabs.com) - Cloud platform for cross-browser and mobile app testing with CI integrations.
+- [scriptc](https://scriptc.dev/) - TypeScript-to-native compiler from Vercel Labs that compiles TS/JS to small native executables and WebAssembly with no bundled JS runtime.
+- [SDL](https://libsdl.org/) - Simple DirectMedia Layer: cross-platform C library for low-level access to audio, keyboard, mouse, joystick and graphics hardware. zlib licensed.
+- [SelectorsHub](https://selectorshub.com) - Chrome extension: auto-generates and verifies Playwright locators, XPath and CSS selectors for web elements, including iframes and Shadow DOM, for test automation.
 - [shadcn/ui](https://ui.shadcn.com) - Composable, accessible React components you copy into your project and own, built on Tailwind CSS and Radix.
 - [Shields.io](https://shields.io/) - Shields.io: make the neat little badges on pro GitHub projects - build status, coverage and hundreds of service badges, consistent and legible.
+- [Simdjson](https://github.com/simdjson/simdjson) - C++ JSON parser processing gigabytes per second with SIMD instructions, used in production by Node.js, ClickHouse, Meta Velox and Apache Doris.
+- [Simple Issue Tracker](https://github.com/TypoStudio/issue-tracker) - Free self-hosted issue tracker (TypoStudio) for teams and their AI agents, with project timelines and built-in customer support tickets.
+- [Slint](https://slint.dev/) - Declarative UI toolkit for Rust, C++, JavaScript and Python targeting embedded, desktop, mobile and web from one codebase.
+- [Soketi](https://soketi.app/) - Self-hosted Pusher-compatible WebSocket server for pub/sub, private channels and presence; run with Node.js or Docker.
+- [Solid Queue](https://github.com/rails/solid_queue) - Database-backed Active Job backend for Rails that needs no Redis; MIT-licensed and default in new Rails 8 applications.
 - [Sourcegraph](https://sourcegraph.com) - Code search and navigation across repositories, with an API for agents and editors.
 - [Sourcetree](https://www.sourcetreeapp.com) - Free Git and Mercurial GUI for Windows and macOS with history, branches and diff views.
 - [Storybook](https://storybook.js.org/) - Frontend workshop for building UI components and pages in isolation: develop, test and document components with addons for a11y, visual and interaction tests.
 - [Streamlit](https://streamlit.io/) - Python framework for data and AI apps: turn scripts into shareable web apps in minutes, positioned as an agent-native app framework.
+- [Stylebot](https://stylebot.dev) - Chrome extension: restyle any website visually - point at an element and change fonts, colours and spacing without code, or write CSS; profiles, gallery, sync and version history.
+- [Stylus](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne) - Chrome extension: userstyles manager to install themes and skins from online repositories or create, edit and manage your own custom CSS for websites.
+- [supervision](https://supervision.roboflow.com/latest/) - Python computer-vision toolkit for object detection, tracking, annotation and dataset management; model-agnostic and reusable.
+- [Surfpool](https://www.surfpool.run/) - Local Solana mainnet simulation with a validator replacement, for safer smart-contract testing against mainnet accounts.
+- [swc](https://swc.rs/) - Rust-based platform for fast JavaScript and TypeScript compilation and bundling, reaching 20x native speedups.
+- [Tag Assistant](https://chromewebstore.google.com/detail/tag-assistant/kejbdjndbnbjgmefkgdddjlbokphdefk) - Chrome extension: inspects Google tags (gtag.js, Tag Manager, Analytics, Ads) on any page in a side panel and opens tag debug mode for troubleshooting tag setup.
 - [Tailwind CSS](https://tailwindcss.com) - Utility-first CSS framework for building custom interfaces directly in markup without leaving the HTML.
+- [Teable](https://teable.ai/) - Builds custom apps and AI workflows on a spreadsheet backed by real PostgreSQL, self-hostable with 1,600+ integrations.
+- [Tear](https://github.com/anomalyco/tear) - Deterministic model-based testing that runs thousands of action sequences against real code to find concurrency and state bugs.
 - [Testcontainers](https://testcontainers.com) - Library that spins up throwaway Docker containers for databases and services in tests.
 - [tiktoken](https://github.com/openai/tiktoken) - Fast BPE tokeniser used with OpenAI models: count tokens and split text accurately for context budgeting and cost estimation.
+- [TinaCMS](https://tina.io/) - Headless CMS combining GitHub, Markdown and a visual editor for editing, previewing and managing static content; MIT-licensed.
 - [Tokenizers](https://github.com/huggingface/tokenizers) - Fast state-of-the-art tokenizers for research and production: BPE, WordPiece and Unigram implementations in Rust with Python bindings.
+- [TornadoVM](https://www.tornadovm.org/) - Run GPU-accelerated Java code on NVIDIA, AMD, Apple Silicon, and Intel GPUs via JIT-compiled CUDA, OpenCL, and Metal, with no C++ toolchain.
+- [Totum](https://totum.online/) - Self-hosted low-code platform for building internal tools and business apps on data tables, with access rules and a built-in scripting language.
 - [Turborepo](https://turborepo.dev) - High-performance build system for JavaScript monorepos with remote caching.
+- [ty](https://docs.astral.sh/ty/) - Run Python type checks 10 to 100 times faster than mypy or Pyright, with a built-in language server for editor support.
+- [Typemill](https://typemill.net/) - Build documentation sites, user manuals, and handbooks in Markdown with a flat-file PHP CMS that needs no database and exports to PDF and EPUB.
 - [TypeScript](https://www.typescriptlang.org) - Typed superset of JavaScript that compiles to plain JavaScript.
 - [TypeScript Playground](https://www.typescriptlang.org/play/) - The Playground lets you write TypeScript or JavaScript online in a safe and sharable way.
+- [univer](https://docs.univer.ai/) - Build embeddable spreadsheets, documents, and presentations inside any web app or Node.js service with Univer, an Apache-2.0 Office SDK.
 - [Unleash](https://www.getunleash.io) - Feature flag service with an open-source core, gradual rollouts and A/B experimentation.
+- [User-Agent Switcher and Manager](https://chromewebstore.google.com/detail/user-agent-switcher-and-m/bhchdcejhohfmigjafbampogmaanbfkg) - Chrome extension: spoofs the browser user-agent per site or globally, with custom strings, randomization and Client Hints support for testing and privacy.
+- [User-Agent Switcher for Chrome](https://chromewebstore.google.com/detail/user-agent-switcher-for-c/djflhoibgkdhkhhcedjiklpkjnoahfmg) - Chrome extension: spoofs and switches user-agent strings on the fly, with per-URL rules, for testing mobile and desktop versions of websites.
 - [uv](https://docs.astral.sh/uv/) - Rust-based Python package and project manager that replaces pip, venv and pip-tools.
+- [Vi Studio](https://victor-folorunso.github.io/vi-studio/) - Build real mobile apps from your browser or phone using Vi, a beginner-friendly language that compiles to React Native for Android, iOS and the web.
 - [Vite](https://vite.dev) - Fast frontend build tool and dev server with instant hot module replacement and native ES modules.
+- [VoidZero](https://voidzero.dev/) - JavaScript tooling company behind Vite, Rolldown and the Void platform; the homepage is the company site rather than a single repository.
+- [Vx](https://vxlang.org/) - Build programs for CPU, GPU, and AI chips from one codebase, with memory placement checked at compile time instead of crashing at runtime.
+- [Web Developer](https://chrispederick.com) - Chrome extension: toolbar with web developer tools for inspecting, editing and validating pages, the official port of the long-standing Firefox extension.
+- [Web To App](https://shiaho777.github.io/web-to-app/) - Build signed Android APKs from web projects on your phone, with on-device Node.js, PHP, Python, Go, and WordPress runtimes. No PC needed.
+- [Window Resizer](https://chromewebstore.google.com/detail/window-resizer/kkelicaakdanhinjdeammmilcgefonfh) - Chrome extension: resizes the browser window to emulate preset screen resolutions (phone, tablet, laptop, desktop) for testing responsive layouts.
+- [WinGit](https://wgit.cz/) - Manage Git repositories on Windows and Linux with a visual history graph, side-by-side diffs, and staging in a single desktop window.
 - [Woodpecker](https://woodpecker-ci.org/) - Simple self-hosted CI/CD engine with pipelines defined in YAML, supporting GitHub, GitLab, Gitea and Forgejo without vendor lock-in.
+- [worktrunk](https://worktrunk.dev/) - Manage Git worktrees for parallel AI agent workflows with three simple commands that replace verbose git worktree syntax.
 - [Wrangler](https://github.com/cloudflare/workers-sdk) - CLI for Cloudflare Workers: scaffold, run locally, test and deploy Workers, Pages and bindings from the terminal.
+- [Xan](https://github.com/medialab/xan) - Analyze, filter, sort, join, and visualize CSV files from the command line, with Rust-based speed and built-in terminal charts for files of any size.
+- [Xtool](https://xtool.sh/documentation/xtool/) - Cross-platform Xcode replacement that builds and deploys iOS apps with SwiftPM on Linux, Windows and macOS.
 ↑ [back to top](#)
 
 ## Editors
@@ -165,10 +305,16 @@
 - [Apache Ant](https://ant.apache.org/) - Classic Java build tool driven by XML buildfiles; legacy but still maintained; free, Apache-2.0.
 - [Apache Maven](https://maven.apache.org/) - Java build and dependency management tool: POM model, repositories, plugins; free, Apache-2.0.
 - [Asana](https://asana.com/) - Work management platform: tasks, projects, timelines, goals; free tier plus paid plans.
+- [asm8086](https://github.com/arijit4/asm8086) - Desktop IDE for Intel 8086 assembly: build and test programs with Vim keybindings, dark theme and autocomplete; MIT.
 - [Atom](https://github.com/atom/atom) - GitHub's hackable text editor; development archived in 2022, repository kept for reference; free, MIT.
+- [bb](https://getbb.app/) - Local-first agentic IDE orchestrating multiple coding agents in parallel, each in its own git worktree; MIT.
 - [Bitbucket](https://bitbucket.org/product/) - Atlassian Git hosting with Pipelines CI/CD and Jira integration; free tier for small teams plus paid plans.
+- [Bolt.diy Open Source AI App Builder](https://stackblitz-labs.github.io/bolt.diy/) - Open-source AI app builder that generates and edits full-stack web apps with your own model keys; separate from hosted Bolt.
+- [Caret](https://caretai.cloud) - Visual editor that edits React UI on a live canvas backed by your repo and writes changes to source files.
 - [ClickUp](https://clickup.com/) - All-in-one productivity workspace: tasks, docs, goals, chat; free tier plus paid plans.
 - [CMake](https://cmake.org/) - Cross-platform build system generator for C/C++ projects (Makefiles, IDE projects); free, BSD.
+- [Code Server](https://coder.com/docs/code-server) - Run VS Code in the browser on your own server so code and credentials stay on infrastructure you control.
+- [CodeEdit](https://www.codeedit.app) - Native macOS code editor in Swift with LSP completions and Git, MIT-licensed and Electron-free.
 - [Continue](https://github.com/continuedev/continue) - Open-source coding agent for IDE and CLI: chat, autocomplete and agent mode with your own models, MCP support and custom rules.
 - [Cursor](https://cursor.com/) - AI-first code editor (VS Code fork): tab completions, agent mode, codebase chat; free tier plus paid plans.
 - [Cypress](https://www.cypress.io/) - JavaScript end-to-end testing framework running in the browser: time travel, screenshots; free tier plus paid.
@@ -190,6 +336,7 @@
 - [GNU nano](https://www.nano-editor.org) - Small terminal text editor with syntax highlighting, search, undo and spell checking, preinstalled on most Linux systems.
 - [Google Colab](https://colab.research.google.com/) - Hosted Jupyter notebooks in the browser with free GPUs/TPUs and built-in AI assistance; Google account, free tier plus Pro.
 - [Gradle](https://gradle.org/) - Build automation for JVM, Android and multi-language projects: incremental builds, dependency cache; free, Apache-2.0.
+- [Handle](https://gethandle.ai/) - Chrome extension and MCP server to edit browser UI visually and send precise change requests to your coding agent.
 - [Helix](https://helix-editor.com) - Post-modern modal text editor for the terminal with multiple selections, built-in LSP and tree-sitter.
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/) - JetBrains Java/Kotlin IDE with Maven/Gradle support, refactoring and debugger; free Community edition plus paid Ultimate.
 - [Jest](https://jestjs.io/) - JavaScript testing framework by Meta: unit tests, snapshots, mocking, coverage; free, MIT.
@@ -198,10 +345,14 @@
 - [JUnit](https://junit.org/junit5/) - Standard unit-testing framework for Java: assertions, parameterized tests, extensions; free, EPL.
 - [Jupyter](https://jupyter.org/) - Interactive computing: Jupyter notebooks, JupyterLab, kernels for 40+ languages; free, BSD.
 - [Kiro](https://kiro.dev/) - AI coding IDE/CLI: spec-driven development, parallel agents, property-based tests, headless CI review; macOS/Windows/Linux, web/mobile; proprietary, free tier.
+- [Lite Xl](https://lite-xl.com/) - Lightweight Lua-scriptable code editor under 5 MB with multiline editing, autocomplete and split panes on Windows, Linux and macOS.
 - [LLDB](https://lldb.llvm.org/) - LLVM project debugger for C/C++, Swift and Rust with REPL and scripting; free, Apache-2.0.
+- [Markdown Preview Editor](https://github.com/ovasendin/markdown_preview_editor) - Browser Markdown editor and preview that never sends data to a server, with live preview, KaTeX math and Mermaid diagrams; MIT licensed.
 - [Mocha](https://mochajs.org/) - Flexible JavaScript test framework for Node and browser with reporter ecosystem; free, MIT.
 - [MongoDB](https://www.mongodb.com/) - Document database with JSON-like storage, aggregation pipeline, Atlas cloud; free self-hosted, paid Atlas.
 - [MySQL](https://www.mysql.com/) - Widely used open-source relational database; Community edition free, paid Enterprise.
+- [neo](https://github.com/hughhowey/neo) - Local-first distraction-free novel-writing Electron app by a novelist: plain files on disk, export to EPUB, DOCX and PDF.
+- [Neon-Vision-Editor](https://h3pdesign.github.io/Neon-Vision-Editor/) - Native text/Markdown/code editor for macOS, iOS, iPadOS and visionOS with full previews and safe external-change detection.
 - [Neovim](https://neovim.io) - Hyperextensible Vim-based text editor: modal editing, Lua configuration, built-in LSP and Treesitter support.
 - [Notepad++](https://notepad-plus-plus.org/) - Windows text and source code editor with tabs, macros and plugin library; free, GPL.
 - [Octotree](https://www.octotree.io/) - Browser extension: a file tree of a GitHub repository on the side — navigate someone else's code without cloning.
@@ -216,6 +367,7 @@
 - [Redis](https://redis.io/) - In-memory data store used as cache, queue and pub/sub; free self-hosted, paid Redis Cloud.
 - [Replit](https://replit.com/) - Browser IDE and cloud dev platform: run any language, AI agent, deployments, databases; free tier plus paid plans.
 - [Repolyze](https://repolyze.app/) - Rust CLI/TUI for analyzing git repositories: contributor statistics, activity heatmap, size metrics, repo comparison, analysis of GitHub repos without cloning.
+- [Rscode](https://github.com/rokartur/rscode) - Visual Studio Code rebuilt in Rust with no telemetry, aiming for lower memory use than upstream while running VS Code extensions unchanged.
 - [Selenium](https://www.selenium.dev/) - Browser automation standard: WebDriver API bindings in many languages, grid for parallel runs; free, Apache-2.0.
 - [SonarQube](https://www.sonarsource.com/products/sonarqube/) - Static code analysis for bugs, vulnerabilities and code smells across languages; free community edition plus paid.
 - [SourceForge](https://sourceforge.net/) - Long-running open-source software hosting directory with downloads, mirrors and project pages; free.
@@ -224,6 +376,7 @@
 - [Sublime Text](https://www.sublimetext.com/) - Fast text and code editor with multi-cursor editing, split views, a command palette and a large plugin ecosystem.
 - [TablePlus](https://tableplus.com/) - Native desktop database GUI for MySQL, Postgres, SQLite, Redis and more; free tier plus paid license.
 - [TestNG](https://testng.org/) - Java testing framework inspired by JUnit with groups, parallel runs and data providers; free, Apache-2.0.
+- [texpile](https://texpile.com/) - Offline-first LaTeX, Typst and Markdown editor with visual and source editing, live preview and real-time collaboration; AGPL-3.0.
 - [Textastic](https://www.textasticapp.com) - Code and text editor for iPad and iPhone with syntax highlighting, SSH and SFTP support.
 - [Thinkrail](https://github.com/JetBrains/thinkrail) - JetBrains lightweight IDE that customizes itself around how you work for vibe coding.
 - [Trello](https://trello.com/) - Visual kanban boards for task management with checklists and automation; free tier plus paid plans.
@@ -232,24 +385,35 @@
 - [Visual Studio Code](https://code.visualstudio.com/) - Microsoft free source-code editor: IntelliSense, debugging, Git integration, extensions marketplace; Windows/macOS/Linux.
 - [Vitest](https://vitest.dev) - Vite-powered JavaScript test runner with Jest-compatible API, coverage and snapshots.
 - [Zed](https://zed.dev/) - High-performance collaborative code editor written in Rust: multiplayer editing, AI assistance, fast UI; free, GPL/MIT mix.
+- [Zettlr](https://zettlr.com/) - GPL-licensed Markdown workbench for researchers and long-form writers, producing citation-ready notes and papers locally.
 ↑ [back to top](#)
 
 ## Package Managers
+- [BrewUI](https://github.com/Homebrew/BrewUI) - Native macOS SwiftUI app for managing Homebrew packages, showing the exact brew command behind each action.
 - [Chocolatey](https://chocolatey.org) - Package manager for Windows that wraps installers and scripts into installable packages.
 - [Conda](https://conda.io) - Cross-language package and environment manager for Python, R and native data-science libraries.
 - [Homebrew](https://brew.sh) - Package manager for macOS and Linux that installs CLI tools and apps from formulas.
 - [Maven Central](https://central.sonatype.com) - Central repository for Java and JVM artifacts with search and publishing via Sonatype.
 - [npm](https://www.npmjs.com) - The JavaScript package registry and CLI used to install and publish Node packages.
+- [OpenNavo](https://github.com/opennavo/OpenNavo) - Visual Homebrew app store for macOS to install and update 5,000+ apps, with ClamAV malware checks before install and system monitoring.
 - [pnpm](https://pnpm.io) - Fast, disk-efficient package manager for JavaScript with strict node_modules layout.
 - [PyPI](https://pypi.org) - The Python Package Index: official repository for publishing and installing Python packages.
+- [UniGetUI](https://devolutions.net/unigetui/) - Manage packages from WinGet, Chocolatey, Scoop, pip, npm, and more through one Windows GUI, with bulk operations, exports, and auto-updates built in.
 - [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/) - Microsoft's command-line package manager for installing and updating Windows applications.
 - [Yarn](https://yarnpkg.com) - JavaScript package manager with workspaces, offline cache and deterministic installs.
 ↑ [back to top](#)
 
 ## Terminals
 - [Calyx](https://github.com/yuuichieguchi/Calyx) - Native macOS terminal built on Ghostty for running and supervising coding agents in parallel
+- [cmux](https://cmux.com) - Native macOS terminal multiplexer for running many AI coding agents in parallel, with a built-in browser.
+- [Fastsh](https://github.com/qwinkletee/fastsh) - Keeps one persistent shell process on Windows so AI coding agents skip per-command process startup delays.
+- [Lazyrsync](https://lazyrsync.westpoint.io/) - Terminal UI for rsync with saved profiles, dry-run diff preview, live progress bars and SSH support.
+- [lpm](https://lpm.cx/) - Workspace app to run dev servers and AI coding agents side by side in one window and see which one needs you; free, no account.
 - [MXterm Pro](https://mxterm.net/) - Terminal workspace combining AI agent CLIs, SSH and SFTP in one desktop app
+- [Nushell](https://www.nushell.sh/) - Cross-platform shell where every command outputs typed structured data, removing text-parsing with awk/sed pipelines.
 - [Tabby](https://tabby.sh/) - Free open-source terminal emulator with SSH, serial and Telnet sessions, split panes, plugins and themes.
+- [Taskwarrior](https://taskwarrior.org/) - Command-line task manager with GTD workflows and local data storage; MIT-licensed and scriptable.
+- [Termux App](https://f-droid.org/en/packages/com.termux/) - Terminal emulator for Android with a full Linux package ecosystem (bash, zsh, SSH, apt) that runs without root.
 - [Warp](https://warp.dev) - AI-powered terminal and agentic development environment for software teams.
 - [Wave Terminal](https://www.waveterm.dev/) - Open source AI-native terminal with file previews, remote file editing and built-in browser
 ↑ [back to top](#)
@@ -258,12 +422,19 @@
 - [Apache Superset](https://superset.apache.org) - Open-source BI platform for exploring and visualising data with SQL Lab, dashboards and many chart types.
 - [APITable](https://github.com/apitable/apitable) - Open-source Airtable alternative: a visual database table with an API interface, dashboards, automations. Can be self-hosted.
 - [chartli](https://github.com/ahmadawais/chartli) - CLI by Ahmad Awais: terminal charts from numeric text (file/stdin): ASCII lines, sparklines, bars, columns, heatmaps, Unicode/Braille, SVG. TypeScript; npx chartli/npm; agent skill. Apache-2.0.
+- [CodeBoarding](https://www.codeboarding.org) - Turns pull requests into interactive architecture diagrams showing changed components and new dependencies.
 - [Flint Chart](https://github.com/microsoft/flint-chart) - Microsoft library for ASCII/Unicode diagrams: draws graphs and charts right in the terminal.
+- [gitdiagram](https://gitdiagram.com/) - Turns any GitHub repository into an interactive architecture diagram with AI explanations and Mermaid export.
+- [google-timeline-visualizer](https://github.com/mahlernim/google-timeline-visualizer) - Turns Google Location History exports into animated travel videos rendered on-device on Android and iPhone.
+- [jnv](https://github.com/ynqa/jnv) - Interactive terminal JSON browser with a built-in jq filter editor, syntax highlighting and autocomplete.
+- [Lightdash](https://www.lightdash.com/) - Open-source BI layer on top of dbt: analysts define metrics once in code and give the business self-serve, governed analytics.
 - [Metabase](https://www.metabase.com) - Open-source BI tool for building dashboards and questions over SQL databases without code.
 - [NetViz (CSU)](https://github.com/csu/netviz) - Tool for visualising real-time network and graph data as interactive diagrams for monitoring and analysis.
 - [NetViz (ShadowArcanist)](https://github.com/ShadowArcanist/netviz) - Browser app for drawing network architectures as diagrams: nodes, links and labels exported for docs and reviews.
+- [Rerun](https://rerun.com/) - Open-source SDK and viewer from rerun-io for logging, visualizing and querying multimodal robotics and physical AI data in Python, Rust and C++.
 - [sanity](https://github.com/milanofthe/sanity) - Visual repo monitor: files as zoomable canvas panels, live green/red change highlights. Replays git history commit-by-commit, exports MP4. Shows what coding agent is touching.
 - [Star History](https://www.star-history.com/) - Compares GitHub star growth of repositories over time with shareable charts, side-by-side comparisons and embeddable images.
+- [svgdiagram](https://github.com/tonyzedginidze/svgdiagram) - Generate SVG diagrams locally from JSON templates with a CLI, JavaScript SDK, MCP server or agent skill.
 - [ToolJet](https://github.com/tooljet/tooljet) - Open-source low-code for internal tools: drag-and-drop UI on top of DBs/APIs, 50+ integrations, JS extensions. Can be self-hosted.
 - [TradingView Lightweight Charts](https://www.tradingview.com/lightweight-charts/) - Open-source library for fast financial charts in the browser with a small footprint.
 ↑ [back to top](#)

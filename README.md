@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.png)
 
-Public catalog of **3,162 tools** across **122 categories** for AI agents and automation.
+Public catalog of **5,304 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-3162-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-5304-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 

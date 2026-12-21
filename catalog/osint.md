@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) ← | [🪟 Windows](win.md)
 
-**Items in this section: 158**
+**Items in this section: 161**
 
 ## Contents
 - [By Email](#by-email) (11)
@@ -14,11 +14,11 @@
 - [By Video](#by-video) (9)
 - [Collections](#collections) (14)
 - [Frameworks](#frameworks) (24)
-- [GEOINT](#geoint) (9)
+- [GEOINT](#geoint) (11)
 - [Instagram](#instagram) (3)
 - [Leaks](#leaks) (11)
 - [Telegram](#telegram) (4)
-- [Website Analysis](#website-analysis) (38)
+- [Website Analysis](#website-analysis) (39)
 - [Other](#other) (5)
 
 ## By Email
@@ -131,6 +131,7 @@
 ↑ [back to top](#)
 
 ## GEOINT
+- [Aleph (Belluxx)](https://github.com/belluxx/aleph) - CLI that builds a local dataset of satellite imagery, terrain elevation, OSM buildings and Street View photos for any place on Earth.
 - [Creepy](https://github.com/ilektrojohn/creepy) - Geolocation OSINT tool that aggregates location data from social networks and photo metadata to map a person.
 - [GeoIntel](https://github.com/atiilla/GeoIntel) - Photo geolocation via Gemini: you throw in a shot — the AI determines the place it was taken with coordinates and a confidence level. CLI + web front end.
 - [GeoSpy](https://geospy.ai) - AI photo geolocation that estimates where an image was taken, used by investigators and analysts to place pictures.
@@ -139,6 +140,7 @@
 - [Raven (GeoSpy)](https://www.404media.co/ai-company-lets-cops-pinpoint-specific-houses-based-on-a-single-interior-photo/) - 404 Media (2026-10-12) on Graylark's Raven: AI identifies home from photo via Zillow/Airbnb data, now interior analysis. LAPD/Miami-Dade Sheriff reportedly bought access. Paywalled.
 - [Sentinel Axonia](https://sentinel.axonia.us/) - Live 3D globe of open-source geopolitical intelligence: conflict zones, military aviation, naval traffic and social signals.
 - [WiGLE](https://wigle.net/) - Global Wi-Fi network database with GPS coordinates, searchable by BSSID/SSID; maps, export and API; free with account.
+- [Worldmonitor](https://www.worldmonitor.app/) - Monitor geopolitical risk with 58 live map layers, 469 OSINT feeds, maritime chokepoints, and markets, free under AGPL-3.0.
 - [Yandex Maps](https://yandex.com/maps/) - Yandex web maps: satellite imagery, panoramas, business info and photos; used for location verification in research.
 ↑ [back to top](#)
 
@@ -205,6 +207,7 @@
 - [Wayback Machine](https://web.archive.org) - Extension and archive that opens the historical snapshot of any page, revealing deleted content and old versions.
 - [Web Archives](https://github.com/dessant/web-archives) - Browser extension (Chrome/Edge/Firefox/Safari) that finds archived and cached versions of the current page across 20+ archive services; free.
 - [Web Check](https://github.com/lissy93/web-check) - Full website analysis in one click: technologies, risks, infrastructure
+- [WebCheck-OSINT](https://web-check.xyz/) - All-in-one OSINT and security tool for analyzing any website: DNS, SSL, TLS, ports, tech stack, HTTP headers and CVE checks in one report.
 - [WHOIS](https://who.is) - Domain lookup service showing registration data, RDAP records, DNS, hosting and ownership history for any domain.
 - [Whoxy](https://www.whoxy.com/) - WHOIS service: domain, historical and reverse WHOIS with cheap API and free web lookups.
 - [ZoomEye](https://www.zoomeye.org/) - Shodan-like search engine for internet-facing hosts, services and devices by IP, port and fingerprint; free with account, paid API.

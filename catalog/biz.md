@@ -4,40 +4,71 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 332**
+**Items in this section: 473**
 
 ## Contents
-- [CRM](#crm) (18)
-- [Crypto & Wallets](#crypto--wallets) (54)
-- [Jobs](#jobs) (20)
-- [Marketing & SEO](#marketing--seo) (68)
-- [Payments](#payments) (20)
-- [Real Estate](#real-estate) (8)
-- [Shops](#shops) (10)
-- [Startup Funds](#startup-funds) (11)
+- [CRM](#crm) (49)
+- [Crypto & Wallets](#crypto--wallets) (62)
+- [Jobs](#jobs) (23)
+- [Marketing & SEO](#marketing--seo) (101)
+- [Payments](#payments) (47)
+- [Real Estate](#real-estate) (9)
+- [Shops](#shops) (32)
+- [Startup Funds](#startup-funds) (15)
 - [Tenders & Procurement](#tenders--procurement) (11)
-- [Trading](#trading) (106)
-- [Other](#other) (6)
+- [Trading](#trading) (112)
+- [Other](#other) (12)
 
 ## CRM
+- [Agent Desk](https://yellowstake.com/tools/agent-desk) - Free compliance checker for US insurance leads: clear go/wait/stop verdicts for calls and texts, each with the cited rule.
+- [AgentSDR](https://agentsdr.ai/) - Self-hosted AI SDR workspace for email, LinkedIn and WhatsApp outreach, with a CRM that reads replies and drafts responses.
+- [Apollo.io: Free B2B Phone Number & Email Finder](https://www.apollo.io) - Chrome extension: Apollo B2B finder for emails and phone numbers inside Gmail, Calendar, Salesforce, HubSpot and company websites, with lead lists, sequences, templates and call logging.
 - [Attio](https://attio.com/) - Data-driven CRM for revenue teams: build pipeline, enrich records automatically and run workflows around accounts and deals.
+- [Auto BCC for Gmail by cloudHQ](https://www.auto-bcc.com) - Chrome extension for Gmail: automatically CC or BCC chosen addresses by sender, recipient or domain rules, e.g. to log client mail in your CRM.
 - [Chatwoot](https://www.chatwoot.com/) - Open-source customer support: shared inbox for live chat, email, WhatsApp, social, voice. Captain AI agent answers from help center, macros, automations, chat widget, API. Self-host or cloud.
 - [Contrack](https://github.com/arvarik/contrack) - Personal CRM: merges Apple/Google/LinkedIn contacts, dedupes, AI enriches (Gemini/OpenAI/Anthropic), suggests reconnections. Timelines, Pulse, map, natural-language search. React/Express/TS/SQLite; Docker/npm. AGPL-3.0.
 - [crm](https://github.com/trycompai/crm) - open CRM system where the main "engine" is not a database but an AI agent: it searches for information about clients, checks it and writes it to the database on its own, instead of a human entering everything by hand.
 - [Deskcomm CRM](https://github.com/melgarafael/DeskcommCRM) - Lightweight self-hosted CRM: customers, deals, communications — for small businesses.
 - [DocuSign Developer](https://developers.docusign.com) - DocuSign developer portal: eSignature REST API, SDKs and webhook integration guides.
+- [Easy!Appointments](https://easyappointments.org/) - Self-hosted appointment booking with a customer booking page, team calendar and Google Calendar sync on your own MySQL.
+- [ERPNext](https://frappe.io/erpnext) - All-in-one business app: accounting, inventory, manufacturing, sales and payroll; GPL-3.0 and free to self-host.
+- [EspoCRM](https://www.espocrm.com/) - Self-hosted open-source CRM for contacts, deals and campaigns without Salesforce or HubSpot costs; GPL-3.0, PHP or Docker.
 - [Ever Gauzy](https://github.com/ever-co/ever-gauzy) - Open-source ERP/CRM: projects, HR, billing, inventory; a single platform for business.
+- [Fider](https://www.fider.io/) - Self-hosted feedback and feature-request board where customers vote on your roadmap instead of a Canny-style SaaS.
 - [Formspree](https://formspree.io/) - Formspree is a form backend, API, and email service for HTML & JavaScript forms. It's the simplest way to embed custom forms on your static website.
+- [Frappe CRM](https://frappe.io/crm) - Self-hostable Frappe CRM for leads, deals and contacts with unlimited users, Kanban boards and call/WhatsApp integrations.
+- [Frappe Helpdesk](https://frappe.io/helpdesk) - Frappe's open-source support ticketing with SLAs, assignment rules and a knowledge base; free to self-host, no per-agent fees.
+- [FreeScout](https://freescout.net/) - Self-hosted help desk with shared inboxes and unlimited agents on PHP/Laravel; no per-seat pricing like Zendesk.
+- [GLPI](https://www.glpi-project.org/en/) - Self-hostable ITSM suite for helpdesk tickets, IT asset inventory, CMDB and service-level agreements.
 - [GoHighLevel](https://www.gohighlevel.com/) - All-in-one sales and marketing platform that agencies can white-label and resell to clients.
 - [Gr8r Studio](https://github.com/gr8rstudio/gr8r-studio) - Self-hosted project management workspace: dashboard, inbox, tasks, projects with board/list/table/calendar/timeline, members, teams; plain JS + Vite; license not stated.
+- [Horilla](https://www.horilla.com/) - Self-hosted Django HRMS covering recruiting, onboarding, attendance, payroll, leave and performance reviews.
+- [Hrms](https://frappe.io/hr) - Frappe HR: self-hosted HR and payroll covering hiring, onboarding, attendance, leave, expenses and reviews.
 - [HubSpot](https://www.hubspot.com/) - Customer platform combining CRM with marketing, sales and support hubs, automation and reporting in one suite with a free tier.
+- [Huly](https://huly.io/) - Self-hostable all-in-one project platform (Linear-style) from the hcengineering team; code no longer actively maintained.
+- [InvenTree](https://docs.inventree.org/en/stable/) - Self-hosted inventory system for parts, stock levels, suppliers and production builds, with web UI and mobile app.
+- [iTop](https://combodo.com/features/) - Self-hosted ITSM: helpdesk tickets, IT asset CMDB and SLA automation on your own server.
+- [Kaneo](https://kaneo.app/) - Self-hosted project tool for backlogs, kanban boards and GitHub issues, built for teams that want less overhead.
+- [Laravel Crm](https://krayincrm.com/) - Self-hosted Laravel CRM for leads, customers and sales pipelines with no per-seat pricing, aimed at teams leaving HubSpot.
 - [LobbyStack](https://github.com/lobbystack/lobbystack) - Open-source AI receptionist software for handling phone calls, texts, and appointment booking.
+- [Mailtrack - Email Tracker for Gmail](https://mailsuite.com/en) - Chrome extension for Gmail: email open tracking with per-recipient alerts, open-spike and revival alerts, and follow-up reminders sent from your own Gmail account.
+- [Monica](https://monicahq.com/en/) - Self-hosted personal CRM (PRM) for friends and family: contacts, notes, activities, reminders and belongings; AGPL-3.0.
 - [Odoo](https://www.odoo.com) - Open-source ERP suite with CRM, sales, accounting, inventory and an XML-RPC/JSON-RPC API.
+- [Ordi](https://ordi.one/) - All-in-one ops app for small agencies: projects, CRM, time tracking, invoicing and knowledge base on Postgres, AGPL-3.0 self-hosted.
+- [osTicket](https://osticket.com/) - Support ticketing system collecting requests from email, web forms and phone, free to self-host with no per-seat fees.
+- [OTOBO](https://github.com/RotherOSS/otobo) - Self-hosted ITSM and helpdesk ticketing platform for service requests and customer support, the open-source continuation of OTRS.
+- [Papermark](https://www.papermark.com/) - Open-source DocSend alternative for secure document sharing and data rooms with per-viewer analytics, branding and permissions.
 - [Plane](https://plane.so) - Open-source project and issue tracker with cycles, modules and a self-hosted option.
+- [Request Tracker](https://requesttracker.com/request-tracker/) - Request Tracker is an enterprise-grade open-source ticketing system for support requests and approvals, built around email workflows and self-hosting.
 - [Salesforce Developer Edition](https://developer.salesforce.com/signup) - Free Salesforce developer environment for building and testing CRM apps with sample data and APIs.
 - [SignuDoc](https://github.com/NYLLON-SOFTWARE/signudoc) - Open-source e-signature platform you deploy to your own Vercel account: upload PDFs, place fields, send signing links, keep sealed copies with audit certificates.
+- [Snipe It](https://snipeitapp.com/) - Self-hosted IT asset, software license and consumables manager, AGPL-licensed and in active development for over a decade.
+- [SuiteCRM](https://suitecrm.com/) - AGPL-3.0 CRM for pipelines, leads, quotes and service cases, self-hosted on a standard LAMP stack; Salesforce alternative.
 - [Tally](https://tally.so/) - The simplest way to create beautiful, professional forms in seconds. Unlimited forms, unlimited submissions, forever free. Just start typing - no coding needed.
 - [Twenty](https://twenty.com/) - Open-source CRM for modern teams with a customizable data model, layouts, automations, permissions, workflow engine and AI chat assistant, extendable with code. Self-hostable or hosted.
+- [UVdesk](https://www.uvdesk.com/en/) - Manage customer support tickets across email, storefronts, and marketplaces with a PHP/Symfony helpdesk you can self-host.
+- [Zammad](https://zammad.org/) - Web-based open-source helpdesk for tickets from email, chat, phone and social channels, self-hosted on your own server.
+- [Znuny](https://github.com/znuny/Znuny) - Free open-source web ticketing and IT service desk for customer service and help-desk work, built as a community fork of OTRS.
 ↑ [back to top](#)
 
 ## Crypto & Wallets
@@ -48,13 +79,17 @@
 - [Arkham](https://arkm.com) - On-chain intelligence platform that de-anonymises wallets with entity labels and tracks flows of funds, exchanges and whales.
 - [Artemis Analytics](https://www.artemis.xyz/) - Crypto fundamentals data platform: on-chain activity, fees, revenue and usage metrics for chains, apps and stablecoins.
 - [Axiom](https://axiom.trade) - Solana trading terminal with fast execution, wallet and social tracking, new token feeds and on-chain analytics.
+- [Base](https://www.base.org) - Coinbase-built Ethereum L2 blockchain for global finance with sub-second, low-cost stablecoin payments and settlement.
+- [Binance Agentic Wallet](https://www.binance.com/en/agentic-wallet) - Keyless MPC wallet for AI agents under a Binance account: agents swap, transfer and trade onchain only within user-set limits and rules.
 - [Bisq](https://bisq.network/) - Decentralized bitcoin exchange: open-source desktop app to buy and sell BTC for fiat or altcoins peer-to-peer, no central server and no KYC.
 - [Blockscout](https://www.blockscout.com) - Open-source multichain block explorer: search transactions, addresses, tokens and verified contracts on many EVM chains.
 - [Checkonchain](https://www.checkonchain.com) - Bitcoin on-chain market analysis with free charts on realised cap, supply in profit and cycle metrics plus paid research.
 - [Coinank](https://coinank.com) - Crypto derivatives data: liquidation heatmaps, open interest, funding rates, long/short ratios and order flow across exchanges.
+- [Coinbase](https://www.coinbase.com) - Major crypto platform for buying, selling and storing cryptocurrency, with CDP wallets and x402 agent payments.
 - [CoinGecko](https://www.coingecko.com/) - Independent crypto data aggregator: prices, market caps, exchanges, derivatives and a free public API.
 - [Coinglass](https://www.coinglass.com) - Market data terminal for crypto and derivatives: liquidations, open interest, funding rates, ETF flows and exchange reserves.
 - [CoinMarketCap](https://coinmarketcap.com) - Crypto price tracker with market capitalisation rankings, historical charts, supply data and coin listings.
+- [Crossmint](https://www.crossmint.com/) - Stablecoin platform and APIs for wallets, payments, onramps and virtual accounts, including scoped agent wallets for x402 and MPP spending.
 - [CryptoQuant](https://cryptoquant.com/) - On-chain and exchange data platform: miner flows, exchange reserves, stablecoin and derivatives metrics for market analysis.
 - [DeBank](https://debank.com/) - Portfolio tracker for Ethereum and EVM chains: DeFi positions, token balances, transaction history and wallet comparisons.
 - [DeFiLlama](https://defillama.com/) - DeFi analytics dashboard: TVL by protocol and chain, yields, stablecoins, fees and open API for all metrics.
@@ -64,6 +99,7 @@
 - [Etherscan](https://etherscan.io) - Ethereum block explorer: search addresses, transactions, tokens and contracts, read and verify smart contract source.
 - [Etherscan API](https://docs.etherscan.io) - Official Etherscan API for Ethereum accounts, transactions, logs, contracts and token data.
 - [Exodus](https://www.exodus.com/) - Self-custodial cryptocurrency wallet for sending, swapping and managing crypto assets
+- [Fireblocks](https://www.fireblocks.com/products/agentic-payments) - Enterprise digital asset platform with an Agentic Payments Suite and hosted x402 facilitator settling via Vaults.
 - [Foundry](https://getfoundry.sh) - Rust toolkit for Ethereum development: compile, test, fuzz, debug and deploy with Forge and Anvil.
 - [Glassnode](https://glassnode.com/) - Institutional on-chain analytics: exchange flows, holder cohorts, market indicators and research dashboards for digital assets.
 - [Haveno](https://haveno.exchange/) - Decentralized peer-to-peer exchange built on Monero and Tor for private trading without KYC or a central operator.
@@ -79,14 +115,17 @@
 - [Messari](https://messari.io/) - Crypto research platform with project reports, AI news summaries, live prices, token unlock schedules and fundraising data.
 - [MetaSuites](https://www.metasuites.io) - Browser extension that adds on-chain intelligence to block explorers and X, showing wallet labels and fund flows.
 - [Monero](https://www.getmonero.org/) - Private untraceable cryptocurrency: ring signatures, stealth addresses and confidential amounts make payments and balances unlinkable by default.
+- [MoonPay Agents](https://www.moonpay.com/agents) - MoonAgents gives AI agents a non-custodial wallet, virtual account and zero-fee stablecoin onramps via MoonPay CLI, app and MCP skills.
 - [Nansen](https://nansen.ai/) - On-chain intelligence with 500M+ labelled wallets: tracks smart money flows, token analytics and portfolio activity with AI.
 - [Orion Terminal](https://screener.orionterminal.com) - Real-time perpetual futures screener for Binance and Hyperliquid with open interest, funding rates and price change filters.
 - [PancakeSwap](https://pancake.xyz/) - All-in-one multichain DEX: swap, earn yield, provide liquidity and trade perps across several chains from one interface.
 - [Phantom](https://phantom.com) - Self-custodial multichain wallet for Solana, Ethereum and Bitcoin with swaps, staking and NFT support in browser and mobile.
+- [Privy](https://www.privy.io/) - Embedded wallet infrastructure to build wallets, hold crypto and move stablecoins, with programmable agent wallets and spending policies.
 - [QuickNode](https://www.quicknode.com) - Blockchain infrastructure with multi-chain RPC endpoints, streams and marketplace add-ons.
 - [Revoke.cash](https://revoke.cash) - Checks and revokes token approvals and permissions granted to DeFi contracts across many chains, protecting a wallet.
 - [RWA.xyz](https://app.rwa.xyz) - Analytics for tokenised real-world assets: tracked treasuries, private credit, funds and their on-chain supply and yields.
 - [Santiment](https://santiment.net/) - Crypto behavioural analytics: on-chain metrics, social data and market signals for data-driven research and trading decisions.
+- [Solana](https://solana.com) - High-performance blockchain network for low-cost, near-instant payments, stablecoins and x402 agent-to-service payments.
 - [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) - Connects AI agents to Solana protocols for swaps, transfers, token launches, NFTs and DeFi actions.
 - [Tenderly](https://docs.tenderly.co) - Ethereum developer platform for simulation, debugging, gas profiling and transaction monitoring.
 - [The Graph](https://thegraph.com) - Indexing protocol and hosted service for querying blockchain data through GraphQL subgraphs.
@@ -100,10 +139,13 @@
 ## Jobs
 - [CareerBuilder](https://www.careerbuilder.com) - Job board and career site; job postings and applications, web.
 - [Contra](https://contra.com) - Professional network for independent work; freelance hiring platform.
+- [Cover Me](https://www.cover-me.dev) - Generate ATS-tailored resumes and cover letters from any job posting with a match score, using your own API key.
 - [Dice](https://dice.com) - Tech-focused job board with IT and engineering openings, salary estimates and career resources.
 - [Fiverr](https://www.fiverr.com) - Freelance services marketplace; fixed-price gigs, web platform.
 - [Forage](https://forage.com/) - Forage: free virtual job simulations from companies like BCG, Goldman Sachs, Tata, Siemens and Bloomberg, each finishing with a certificate for your CV.
+- [Freehire](https://freehire.me/) - Search engine indexing 3.3M+ tech job postings from company ATS platforms, deduplicated and tagged by stack and seniority.
 - [Glassdoor](https://www.glassdoor.com) - Employer reviews and job listings; salaries and interviews, web.
+- [Huntr - Job Search Tracker & Autofill](https://huntr.co) - Chrome extension: Huntr collects, tracks and manages job applications from across the web with notes, dates and tasks, and autofills application forms in one click.
 - [Indeed](https://www.indeed.com) - Job search aggregator; employer and candidate job postings, web.
 - [Jooble](https://jooble.org) - Job search engine that aggregates postings from thousands of sites by title, location and salary.
 - [LinkedIn Jobs](https://www.linkedin.com/jobs) - Professional job board; job postings and applications via LinkedIn.
@@ -121,31 +163,46 @@
 ↑ [back to top](#)
 
 ## Marketing & SEO
+- [Ad Library Cloud](https://chromewebstore.google.com/detail/ad-library-cloud/mmehdbhpbgoegockemckbpjeoflflobc) - Chrome extension: save and download Facebook Ad Library ads and creatives in HD from the feed, view impression counts and autoscroll the feed.
 - [Ahrefs](https://ahrefs.com/) - SEO platform on own web index: Site/Keywords Explorer, Rank Tracker, Site Audit, Content Explorer, Brand Radar for AI-chatbot visibility. Free tools + AI Visibility Checker; core paid.
 - [AI Copywriter](https://github.com/mikiarlo3/ai-copywriter) - An AI copywriter that uses real copywriting techniques and marketing knowledge rather than just generating text; it writes in a lively human tone.
 - [AI Lead Generation Agent](https://github.com/GURPREETKAURJETHRA/AI-Lead-Generation-Agent) - AI lead generation agent: finding potential customers, enrichment, nurturing — sales automation.
+- [AiToEarn](https://aitoearn.ai/en) - Cross-platform publishing and creator-monetization automation for Douyin, Xiaohongshu, TikTok, YouTube, Instagram and more.
 - [Alexandria Growth Teardown](https://alexandria.firecrawl.dev/go/growth-teardown) - Firecrawl Alexandria teardown that reverse-engineers how a company grew: the traffic, search, ads and funding moves behind each jump, readable inside ChatGPT or Claude.
+- [Altorank](https://altorank.co/) - SEO content workspace: keyword research, AI-drafted articles and a human-approval gate before publishing; Surfer/Frase alternative.
 - [AnswerThePublic](https://answerthepublic.com/en) - Keyword/content ideas (NP Digital): enter topic/URL to questions/phrases people search on Google/YouTube/Amazon/ChatGPT. Trend monitoring, AI dashboard; free start, paid for more.
 - [Aura++](https://auraplusplus.com/) - one-click product launch platform; get featured, badges, backlinks; for makers; free and paid; launch blog post
 - [Awesome Lead Generation](https://github.com/dariubs/awesome-lead-generation) - Collection of lead generation tools and strategies: scrapers, email search, data enrichment.
 - [Awesome Open-Source SEO](https://github.com/ZensInk/awesome-open-source-seo) - Curated list: only open-source self-hostable SEO tools (crawlers, audits, rank trackers, analytics, GEO/llms.txt, agent skills); badges auto-refreshed monthly; CC0.
+- [Backlinko SEO Checker](https://backlinko.com/tools/seo-checker) - Free online SEO checker: enter any URL to get an SEO score with on-page issues, speed data and fix recommendations, no extension needed.
 - [Beehiiv](https://www.beehiiv.com/) - Newsletter platform for creators and publishers: grow, publish and monetise an audience with referrals, ads and paid subscriptions.
 - [BetaList](https://betalist.com/) - upcoming startups directory; early access to tomorrow's startups; for founders; free discovery; email newsletter
 - [Better Launch](https://betterlaunch.co/) - post your product and get discovered; for builders and founders; free; community of early adopters
+- [Bitly | Short links and QR Codes](https://bitly.com) - Chrome extension: create short bit.ly links and QR codes from any page with one click, customize the link, and copy it ready to share.
 - [Buffer MCP](https://mcp.buffer.com/mcp) - Official Buffer MCP: drafts/schedules posts to 10 channels (FB, IG, TikTok, YouTube, LinkedIn, X, etc.); free plan 3 channels, OAuth, no API key; official.
+- [Caldrin Search OSS](https://caldrin.co/search) - Track keyword rankings and AI-answer citations from your own Cloudflare account, with audits and drafting tools.
 - [Clarity](https://clarity.microsoft.com/) - Microsoft Clarity free web analytics: session recordings, heatmaps, AI summaries and chat, AI visibility tracking, brand agents; MCP server and browser extension; GDPR/CCPA ready, free forever.
 - [Claude Ads](https://github.com/AgriciDaniel/claude-ads) - Paid-media operations skill for Claude Code across 12 ad platforms: Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat and X.
 - [Claude SEO](https://github.com/AgriciDaniel/claude-seo) - Universal SEO skill for Claude Code: 26 sub-skills and 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness, backlinks and local SEO.
+- [CodoSEO](https://codoseo.com) - Daily SEO and AI-bot-access monitoring for your site with email alerts and ready-to-forward fix suggestions.
 - [ConfettiSaaS](https://confettisaas.com/) - SaaS directory for founders; submit product for visibility and backlinks; for founders; free listing; backlinks
 - [DarkUGC](https://darkugc.com) - Free research library of viral short-form UGC videos for app marketing: 15000+ videos from 400+ brands with creator, views, format and engagement data, benchmarks and creator brief builder.
 - [Distribb](https://distribb.io/) - Distribb: AI SEO platform that writes and publishes articles and builds contextual backlinks via a business network; paid SaaS with free trial.
 - [DittoFeed](https://github.com/dittofeed/dittofeed) - An open-source alternative to Braze: customer engagement, push, email, funnel automation.
+- [Dub](https://dub.co/) - Short-link platform that tracks conversions from click to sale and runs affiliate programs; self-hostable instead of Bitly.
+- [Elmo](https://www.elmohq.com/) - Track how your brand shows up in ChatGPT, Gemini and Perplexity answers; self-host free or use the cloud plan, MIT licensed.
 - [Explee](https://explee.com) - AI outbound agent that finds clients around the clock: researches your market, finds high-intent leads, writes personalized emails, handles follow-ups and books demos; paid with free credits.
 - [Exploding Topics](https://explodingtopics.com/) - Trend discovery (Semrush): spots topics/products pre-mainstream via search/social/forum/e-com + human curators. Free SEO/keyword tools; trend DBs/products on paid plans with 7-day trial.
+- [Formbricks](https://formbricks.com/) - In-product surveys, NPS and user research on your own infrastructure; AGPL-licensed experience-data platform.
+- [FounderData](https://founderdata.app/) - Open-source analytics on your own Cloudflare account that ties each sale to the visit, payment and source that produced it.
 - [FoundrList](https://foundrlist.com/) - social network for founders and startup builders; list your SaaS and discover launches; for founders; free
 - [GEO Optimizer](https://github.com/Auriti-Labs/geo-optimizer-skill) - software to get AI to surface your sites in response to queries
 - [Google Keyword Planner](https://business.google.com/en-all/ad-tools/keyword-planner/) - Free keyword research tool inside Google Ads: related keyword ideas, search volume and its trend, bid estimates and click/impression forecasts. Requires a Google Ads account with at least one campaign, in Expert Mode.
 - [Google Trends](https://trends.google.com/trends/) - Free Google tool for exploring search interest in terms and topics by time, region and popularity, with a Trending Now view of what people searched for in the last 24 hours.
+- [Hermoso](https://hermoso.ai/) - AI marketing automation from ChatGPT or Claude: ads, posting to 18 channels, campaigns on 14+ ad platforms and DM replies.
+- [HTML Editor for Gmail by cloudHQ](https://www.html-editor-for-email.com) - Chrome extension for Gmail: split-screen HTML editor - code custom HTML email with tables, buttons and images directly in Gmail compose.
+- [Instance](https://github.com/Instance-sale/instance) - Self-hosted Instagram sales-funnel automation with a contact manager that keeps every lead in your own database.
+- [Keywords Everywhere - Keyword Tool](https://keywordseverywhere.com) - Chrome extension: shows keyword search volume, CPC and competition on Google, YouTube and Amazon, plus website traffic, top keywords, Moz link metrics and SERP tech-stack data.
 - [Kit](https://kit.com/) - Email marketing for creators, formerly ConvertKit: visual automations, landing pages, commerce and newsletter growth tools.
 - [Launch Llama](https://tools.launchllama.co/) - free startup launch platform; submit and promote your startup; for founders; permanent free listing; backlinks
 - [LeadHunt](https://leadhunt.info/) - Business lead generation platform with verified contact data, CRM, pipelines and voice agents; connect your own API keys.
@@ -153,38 +210,56 @@
 - [Mailchimp](https://mailchimp.com/) - Email marketing and automation platform: campaigns, segmentation, journeys and CRM features driven by customer behaviour data.
 - [Marketing for Founders](https://github.com/EdoStra/Marketing-for-Founders) - Curated link list for getting the first 10/100/1000 users: launch sites, SEO, AEO/GEO, Reddit, cold outreach, email, pricing, landing pages, validation. CC-BY-SA-4.0.
 - [Matomo](https://matomo.org/) - Open-source web analytics — a private replacement for Google Analytics: visits, goals, funnels, self-host.
+- [Mautic](https://mautic.org/) - Self-hosted marketing automation platform for email campaigns, lead scoring and customer journeys, with contact data under your control.
 - [Microlaunch](https://microlaunch.net/) - launch platform for makers and startups; launch, get feedback, make first sales; for makers; free and paid
+- [Minilytics](https://minilytics.app/) - Self-hosted revenue-first web analytics that follows visitors from first click to payment; runs on the Cloudflare free tier.
 - [Nick Launches](https://nicklaunches.com/) - build and launch AI products faster; tutorials, AI tool reviews, launch strategies; for developers; free
 - [Okara](https://okara.ai/) - AI chief marketing officer service: SEO, Reddit engagement and content writing agents producing actionable marketing insights and opportunities around the clock; commercial SaaS.
+- [OneGlanse](https://oneglanse.com/) - Open-source AI visibility tracker: monitor how ChatGPT, Perplexity, Gemini and Google AI mention your brand; self-hostable.
+- [Open Feed Sorter](https://andreadorizza.github.io/open-feed-sorter/) - Free MIT Chrome extension that sorts Instagram/TikTok profiles by views, likes or outlier score, with CSV/Excel export.
+- [OpenClix](https://openclix.ai/) - Open-source local-first mobile retention automation: agent-driven workflows to re-engage app users.
 - [OpenOutreach](https://github.com/eracle/OpenOutreach) - Self-hosted open-source AI agent for B2B lead generation: describe your product, it finds matching people and writes emails from your mailbox.
+- [Openpost](https://openpo.st/) - Social media manager to create, edit and schedule posts across 20+ platforms, with media editors, automations and a unified inbox; self-hostable.
 - [OpenReply](https://github.com/diwenne/openreply) - AI reply assistant: generates replies to reviews/comments/emails.
 - [OpenSEO](https://openseo.so/) - An open-source SEO platform: site audit and analytics, self-host.
+- [Paperboy](https://paperboyseo.com/) - SEO article generator that reads Search Console data, researches live sources and fact-checks drafts before publishing.
 - [PeerPush](https://peerpush.net/) - product discovery platform for people and AI; structured product data; for builders; free; AI discoverability
 - [Postiz](https://github.com/gitroomhq/postiz-app) - Open-source social media scheduler: post scheduling, analytics, all platforms, self-host.
 - [Quora](https://www.quora.com/) - Question-and-answer platform where people ask and answer questions on any topic; useful for audience and question research, content ideas and community answers.
 - [RankInPublic](https://rankinpublic.xyz/) - launch SaaS in weekly tournaments; get backlinks, traffic, votes; for SaaS founders; free and paid
 - [Redboost](https://redboost.com.ua/ru/) - Service that boosts likes, followers, views and reactions on Instagram, TikTok, Telegram and YouTube with tiered pricing.
+- [Redirect Path](https://chromewebstore.google.com/detail/redirect-path/aomidfkchockcldhbkggjokdkkebmdll) - Chrome extension: HTTP header and redirect checker for SEO that flags 301/302/404/500 and client-side redirects and shows server headers and IP.
 - [SaaSCity](https://saascity.io/) - SaaS directory and launch platform on a live map; browse and vote SaaS and AI tools; for founders; free
 - [SaaSHub](https://saashub.com/) - software alternatives and startups directory; compare SaaS products; for buyers and founders; free listing
 - [ScrollLaunch](https://scrolllaunch.com/) - Product Hunt alternative for indie makers; weekly launches and dofollow pages; for indie makers; free; backlinks
 - [Semrush](https://www.semrush.com/) - Digital marketing suite (SEO/AI search): keyword research, backlinks, rank tracking, site audits, traffic/competitor analysis, content, local, ads. Free checkers; full platform paid with 7-day trial.
+- [Senlo](https://senlo.io/) - Open-source customer engagement platform for lifecycle and transactional email and SMS through your own providers, with visual editor and automations. AGPL-3.0.
 - [SEO Machine](https://github.com/TheCraigHewitt/seomachine) - Claude Code workspace for long-form SEO content: research/write/optimize commands, specialized agents, 26 marketing skills, GA4/GSC/DataForSEO integrations; Python, Docker; MIT.
+- [SEO META in 1 CLICK](https://seo-extension.com) - Chrome extension: displays all meta tags and key SEO data of a page - title, description, canonical, robots, headings, links, images, Open Graph and Twitter cards.
 - [SEOnaut](https://github.com/StJudeWasHere/seonaut) - Self-hosted SEO site auditor: crawls a site, reports issues by severity (broken links, redirects, meta tags, headings); Go + MySQL, Docker deployment, ECharts dashboard; MIT.
+- [SEOquake: On-Page SEO Checker Extension](https://chromewebstore.google.com/detail/seoquake-on-page-seo-chec/akdgnmcogleenhbclghghlkkdndkjdjc) - Chrome extension: free on-page SEO checker with page audit, SERP overlay with Semrush metrics, link and keyword analysis and a toolbar with traffic and backlink data.
 - [SerpBear](https://github.com/towfiqi/serpbear) - Self-hosted SEO rank tracker: unlimited keywords and domains, position tracking via proxies or SERP APIs, email alerts, REST API, Google Search Console/Ads integration; Node.js, Docker; MIT.
 - [Shipybara](https://shipybara.com/) - discover and upvote best tech products; daily launches; for product hunters; free
 - [SideProjectors](https://sideprojectors.com/) - marketplace to buy and sell side projects; for developers; free listing
+- [Similarweb - Website Traffic, AI Traffic & SEO Checker](https://www.similarweb.com) - Chrome extension: instant website analysis with traffic stats, AI-chatbot traffic insights, top keywords, traffic sources and SEO metrics for any site.
 - [Skool](https://www.skool.com/) - Community platform to discover or create free and paid communities and courses.
 - [Slashdot](https://slashdot.org/) - tech news and B2B software reviews; news for nerds; for tech professionals; free; user submissions
 - [Social Blade](https://socialblade.com/) - Creator stats for 168M channels on YouTube/TikTok/Twitch/IG/FB: daily growth, rankings, comparison, earnings calculator. Paid adds longer history/report cards; Business API available.
 - [SoPilot](https://sopilot.net/) - Web service: X (Twitter) marketing growth system; tracks rising creators, topics and breakout posts, AI-assisted content creation, engagement and publishing; SaaS, free tier.
+- [Sort Feed - Sort, Download & Transcribe. Works on Instagram, TikTok +2 more](https://sortfeed.com) - Chrome extension: sort Instagram, TikTok, Facebook and YouTube posts by views, likes or outliers; bulk download, transcribe and export to Sheets.
 - [Startup Fame](https://startupfa.me/) - reviewed startup directory with do-follow backlinks; free Verified badge or premium placement; for startups; backlinks
 - [StartupBase](https://startupbase.io/) - launch and discover new products daily; for founders; free listing
 - [TikTok Business MCP](https://business-api.tiktok.com) - Official TikTok for Business MCP: organic video/photo posting to owned accounts via official API; free to connect; TikTok OAuth; official.
+- [TikTok Downloader, Sort & Analytics | KOLSprite](https://www.kolsprite.com) - Chrome extension: TikTok analytics workspace in TikTok pages - analyze creators, sort videos, download assets, read comment insights and export data.
+- [TiktokAutoUploader](https://github.com/makiisthenes/tiktokautouploader) - CLI/Python/TypeScript/Go tool that auto-edits videos and uploads/schedules them to TikTok via the web upload API, multi-account.
 - [Tiny Startups](https://tinystartups.com/) - pay-what-you-want startup launch platform and directory; for founders; paid ranking; do-follow backlinks
 - [TinyLaunch](https://tinylaunch.com/) - product launch platform with high-authority backlinks and badges; for makers; free and paid
 - [treg](https://treg.to/aeo) - Open-source AEO toolkit: keyword ideas, volume, SERP and People Also Ask mining so products get cited in AI answers; Seranking+DataForSEO; repo superdesigndev/treg; Apache-2.0 plus addendum.
 - [Upload-Post MCP](https://mcp.upload-post.com) - One prompt to post to 22 platforms incl. Telegram, WordPress; holds OAuths; free tier 10 uploads/mo, 2 profiles; paid $24-438/mo; active.
 - [vidIQ](https://vidiq.com/) - AI service for growing YouTube channels (and Instagram): video ideas, title, tag and thumbnail optimization, analytics and coaching, plus a browser extension. Free plan with paid tiers.
+- [Viewstats - YouTube video & channel analytics](https://viewstats.com) - Chrome extension: YouTube video and channel analytics while browsing YouTube - views over time, rankings versus a creator's recent uploads and more.
+- [Virling](https://virling.com/) - Track revenue per marketing channel with a single Rust binary; ties each Stripe, Paddle, or Polar payment to the visit that brought it.
+- [Warmbly](https://warmbly.com/) - Run cold email campaigns from your own mailboxes, with automatic warmup, a unified inbox, and a built-in CRM. Apache-2.0; self-host or use the cloud.
 - [What Launched Today](https://whatlaunched.today/) - product launch directory; daily startup launches from stealth to established; for makers; free submission; Product Hunt alternative
 - [X MCP](https://github.com/xdevplatform/xMCP) - Official X (Twitter) MCP: read/search + posting; free tier ~500 posts/mo write, Basic $200/mo; X developer account; official.
 - [XOutlier](https://xoutlier.com) - Chrome extension for X (Twitter) research: ranks top organic outlier posts on a profile over 180/365 days, filters boosted ads, exports to AI/CSV/JSON; local.
@@ -193,29 +268,57 @@
 
 ## Payments
 - [Adyen](https://www.adyen.com) - Enterprise payment platform: online and in-person payments, risk checks and unified reporting APIs.
+- [Agentic Market](https://agentic.market/) - Coinbase public directory and marketplace for discovering x402 services, with live pricing, volume data and MCP access for agents.
+- [Billing SDK](https://billingsdk.com/) - React components for pricing tables, usage meters and subscription UI in TypeScript/Tailwind; GPL-3.0.
+- [Btcpayserver](https://btcpayserver.org) - Self-hosted Bitcoin payments processor that pays out directly to your wallet with no fees or intermediaries.
 - [Chargebee](https://www.chargebee.com) - Subscription billing and revenue management platform with a REST API for plans, invoices and payments.
 - [CryptoTerminal POS](https://github.com/samotari/crypto-terminal) - Open-source point-of-sale terminal that lets merchants accept in-person cryptocurrency payments, self-hosted and AGPL licensed.
+- [Dexter](https://dexter.cash/facilitator) - Free public x402 facilitator verifying and settling agent API payments across Solana and ten EVM networks, no fee.
+- [documenso](https://documenso.com/) - Open-source DocuSign alternative for electronic signatures with template workflows and full self-hosting, no per-envelope fees.
+- [DocuSeal](https://www.docuseal.com/) - Document signing and PDF form platform with REST API and embeddable signing flows; self-hosted AGPL-3.0, no per-envelope fees.
+- [Firefly III](https://github.com/firefly-iii/firefly-iii) - Self-hosted personal-finance manager with double-entry bookkeeping, rules, recurring transactions and a full REST API.
 - [Flexprice](https://flexprice.io/) - Open-source billing infrastructure for AI/SaaS: usage-based, credits, real-time entitlements, invoices. Stripe integrations, on-prem.
 - [Flutterwave](https://flutterwave.com) - African payments platform with APIs for collections, payouts, cards and mobile money.
+- [FlyBudget](https://github.com/dtymoszenko/flybudget) - Personal budgeting app with zero-based budgeting and bank sync, no subscription; local-first on desktop or self-hosted.
+- [Frappe Books](https://frappe.io/books) - Free open-source accounting app for freelancers and small businesses: invoices, expenses and double-entry books, stored locally.
 - [GoCardless](https://gocardless.com) - Bank payment platform for direct debit and open banking collection with a REST API.
+- [invoiceninja](https://invoiceninja.com/) - Self-hosted invoicing app (Laravel) for invoices, quotes, expenses and billable time, with client portal and payment gateways.
+- [InvoiceShelf](https://invoiceshelf.com/) - Self-hosted invoicing app with expenses and client portals, and no per-seat fees.
 - [Lago](https://www.getlago.com) - Open-source usage-based billing engine for metering events, invoices and hybrid pricing.
 - [Lemon Squeezy](https://www.lemonsqueezy.com) - Merchant of record for digital products: checkout, subscriptions, license keys and tax handling.
+- [Mastercard Agent Pay](https://www.mastercard.com/us/en/business/artificial-intelligence/mastercard-agent-pay.html) - Mastercard Agent Pay lets registered AI agents transact for users with governed network tokens and verified user intent.
 - [Mollie](https://www.mollie.com) - European payment service provider with a REST API for cards, wallets and local payment methods.
+- [MPPscan](https://www.mppscan.com/) - Machine Payments Protocol explorer on Tempo: track agent micropayments, servers and volume, and register MPP endpoints for discovery.
+- [Nevermined](https://nevermined.ai) - Payments infrastructure for AI agents: x402 and MPP facilitator with programmable credits, delegation and metering.
 - [Paddle](https://www.paddle.com) - Merchant of record for software: payments, subscriptions, invoicing and tax compliance with an API.
+- [PayAI](https://payai.network) - x402 facilitator that verifies and settles stablecoin payments from AI agents and apps across Solana and EVM networks.
+- [PayAPI Market](https://payapi.market/) - x402 and MPP marketplace where AI agents discover APIs via MCP and pay per call in USDC, with no API keys, accounts or subscriptions.
+- [Paymenter](https://paymenter.org/) - Self-hosted hosting billing and client management webshop on PHP 8.3/Laravel, MIT-licensed, in the WHMCS/Blesta class.
 - [PayPal](https://www.paypal.com) - Online payment service for sending money and accepting payments on websites and apps.
 - [PayPal Developer](https://developer.paypal.com) - PayPal developer portal: Orders, Subscriptions and Payouts REST APIs, SDKs and sandbox.
 - [Paystack](https://paystack.com) - African payments API for cards, transfers, subscriptions and virtual accounts.
 - [Plaid](https://plaid.com) - Bank data API for account linking, balances, transactions and identity verification.
+- [Polar (polar.sh)](https://polar.sh/) - Open-source merchant of record selling subscriptions and usage-based billing for AI products, handling global taxes and fraud.
 - [Razorpay](https://razorpay.com) - Indian payments platform with APIs for payments, subscriptions, payouts and route.
 - [Recurly](https://recurly.com) - Subscription management and recurring billing platform with a REST API and hosted pages.
 - [Revolut](https://www.revolut.com) - Digital banking app with multi-currency accounts, cards, transfers, trading and budgeting tools.
+- [SlowBooks-Pro-2026](https://www.slowbookspro.com/) - Offline double-entry bookkeeping with US payroll, invoicing and inventory; no cloud account, runs on Windows, Mac and Linux.
 - [Square Developers](https://developer.squareup.com) - Square developer platform: Payments, Orders, Catalog and Terminal APIs with SDKs and sandbox.
 - [Stripe](https://stripe.com) - Payment platform for internet businesses: accept payments, manage subscriptions, billing, invoicing and payouts.
+- [Sure](https://sure.am/) - Self-hosted personal finance app for tracking money, investments and budgets with AI-assisted insights; Monarch/YNAB alternative.
+- [Tab](https://tabit.in/) - Self-hosted Splitwise alternative for shared expenses with multi-currency support and recurring bills; free with no daily cap.
+- [thirdweb](https://thirdweb.com/x402) - Web3 developer platform whose x402 facilitator and Nexus let APIs charge AI agents per request in any token.
+- [Visa Intelligent Commerce](https://www.visa.com/en-us/solutions/intelligent-commerce) - Visa Intelligent Commerce lets trusted AI agents buy on behalf of consumers with tokenized credentials and purchase mandates.
+- [Well](https://wellapp.ai/) - Open-source infrastructure that retrieves invoices and receipts from email and routes financial documents into your FinOps stack, replacing manual collection for accounting.
 - [Wise](https://wise.com) - International money transfer and multi-currency account service with transparent low fees.
+- [x402scan](https://www.x402scan.com/) - x402 ecosystem explorer: track transactions, sellers and facilitators, and discover paid APIs agents can buy per call in USDC.
+- [ZeroClick](https://zeroclick.ai/) - Storefront gateway that turns any API into an agent-purchasable service with x402 and MPP payments, machine-readable listings and analytics.
+- [Zoneless](https://zoneless.com/) - Self-hosted open-source stablecoin payments platform with checkout, subscriptions and Stripe-like APIs for marketplace payouts.
 ↑ [back to top](#)
 
 ## Real Estate
 - [AtHome Japan](https://www.athome.co.jp/) - Japanese real estate portal: rental and purchase listings, market prices and agency search across Japan.
+- [BrokerOS](https://www.trybrokeros.com) - Self-hosted real estate CRM for leads, broker networks and property listings, with AI calling and mobile apps.
 - [Cian](https://www.cian.ru) - Russian real estate listings; apartments for sale and rent, web.
 - [HousingAnywhere](https://housinganywhere.com) - Rental platform for students and expats with mid-term housing listings across European cities.
 - [Idealista](https://www.idealista.com) - Real estate portal for Spain and Southern Europe; sales and rentals, web.
@@ -226,14 +329,36 @@
 ↑ [back to top](#)
 
 ## Shops
+- [Add to MyRegistry.com Button](https://www.myregistry.com/us/en) - Chrome extension: add items from any store to one universal gift registry and get notifications about registry activity and gifts purchased.
+- [AiPrice(AliPrice) Sourcing Tool](https://www.aiprice.com) - Chrome extension: reverse image search for matching products, price comparison and trends, bulk media download and link export for e-commerce sourcing.
+- [Alibaba Lens: Official Alibaba.com Image Search Tool for Wholesale Supply](https://chromewebstore.google.com/detail/alibaba-lens-official-ali/jjpbbahenfdgofabbgcnnfejgcigadpd) - Chrome extension: screenshot or image-search any product to find similar Alibaba.com wholesale suppliers, with price comparison and supplier details.
+- [Alitools Shopping Assistant](https://alitools.io/en) - Chrome extension: AliExpress price history, seller reliability checks, photo reviews, similar-product and image search, and automatic promo-code application.
+- [Buyhatke: Price History & Tracker, Spend Lens](https://buyhatke.com) - Chrome extension: price-history graphs, price-drop alerts and price comparison across Amazon, Flipkart and other stores, plus Spend Lens expense tracking.
+- [CJDropshipping](https://cjdropshipping.com) - Chrome extension: source and import products from 1688, Taobao, Tmall and Shopify for dropshipping, with order sync, POD sourcing and fulfillment tools.
+- [Coupert - Automatic Coupon Finder & Cash Back](https://www.coupert.com) - Chrome extension: automatically tests and applies coupon codes at checkout, compares prices, tracks price drops and earns cash back across online stores.
 - [eBay](https://www.ebay.com) - Global marketplace for auctions and fixed-price sales of new and used goods.
 - [Gumroad](https://gumroad.com) - Creator commerce platform; sell digital products and memberships.
+- [Hi.Events](https://hi.events/) - Self-hosted event ticketing where payments go straight to your Stripe account with no per-ticket platform fee.
 - [HStore](https://hstore.site/) - Marketplace for buying and selling social media accounts with listings, prices and seller reviews for major platforms.
+- [IDMe Shop: Discover Shopping Discounts](https://chromewebstore.google.com/detail/idme-shop-discover-shoppi/iifmmpcbkkjplbamhfohikljoogdbadp) - Chrome extension: surfaces discounts and cash back from 1,200+ brands at participating stores, including verified offers for military, students and teachers.
+- [Karma | Online shopping, but better](https://www.karmanow.com) - Chrome extension: save items from any store into wish lists, compare prices, get price-drop and restock alerts, auto-apply coupons and earn cash back.
+- [Keepa - Amazon Price Tracker](https://keepa.com) - Chrome extension: Amazon price-history charts on product pages, price-drop and restock alerts, and cross-marketplace price comparison for Amazon locales.
+- [Knockoff - Amazon Shopping Filter](https://knockoff.co) - Chrome extension: dims or hides listings from junk pseudo-brands and sponsored clutter in Amazon search results, surfacing established brands.
+- [Louez](https://louez.io/en) - Self-hosted equipment rental platform with storefront, booking calendar, inventory, contracts and payments; AGPL-3.0 licensed.
+- [Medusa (medusajs.com)](https://medusajs.com/) - Headless commerce platform with full backend control, no transaction fees and a decoupled frontend; build any store on your own stack.
 - [OpenCart](https://www.opencart.com) - Open-source shopping cart; online store solution, self-hosted.
 - [PrestaShop](https://www.prestashop.com) - Open-source ecommerce platform for self-hosted stores with a large module marketplace and multi-store support.
+- [Recipe Cart | View & Save Recipes](https://getrecipecart.com) - Chrome extension: shows a clean recipe at the top of recipe sites, saves/prints it, and orders ingredients via Instacart.
+- [Recipe Reader & Grocery Finder | Ceres Cart](https://cerescart.com) - Chrome extension: shows recipes ad-free without the blog filler and looks up Walmart/Kroger ingredient prices by ZIP code.
+- [Saleor](https://saleor.io/) - Headless, composable open-source e-commerce platform with a GraphQL-first API for retail, B2B and marketplace storefronts. BSD-3 licensed.
+- [Sales Sort for eBay Advanced Search](https://chromewebstore.google.com/detail/sales-sort-for-ebay-advan/cigjjnkjdjhhncooaedjbkiojgelfocc) - Chrome extension: adds a sort-by-sales filter to eBay search results on all country sites, so best-selling items surface first.
 - [Shopify](https://www.shopify.com) - Ecommerce platform for building and running online stores with payments, inventory, marketing and analytics.
+- [SimplyCodes: Verified Coupons](https://simplycodes.com) - Chrome extension: shows checkout-tested coupon codes ranked by likelihood to work, with last-tested timestamps; no paid placements for stores.
 - [Squarespace](https://www.squarespace.com) - Website builder with designer templates, an AI site generator, ecommerce and blogging for portfolios and businesses.
+- [Sylius](https://sylius.com/) - Headless eCommerce platform on Symfony with a flexible catalog and full customization for complex B2B and B2C stores; MIT.
 - [TaoBao](https://www.taobao.com/) - Chinese online marketplace with hundreds of millions of listings: clothing, electronics, home goods and digital top-ups.
+- [The Merchant Engine](https://themerchantengine.com/) - Self-hosted Shopify alternative with NestJS API, Angular admin and SSR storefront in English, French and Arabic; MIT-licensed.
+- [UpSeller - Product Importer](https://upseller.com) - Chrome extension: one-click import of products from Amazon, Mercado Libre and other suppliers into UpSeller stores, with bulk import to 100 products.
 - [Wix](https://www.wix.com) - Website builder with hosting, domains, business tools and marketing built in, aimed at small businesses and creators.
 - [WooCommerce](https://woocommerce.com) - Open-source WordPress plugin that turns a site into a full online store with products, payments and shipping.
 ↑ [back to top](#)
@@ -244,8 +369,12 @@
 - [AWS Activate](https://aws.amazon.com/startups/credits/) - AWS startup program offering credits, technical support, and partner resources for eligible startups.
 - [Crunchbase](https://crunchbase.com/) - private company data and funding insights; for investors and founders; free and paid; AI-powered predictions
 - [Joinef](https://www.joinef.com/) - European talent investor that funds individuals before they have a company, then helps them find a co-founder and reach Silicon Valley.
+- [Kumbara](https://kumbara-demo.armanckeser.com/) - Self-hosted household budgeting app: file transactions by merchant in one tap, sync US/Canadian banks and track investments; Docker deploy.
+- [Maybe](https://github.com/maybe-finance/maybe) - Self-hosted personal finance app tracking budgets, net worth and investments, with Plaid sync and CSV import; AGPL-3.0 licensed.
 - [Microsoft for Startups](https://www.microsoft.com/en-us/startups) - Microsoft program for startups with Azure credits, AI tools, and go-to-market support.
 - [PitchBook](https://pitchbook.com) - Private market data platform with company, investor, fund and deal information for venture research.
+- [Ray (rayfinance.app)](https://rayfinance.app/) - Local AI finance advisor that connects your real bank data and turns spending, goals and account context into concrete next-step guidance.
+- [Securo](https://www.usesecuro.com/en) - Open-source, privacy-first personal finance and expense manager you self-host, with bank sync across Europe, the US and Brazil. AGPL licensed.
 - [Seed Camp](https://seedcamp.com/) - London-based pre-seed fund and accelerator that backs European founders from day one with capital, mentorship and network.
 - [SMERGERS](https://www.smergers.com/) - online platform that connects owners of small and medium-sized businesses with investors, buyers and M&A advisors around the world
 - [Wellfound](https://wellfound.com/) - startup jobs and AI recruiting platform; post jobs and hire talent; for startups and job seekers; free and paid
@@ -283,15 +412,18 @@
 - [Binance API](https://developers.binance.com) - Official Binance developer center: spot, futures and wallet REST/WebSocket APIs and testnet.
 - [Bookmap](https://bookmap.com/en) - Trading platform visualizing market liquidity and the order book in real time
 - [Breadcrumbs](https://www.breadcrumbs.app/) - Open blockchain analytics platform: trace crypto address relationships and fund flows across 15+ chains, wallet watchlists, risk and sanctions API; free tier.
+- [BTC Ticker & Liquidation Heatmap | Bitcoin CounterFlow](https://bitcoincounterflow.com) - Chrome extension: Bitcoin CounterFlow ticker - live BTC price, liquidation heatmap, fear and greed index, funding rate, open interest and alerts.
 - [Bybit API](https://bybit-exchange.github.io/docs/v5/intro) - Official Bybit v5 API documentation for market data, orders and account management.
 - [Bybit MCP Server](https://github.com/bybit-exchange/trading-mcp) - Official Bybit V5 API MCP server for market data, trading, positions and assets; uses your own API keys from env and can place real orders on your account.
 - [CCXT MCP](https://github.com/lazy-dinosaur/ccxt-mcp) - Community MCP for 100+ crypto exchanges including Bybit via CCXT: market data free, trading needs own keys; MIT; audit before live trading.
+- [CloddsBot](https://www.cloddsbot.com) - Self-hosted MIT-licensed AI trading agent for crypto, prediction markets, perps and Solana/EVM DeFi.
 - [Coinbase Advanced Trade API](https://docs.cdp.coinbase.com/) - Coinbase developer documentation for trading, wallets, onchain and payments APIs.
 - [Coinbase AgentKit](https://github.com/coinbase/agentkit) - Coinbase toolkit giving AI agents a crypto wallet: onchain actions and stablecoin payments, framework-agnostic Python and Node.js SDKs; Apache-2.0.
 - [CoinGecko API](https://www.coingecko.com/en/api) - Crypto market data API: prices, market caps, volumes, exchanges and historical series.
 - [CoinGecko MCP](https://github.com/coingecko/coingecko-typescript/tree/main/packages/mcp-server) - Official CoinGecko MCP: crypto prices, markets, history, NFT, DEX data (76+ tools); free keyless endpoint + free Demo key 10k calls/mo; very active.
 - [Crypto Terminal](https://terminalcripto.com/en/) - Crypto technical-analysis terminal: 18 modules, algorithmic confluences and live data for Bitcoin and altcoins, with web and mobile apps.
 - [Crypto Trading Desk](https://github.com/hugoguerrap/crypto-claude-desk) - Claude Code plugin: 7 crypto trading agents, 83 tools, 9 MCP servers, paper portfolio, monitoring and self-learning; markdown + MCP; MIT.
+- [daily_stock_analysis](https://dsa.zhulinsen.tech) - LLM-driven local research pipeline analyzing A-share, Hong Kong and US equities for self-hosted investors.
 - [Databento](https://databento.com/) - Market data platform with historical and real-time trading data; pay-per-use API, free tier available.
 - [Deepcharts](https://www.deepcharts.com/) - Orderflow trading software with institutional data, footprint charts and DOM trading tools
 - [Delta](https://delta.app) - Portfolio tracker for stocks, crypto, ETFs and commodities that consolidates holdings, performance and net worth in one app.
@@ -306,6 +438,7 @@
 - [FINSABER](https://github.com/waylonli/FINSABER) - Research code and data for KDD 2026 paper on LLM-based financial investing strategies; Python.
 - [Forex Tester](https://forextester.com/) - Market simulator that replays historical forex and stock data tick by tick so you can backtest manual strategies without risk.
 - [Freqtrade](https://github.com/freqtrade/freqtrade) - Python crypto trading bot: backtesting, dry-run, FreqAI strategy optimization, Telegram/WebUI, major spot/futures exchanges; Python 3.12+; GPL-3.0.
+- [Frequi](https://github.com/freqtrade/frequi) - Web dashboard to monitor and manage your Freqtrade crypto trading bot; bundled with Freqtrade and self-hostable via Docker.
 - [Google Ads MCP](https://github.com/googleads/google-ads-mcp) - Official Google Ads MCP: READ-ONLY campaign data (metrics, budgets, statuses); cannot change anything by design; Google Cloud OAuth + Ads account; official.
 - [gs-quant](https://github.com/goldmansachs/gs-quant) - Python toolkit for quantitative finance, derivative pricing, trading strategies, and risk management.
 - [hftbacktest](https://github.com/nkaz001/hftbacktest) - High-frequency trading backtesting library in Python/C++; open source, own strategy and market data required.
@@ -316,6 +449,7 @@
 - [Kalshi](https://kalshi.com/) - Regulated US prediction market exchange; trade event contracts on economic and world events; real money.
 - [Kraken API](https://docs.kraken.com/api/) - Official Kraken REST and WebSocket API docs for market data, trading and funding.
 - [Kronos](https://github.com/shiyu-coder/Kronos) - Foundation model for financial market data: forecasts price series and volatility from candlestick history.
+- [Lean](https://www.lean.io/) - QuantConnect open-source algorithmic trading engine with backtesting, optimization and live trading across nine asset classes; Apache-2.0.
 - [Link CLI](https://github.com/stripe/link-cli) - Link CLI: lets agents request one-time or recurring payment credentials from a Link wallet without exposing card details; virtual cards, Stripe SPT; npm; MIT.
 - [London Strategic Edge Terminal](https://londonstrategicedge.com/terminal/) - Free trading terminal with professional charting tools, market intelligence and machine learning analysis in the browser, without a paid subscription.
 - [LuxAlgo](https://www.luxalgo.com/) - Trading indicators and strategies for TradingView and other platforms; paid subscription, own broker required.
@@ -368,6 +502,7 @@
 - [UCP](https://github.com/Universal-Commerce-Protocol/ucp) - Universal Commerce Protocol: open spec for agentic commerce, product discovery, checkout sessions and orders between platforms, businesses and payment providers; Apache-2.0.
 - [vectorbt](https://github.com/polakowo/vectorbt) - Vectorized backtesting library for Python; open source, works with pandas and crypto/exchange data.
 - [VeighNa (vnpy)](https://github.com/vnpy/vnpy) - Open trading platform in Python: broker/exchange connectors, backtesting, live trading, CTA strategies — the de facto standard for quant trading in China and beyond.
+- [Wealthfolio](https://wealthfolio.app/) - Track stocks, ETFs, and crypto locally with an AGPL-licensed desktop portfolio tracker that keeps holdings off third-party finance dashboards.
 - [x402](https://github.com/x402-foundation/x402) - Open payment protocol built on HTTP 402: charge APIs and AI agents in stablecoins or fiat across many chains; TypeScript, Python and Go SDKs; npm/pip; Apache-2.0.
 - [Xero MCP Server](https://github.com/XeroAPI/xero-mcp-server) - MCP server for the Xero accounting API: OAuth2 custom connections, contacts, chart of accounts and invoice management; Node.js 18+, npm; MIT.
 - [Yahoo Finance MCP](https://github.com/Alex2Yang97/yahoo-finance-mcp) - MCP server that serves Yahoo Finance stock data: prices, history and company info for agent workflows.
@@ -377,9 +512,15 @@
 
 ## Other
 - [Actual Budget](https://github.com/actualbudget/actual) - a local budget tracker with sync: finance tracking without clouds and subscriptions
+- [ClearCrumb](https://clearcrumb.com) - WordPress cookie-consent plugin with real script blocking and a consent log for GDPR-style compliance.
 - [Fleetbase](https://github.com/fleetbase/fleetbase) - An open-source logistics OS: orders, dispatching, fleet, live tracking, routing, warehouses (WMS), billing, headless commerce. REST API, webhooks, extensions, driver app. Self-host (Docker) or cloud.
 - [Kill Bill](https://github.com/killbill/killbill) - Open-source billing and subscriptions: multi-tenancy, API-first, plugins, payment integrations (Stripe and others). Java. Self-host.
+- [Kimai](https://www.kimai.org/en/) - Self-hosted time tracker for billable hours, projects and clients, built for freelancers, agencies and companies; AGPL-3.0.
+- [meridian](https://meridiona.com/) - Automatic work journal logging screen activity locally, drafting PM ticket updates and writing your standup from what you finished.
 - [OpenProfit](https://openprofit.dev/) - Open-source app that puts revenue next to OpenAI, Vercel, and other bills, showing profit per app and tax figures.
 - [OpenProject](https://www.openproject.org/) - Open-source project management with task management, Gantt charts, boards, and team collaboration.
+- [Rallly](https://rallly.co/) - Open-source group scheduling polls: create a poll, share a link, collect votes with no account, optionally self-hosted via Docker under AGPL-3.0.
+- [Scoold](https://scoold.com/) - Open-source self-hosted Q&A platform and knowledge base for teams, a Stack Overflow for your organization with reputation, search and API.
+- [Solidtime](https://www.solidtime.io/) - Self-hosted time tracking across projects, clients and tasks with billable rates; AGPL-licensed Toggl and Harvest alternative.
 - [Wallos](https://github.com/ellite/Wallos) - Self-hosted subscription tracker: recurring payments, categories, multi-currency with FX, stats, notifications (Telegram/Discord/email/gotify), OIDC, AI savings recommendations.
 ↑ [back to top](#)
