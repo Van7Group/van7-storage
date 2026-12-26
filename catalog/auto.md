@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 318**
+**Items in this section: 321**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (12)
-- [Browser](#browser) (123)
+- [Browser](#browser) (124)
 - [PC Control](#pc-control) (11)
 - [Scraping](#scraping) (38)
-- [Self-hosted Tools](#self-hosted-tools) (113)
+- [Self-hosted Tools](#self-hosted-tools) (115)
 - [Smart Home](#smart-home) (11)
 - [Other](#other) (10)
 
@@ -117,6 +117,7 @@
 - [QR Code Generator](https://high-qr-code-generator.com) - Chrome extension: create QR codes for the current page, links or text with custom colors, sizes and download, and scan QR codes on web pages or with your camera.
 - [Raindrop.io](https://raindrop.io) - Chrome extension: Raindrop.io saves articles, photos, videos, PDFs and pages into collections with tags and filters, keeps a permanent searchable library, and manages tabs and highlights.
 - [Read Aloud: A Text to Speech Voice Reader](https://chromewebstore.google.com/detail/read-aloud-a-text-to-spee/hdhinadidafjejdhmfkjgnolgimiaplp) - Chrome extension: reads web pages, PDFs, Google Docs and ebooks aloud with text-to-speech in 40+ languages; browser voices plus cloud AI voices via your own API keys, open source.
+- [Read Frog](https://github.com/mengxi-ream/read-frog) - Browser extension for AI-assisted translation, language learning and flashcards.
 - [Reader View](https://chromewebstore.google.com/detail/reader-view/ecabifbgmdmgdllomnfinbmaellmclnh) - Chrome extension reader mode based on Mozilla Readability: strips clutter, ads and buttons with adjustable fonts, colours and layout; fullscreen, text-to-speech, save, print and notes.
 - [Reboost - Track Water Intake and Set Reminders](https://reboost.fyi) - Chrome extension: hydration tracker with custom drinks, daily water goals and logs, plus custom wellness break reminders for eyes, posture and hydration.
 - [Reddit Enhancement Suite](https://redditenhancementsuite.com) - Chrome extension: Reddit Enhancement Suite adds modules for old Reddit - never-ending feed, inline media expansion, keyboard navigation and customisable browsing tools.
@@ -232,6 +233,7 @@
 - [Concrete CMS](https://www.concretecms.com) - Team-focused open-source CMS with built-in website building and in-context editing tools.
 - [Convert X](https://github.com/C4illin/ConvertX) - Self-hosted online file converter supporting 1000+ formats for images, documents, audio, video and archives with no upload limits.
 - [Craft CMS](https://craftcms.com) - Self-hosted CMS with flexible content modeling, Twig templates and GraphQL APIs for classic and headless sites.
+- [Dawarich](https://github.com/Freika/dawarich) - Self-hosted personal location history with trip maps, statistics and data import.
 - [Decap CMS](https://decapcms.org) - Git-based CMS for static sites with structured fields, live preview and an editorial workflow, MIT-licensed.
 - [Directus](https://directus.com) - Open-source headless CMS and data platform that puts REST and GraphQL APIs over any SQL database.
 - [Dokploy](https://github.com/dokploy/dokploy) - Self-hosted alternative to Vercel, Netlify and Heroku: deploy Docker apps and databases with Git integration, TLS and monitoring.
@@ -275,6 +277,7 @@
 - [Modoboa](https://modoboa.org/) - Modular mail hosting platform: admin, quarantine, DMARC reports on Postfix/Dovecot; free core plus paid.
 - [n8n](https://github.com/n8n-io/n8n) - Self-hosted automation platform: 400+ integrations, visual workflow builder, AI agents and code nodes. A Zapier alternative.
 - [Navidrome](https://www.navidrome.org/) - Lightweight streaming server for your own music: web player, Subsonic API, all clients, self-host in Go.
+- [Nginx UI](https://github.com/0xJacky/nginx-ui) - Self-hosted web interface for managing Nginx configurations, sites and certificates.
 - [nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) - Automated nginx reverse proxy for Docker using docker-gen to generate and reload proxy configs as containers start and stop.
 - [NocoDB](https://nocodb.com/) - Turns any database (MySQL/Postgres) into smart Airtable-style spreadsheets, API, self-host.
 - [Node-RED](https://nodered.org) - Flow-based low-code programming tool for wiring APIs, devices and services on Node.js.

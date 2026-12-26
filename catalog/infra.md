@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) ← | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 353**
+**Items in this section: 356**
 
 ## Contents
-- [Cloud](#cloud) (92)
+- [Cloud](#cloud) (94)
 - [Databases](#databases) (67)
 - [Domains](#domains) (15)
 - [Hosting](#hosting) (42)
-- [Monitoring](#monitoring) (91)
+- [Monitoring](#monitoring) (92)
 - [VPS](#vps) (45)
 - [Other](#other) (1)
 
@@ -36,6 +36,7 @@
 - [Bitdeer AI](https://bitdeer.ai) - GPU cloud for training and deploying AI workloads on NVIDIA hardware, with managed clusters and scheduling.
 - [BunnyCDN](https://bunnycdn.com) - Pay-as-you-go CDN with edge storage, video streaming, optimiser and DNS, focused on low prices.
 - [Centrifugo](https://centrifugal.dev) - Self-hosted real-time messaging server over WebSockets, SSE, gRPC and WebTransport, a Pusher/Ably alternative.
+- [Ceph](https://github.com/ceph/ceph) - Distributed storage platform for object, block and file workloads.
 - [Clerk](https://clerk.com) - Authentication and user management platform for React, Next.js and other frameworks with prebuilt UI components.
 - [Cloudflare](https://www.cloudflare.com) - CDN, DDoS protection and developer platform; free and paid tiers, web.
 - [Cloudflare Durable Objects](https://developers.cloudflare.com/durable-objects/) - Stateful serverless primitives: single-instance coordination, storage and WebSockets for AI agents and real-time apps on the edge.
@@ -71,6 +72,7 @@
 - [K3s](https://k3s.io) - Lightweight certified Kubernetes distribution packaged as a single binary for edge and small servers.
 - [Keda](https://keda.sh/) - Kubernetes event-driven autoscaler using 70+ built-in scalers (queues, databases, cloud metrics) with scale-to-zero for workloads.
 - [Kubernetes](https://kubernetes.io/) - Container orchestration: scheduling, scaling, self-healing, service discovery; free, CNCF project.
+- [Kubespray](https://github.com/kubernetes-sigs/kubespray) - Ansible playbooks for deploying Kubernetes clusters across cloud and on-premises infrastructure.
 - [Lightning AI](https://lightning.ai) - AI cloud for building, training and deploying models with on-demand GPUs
 - [MEGA](https://mega.io/ru/) - Encrypted cloud storage with 20GB free: file sync and sharing, chat and video meetings, end-to-end encrypted and usable in the browser.
 - [meshery](https://meshery.io/) - Cloud-native management plane for Kubernetes with visual GitOps, policy checks and multi-cluster operations; Apache-2.0 CNCF project.
@@ -262,6 +264,7 @@
 - [Coroot](https://coroot.com) - Self-hosted eBPF observability for Kubernetes and microservices with service maps, SLOs, logs, traces and root-cause hints.
 - [Datadog](https://www.datadoghq.com/) - Cloud monitoring and security platform: APM, logs, infrastructure metrics; paid with free tier.
 - [Domotz](https://www.domotz.com/) - Remote network monitoring and management: device discovery, SNMP, remote access; paid with free trial.
+- [Dozzle](https://github.com/amir20/dozzle) - Lightweight web viewer for live container logs across Docker, Swarm and Kubernetes.
 - [Dynatrace](https://www.dynatrace.com/) - Observability platform with AI-driven root cause analysis, Davis; paid enterprise.
 - [Elasticsearch (ELK)](https://www.elastic.co/elasticsearch) - Distributed search and analytics engine at the core of the ELK stack (Elasticsearch, Logstash, Kibana); free basic tier plus paid.
 - [Gatus](https://github.com/TwiN/gatus) - Developer health dashboard: monitors services via HTTP, ICMP, TCP and DNS with conditions on status code, response time, certificate expiry; alerts to Slack, Teams, PagerDuty; Go, Docker.

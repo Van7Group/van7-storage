@@ -4,16 +4,16 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 419**
+**Items in this section: 423**
 
 ## Contents
-- [API Catalogs](#api-catalogs) (23)
+- [API Catalogs](#api-catalogs) (24)
 - [Data Recovery](#data-recovery) (21)
-- [Developer Tools](#developer-tools) (233)
+- [Developer Tools](#developer-tools) (234)
 - [Editors](#editors) (87)
 - [Package Managers](#package-managers) (12)
-- [Terminals](#terminals) (14)
-- [Visualization](#visualization) (19)
+- [Terminals](#terminals) (15)
+- [Visualization](#visualization) (20)
 - [Other](#other) (10)
 
 ## API Catalogs
@@ -37,6 +37,7 @@
 - [RapidAPI](https://rapidapi.com/) - API marketplace to discover, test and subscribe to thousands of APIs from one account; freemium.
 - [REST Countries](https://restcountries.com/) - REST Countries is a country data API: 250+ countries, 90+ fields each, with 99.995% uptime.
 - [Scalar](https://github.com/scalar/scalar) - Open-source API platform providing a modern REST API client and interactive API references with first-class OpenAPI/Swagger support.
+- [ShowDoc](https://github.com/star7th/showdoc) - Self-hosted documentation workspace for API references, data dictionaries and team guides.
 - [Svix](https://www.svix.com/) - Open-source webhooks platform handling delivery, retries, signing and a developer portal for managing webhook endpoints; MIT.
 - [Swagger](https://swagger.io/) - OpenAPI toolset: spec editor, codegen, UI documentation for REST APIs; free open-source tools plus paid hub.
 - [Yaak](https://yaak.app/) - Local-first desktop API client for HTTP, GraphQL, gRPC, SSE and WebSockets, with requests kept on your machine and versioned with Git.
@@ -114,6 +115,7 @@
 - [Dependabot](https://docs.github.com/en/code-security/dependabot) - GitHub's dependency update and security alert service that opens automated pull requests.
 - [DevToys](https://devtoys.app) - Cross-platform offline toolbox with 30+ privacy-focused utilities to convert, format and test developer data.
 - [direnv](https://direnv.net) - Shell extension that loads and unloads environment variables automatically when you enter a directory.
+- [Distrobox](https://github.com/89luca89/distrobox) - Run Linux distributions in containers with access to your home directory and desktop applications.
 - [Docmd](https://docmd.io/) - One command turns Markdown folders into a documentation site with search and AI-ready context files; MIT, framework-free, static hosting.
 - [Docusaurus](https://docusaurus.io) - React-based documentation site generator with versioning, search and i18n.
 - [Drizzle ORM](https://drizzle.team) - TypeScript ORM for SQL databases with a SQL-like query builder, migrations and zero dependencies at runtime.
@@ -419,6 +421,7 @@
 - [Tabby](https://tabby.sh/) - Free open-source terminal emulator with SSH, serial and Telnet sessions, split panes, plugins and themes.
 - [Taskwarrior](https://taskwarrior.org/) - Command-line task manager with GTD workflows and local data storage; MIT-licensed and scriptable.
 - [Termux App](https://f-droid.org/en/packages/com.termux/) - Terminal emulator for Android with a full Linux package ecosystem (bash, zsh, SSH, apt) that runs without root.
+- [tldr](https://github.com/tldr-pages/tldr) - Community-maintained command-line reference with concise examples for common terminal tasks.
 - [Warp](https://warp.dev) - AI-powered terminal and agentic development environment for software teams.
 - [Wave Terminal](https://www.waveterm.dev/) - Open source AI-native terminal with file previews, remote file editing and built-in browser
 - [Windows Terminal](https://github.com/microsoft/terminal) - Microsoft's Windows Terminal: open-source terminal emulator and console host (conhost.exe) for Windows, with tabs, GPU acceleration, and WSL support.
@@ -444,6 +447,7 @@
 - [svgdiagram](https://github.com/tonyzedginidze/svgdiagram) - Generate SVG diagrams locally from JSON templates with a CLI, JavaScript SDK, MCP server or agent skill.
 - [ToolJet](https://github.com/tooljet/tooljet) - Open-source low-code for internal tools: drag-and-drop UI on top of DBs/APIs, 50+ integrations, JS extensions. Can be self-hosted.
 - [TradingView Lightweight Charts](https://www.tradingview.com/lightweight-charts/) - Open-source library for fast financial charts in the browser with a small footprint.
+- [Vega](https://github.com/vega/vega) - Declarative language for building interactive data visualizations from JSON specifications.
 ↑ [back to top](#)
 
 ## Other

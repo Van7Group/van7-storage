@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 1169**
+**Items in this section: 1174**
 
 ## Contents
-- [Agent Memory](#agent-memory) (76)
-- [AI Agents](#ai-agents) (287)
+- [Agent Memory](#agent-memory) (77)
+- [AI Agents](#ai-agents) (289)
 - [AI Images](#ai-images) (43)
 - [AI Search](#ai-search) (32)
 - [AI Security](#ai-security) (31)
@@ -17,9 +17,9 @@
 - [Avatars & Deepfakes](#avatars--deepfakes) (11)
 - [CLI Tools](#cli-tools) (53)
 - [Collections](#collections) (42)
-- [Local Models](#local-models) (97)
+- [Local Models](#local-models) (98)
 - [Routers & Gateways](#routers--gateways) (35)
-- [Skills](#skills) (128)
+- [Skills](#skills) (129)
 - [Voice & Transcription](#voice--transcription) (80)
 - [Other](#other) (15)
 
@@ -67,6 +67,7 @@
 - [Nacre](https://nacre.work/) - Self-hosted permission-aware document index for AI agents: each person and agent sees only the files they are cleared for.
 - [Nomic](https://www.nomic.ai/) - Open embedding models and Atlas, a platform to explore, label and cluster large text and image datasets with embeddings.
 - [Nomic Atlas](https://atlas.nomic.ai/) - Platform for exploring and operationalizing large text, PDF, image, and embedding datasets for AI workflows.
+- [NoteGen](https://github.com/codexu/note-gen) - Local-first Markdown notebook with AI-assisted organization and retrieval of captured notes.
 - [Obsidian Mind](https://github.com/breferrari/obsidian-mind) - template of an Obsidian vault that gives AI agents like Claude Code persistent memory between sessions
 - [Open Glean](https://github.com/hydra-db/open-glean) - Open-source AI workspace (“second brain”) on top of HydraDB: a question about your files/notes/connectors → an answer with citations, Deep Research with DAG planning, Mindmap of the knowledge graph. BYOM.
 - [opencode-supermemory](https://www.npmjs.com/package/opencode-supermemory) - OpenCode plugin for persistent memory across sessions via Supermemory; freemium, needs key; vendor.
@@ -109,6 +110,7 @@
 - [Adelie](https://github.com/lmliheng/Adelie) - Local-first multi-agent app development platform for building agent applications.
 - [ADK Python](https://github.com/google/adk-python) - Google Agent Development Kit for Python: code-first framework to build, evaluate and deploy AI agents and multi-agent workflows with tools and MCP; pip install google-adk; Apache-2.0.
 - [Agency Agents](https://github.com/msitarzewski/agency-agents) - Collection of role-based AI agents for Claude Code: frontend, marketing, QA and other specialists as ready-to-install markdown subagents; desktop app for macOS, Linux, Windows; MIT.
+- [Agent Orchestrator](https://orchestrator.inc/) - Desktop and mobile workspace to plan and supervise coding agents including Claude Code and Codex, with per-task Git worktrees and pull request tracking.
 - [Agent Passport System](https://github.com/agent-passport-system/agent-passport-system) - Open protocol and TypeScript SDK for AI agent authority: verifiable identity, scoped delegation, enforcement before actions and signed audit receipts; Apache-2.0.
 - [Agent Teams AI](https://github.com/777genius/agent-teams-ai) - carry out tasks on their own, message each other and check each other's work
 - [Agent Zero](https://github.com/agent0ai/agent-zero) - General-purpose autonomous AI agent: uses a computer like a human, self-host.
@@ -139,6 +141,7 @@
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Agent platform for automating research, content and business workflows. The platform and AutoGPT Classic use different licenses.
 - [AWS Strands Agents](https://github.com/strands-agents/sdk-python) - AWS open-source SDK for model-driven agents in Python: minimal loop, tool calling, multi-agent patterns and observability hooks.
 - [berd](https://github.com/block/berd) - Self-hosted desktop app by Block for running AI agent workflows with any model; Apache-2.0, enterprise distribution.
+- [BISHENG](https://github.com/dataelement/bisheng) - Build and manage AI assistants, retrieval workflows and document processing applications.
 - [Bloks](https://bloks.dev/) - Personal AI agent team running on your own machine using AI subscriptions and keys you already pay for.
 - [Bolt.new](https://bolt.new/) - StackBlitz web-based AI agent: prompt full-stack apps in the browser with WebContainers, no local setup; free tier plus paid.
 - [Braintrust](https://www.braintrust.dev/) - AI observability and eval platform: trace production agents, run experiments, compare prompts and models, and gate releases on quality scores.
@@ -183,6 +186,7 @@
 - [Diri](https://diri.sh) - Run Claude Code, Codex and 20+ coding agents in parallel on macOS, locally or over SSH, no account needed.
 - [Dontbemichael](https://dontbemichael.com/) - Free AI office team that runs on your Mac or Windows PC and handles email, invoices and follow-ups for a small business.
 - [DSH SuperAgent Prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) - DeepSeek coding agent prototype for autonomous software development.
+- [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) - Mobile and desktop client for DeepSeek Harness and coding agents including Claude Code and Codex.
 - [DSPy](https://github.com/stanfordnlp/dspy) - Framework for programming language models instead of prompting them: declarative modules and automatic prompt optimization, from Stanford NLP.
 - [Eigent](https://github.com/eigent-ai/eigent) - Multi-agent platform for business tasks: agent swarm, self-host.
 - [Elephant Goldfish Model](https://egm.dev/) - Write software specs with deep-context agents, then stress-test them with fresh zero-context reviewers before coding.
@@ -314,7 +318,6 @@
 - [orbi](https://orbi.build/) - Self-hosted AGPL-3.0 coding agent that takes GitHub issues to reviewed code and tagged releases entirely on your own infrastructure.
 - [Orca (Stably AI)](https://github.com/stablyai/orca) - Desktop AI orchestrator: runs Codex, Claude Code, OpenCode, Pi in parallel git worktrees, terminal splits, embedded browser/design mode, SSH worktrees, mobile companion; macOS/Windows/Linux; MIT.
 - [Orca AI](https://www.orca-ai.io/) - Commercial maritime AI: CV lookout (SeaPod) detects targets, FleetView gives shore nav-risk insights, autonomous vessel products. 1,600+ vessels; demo on request, no public pricing.
-- [Orchestrator](https://orchestrator.inc/) - Desktop workspace to run many coding agents in parallel, each in its own Git worktree, on macOS, Windows and Linux.
 - [Orgtree](https://github.com/maurdekye/orgtree) - Visual canvas orchestrator that arranges Claude Code, Codex and local-model agents into persistent teams with authority hierarchy.
 - [Orkas](https://orkas.ai/) - Orkas: local-first multi-agent AI desktop app for macOS and Windows with model choice and MCP tool connections; open source.
 - [Oumi](https://github.com/oumi-ai/oumi) - End-to-end platform to build foundation models: SFT/DPO/GRPO with tool use, synthetic data, inference and oumi-mcp server; pip install oumi; Python, PyTorch, vLLM; Apache-2.0.
@@ -938,6 +941,7 @@
 - [OpenAI Models](https://developers.openai.com/api/docs/models) - Official catalog of OpenAI models with capabilities, context limits, pricing, and API usage guidance.
 - [OpenLLaMA](https://github.com/openlm-research/open_llama) - Apache-licensed reproduction of LLaMA weights in 3B, 7B and 13B sizes, trained on RedPajama data for Hugging Face and EasyLM use.
 - [Openmed](https://openmed.life/) - Local clinical-text de-identification that removes patient identifiers on your own hardware, with 2,300+ medical models downloaded once.
+- [OpenVINO](https://github.com/openvinotoolkit/openvino) - Toolkit for optimizing and deploying AI inference on CPUs, GPUs and neural processing units.
 - [PEFT](https://github.com/huggingface/peft) - Parameter-efficient fine-tuning library: LoRA, QLoRA, adapters and prompt tuning that train large models on small GPUs while keeping quality.
 - [Phi](https://azure.microsoft.com/en-us/products/phi/) - Microsoft's Phi family of small language models for efficient generative AI, available in Azure AI Foundry.
 - [Pirateface Cli](https://pirateface.co/) - Syncs Hugging Face model files over BitTorrent, verifying each file against its official checksum before saving.
@@ -1006,6 +1010,7 @@
 ↑ [back to top](#)
 
 ## Skills
+- [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) - Claude Code skills for literature research, drafting, review and revision of academic papers.
 - [Agent Reach](https://github.com/Panniantong/Agent-Reach/blob/main/docs/README_en.md) - tool for AI agents (Claude, Cursor, etc.). Gives the agent access to the whole internet: read Twitter, Reddit, YouTube, GitHub, Bilibili with one command, without paid APIs
 - [Agent Skills (Osmani)](https://github.com/addyosmani/agent-skills) - Collection of agent skills by Addy Osmani for Claude Code and other agents.
 - [Agent Skills (standard)](https://agentskills.io/) - The official site of the open Agent Skills standard: a folder + SKILL.md with metadata and instructions, progressive disclosure. Supported by Claude Code, OpenCode, Cursor, Gemini CLI, Copilot and dozens of other agents.
@@ -1139,6 +1144,7 @@
 ## Voice & Transcription
 - [AI Note taker for Google Meet, by Noty.ai](https://chromewebstore.google.com/detail/ai-note-taker-for-google/kdkohcmkkplmkknlelglhfhjkegkiljd) - Chrome extension: AI note taker for Google Meet, Zoom and browser audio - real-time transcription in 88 languages, Gemini summaries and action items, no bot joins the call.
 - [AI Telephony Demo](https://github.com/videosdk-community/ai-telephony-demo) - A demo of an AI phone agent from VideoSDK: receiving and making calls with a voice AI; real-time conversations, Twilio-style on an open-source stack.
+- [Anarlog](https://anarlog.so/) - Local-first AI meeting notepad, formerly Hyprnote. Transcribes and summarizes meetings without a bot and stores notes locally in SQLite.
 - [Anysub](https://github.com/pluja/anysub) - Run a self-hosted transcription suite (formerly Whishper) that turns audio and video into subtitles; edit in the browser and export SRT, WebVTT, or text.
 - [AssemblyAI](https://www.assemblyai.com) - Speech-to-text and audio intelligence API: transcription, diarization, summarization and streaming.
 - [Audacity](https://www.audacityteam.org) - Free open-source audio editor and recorder for multitrack editing, cleanup and format conversion.
@@ -1164,7 +1170,6 @@
 - [Handy](https://github.com/cjpais/Handy) - Offline speech-to-text desktop app: hotkey dictation into any text field with local Whisper models, recording history, custom vocabularies, cross-platform; Tauri; MIT.
 - [Hex](https://anoma.ly/hex/) - Local speech-to-text dictation for Mac, Windows and Linux: hold a shortcut, speak, and the transcript is pasted at the cursor.
 - [humla](https://humla.team/) - Mac meeting summarizer with no bot: records mic and system audio, transcribes on-device with Whisper and tags speakers offline.
-- [Hyprnote](https://anarlog.so/) - Local-first AI notetaker (now Anarlog) that transcribes and summarizes meetings on your device for privacy.
 - [Kokoro TTS](https://github.com/hexgrad/kokoro) - Small open-weight TTS model with 82M parameters that runs fast on CPU and GPU while keeping natural sounding voices.
 - [Kollect Voice Agent](https://kollect.admildomanuel.com/) - Voice survey platform generating questions with AI, adapting follow-ups in conversation, and analysing feedback on your own server.
 - [LiveCaptions-Translator](https://github.com/SakiRinn/LiveCaptions-Translator) - Windows app turning any system audio into real-time translated subtitles via Windows Live Captions plus an LLM or translation API.

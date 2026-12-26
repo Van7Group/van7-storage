@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md) ←
 
-**Items in this section: 88**
+**Items in this section: 89**
 
 ## Contents
 - [Activators](#activators) (2)
 - [Cleanup & Files](#cleanup--files) (30)
-- [Tuning](#tuning) (44)
+- [Tuning](#tuning) (45)
 - [Other](#other) (12)
 
 ## Activators
@@ -88,6 +88,7 @@
 - [TuckBar](https://tuckbar.com/) - Manage the macOS menu bar on each display separately, hiding it on screens where burn-in is a risk and keeping it on the others.
 - [Vorssaint Utils](https://vorssaint.com/) - Manage window snapping, clipboard history, volume mixing, and system monitoring from one modular macOS menu bar icon, GPL-3.0 licensed and local-first.
 - [Wale](https://github.com/catright/Wale) - Windows audio loudness equalizer that evens out quiet dialogue and loud effects in films, games and streams in real time.
+- [Win11Debloat](https://github.com/Raphire/Win11Debloat) - PowerShell utility for customizing Windows 10 and 11, including app removal and privacy settings.
 - [Winaero](https://winaero.com) - Collection of Windows tweaking tools and registry tweaks with a UI for hidden system settings.
 - [Window Sweaters](https://github.com/saragordic/window-sweaters) - Render knitted borders on every Mac window, with colour schemes chosen by hand for 37 popular apps.
 - [Windows (Mac window manager)](https://ciromaciel.click/tools/windows) - Small open-source window manager for macOS: snap windows by shortcut or by dragging them to the edge, native Swift with no network code.

@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) ← | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 152**
+**Items in this section: 153**
 
 ## Contents
 - [Hardware Monitoring](#hardware-monitoring) (22)
-- [Remote Access](#remote-access) (26)
+- [Remote Access](#remote-access) (27)
 - [Traffic & Firewall](#traffic--firewall) (86)
 - [Wi-Fi](#wi-fi) (16)
 - [Other](#other) (2)
@@ -43,6 +43,7 @@
 - [Chrome Remote Desktop](https://remotedesktop.google.com) - Chrome extension: companion for the Chrome Remote Desktop web app - remotely access or support Windows, Mac and Linux computers through Chrome with fully secured connections.
 - [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) - Creates outbound-only tunnels that expose local services without opening ports.
 - [Cloudflared](https://github.com/cloudflare/cloudflared) - Cloudflare Tunnel client: expose local services without opening ports or a public IP, with Zero Trust access policies.
+- [CrossDesk](https://github.com/kunkundi/crossdesk) - Cross-platform remote desktop software with WebRTC support and desktop, mobile and browser clients.
 - [Fenpo](https://fenpo.milvasoft.com/) - Connects an iPhone or Android phone to a Windows PC over Bluetooth and local Wi-Fi; no cloud, account or server.
 - [Fm Dx Webserver](https://fmdx.org/projects/webserver.php) - Self-managed web interface for remotely controlling FM/DX radio receivers; share access with other DXers in any browser.
 - [frp](https://github.com/fatedier/frp) - Fast reverse proxy to expose local servers behind NAT or firewall to the internet; supports TCP, UDP, HTTP, HTTPS, and P2P connect mode.

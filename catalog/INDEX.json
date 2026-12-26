@@ -1,24 +1,24 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 5335,
+ "items_total": 5358,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 1169,
+   "count": 1174,
    "subsections": [
     {
      "id": "ai_memory",
      "name": "Agent Memory",
-     "count": 76
+     "count": 77
     },
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 287
+     "count": 289
     },
     {
      "id": "ai_image",
@@ -63,7 +63,7 @@
     {
      "id": "ai_local",
      "name": "Local Models",
-     "count": 97
+     "count": 98
     },
     {
      "id": "ai_router",
@@ -73,7 +73,7 @@
     {
      "id": "ai_skills",
      "name": "Skills",
-     "count": 128
+     "count": 129
     },
     {
      "id": "ai_voice",
@@ -89,7 +89,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 318,
+   "count": 321,
    "subsections": [
     {
      "id": "auto_acc",
@@ -99,7 +99,7 @@
     {
      "id": "auto_browser",
      "name": "Browser",
-     "count": 123
+     "count": 124
     },
     {
      "id": "auto_pc",
@@ -114,7 +114,7 @@
     {
      "id": "auto_selfhost",
      "name": "Self-hosted Tools",
-     "count": 113
+     "count": 115
     },
     {
      "id": "auto_home",
@@ -232,7 +232,7 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 838,
+   "count": 842,
    "subsections": [
     {
      "id": "design_3d",
@@ -252,12 +252,12 @@
     {
      "id": "design_icons",
      "name": "Icons",
-     "count": 14
+     "count": 15
     },
     {
      "id": "design_maps",
      "name": "Maps",
-     "count": 14
+     "count": 17
     },
     {
      "id": "design_tools",
@@ -278,12 +278,12 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 419,
+   "count": 423,
    "subsections": [
     {
      "id": "dev_api",
      "name": "API Catalogs",
-     "count": 23
+     "count": 24
     },
     {
      "id": "dev_backup",
@@ -293,7 +293,7 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 233
+     "count": 234
     },
     {
      "id": "dev_edit",
@@ -308,12 +308,12 @@
     {
      "id": "dev_term",
      "name": "Terminals",
-     "count": 14
+     "count": 15
     },
     {
      "id": "dev_viz",
      "name": "Visualization",
-     "count": 19
+     "count": 20
     }
    ],
    "json": "catalog/dev.json",
@@ -324,7 +324,7 @@
    "id": "devices",
    "name": "Devices",
    "emoji": "📱",
-   "count": 117,
+   "count": 118,
    "subsections": [
     {
      "id": "devices_android",
@@ -334,7 +334,7 @@
     {
      "id": "devices_emu",
      "name": "Emulators",
-     "count": 22
+     "count": 23
     },
     {
      "id": "devices_os",
@@ -427,12 +427,12 @@
    "id": "infra",
    "name": "Infrastructure",
    "emoji": "🖥️",
-   "count": 353,
+   "count": 356,
    "subsections": [
     {
      "id": "infra_cloud",
      "name": "Cloud",
-     "count": 92
+     "count": 94
     },
     {
      "id": "infra_db",
@@ -452,7 +452,7 @@
     {
      "id": "infra_mon",
      "name": "Monitoring",
-     "count": 91
+     "count": 92
     },
     {
      "id": "infra_vps",
@@ -535,7 +535,7 @@
    "id": "media",
    "name": "Media",
    "emoji": "🎬",
-   "count": 239,
+   "count": 240,
    "subsections": [
     {
      "id": "media_comp",
@@ -555,7 +555,7 @@
     {
      "id": "media_down",
      "name": "Torrents & Downloads",
-     "count": 31
+     "count": 32
     },
     {
      "id": "media_video",
@@ -571,7 +571,7 @@
    "id": "net",
    "name": "Networks & Hardware",
    "emoji": "📡",
-   "count": 152,
+   "count": 153,
    "subsections": [
     {
      "id": "net_hw",
@@ -581,7 +581,7 @@
     {
      "id": "net_remote",
      "name": "Remote Access",
-     "count": 26
+     "count": 27
     },
     {
      "id": "net_traffic",
@@ -673,7 +673,7 @@
    "id": "win",
    "name": "Windows",
    "emoji": "🪟",
-   "count": 88,
+   "count": 89,
    "subsections": [
     {
      "id": "win_act",
@@ -688,7 +688,7 @@
     {
      "id": "win_tune",
      "name": "Tuning",
-     "count": 44
+     "count": 45
     }
    ],
    "json": "catalog/win.json",

@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) ← | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 838**
+**Items in this section: 842**
 
 ## Contents
 - [3D](#3d) (654)
 - [Animations](#animations) (19)
 - [Fonts](#fonts) (17)
-- [Icons](#icons) (14)
-- [Maps](#maps) (14)
+- [Icons](#icons) (15)
+- [Maps](#maps) (17)
 - [Tools](#tools) (52)
 - [UI Libraries](#ui-libraries) (63)
 - [Other](#other) (5)
@@ -719,6 +719,7 @@
 - [Aria Icons](https://icons.leularia.com/) - Search engine for 400k+ icons from dozens of libraries (Line/Filled/Animated): stroke/color/size customization, SVG export, MCP server, favorites.
 - [Bootstrap Icons](https://icons.getbootstrap.com) - Official Bootstrap icon library: free, high quality SVG icons that work with any framework, with an npm package.
 - [Developer Icons](https://github.com/xandemon/developer-icons) - A set of brand/technology icons for dev projects and landing pages (React package).
+- [Devicon](https://github.com/devicons/devicon) - SVG icons and an icon font for programming languages, frameworks and developer tools.
 - [DiceBear](https://www.dicebear.com/) - An avatar generator: hundreds of styles, API and local use, HTTP + libraries.
 - [Feather Icons](https://feathericons.com) - Minimal open-source icon set with 24x24 grid SVG icons, simple to style and embed.
 - [Font Awesome](https://fontawesome.com) - The internet's icon library: thousands of icons and styles, with a free tier, kits and frameworks support.
@@ -737,13 +738,16 @@
 - [ExportMyMap - Export Google Maps Saved Places](https://exportmymap.com) - Chrome extension: exports your saved Google Maps places as spreadsheets, data/map files, printable pages, PDFs or shareable links.
 - [Google Maps Extended Routes](https://chromewebstore.google.com/detail/google-maps-extended-rout/okeampldbdmpachkggljgpngbooaclal) - Chrome extension: extends Google Maps routes beyond 10 stops for cycling and motorbike trips, with route optimization, bookmarks and GPX/KML export.
 - [Google Maps Platform](https://mapsplatform.google.com/) - Google APIs and SDKs for maps, routing, places, geocoding, and geospatial analytics.
+- [kepler.gl](https://github.com/keplergl/kepler.gl) - Interactive geospatial analysis and visualization of large location datasets.
 - [Leaflet](https://leafletjs.com) - Lightweight open-source JavaScript library for interactive maps.
 - [Mapbox](https://www.mapbox.com) - Mapping platform with vector tiles, geocoding, directions and static map APIs.
 - [Mapcn](https://www.mapcn.dev/) - Map components built on MapLibre GL and styled with Tailwind CSS, compatible with shadcn/ui and easy to theme.
 - [MapLibre](https://maplibre.org) - Open-source fork of Mapbox GL for rendering vector maps in web and mobile apps.
 - [OpenFreeMap](https://openfreemap.org/) - Free maps for the web with no limits or API keys: open-source stack, your own hosting or their CDN, MapLibre styles. A Mapbox alternative.
+- [OpenLayers](https://github.com/openlayers/openlayers) - JavaScript library for interactive web maps with tiles, vector layers and geographic data.
 - [Organic Maps](https://github.com/organicmaps/organicmaps) - Privacy-first offline maps and GPS navigation app for Android/iOS using OpenStreetMap data; no ads or tracking, with hiking/cycling routes and turn-by-turn navigation.
 - [QGIS](https://qgis.org/) - Free, open-source cross-platform GIS for creating, editing, visualizing and analyzing geographic and spatial data on Windows, macOS and Linux.
+- [React Native Maps](https://github.com/react-native-maps/react-native-maps) - React Native map components for iOS and Android with markers, overlays and geographic shapes.
 - [Terrascope](https://github.com/a-shygun/Terrascope) - Interactive world map for the terminal: countries, place names, live aircraft, city weather, radar overlay, earthquakes and day/night bands; Python curses with Unicode Braille; pip or brew.
 - [Textomap: Generate maps from text in seconds](https://textomap.com) - Chrome extension: scans text on web pages, docs and social posts, locates mentioned places and builds an interactive map alongside your browsing to save and edit.
 - [Vela](https://pimpinpumpkin.github.io/Vela/) - Run Android maps and turn-by-turn navigation without Google Play Services, using OpenStreetMap tiles, anonymous Google lookups, and no account required.

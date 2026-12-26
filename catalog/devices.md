@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) ← | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 117**
+**Items in this section: 118**
 
 ## Contents
 - [Android](#android) (60)
-- [Emulators](#emulators) (22)
+- [Emulators](#emulators) (23)
 - [Operating Systems](#operating-systems) (24)
 - [Virtual Machines](#virtual-machines) (8)
 - [Other](#other) (3)
@@ -93,6 +93,7 @@
 - [PCSX2](https://github.com/PCSX2/pcsx2) - PCSX2 is a free, open-source PlayStation 2 emulator for Windows, Linux, and macOS, using MIPS interpreters, recompilers, and a VM to run PS2 games on PC.
 - [Peanuts Native](https://github.com/igawa6/peanuts-native) - Runs Nintendo Switch games natively on Android by converting game dumps into apps that use the device's own CPU.
 - [RetroArch](https://www.retroarch.com/) - Multi-emulator of retro consoles: one interface for dozens of platforms (NES, SNES, PS1...), shaders, netplay.
+- [Ruffle](https://github.com/ruffle-rs/ruffle) - Flash Player emulator written in Rust for desktop applications and web browsers.
 - [ScarletNX](https://scarletnx.github.io/) - Static ARM64-to-x86 recompiler (GPL-3.0) that runs Nintendo Switch, 3DS, GBA and Linux ARM programs as native apps on PC or phone.
 - [Simutil](https://github.com/dungngminh/simutil) - Desktop app, TUI and CLI for managing Android emulators and iOS simulators and real devices: launch, stream, control, record and automate via wireless ADB and MCP.
 - [touchHLE](https://touchhle.org/) - Run iPhone OS 2.x, 3.x, and iOS 4.0.x games on Windows, macOS, and Android using high-level emulation. No Apple device required.

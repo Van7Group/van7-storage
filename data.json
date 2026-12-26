@@ -33868,10 +33868,12 @@
   },
   {
    "id": "it_179737736107326012",
-   "name": "Orchestrator",
-   "desc": "Desktop workspace to run many coding agents in parallel, each in its own Git worktree, on macOS, Windows and Linux.",
+   "name": "Agent Orchestrator",
+   "desc": "Desktop and mobile workspace to plan and supervise coding agents including Claude Code and Codex, with per-task Git worktrees and pull request tracking.",
    "url": "https://orchestrator.inc/",
-   "cat": "ai_agents"
+   "cat": "ai_agents",
+   "github": "https://github.com/OrchestratorInc/agent-orchestrator",
+   "license": "Apache-2.0"
   },
   {
    "id": "it_179737736107326013",
@@ -36832,10 +36834,12 @@
   },
   {
    "id": "it_179737736107329070",
-   "name": "Hyprnote",
-   "desc": "Local-first AI notetaker (now Anarlog) that transcribes and summarizes meetings on your device for privacy.",
+   "name": "Anarlog",
+   "desc": "Local-first AI meeting notepad, formerly Hyprnote. Transcribes and summarizes meetings without a bot and stores notes locally in SQLite.",
    "url": "https://anarlog.so/",
-   "cat": "ai_voice"
+   "cat": "ai_voice",
+   "github": "https://github.com/fastrepl/anarlog",
+   "license": "MIT"
   },
   {
    "id": "it_179737736107329071",
@@ -42523,6 +42527,184 @@
    "cat": "design_ui",
    "desc": "Curated examples of real-world UI interactions, motion patterns and design guides for developers and designers.",
    "id": "it_b624c9f12d4783495a25"
+  },
+  {
+   "name": "Nginx UI",
+   "url": "https://github.com/0xJacky/nginx-ui",
+   "cat": "auto_selfhost",
+   "desc": "Self-hosted web interface for managing Nginx configurations, sites and certificates.",
+   "license": "AGPL-3.0",
+   "id": "it_19a3ac09802bbf7f0767"
+  },
+  {
+   "name": "Distrobox",
+   "url": "https://github.com/89luca89/distrobox",
+   "cat": "dev_tools",
+   "desc": "Run Linux distributions in containers with access to your home directory and desktop applications.",
+   "license": "GPL-3.0",
+   "id": "it_2267d7add89df685c3d4"
+  },
+  {
+   "name": "Motrix",
+   "url": "https://github.com/agalwood/Motrix",
+   "cat": "media_down",
+   "desc": "Desktop download manager for HTTP, FTP, BitTorrent and magnet links.",
+   "id": "it_0ae36da2e39670c9a16f"
+  },
+  {
+   "name": "Dozzle",
+   "url": "https://github.com/amir20/dozzle",
+   "cat": "infra_mon",
+   "desc": "Lightweight web viewer for live container logs across Docker, Swarm and Kubernetes.",
+   "license": "MIT",
+   "id": "it_572f46bd0bfa4c7c7a8c"
+  },
+  {
+   "name": "Ceph",
+   "url": "https://github.com/ceph/ceph",
+   "cat": "infra_cloud",
+   "desc": "Distributed storage platform for object, block and file workloads.",
+   "id": "it_e322aed8d97976118167"
+  },
+  {
+   "name": "NoteGen",
+   "url": "https://github.com/codexu/note-gen",
+   "cat": "ai_memory",
+   "desc": "Local-first Markdown notebook with AI-assisted organization and retrieval of captured notes.",
+   "license": "GPL-3.0",
+   "id": "it_678122c50b91f9a60e2b"
+  },
+  {
+   "name": "BISHENG",
+   "url": "https://github.com/dataelement/bisheng",
+   "cat": "ai_agents",
+   "desc": "Build and manage AI assistants, retrieval workflows and document processing applications.",
+   "license": "Apache-2.0",
+   "id": "it_076a8356976825e00be0"
+  },
+  {
+   "name": "Devicon",
+   "url": "https://github.com/devicons/devicon",
+   "cat": "design_icons",
+   "desc": "SVG icons and an icon font for programming languages, frameworks and developer tools.",
+   "license": "MIT",
+   "id": "it_9f7ab9a618a49ac51cf2"
+  },
+  {
+   "name": "Dawarich",
+   "url": "https://github.com/Freika/dawarich",
+   "cat": "auto_selfhost",
+   "desc": "Self-hosted personal location history with trip maps, statistics and data import.",
+   "license": "AGPL-3.0",
+   "id": "it_d919841b9b04e5f569a2"
+  },
+  {
+   "name": "Academic Research Skills",
+   "url": "https://github.com/Imbad0202/academic-research-skills",
+   "cat": "ai_skills",
+   "desc": "Claude Code skills for literature research, drafting, review and revision of academic papers.",
+   "id": "it_163d327bb36b1e20d769"
+  },
+  {
+   "name": "kepler.gl",
+   "url": "https://github.com/keplergl/kepler.gl",
+   "cat": "design_maps",
+   "desc": "Interactive geospatial analysis and visualization of large location datasets.",
+   "license": "MIT",
+   "id": "it_3e7eb9cd899090f7fe1c"
+  },
+  {
+   "name": "Kubespray",
+   "url": "https://github.com/kubernetes-sigs/kubespray",
+   "cat": "infra_cloud",
+   "desc": "Ansible playbooks for deploying Kubernetes clusters across cloud and on-premises infrastructure.",
+   "license": "Apache-2.0",
+   "id": "it_a585174dca64b893f86b"
+  },
+  {
+   "name": "CrossDesk",
+   "url": "https://github.com/kunkundi/crossdesk",
+   "cat": "net_remote",
+   "desc": "Cross-platform remote desktop software with WebRTC support and desktop, mobile and browser clients.",
+   "license": "GPL-3.0",
+   "id": "it_ba9a5aa04aa0788713e6"
+  },
+  {
+   "name": "Read Frog",
+   "url": "https://github.com/mengxi-ream/read-frog",
+   "cat": "auto_browser",
+   "desc": "Browser extension for AI-assisted translation, language learning and flashcards.",
+   "license": "GPL-3.0",
+   "id": "it_5644416ad6d15604c888"
+  },
+  {
+   "name": "OpenLayers",
+   "url": "https://github.com/openlayers/openlayers",
+   "cat": "design_maps",
+   "desc": "JavaScript library for interactive web maps with tiles, vector layers and geographic data.",
+   "license": "BSD-2-Clause",
+   "id": "it_4df5d5d77ca596003088"
+  },
+  {
+   "name": "OpenVINO",
+   "url": "https://github.com/openvinotoolkit/openvino",
+   "cat": "ai_local",
+   "desc": "Toolkit for optimizing and deploying AI inference on CPUs, GPUs and neural processing units.",
+   "license": "Apache-2.0",
+   "id": "it_4d0f7855db00ad302e5e"
+  },
+  {
+   "name": "Win11Debloat",
+   "url": "https://github.com/Raphire/Win11Debloat",
+   "cat": "win_tune",
+   "desc": "PowerShell utility for customizing Windows 10 and 11, including app removal and privacy settings.",
+   "license": "MIT",
+   "id": "it_fa007ab9f411b43d275b"
+  },
+  {
+   "name": "React Native Maps",
+   "url": "https://github.com/react-native-maps/react-native-maps",
+   "cat": "design_maps",
+   "desc": "React Native map components for iOS and Android with markers, overlays and geographic shapes.",
+   "license": "MIT",
+   "id": "it_9b2cd0855b1c57d5cbaf"
+  },
+  {
+   "name": "Ruffle",
+   "url": "https://github.com/ruffle-rs/ruffle",
+   "cat": "devices_emu",
+   "desc": "Flash Player emulator written in Rust for desktop applications and web browsers.",
+   "id": "it_1140b44a0b93d3f47514"
+  },
+  {
+   "name": "ShowDoc",
+   "url": "https://github.com/star7th/showdoc",
+   "cat": "dev_api",
+   "desc": "Self-hosted documentation workspace for API references, data dictionaries and team guides.",
+   "id": "it_3fa407b0d5c1c58f1670"
+  },
+  {
+   "name": "tldr",
+   "url": "https://github.com/tldr-pages/tldr",
+   "cat": "dev_term",
+   "desc": "Community-maintained command-line reference with concise examples for common terminal tasks.",
+   "id": "it_eae9b7e0e07de7c84a6b"
+  },
+  {
+   "name": "Vega",
+   "url": "https://github.com/vega/vega",
+   "cat": "dev_viz",
+   "desc": "Declarative language for building interactive data visualizations from JSON specifications.",
+   "license": "BSD-3-Clause",
+   "id": "it_b0af1943d93675afd917"
+  },
+  {
+   "name": "dsh-Go",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "cat": "ai_agents",
+   "desc": "Mobile and desktop client for DeepSeek Harness and coding agents including Claude Code and Codex.",
+   "license": "AGPL-3.0",
+   "id": "it_98bdc91b5552d3b2aae5"
   }
  ]
 }

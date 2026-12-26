@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) ← | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 239**
+**Items in this section: 240**
 
 ## Contents
 - [Compression](#compression) (28)
 - [Images](#images) (43)
 - [OCR](#ocr) (24)
-- [Torrents & Downloads](#torrents--downloads) (31)
+- [Torrents & Downloads](#torrents--downloads) (32)
 - [Video Editing](#video-editing) (95)
 - [Other](#other) (18)
 
@@ -133,6 +133,7 @@
 - [Maglev](https://harshdayal.dev/maglev) - Android download manager combining a torrent client, streaming-video saver and ad-blocking browser, with no ads and no account.
 - [Mass Downloader for IG - Safe Bulk Download | SodaFox](https://igmate.net) - Chrome extension: bulk download Instagram photos, videos, Reels, Stories and Highlights to your computer or Google Drive, skipping duplicates.
 - [Misterdownloadmanager](https://misterdownloadmanager.com/) - Free GPL-3.0 download manager for Windows in Rust: up to 128 parallel connections, built-in torrents, yt-dlp support, crash-safe resume.
+- [Motrix](https://github.com/agalwood/Motrix) - Desktop download manager for HTTP, FTP, BitTorrent and magnet links.
 - [OpenTubeX](https://opentubex.org/) - Privacy-first YouTube client for desktop and mobile with SponsorBlock, downloads and encrypted sync, no ads or Google tracking.
 - [Orpheon](https://github.com/kota-zo/orpheon) - Native Android Spotify client with extension-based offline downloads, word-by-word lyrics and Android TV support.
 - [Plexo](https://github.com/anmolkapil/plexo) - Accelerates file and torrent downloads on Windows, macOS and Linux by bonding multiple network connections in parallel.
