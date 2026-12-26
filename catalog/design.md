@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) ← | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 837**
+**Items in this section: 838**
 
 ## Contents
 - [3D](#3d) (654)
@@ -13,7 +13,7 @@
 - [Icons](#icons) (14)
 - [Maps](#maps) (14)
 - [Tools](#tools) (52)
-- [UI Libraries](#ui-libraries) (62)
+- [UI Libraries](#ui-libraries) (63)
 - [Other](#other) (5)
 
 ## 3D
@@ -841,6 +841,7 @@
 - [Marko](https://github.com/marko-js/marko) - HTML-based framework for building interactive web applications with server and client rendering.
 - [material-ui](https://mui.com/material-ui/) - React component library implementing Google Material Design (MUI), production-ready and MIT licensed.
 - [MotionSites Claude Skill](https://github.com/Motionsites-AI/claude-skill) - Free Claude skill from MotionSites that makes the agent build award-level, cinematic landing pages with motion instead of generic AI layouts.
+- [Open UI](https://github.com/21ar/open-ui) - Curated examples of real-world UI interactions, motion patterns and design guides for developers and designers.
 - [Opensource UI](https://opensourceui.in/) - Copy-paste React and Next.js component library: 200+ TypeScript + Tailwind CSS v4 components with device mockups and live previews, MIT.
 - [Penpot](https://penpot.app/) - Open-source design platform for UI/UX: prototypes, design systems, works in the browser, self-host — a Figma alternative.
 - [Puck](https://puckeditor.com/) - Drag-and-drop visual editor component for React apps that lets users build pages, emails and PDFs inside your product without extra dev cycles.

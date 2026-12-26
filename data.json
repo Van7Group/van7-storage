@@ -29369,7 +29369,8 @@
    "name": "TailRemote",
    "desc": "Fastest open-source remote desktop over Tailscale and LAN for macOS, Windows and Omarchy: 0.5 MB native host, hardware HEVC 120fps, virtual displays, ultra-low latency.",
    "url": "https://tailremote.com",
-   "cat": "net_remote"
+   "cat": "net_remote",
+   "github": "https://github.com/LewisOrton/tailremote"
   },
   {
    "id": "it_179737736107323002",
@@ -42497,6 +42498,31 @@
     "Artificial Analysis"
    ],
    "id": "it_28548015cdb83c4d1f25"
+  },
+  {
+   "name": "NVIDIA Open Computer Agent (NOCA)",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "cat": "ai_agents",
+   "desc": "NVIDIA agent and CLI for automating desktop, browser and terminal workflows on isolated target machines.",
+   "id": "it_fd27e2f5686b07361902"
+  },
+  {
+   "name": "Spanner Code Graph",
+   "url": "https://github.com/cloudspannerecosystem/spannercg",
+   "cat": "ai_memory",
+   "desc": "Builds a code graph in Google Cloud Spanner so coding agents can explore relationships across enterprise codebases.",
+   "tags": [
+    "spannercg",
+    "code graph"
+   ],
+   "id": "it_dfd9c83a27b3fe3b248e"
+  },
+  {
+   "name": "Open UI",
+   "url": "https://github.com/21ar/open-ui",
+   "cat": "design_ui",
+   "desc": "Curated examples of real-world UI interactions, motion patterns and design guides for developers and designers.",
+   "id": "it_b624c9f12d4783495a25"
   }
  ]
 }

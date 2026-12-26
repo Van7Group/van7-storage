@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 1167**
+**Items in this section: 1169**
 
 ## Contents
-- [Agent Memory](#agent-memory) (75)
-- [AI Agents](#ai-agents) (286)
+- [Agent Memory](#agent-memory) (76)
+- [AI Agents](#ai-agents) (287)
 - [AI Images](#ai-images) (43)
 - [AI Search](#ai-search) (32)
 - [AI Security](#ai-security) (31)
@@ -85,6 +85,7 @@
 - [Recall](https://recallplugin.dev/) - Claude Code and OpenCode plugin that tracks sessions locally and builds compact context summaries so you stop re-explaining your project every session.
 - [Sentence Transformers](https://sbert.net/) - Python library for state-of-the-art text and image embeddings, similarity search, and reranking, with documentation.
 - [spaCy](https://spacy.io/) - Industrial-strength NLP library for Python: fast tokenization, NER, POS tagging, dependency parsing and pipelines for 70+ languages.
+- [Spanner Code Graph](https://github.com/cloudspannerecosystem/spannercg) - Builds a code graph in Google Cloud Spanner so coding agents can explore relationships across enterprise codebases.
 - [Supermemory](https://supermemory.ai/) - Open-source memory API for AI apps that stores, indexes and retrieves user context for personalized LLM responses across sessions.
 - [TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) - A team memory hub for AI agents from Tencent: turns conversations, documents and code into 4 reusable assets (chat memory, skills, LLM wiki, code graph) that agents share with each other.
 - [thoughtdag](https://chenxiachan.github.io/thoughtdag/) - Infinite-canvas app that makes LLM context visible and editable as a thought graph; wires are the context, local-first and MIT.
@@ -275,6 +276,7 @@
 - [no_human](https://getnohuman.com/) - Local software-delivery automation from ticket to reviewed pull request, with an independent reviewer, tamper guard and test gate.
 - [Nod](https://nod.n8n.io/) - Personal AI agent from the n8n team that runs on your own machine, handles web errands and asks before acting on websites.
 - [Nuphos](https://nuphos.ai/) - Team workspace that runs Claude Code/Codex agents as always-on teammates with shared memory, tool sync and persistent sessions.
+- [NVIDIA Open Computer Agent (NOCA)](https://github.com/NVIDIA/NOCA) - NVIDIA agent and CLI for automating desktop, browser and terminal workflows on isolated target machines.
 - [Oh My Pi](https://github.com/can1357/oh-my-pi) - Coding agent with IDE integration built on the Pi agent toolkit.
 - [OmegaStar](https://github.com/itsfutsy/OmegaStar) - Desktop app that runs Claude Code as a team of AI employees with roles, schedules and a shared inbox for one-person companies.
 - [OMG-Agent](https://github.com/Safphere/OMG-Agent) - open tool that lets AI control an Android phone by voice/text ("open WeChat and write to John")

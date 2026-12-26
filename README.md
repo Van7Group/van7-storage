@@ -5,9 +5,9 @@
 [Search the live catalog](https://van7-moldova.com/labs/catalog/) · [Import and metadata guide](docs/catalog.md)
 
 <!-- generated:summary -->
-Public catalog of **5,332 tools** across **122 categories** for AI agents and automation.
+Public catalog of **5,335 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-5332-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-5335-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 <!-- end:summary -->
 
 Catalog data: CC0-1.0.
@@ -40,11 +40,11 @@ Raw URLs to fetch:
 <!-- generated:sections -->
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1167 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1169 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 318 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 473 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 151 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
-| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 837 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
+| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 838 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
 | 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 419 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
 | 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 117 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 98 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
@@ -76,12 +76,15 @@ An untagged entry has no recorded pricing information.
 ## Top subcategories
 
 <!-- generated:top -->
-[3D / Design](catalog/design.md#3d) (654) · [AI Agents / AI & Agents](catalog/ai.md#ai-agents) (286) · [Developer Tools / Development](catalog/dev.md#developer-tools) (233) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (181) · [Courses / Knowledge](catalog/edu.md#courses) (161) · [Pentest / Hacking](catalog/hack.md#pentest) (154) · [Defense / Hacking](catalog/hack.md#defense) (153) · [Skills / AI & Agents](catalog/ai.md#skills) (128) · [Browser / Automation](catalog/auto.md#browser) (123) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (113) · [Trading / Business](catalog/biz.md#trading) (112) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (101)
+[3D / Design](catalog/design.md#3d) (654) · [AI Agents / AI & Agents](catalog/ai.md#ai-agents) (287) · [Developer Tools / Development](catalog/dev.md#developer-tools) (233) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (181) · [Courses / Knowledge](catalog/edu.md#courses) (161) · [Pentest / Hacking](catalog/hack.md#pentest) (154) · [Defense / Hacking](catalog/hack.md#defense) (153) · [Skills / AI & Agents](catalog/ai.md#skills) (128) · [Browser / Automation](catalog/auto.md#browser) (123) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (113) · [Trading / Business](catalog/biz.md#trading) (112) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (101)
 <!-- end:top -->
 
 ## Recently added
 
 <!-- generated:recent -->
+- [Open UI](https://github.com/21ar/open-ui) - Curated examples of real-world UI interactions, motion patterns and design guides for developers and designers.
+- [Spanner Code Graph](https://github.com/cloudspannerecosystem/spannercg) - Builds a code graph in Google Cloud Spanner so coding agents can explore relationships across enterprise codebases.
+- [NVIDIA Open Computer Agent (NOCA)](https://github.com/NVIDIA/NOCA) - NVIDIA agent and CLI for automating desktop, browser and terminal workflows on isolated target machines.
 - [Tokedex](https://github.com/ArtificialAnalysis/Tokedex) - Open-source LLM gateway from Artificial Analysis for routing requests by benchmark scores, latency and cost, tracking token usage and managing model fallbacks.
 - [Optima CLI](https://github.com/ArtificialAnalysis/optima) - Artificial Analysis CLI for building benchmarks from your own tasks, running model evaluations and comparing scores and costs from a terminal or coding agent.
 - [deck.gl](https://github.com/visgl/deck.gl) - GPU-powered WebGL2/WebGPU framework for large-scale data visualization, with layers, views, and geospatial basemap integration; available as JS, React, and Python (pydeck).
@@ -94,9 +97,6 @@ An untagged entry has no recorded pricing information.
 - [Organic Maps](https://github.com/organicmaps/organicmaps) - Privacy-first offline maps and GPS navigation app for Android/iOS using OpenStreetMap data; no ads or tracking, with hiking/cycling routes and turn-by-turn navigation.
 - [OpenMetadata](https://github.com/open-metadata/OpenMetadata) - Open-source data catalog and metadata platform unifying data context, lineage, governance, and organizational memory for humans and AI agents via an MCP server.
 - [nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) - Automated nginx reverse proxy for Docker using docker-gen to generate and reload proxy configs as containers start and stop.
-- [Marko](https://github.com/marko-js/marko) - HTML-based framework for building interactive web applications with server and client rendering.
-- [lsd](https://github.com/lsd-rs/lsd) - lsd is a Rust rewrite of GNU ls adding colors, icons, tree-view, and formatting options for terminal file listing.
-- [OpenIDEA](https://github.com/l0ng-ai/openidea) - OpenIDEA: a cross-platform IDE rebuilt in Rust (Tauri) with IntelliJ-style keymap, editor, debugger, Git, terminal, database and HTTP clients for 60+ languages.
 <!-- end:recent -->
 
 ## How to read an entry

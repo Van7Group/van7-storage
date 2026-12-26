@@ -1329,6 +1329,7 @@
   "it_1797183320220000002": "51bodila/awesome-chatgpt-trading",
   "it_179737736107301009": "inbasic/ignotifier",
   "it_179737736107317011": "pmarks-net/ipvfoo",
+  "it_179737736107323001": "lewisorton/tailremote",
   "it_179737736107326010": "osspakistan/agent-cache-web",
   "it_179737736107326014": "aws/agent-toolkit-for-aws",
   "it_179737736107326015": "cloudflare/agentic-inbox",
@@ -1713,12 +1714,15 @@
   "it_9ebfbc6b7b2ec64c848b": "marko-js/marko",
   "it_a481929d5d30c8d08a20": "k2-fsa/sherpa-onnx",
   "it_a7578859d8e4c86e9816": "organicmaps/organicmaps",
+  "it_b624c9f12d4783495a25": "21ar/open-ui",
   "it_c39034b59645fbcaed20": "scalar/scalar",
   "it_c886bc92556a4af67651": "visgl/deck.gl",
   "it_cb68b9b7bb705fec5ed7": "artificialanalysis/optima",
   "it_cc6c0fc57827e0f3f75a": "ast-grep/ast-grep",
   "it_d3e09e7a1d42abf7d3a9": "microsoft/terminal",
+  "it_dfd9c83a27b3fe3b248e": "cloudspannerecosystem/spannercg",
   "it_eb4687cddd0a1b25cfec": "python-pillow/pillow",
+  "it_fd27e2f5686b07361902": "nvidia/noca",
   "it_fd3f8d7dadaad4f4144c": "assistant-ui/assistant-ui"
  },
  "repos": {
@@ -1811,6 +1815,15 @@
    "pushed": "2026-12-21T09:29:47Z",
    "stars": 7,
    "url": "https://github.com/2090-labs/Chronos-DB"
+  },
+  "21ar/open-ui": {
+   "archived": false,
+   "checked": "2026-12-26",
+   "homepage": "https://openui.lol/",
+   "language": "Python",
+   "pushed": "2026-12-24T03:59:24Z",
+   "stars": 4783,
+   "url": "https://github.com/21ar/open-ui"
   },
   "21st-dev/magic-mcp": {
    "archived": false,
@@ -4653,6 +4666,16 @@
    "pushed": "2026-12-11T02:49:41Z",
    "stars": 29098,
    "url": "https://github.com/cloudreve/cloudreve"
+  },
+  "cloudspannerecosystem/spannercg": {
+   "archived": false,
+   "checked": "2026-12-26",
+   "homepage": "https://docs.cloud.google.com/spanner/docs/graph/overview",
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed": "2026-12-23T23:48:36Z",
+   "stars": 3773,
+   "url": "https://github.com/cloudspannerecosystem/spannercg"
   },
   "cloudtracer/threatpinchlookup": {
    "archived": false,
@@ -9872,6 +9895,16 @@
    "stars": 344,
    "url": "https://github.com/Levminer/cores"
   },
+  "lewisorton/tailremote": {
+   "archived": false,
+   "checked": "2026-12-26",
+   "homepage": "https://tailremote.com",
+   "language": "C",
+   "license": "AGPL-3.0",
+   "pushed": "2026-12-26T05:51:45Z",
+   "stars": 16945,
+   "url": "https://github.com/LewisOrton/tailremote"
+  },
   "lgandx/responder": {
    "archived": false,
    "checked": "2026-12-21",
@@ -11999,6 +12032,16 @@
    "pushed": "2026-12-21T18:16:44Z",
    "stars": 23255,
    "url": "https://github.com/NVIDIA/NemoClaw"
+  },
+  "nvidia/noca": {
+   "archived": false,
+   "checked": "2026-12-26",
+   "homepage": "https://docs.nvidia.com/noca/docs/overview",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-23T04:48:08Z",
+   "stars": 13136,
+   "url": "https://github.com/NVIDIA/NOCA"
   },
   "nvidia/openshell": {
    "archived": false,

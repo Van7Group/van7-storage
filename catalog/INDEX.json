@@ -1,24 +1,24 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 5332,
+ "items_total": 5335,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 1167,
+   "count": 1169,
    "subsections": [
     {
      "id": "ai_memory",
      "name": "Agent Memory",
-     "count": 75
+     "count": 76
     },
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 286
+     "count": 287
     },
     {
      "id": "ai_image",
@@ -232,7 +232,7 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 837,
+   "count": 838,
    "subsections": [
     {
      "id": "design_3d",
@@ -267,7 +267,7 @@
     {
      "id": "design_ui",
      "name": "UI Libraries",
-     "count": 62
+     "count": 63
     }
    ],
    "json": "catalog/design.json",
