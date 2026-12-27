@@ -5,9 +5,9 @@
 [Search the live catalog](https://van7-moldova.com/labs/catalog/) · [Import and metadata guide](docs/catalog.md)
 
 <!-- generated:summary -->
-Public catalog of **5,358 tools** across **122 categories** for AI agents and automation.
+Public catalog of **5,384 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-5358-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-5384-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 <!-- end:summary -->
 
 Catalog data: CC0-1.0.
@@ -40,16 +40,16 @@ Raw URLs to fetch:
 <!-- generated:sections -->
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1174 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
-| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 321 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 473 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1187 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 322 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
+| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 475 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 151 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
-| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 842 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
-| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 423 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
+| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 843 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
+| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 431 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
 | 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 118 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 98 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
 | 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 380 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
-| 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 356 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
+| 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 357 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
 | 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 310 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
 | 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 69 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
 | 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 240 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
@@ -76,27 +76,27 @@ An untagged entry has no recorded pricing information.
 ## Top subcategories
 
 <!-- generated:top -->
-[3D / Design](catalog/design.md#3d) (654) · [AI Agents / AI & Agents](catalog/ai.md#ai-agents) (289) · [Developer Tools / Development](catalog/dev.md#developer-tools) (234) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (181) · [Courses / Knowledge](catalog/edu.md#courses) (161) · [Pentest / Hacking](catalog/hack.md#pentest) (154) · [Defense / Hacking](catalog/hack.md#defense) (153) · [Skills / AI & Agents](catalog/ai.md#skills) (129) · [Browser / Automation](catalog/auto.md#browser) (124) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (115) · [Trading / Business](catalog/biz.md#trading) (112) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (101)
+[3D / Design](catalog/design.md#3d) (655) · [AI Agents / AI & Agents](catalog/ai.md#ai-agents) (291) · [Developer Tools / Development](catalog/dev.md#developer-tools) (240) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (181) · [Courses / Knowledge](catalog/edu.md#courses) (161) · [Pentest / Hacking](catalog/hack.md#pentest) (154) · [Defense / Hacking](catalog/hack.md#defense) (153) · [Skills / AI & Agents](catalog/ai.md#skills) (129) · [Browser / Automation](catalog/auto.md#browser) (124) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (116) · [Trading / Business](catalog/biz.md#trading) (113) · [Local Models / AI & Agents](catalog/ai.md#local-models) (105)
 <!-- end:top -->
 
 ## Recently added
 
 <!-- generated:recent -->
-- [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) - Mobile and desktop client for DeepSeek Harness and coding agents including Claude Code and Codex.
-- [Vega](https://github.com/vega/vega) - Declarative language for building interactive data visualizations from JSON specifications.
-- [tldr](https://github.com/tldr-pages/tldr) - Community-maintained command-line reference with concise examples for common terminal tasks.
-- [ShowDoc](https://github.com/star7th/showdoc) - Self-hosted documentation workspace for API references, data dictionaries and team guides.
-- [Ruffle](https://github.com/ruffle-rs/ruffle) - Flash Player emulator written in Rust for desktop applications and web browsers.
-- [React Native Maps](https://github.com/react-native-maps/react-native-maps) - React Native map components for iOS and Android with markers, overlays and geographic shapes.
-- [Win11Debloat](https://github.com/Raphire/Win11Debloat) - PowerShell utility for customizing Windows 10 and 11, including app removal and privacy settings.
-- [OpenVINO](https://github.com/openvinotoolkit/openvino) - Toolkit for optimizing and deploying AI inference on CPUs, GPUs and neural processing units.
-- [OpenLayers](https://github.com/openlayers/openlayers) - JavaScript library for interactive web maps with tiles, vector layers and geographic data.
-- [Read Frog](https://github.com/mengxi-ream/read-frog) - Browser extension for AI-assisted translation, language learning and flashcards.
-- [CrossDesk](https://github.com/kunkundi/crossdesk) - Cross-platform remote desktop software with WebRTC support and desktop, mobile and browser clients.
-- [Kubespray](https://github.com/kubernetes-sigs/kubespray) - Ansible playbooks for deploying Kubernetes clusters across cloud and on-premises infrastructure.
-- [kepler.gl](https://github.com/keplergl/kepler.gl) - Interactive geospatial analysis and visualization of large location datasets.
-- [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) - Claude Code skills for literature research, drafting, review and revision of academic papers.
-- [Dawarich](https://github.com/Freika/dawarich) - Self-hosted personal location history with trip maps, statistics and data import.
+- [PhysicsNeMo](https://github.com/NVIDIA/physicsnemo) - NVIDIA framework for developing and training physics-informed machine learning models and scientific simulations.
+- [SANA](https://github.com/NVlabs/Sana) - Generative models and training and inference tools from NVIDIA for image and video synthesis.
+- [PersonaPlex](https://github.com/NVIDIA/personaplex) - NVIDIA full-duplex conversational speech model for simultaneous listening and speaking with configurable voice and persona.
+- [NeMo Speech](https://github.com/NVIDIA-NeMo/Speech) - NVIDIA NeMo toolkit for training and running speech recognition, synthesis and speaker processing models.
+- [TensorRT](https://github.com/NVIDIA/TensorRT) - Open-source components, samples and tools for NVIDIA TensorRT deep learning inference optimization.
+- [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) - NVIDIA library for optimizing and serving large language models on GPUs.
+- [CUTLASS](https://github.com/NVIDIA/cutlass) - NVIDIA CUDA templates and utilities for high-performance matrix multiplication and related GPU operations.
+- [Megatron-LM](https://github.com/NVIDIA/Megatron-LM) - NVIDIA framework for research and distributed training of large transformer models across GPUs.
+- [ChatDev](https://github.com/OpenBMB/ChatDev) - Multi-agent framework for coordinating software development and other collaborative workflows.
+- [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) - Open-source agent platform for financial research and analysis using large language models.
+- [Pydantic](https://github.com/pydantic/pydantic) - Python data validation and serialization using type annotations and model schemas.
+- [Dash](https://github.com/plotly/dash) - Plotly framework for building interactive data dashboards and web applications in Python.
+- [marimo](https://github.com/marimo-team/marimo) - Reactive Python notebook that tracks dependencies and stores notebooks as executable Python files.
+- [Hyperopt](https://github.com/hyperopt/hyperopt) - Python library for optimizing hyperparameters over structured search spaces.
+- [PyTorch Lightning](https://github.com/Lightning-AI/pytorch-lightning) - Organize PyTorch training code and scale training and fine-tuning across devices and compute clusters.
 <!-- end:recent -->
 
 ## How to read an entry

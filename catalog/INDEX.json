@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 5358,
+ "items_total": 5384,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 1174,
+   "count": 1187,
    "subsections": [
     {
      "id": "ai_memory",
@@ -18,7 +18,7 @@
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 289
+     "count": 291
     },
     {
      "id": "ai_image",
@@ -38,7 +38,7 @@
     {
      "id": "ai_video",
      "name": "AI Video",
-     "count": 58
+     "count": 59
     },
     {
      "id": "ai_api",
@@ -53,7 +53,7 @@
     {
      "id": "ai_cli",
      "name": "CLI Tools",
-     "count": 53
+     "count": 54
     },
     {
      "id": "ai_lists",
@@ -63,7 +63,7 @@
     {
      "id": "ai_local",
      "name": "Local Models",
-     "count": 98
+     "count": 105
     },
     {
      "id": "ai_router",
@@ -78,7 +78,7 @@
     {
      "id": "ai_voice",
      "name": "Voice & Transcription",
-     "count": 80
+     "count": 82
     }
    ],
    "json": "catalog/ai.json",
@@ -89,7 +89,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 321,
+   "count": 322,
    "subsections": [
     {
      "id": "auto_acc",
@@ -114,7 +114,7 @@
     {
      "id": "auto_selfhost",
      "name": "Self-hosted Tools",
-     "count": 115
+     "count": 116
     },
     {
      "id": "auto_home",
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 473,
+   "count": 475,
    "subsections": [
     {
      "id": "biz_crm",
@@ -140,7 +140,7 @@
     {
      "id": "biz_crypto",
      "name": "Crypto & Wallets",
-     "count": 62
+     "count": 63
     },
     {
      "id": "biz_jobs",
@@ -180,7 +180,7 @@
     {
      "id": "biz_trade",
      "name": "Trading",
-     "count": 112
+     "count": 113
     }
    ],
    "json": "catalog/biz.json",
@@ -232,12 +232,12 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 842,
+   "count": 843,
    "subsections": [
     {
      "id": "design_3d",
      "name": "3D",
-     "count": 654
+     "count": 655
     },
     {
      "id": "design_anim",
@@ -278,7 +278,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 423,
+   "count": 431,
    "subsections": [
     {
      "id": "dev_api",
@@ -293,12 +293,12 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 234
+     "count": 240
     },
     {
      "id": "dev_edit",
      "name": "Editors",
-     "count": 87
+     "count": 88
     },
     {
      "id": "dev_pkg",
@@ -313,7 +313,7 @@
     {
      "id": "dev_viz",
      "name": "Visualization",
-     "count": 20
+     "count": 21
     }
    ],
    "json": "catalog/dev.json",
@@ -427,7 +427,7 @@
    "id": "infra",
    "name": "Infrastructure",
    "emoji": "🖥️",
-   "count": 356,
+   "count": 357,
    "subsections": [
     {
      "id": "infra_cloud",
@@ -437,7 +437,7 @@
     {
      "id": "infra_db",
      "name": "Databases",
-     "count": 67
+     "count": 68
     },
     {
      "id": "infra_domain",

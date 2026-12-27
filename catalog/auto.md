@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 321**
+**Items in this section: 322**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (12)
 - [Browser](#browser) (124)
 - [PC Control](#pc-control) (11)
 - [Scraping](#scraping) (38)
-- [Self-hosted Tools](#self-hosted-tools) (115)
+- [Self-hosted Tools](#self-hosted-tools) (116)
 - [Smart Home](#smart-home) (11)
 - [Other](#other) (10)
 
@@ -226,6 +226,7 @@
 - [Bagisto](https://bagisto.com/en/) - Open-source Laravel eCommerce platform for building marketplaces, mobile apps, blockchain, and headless commerce.
 - [Brightbean Studio](https://github.com/brightbeanxyz/brightbean-studio) - Open-source self-hostable social media management platform: schedule, publish, and manage content across platforms from one dashboard.
 - [Browsery Tools](https://github.com/aghyad97/browserytools) - Collection of 152 browser tools in 17 languages: images, text, converters and utilities processed locally with no uploads or accounts.
+- [ByteChef](https://github.com/bytechefhq/bytechef) - Build AI agents and workflow integrations on a self-hosted platform or embed them in SaaS applications.
 - [Cal.com](https://cal.com/) - Open-source meeting scheduler: slot links, calendar integrations, self-host.
 - [Cal.diy Open Source Scheduling Alternative](https://www.cal.diy) - Self-host your own booking pages with this MIT-licensed Cal.com fork, without per-seat pricing.
 - [CapRover](https://github.com/caprover/caprover) - Scalable PaaS on top of Docker and nginx: one-click apps, automatic HTTPS, clustering and a CLI, a Heroku-like server you own.

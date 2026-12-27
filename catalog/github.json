@@ -323,6 +323,8 @@
   "it_076a8356976825e00be0": "dataelement/bisheng",
   "it_07856b3c2bf5eb265499": "cesiumgs/cesium",
   "it_0ae36da2e39670c9a16f": "agalwood/motrix",
+  "it_0f3e05f79ba62c02fc10": "btschwertfeger/python-kraken-sdk",
+  "it_10f416fb2098fe060d7a": "lightning-ai/pytorch-lightning",
   "it_1140b44a0b93d3f47514": "ruffle-rs/ruffle",
   "it_163d327bb36b1e20d769": "imbad0202/academic-research-skills",
   "it_17897407730300": "killbill/killbill",
@@ -1702,50 +1704,74 @@
   "it_179737736107337004": "sickn33/agentic-awesome-skills",
   "it_19a3ac09802bbf7f0767": "0xjacky/nginx-ui",
   "it_1cbae4040703f1206f84": "amir1376/ab-download-manager",
+  "it_21bd3169da7330085f79": "ai4finance-foundation/finrobot",
   "it_2267d7add89df685c3d4": "89luca89/distrobox",
   "it_2426de4bc39a87cb3750": "ersinkoc/phonebox",
+  "it_2682e82df3c111fa2704": "marimo-team/marimo",
   "it_28548015cdb83c4d1f25": "artificialanalysis/tokedex",
   "it_2a3ed1b92adafedfa46b": "open-metadata/openmetadata",
+  "it_34c8484fd00b95fa76a3": "pydantic/pydantic",
   "it_367a3b9048cb6849e0bf": "pcsx2/pcsx2",
   "it_39a304da450777c63465": "rocketride-org/rocketride-server",
+  "it_3b817fb25646ee0aa396": "openbmb/chatdev",
+  "it_3ca7cdf91de1e23784e8": "nvlabs/sana",
   "it_3e7eb9cd899090f7fe1c": "keplergl/kepler.gl",
   "it_3fa407b0d5c1c58f1670": "star7th/showdoc",
   "it_3ff75c9aee4fa0b8a28d": "adobe/react-spectrum",
+  "it_40422360a0422cd50188": "microsoft/flaml",
   "it_41625f18fc3dc480761e": "fatedier/frp",
+  "it_4958176058cf2d0acae0": "nvidia/physicsnemo",
   "it_4b4c1b523270db575c8a": "lsd-rs/lsd",
   "it_4d0f7855db00ad302e5e": "openvinotoolkit/openvino",
+  "it_4d36ddcd67598ff6d35b": "nvidia/megatron-lm",
   "it_4df5d5d77ca596003088": "openlayers/openlayers",
+  "it_4f9add53ced103949764": "nvidia/tensorrt-llm",
   "it_53d90cbc14e74193533e": "t8rin/imagetoolbox",
   "it_5644416ad6d15604c888": "mengxi-ream/read-frog",
+  "it_569392c4cbe588a2fc24": "dask/dask",
+  "it_56ecd29038caaaffe460": "nvidia/cudf",
   "it_572f46bd0bfa4c7c7a8c": "amir20/dozzle",
   "it_5964d7f92a89d48ddb83": "nginx-proxy/nginx-proxy",
+  "it_61c6dbc8e22317df8eae": "bytechefhq/bytechef",
   "it_678122c50b91f9a60e2b": "codexu/note-gen",
   "it_69a7d23f78c19fd07da5": "radix-ui/primitives",
+  "it_72e78e07460343c06a07": "nvidia/tensorrt",
+  "it_751b792a392ad3178e07": "nvidia-nemo/speech",
+  "it_79e61cbbeaa4ff463be5": "pierridotite/stonks-dashboard",
   "it_7f060f6a9fb8b0332287": "l0ng-ai/openidea",
   "it_876fe30bd083a895de58": "alibaba/zvec",
+  "it_8c825e8376ec1fd3668b": "numba/numba",
   "it_98bdc91b5552d3b2aae5": "ccch1mneyyy/dsh-go",
   "it_99b67986787eeb727a73": "significant-gravitas/autogpt",
   "it_9b2cd0855b1c57d5cbaf": "react-native-maps/react-native-maps",
+  "it_9c448baee0244c1c0599": "nvidia/personaplex",
   "it_9cbee82d189f9c3dd4b4": "storytold/filmcraft",
   "it_9cf6175f640438d5d27f": "iii-hq/iii",
   "it_9ebfbc6b7b2ec64c848b": "marko-js/marko",
   "it_9f7ab9a618a49ac51cf2": "devicons/devicon",
+  "it_a300186fe4cf101723d1": "hyperopt/hyperopt",
   "it_a481929d5d30c8d08a20": "k2-fsa/sherpa-onnx",
+  "it_a4d81636e9a89e46b63c": "plotly/dash",
   "it_a585174dca64b893f86b": "kubernetes-sigs/kubespray",
+  "it_a6111c43f46003243a67": "tigerless-labs/cost-xray",
   "it_a7578859d8e4c86e9816": "organicmaps/organicmaps",
+  "it_a991cfedc618eb7dae04": "interpretml/interpret",
   "it_b0af1943d93675afd917": "vega/vega",
   "it_b624c9f12d4783495a25": "21ar/open-ui",
   "it_ba9a5aa04aa0788713e6": "kunkundi/crossdesk",
+  "it_babb1ae25646b0d73b3b": "nvidia/cutlass",
   "it_c39034b59645fbcaed20": "scalar/scalar",
   "it_c886bc92556a4af67651": "visgl/deck.gl",
   "it_cb68b9b7bb705fec5ed7": "artificialanalysis/optima",
   "it_cc6c0fc57827e0f3f75a": "ast-grep/ast-grep",
   "it_d3e09e7a1d42abf7d3a9": "microsoft/terminal",
+  "it_d716662eebcc439345b6": "apache/datafusion",
   "it_d919841b9b04e5f569a2": "freika/dawarich",
   "it_dfd9c83a27b3fe3b248e": "cloudspannerecosystem/spannercg",
   "it_e322aed8d97976118167": "ceph/ceph",
   "it_eae9b7e0e07de7c84a6b": "tldr-pages/tldr",
   "it_eb4687cddd0a1b25cfec": "python-pillow/pillow",
+  "it_f382c96143a767683e63": "afterlight-engineering/open-maker",
   "it_fa007ab9f411b43d275b": "raphire/win11debloat",
   "it_fd27e2f5686b07361902": "nvidia/noca",
   "it_fd3f8d7dadaad4f4144c": "assistant-ui/assistant-ui"
@@ -2169,6 +2195,16 @@
    "stars": 6960,
    "url": "https://github.com/AFLplusplus/AFLplusplus"
   },
+  "afterlight-engineering/open-maker": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://open-maker.app",
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "pushed": "2026-12-27T16:20:36Z",
+   "stars": 196,
+   "url": "https://github.com/afterlight-engineering/open-maker"
+  },
   "agalwood/motrix": {
    "archived": false,
    "checked": "2026-12-26",
@@ -2379,6 +2415,16 @@
    "pushed": "2026-12-15T23:10:08Z",
    "stars": 17369,
    "url": "https://github.com/AI4Finance-Foundation/FinRL"
+  },
+  "ai4finance-foundation/finrobot": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://finrobot.ai",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-24T14:50:25Z",
+   "stars": 8655,
+   "url": "https://github.com/AI4Finance-Foundation/FinRobot"
   },
   "ailinone/collective-intelligence": {
    "archived": false,
@@ -2951,6 +2997,16 @@
    "pushed": "2026-12-15T07:48:41Z",
    "stars": 20560,
    "url": "https://github.com/apache/casbin"
+  },
+  "apache/datafusion": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://datafusion.apache.org/",
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-27T14:55:47Z",
+   "stars": 9844,
+   "url": "https://github.com/apache/datafusion"
   },
   "apache/doris": {
    "archived": false,
@@ -3985,6 +4041,16 @@
    "stars": 7989,
    "url": "https://github.com/btcpayserver/btcpayserver"
   },
+  "btschwertfeger/python-kraken-sdk": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://python-kraken-sdk.readthedocs.io/en/stable",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-01T12:32:49Z",
+   "stars": 91,
+   "url": "https://github.com/btschwertfeger/python-kraken-sdk"
+  },
   "btseee/clean-code-skills": {
    "archived": false,
    "checked": "2026-12-21",
@@ -4075,6 +4141,15 @@
    "pushed": "2026-12-21T17:56:13Z",
    "stars": 4173,
    "url": "https://github.com/bytebase/dbhub"
+  },
+  "bytechefhq/bytechef": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://www.bytechef.io",
+   "language": "Java",
+   "pushed": "2026-12-27T10:47:50Z",
+   "stars": 1088,
+   "url": "https://github.com/bytechefhq/bytechef"
   },
   "bytedance/deer-flow": {
    "archived": false,
@@ -5470,6 +5545,16 @@
    "pushed": "2026-12-21T00:44:59Z",
    "stars": 13705,
    "url": "https://github.com/darktable-org/darktable"
+  },
+  "dask/dask": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://dask.org",
+   "language": "Python",
+   "license": "BSD-3-Clause",
+   "pushed": "2026-12-21T22:02:19Z",
+   "stars": 13986,
+   "url": "https://github.com/dask/dask"
   },
   "database64128/youtube-dl-wpf": {
    "archived": false,
@@ -8537,6 +8622,15 @@
    "stars": 1949,
    "url": "https://github.com/hyperliquid-dex/hyperliquid-python-sdk"
   },
+  "hyperopt/hyperopt": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "http://hyperopt.github.io/hyperopt",
+   "language": "Python",
+   "pushed": "2026-12-21T22:43:46Z",
+   "stars": 7610,
+   "url": "https://github.com/hyperopt/hyperopt"
+  },
   "hypit-ai/hypit": {
    "archived": false,
    "checked": "2026-12-21",
@@ -8800,6 +8894,16 @@
    "pushed": "2026-12-21T18:39:19Z",
    "stars": 7893,
    "url": "https://github.com/InterceptSuite/ProxyBridge"
+  },
+  "interpretml/interpret": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://interpret.ml/docs",
+   "language": "C++",
+   "license": "MIT",
+   "pushed": "2026-12-21T17:01:11Z",
+   "stars": 7013,
+   "url": "https://github.com/interpretml/interpret"
   },
   "interviewstreet/hiring-agent": {
    "archived": false,
@@ -10149,6 +10253,15 @@
    "stars": 19161,
    "url": "https://github.com/lidge-jun/opencodex"
   },
+  "lightning-ai/pytorch-lightning": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-27T07:17:40Z",
+   "stars": 31565,
+   "url": "https://github.com/Lightning-AI/pytorch-lightning"
+  },
   "lightninglabs/aperture": {
    "archived": false,
    "checked": "2026-12-21",
@@ -10685,6 +10798,16 @@
    "stars": 381,
    "url": "https://github.com/mapbox/mcp-server"
   },
+  "marimo-team/marimo": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://marimo.io",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-24T02:25:58Z",
+   "stars": 24068,
+   "url": "https://github.com/marimo-team/marimo"
+  },
   "mark3labs/mcp-go": {
    "archived": false,
    "checked": "2026-12-21",
@@ -11122,6 +11245,16 @@
    "pushed": "2026-11-12T10:19:36Z",
    "stars": 62013,
    "url": "https://github.com/microsoft/autogen"
+  },
+  "microsoft/flaml": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://microsoft.github.io/FLAML/",
+   "language": "Jupyter Notebook",
+   "license": "MIT",
+   "pushed": "2026-12-27T02:59:44Z",
+   "stars": 4445,
+   "url": "https://github.com/microsoft/FLAML"
   },
   "microsoft/flint-chart": {
    "archived": false,
@@ -12146,6 +12279,16 @@
    "stars": 8421,
    "url": "https://github.com/ntop/ntopng"
   },
+  "numba/numba": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://numba.pydata.org/",
+   "language": "Python",
+   "license": "BSD-2-Clause",
+   "pushed": "2026-12-17T17:59:34Z",
+   "stars": 11253,
+   "url": "https://github.com/numba/numba"
+  },
   "nutlope/hallmark": {
    "archived": false,
    "checked": "2026-12-21",
@@ -12165,6 +12308,16 @@
    "stars": 9042,
    "url": "https://github.com/Nutlope/logocreator"
   },
+  "nvidia-nemo/speech": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://docs.nvidia.com/nemo/speech/nightly/index.html",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-26T15:42:15Z",
+   "stars": 18871,
+   "url": "https://github.com/NVIDIA-NeMo/Speech"
+  },
   "nvidia-nemo/switchyard": {
    "archived": false,
    "checked": "2026-12-21",
@@ -12183,6 +12336,25 @@
    "stars": 20730,
    "url": "https://github.com/NVIDIA/auto-ontology"
   },
+  "nvidia/cudf": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://docs.nvidia.com/cudf/",
+   "language": "C++",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-24T18:48:26Z",
+   "stars": 9846,
+   "url": "https://github.com/NVIDIA/cudf"
+  },
+  "nvidia/cutlass": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://docs.nvidia.com/cutlass/index.html",
+   "language": "C++",
+   "pushed": "2026-12-22T08:06:24Z",
+   "stars": 10877,
+   "url": "https://github.com/NVIDIA/cutlass"
+  },
   "nvidia/garak": {
    "archived": false,
    "checked": "2026-12-21",
@@ -12192,6 +12364,15 @@
    "pushed": "2026-12-17T23:44:45Z",
    "stars": 11673,
    "url": "https://github.com/NVIDIA/garak"
+  },
+  "nvidia/megatron-lm": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://docs.nvidia.com/megatron/quickstart",
+   "language": "Python",
+   "pushed": "2026-12-27T14:32:53Z",
+   "stars": 18900,
+   "url": "https://github.com/NVIDIA/Megatron-LM"
   },
   "nvidia/nemo-guardrails": {
    "archived": false,
@@ -12232,6 +12413,25 @@
    "stars": 22646,
    "url": "https://github.com/ai-openshell/openshell"
   },
+  "nvidia/personaplex": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "language": "Python",
+   "license": "MIT",
+   "pushed": "2026-11-30T02:03:01Z",
+   "stars": 12790,
+   "url": "https://github.com/NVIDIA/personaplex"
+  },
+  "nvidia/physicsnemo": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://developer.nvidia.com/physicsnemo",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-27T17:20:07Z",
+   "stars": 4460,
+   "url": "https://github.com/NVIDIA/physicsnemo"
+  },
   "nvidia/skills": {
    "archived": false,
    "checked": "2026-12-21",
@@ -12251,6 +12451,35 @@
    "pushed": "2026-12-18T19:04:22Z",
    "stars": 30244,
    "url": "https://github.com/NVIDIA/SkillSpector"
+  },
+  "nvidia/tensorrt": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://developer.nvidia.com/tensorrt",
+   "language": "C++",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-22T20:42:24Z",
+   "stars": 13556,
+   "url": "https://github.com/NVIDIA/TensorRT"
+  },
+  "nvidia/tensorrt-llm": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://nvidia.github.io/TensorRT-LLM",
+   "language": "Python",
+   "pushed": "2026-12-27T10:28:12Z",
+   "stars": 15403,
+   "url": "https://github.com/NVIDIA/TensorRT-LLM"
+  },
+  "nvlabs/sana": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://nvlabs.github.io/Sana/docs/",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-26T07:49:44Z",
+   "stars": 10091,
+   "url": "https://github.com/NVlabs/Sana"
   },
   "nvlabs/sol-pi": {
    "archived": false,
@@ -12516,6 +12745,16 @@
    "pushed": "2026-08-31T17:19:19Z",
    "stars": 115265,
    "url": "https://github.com/openai/whisper"
+  },
+  "openbmb/chatdev": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://arxiv.org/abs/2307.07924",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-11-06T07:37:13Z",
+   "stars": 35014,
+   "url": "https://github.com/OpenBMB/ChatDev"
   },
   "openboard-team/openboard": {
    "archived": false,
@@ -13222,6 +13461,15 @@
    "stars": 13368,
    "url": "https://github.com/Piebald-AI/claude-code-system-prompts"
   },
+  "pierridotite/stonks-dashboard": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "language": "JavaScript",
+   "license": "MIT",
+   "pushed": "2026-09-07T13:28:00Z",
+   "stars": 250,
+   "url": "https://github.com/pierridotite/stonks-dashboard"
+  },
   "pikpikcu/airecon": {
    "archived": false,
    "checked": "2026-12-21",
@@ -13304,6 +13552,16 @@
    "pushed": "2025-05-29T22:02:03Z",
    "stars": 3612,
    "url": "https://github.com/ploomber/ploomber"
+  },
+  "plotly/dash": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://plotly.com/dash",
+   "language": "Python",
+   "license": "MIT",
+   "pushed": "2026-12-21T16:50:53Z",
+   "stars": 24553,
+   "url": "https://github.com/plotly/dash"
   },
   "plugin87/ux-ui-agent-skills": {
    "archived": false,
@@ -13730,6 +13988,16 @@
    "pushed": "2026-07-15T12:50:50Z",
    "stars": 2171,
    "url": "https://github.com/pyang5166/gbro-collage-broll"
+  },
+  "pydantic/pydantic": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "homepage": "https://pydantic.dev/docs/validation",
+   "language": "Python",
+   "license": "MIT",
+   "pushed": "2026-12-27T14:30:01Z",
+   "stars": 30514,
+   "url": "https://github.com/pydantic/pydantic"
   },
   "pydantic/pydantic-ai": {
    "archived": false,
@@ -16407,6 +16675,15 @@
    "pushed": "2026-03-22T20:26:15Z",
    "stars": 20,
    "url": "https://github.com/tifo234123/email-hunter"
+  },
+  "tigerless-labs/cost-xray": {
+   "archived": false,
+   "checked": "2026-12-27",
+   "language": "Python",
+   "license": "MIT",
+   "pushed": "2026-12-16T21:12:56Z",
+   "stars": 4237,
+   "url": "https://github.com/tigerless-labs/cost-xray"
   },
   "tigervnc/tigervnc": {
    "archived": false,

@@ -4,16 +4,16 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 423**
+**Items in this section: 431**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (24)
 - [Data Recovery](#data-recovery) (21)
-- [Developer Tools](#developer-tools) (234)
-- [Editors](#editors) (87)
+- [Developer Tools](#developer-tools) (240)
+- [Editors](#editors) (88)
 - [Package Managers](#package-managers) (12)
 - [Terminals](#terminals) (15)
-- [Visualization](#visualization) (20)
+- [Visualization](#visualization) (21)
 - [Other](#other) (10)
 
 ## API Catalogs
@@ -107,9 +107,12 @@
 - [Compiler Explorer](https://godbolt.org/) - Compiler Explorer is an interactive online compiler which shows the assembly output of compiled C++, Rust, Go (and many more) code.
 - [Container](https://apple.github.io/container/documentation) - Apple's Swift CLI that runs Linux containers as lightweight VMs on Apple silicon Macs with OCI images.
 - [csp](https://github.com/Point72/csp) - High-performance reactive stream processing library in C++ and Python for event-driven realtime and simulation workloads.
+- [cuDF](https://github.com/NVIDIA/cudf) - GPU dataframe library for loading, joining, transforming and analyzing tabular data with a pandas-like API.
+- [CUTLASS](https://github.com/NVIDIA/cutlass) - NVIDIA CUDA templates and utilities for high-performance matrix multiplication and related GPU operations.
 - [Cyrus](https://cyrus-lang.ir/en) - Systems programming language with explicit memory control, no garbage collector and LLVM-backed native compilation.
 - [Dagger](https://dagger.io) - Programmable CI/CD engine that builds pipelines as code in containers, locally or in CI.
 - [Dark Reader](https://darkreader.org/) - Dark Reader: free open-source extension that enables dark mode on every website; easier on your eyes for late-night coding, with per-site controls.
+- [Dask](https://github.com/dask/dask) - Parallel computing library for Python arrays, dataframes and task graphs on a laptop or cluster.
 - [Dbos Transact Java](https://www.dbos.dev) - Durable workflows and background jobs on Postgres in Java, with no separate orchestration server to run.
 - [Deno](https://deno.com) - JavaScript/TypeScript runtime with permissions, built-in tooling and npm compatibility.
 - [Dependabot](https://docs.github.com/en/code-security/dependabot) - GitHub's dependency update and security alert service that opens automated pull requests.
@@ -159,6 +162,7 @@
 - [Hoppscotch](https://hoppscotch.io) - Open-source web and desktop API client for REST, GraphQL, WebSocket and SSE.
 - [HTTPie](https://httpie.io) - Command-line and desktop HTTP client with readable output for testing APIs.
 - [Humanizer](https://github.com/humanizr/humanizer) - .NET library for manipulating and displaying strings, enums, dates, times, numbers, and quantities.
+- [Hyperopt](https://github.com/hyperopt/hyperopt) - Python library for optimizing hyperparameters over structured search spaces.
 - [IBM Aspera CLI](https://github.com/IBM/aspera-cli) - ascli: open-source automation CLI for IBM Aspera with MCP server: high-speed FASP transfers, packages, file management and admin across Faspex, HSTS, Node, Shares and Orchestrator.
 - [IE Tab](https://chromewebstore.google.com/detail/ie-tab/hehijbfgiekmjfkfjpbkbammjbdenadd) - Chrome extension: run web pages in Chrome using the Internet Explorer engine (IE7-IE11) for legacy Java, ActiveX, Silverlight and SharePoint apps, with URL lists and enterprise policy support.
 - [iii](https://github.com/iii-hq/iii) - Runtime and SDKs for connecting services and agents through event-driven functions. Engine and SDK licenses differ.
@@ -197,6 +201,7 @@
 - [no-mistakes](https://kunchenguid.github.io/no-mistakes/) - Gates git pushes through review in a disposable worktree before opening a clean PR; CLI, TUI and agent-skill entry points; MIT.
 - [Node.js](https://nodejs.org) - Cross-platform JavaScript runtime on the V8 engine for servers, CLI tools and web applications.
 - [Novu](https://www.novu.co/) - Open-source notification infrastructure with one unified API for multi-channel notifications and an in-app inbox.
+- [Numba](https://github.com/numba/numba) - Just-in-time compiler that accelerates numerical Python functions and NumPy operations.
 - [NVM](https://github.com/nvm-sh/nvm) - Node Version Manager: POSIX bash script to install and switch between multiple active Node.js versions per user and shell.
 - [Nx](https://nx.dev) - Monorepo build system with task graph caching, generators and affected-project runs.
 - [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) - Single-binary CLI to create and edit Word, Excel and PowerPoint files without Office installed; built for developers and AI agents.
@@ -221,6 +226,7 @@
 - [Prisma](https://www.prisma.io) - TypeScript ORM for Node.js: type-safe queries, migrations, introspection and a visual data browser for SQL databases.
 - [ProjectAtlas](https://github.com/styler-ai/ProjectAtlas) - Local repository map CLI and MCP server giving coding agents purposes, sources, symbols, and dependencies.
 - [Publii](https://getpublii.com/) - Free open-source desktop CMS for static websites; write locally, publish to any host.
+- [Pydantic](https://github.com/pydantic/pydantic) - Python data validation and serialization using type annotations and model schemas.
 - [Pyrefly](https://pyrefly.org/) - Fast Python type checker and language server from Meta that analyzes large codebases for type errors with IDE integration.
 - [Quarkdown](https://quarkdown.com/) - Markdown superset with LaTeX power for authoring documents, reports, wikis, and slides.
 - [r3](https://github.com/phreda4/r3) - Minimalist ColorForth-inspired programming language with a tiny self-contained VM, aimed at games and systems programming. MIT licensed.
@@ -352,6 +358,7 @@
 - [Kiro](https://kiro.dev/) - AI coding IDE/CLI: spec-driven development, parallel agents, property-based tests, headless CI review; macOS/Windows/Linux, web/mobile; proprietary, free tier.
 - [Lite Xl](https://lite-xl.com/) - Lightweight Lua-scriptable code editor under 5 MB with multiline editing, autocomplete and split panes on Windows, Linux and macOS.
 - [LLDB](https://lldb.llvm.org/) - LLVM project debugger for C/C++, Swift and Rust with REPL and scripting; free, Apache-2.0.
+- [marimo](https://github.com/marimo-team/marimo) - Reactive Python notebook that tracks dependencies and stores notebooks as executable Python files.
 - [Markdown Preview Editor](https://github.com/ovasendin/markdown_preview_editor) - Browser Markdown editor and preview that never sends data to a server, with live preview, KaTeX math and Mermaid diagrams; MIT licensed.
 - [Mocha](https://mochajs.org/) - Flexible JavaScript test framework for Node and browser with reporter ecosystem; free, MIT.
 - [MongoDB](https://www.mongodb.com/) - Document database with JSON-like storage, aggregation pipeline, Atlas cloud; free self-hosted, paid Atlas.
@@ -432,6 +439,7 @@
 - [APITable](https://github.com/apitable/apitable) - Open-source Airtable alternative: a visual database table with an API interface, dashboards, automations. Can be self-hosted.
 - [chartli](https://github.com/ahmadawais/chartli) - CLI by Ahmad Awais: terminal charts from numeric text (file/stdin): ASCII lines, sparklines, bars, columns, heatmaps, Unicode/Braille, SVG. TypeScript; npx chartli/npm; agent skill. Apache-2.0.
 - [CodeBoarding](https://www.codeboarding.org) - Turns pull requests into interactive architecture diagrams showing changed components and new dependencies.
+- [Dash](https://github.com/plotly/dash) - Plotly framework for building interactive data dashboards and web applications in Python.
 - [deck.gl](https://github.com/visgl/deck.gl) - GPU-powered WebGL2/WebGPU framework for large-scale data visualization, with layers, views, and geospatial basemap integration; available as JS, React, and Python (pydeck).
 - [Flint Chart](https://github.com/microsoft/flint-chart) - Microsoft library for ASCII/Unicode diagrams: draws graphs and charts right in the terminal.
 - [gitdiagram](https://gitdiagram.com/) - Turns any GitHub repository into an interactive architecture diagram with AI explanations and Mermaid export.

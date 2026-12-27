@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 473**
+**Items in this section: 475**
 
 ## Contents
 - [CRM](#crm) (49)
-- [Crypto & Wallets](#crypto--wallets) (62)
+- [Crypto & Wallets](#crypto--wallets) (63)
 - [Jobs](#jobs) (23)
 - [Marketing & SEO](#marketing--seo) (101)
 - [Payments](#payments) (47)
@@ -16,7 +16,7 @@
 - [Shops](#shops) (32)
 - [Startup Funds](#startup-funds) (15)
 - [Tenders & Procurement](#tenders--procurement) (11)
-- [Trading](#trading) (112)
+- [Trading](#trading) (113)
 - [Other](#other) (12)
 
 ## CRM
@@ -121,6 +121,7 @@
 - [PancakeSwap](https://pancake.xyz/) - All-in-one multichain DEX: swap, earn yield, provide liquidity and trade perps across several chains from one interface.
 - [Phantom](https://phantom.com) - Self-custodial multichain wallet for Solana, Ethereum and Bitcoin with swaps, staking and NFT support in browser and mobile.
 - [Privy](https://www.privy.io/) - Embedded wallet infrastructure to build wallets, hold crypto and move stablecoins, with programmable agent wallets and spending policies.
+- [python-kraken-sdk](https://github.com/btschwertfeger/python-kraken-sdk) - Python client for Kraken spot and futures APIs with REST and WebSocket support for market data.
 - [QuickNode](https://www.quicknode.com) - Blockchain infrastructure with multi-chain RPC endpoints, streams and marketplace add-ons.
 - [Revoke.cash](https://revoke.cash) - Checks and revokes token approvals and permissions granted to DeFi contracts across many chains, protecting a wallet.
 - [RWA.xyz](https://app.rwa.xyz) - Analytics for tokenised real-world assets: tracked treasuries, private credit, funds and their on-chain supply and yields.
@@ -488,6 +489,7 @@
 - [skfolio](https://skfolio.org/) - Python library for portfolio optimization, factor models, and risk management built on scikit-learn.
 - [Snowball Analytics](https://snowball-analytics.com) - Portfolio and dividend tracker for stocks, ETFs and crypto with performance analytics, projections and tax reports.
 - [StockSharp](https://github.com/StockSharp/StockSharp) - Open algorithmic trading platform in C#: exchange connectors, charts, strategies, robots.
+- [Stonks Dashboard](https://github.com/pierridotite/stonks-dashboard) - Terminal dashboard for tracking stock and cryptocurrency prices with live ASCII charts.
 - [Stripe AI](https://github.com/stripe/ai) - Stripe SDK collection for AI products: ai-sdk and token-meter packages for billing LLM apps, hosted MCP at mcp.stripe.com, agent skills; npm, TypeScript; MIT.
 - [Tapesurf](https://tapesurf.com) - Order book and tape analysis tool that visualises resting liquidity, spoofing layers and executed volume per price level.
 - [TensorTrade](https://github.com/tensortrade-org/tensortrade) - Open-source framework for reinforcement-learning trading agents; Python, own exchange connection required.

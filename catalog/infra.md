@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) ← | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 356**
+**Items in this section: 357**
 
 ## Contents
 - [Cloud](#cloud) (94)
-- [Databases](#databases) (67)
+- [Databases](#databases) (68)
 - [Domains](#domains) (15)
 - [Hosting](#hosting) (42)
 - [Monitoring](#monitoring) (92)
@@ -117,6 +117,7 @@
 - [Anserini](https://github.com/castorini/anserini) - Lucene-based toolkit for reproducible information-retrieval research, from academic benchmarks to production search.
 - [Apache AsterixDB](https://asterixdb.apache.org/) - Distributed database for querying semi-structured data at scale with SQL++ analytics workloads.
 - [Apache CouchDB](https://couchdb.apache.org/) - Multi-primary NoSQL database that syncs JSON documents between servers and devices over HTTP APIs.
+- [Apache DataFusion](https://github.com/apache/datafusion) - Extensible SQL query engine written in Rust that processes Apache Arrow data and columnar files.
 - [Apache Iceberg](https://iceberg.apache.org) - Open table format for huge analytic datasets with schema evolution and time travel.
 - [Appwrite](https://github.com/appwrite/appwrite) - Open-source backend cloud for agents and developers: auth, databases, storage, functions, messaging, hosting, realtime, MCP server; Docker self-host; TypeScript; BSD-3-Clause.
 - [Azimutt](https://azimutt.app/) - Open-source database schema visualizer: explore and document complex schemas with interactive ER diagrams; MIT.

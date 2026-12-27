@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) ← | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 842**
+**Items in this section: 843**
 
 ## Contents
-- [3D](#3d) (654)
+- [3D](#3d) (655)
 - [Animations](#animations) (19)
 - [Fonts](#fonts) (17)
 - [Icons](#icons) (15)
@@ -402,6 +402,7 @@
 - [One-bit ordered dithering - One-bit ordered dithering](https://cpp-3d-styles.petergostev.chatgpt.site/#134b) - A lighthouse sweeps a row of puffins. Two duck in time and the third waits until the beam catches its face. Its One-bit ordered dithering rendering belongs to the Graphics collection.
 - [Op Art - Narrow Escapes](https://cpp-3d-styles.petergostev.chatgpt.site/#79c) - 'Narrow Escapes' (Op Art): two movers in orange pull a striped sofa through a doorway surrounded by curved black and white stripes.
 - [Open bite etching - Two Big Mouths](https://cpp-3d-styles.petergostev.chatgpt.site/#26c) - 'Two Big Mouths' (Open bite etching): A tiny blue hippo yawns beside a brass plughole, showing curved white tusks and a pink tongue.
+- [Open Maker](https://github.com/afterlight-engineering/open-maker) - Create CAD models for 3D printing from text prompts using coding agents on macOS or Windows.
 - [Open3D](https://github.com/isl-org/open3d) - Modern library for 3D data processing: point clouds, meshes and scenes in Python/C++ with GPU-accelerated physically based rendering.
 - [Orbital backlight - The Hole in the Ring](https://cpp-3d-styles.petergostev.chatgpt.site/#06a) - Orbital backlight C++ 3D style: A cratered moon hangs among chunks of ice in the pale rings of a striped planet.
 - [OrcaSlicer](https://www.orcaslicer.com/) - FDM 3D printer slicer generating G-code with calibration tools, per-feature overrides and tuned profiles for Bambu, Prusa, Creality and more.

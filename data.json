@@ -42705,6 +42705,221 @@
    "desc": "Mobile and desktop client for DeepSeek Harness and coding agents including Claude Code and Codex.",
    "license": "AGPL-3.0",
    "id": "it_98bdc91b5552d3b2aae5"
+  },
+  {
+   "name": "Cost X-Ray",
+   "cat": "ai_cli",
+   "desc": "Inspect Claude Code and Codex API requests and break down token usage and cost by prompt component.",
+   "url": "https://github.com/tigerless-labs/cost-xray",
+   "license": "MIT",
+   "id": "it_a6111c43f46003243a67"
+  },
+  {
+   "name": "Stonks Dashboard",
+   "cat": "biz_trade",
+   "desc": "Terminal dashboard for tracking stock and cryptocurrency prices with live ASCII charts.",
+   "url": "https://github.com/pierridotite/stonks-dashboard",
+   "license": "MIT",
+   "id": "it_79e61cbbeaa4ff463be5"
+  },
+  {
+   "name": "ByteChef",
+   "cat": "auto_selfhost",
+   "desc": "Build AI agents and workflow integrations on a self-hosted platform or embed them in SaaS applications.",
+   "url": "https://github.com/bytechefhq/bytechef",
+   "id": "it_61c6dbc8e22317df8eae"
+  },
+  {
+   "name": "Open Maker",
+   "cat": "design_3d",
+   "desc": "Create CAD models for 3D printing from text prompts using coding agents on macOS or Windows.",
+   "url": "https://github.com/afterlight-engineering/open-maker",
+   "license": "AGPL-3.0",
+   "id": "it_f382c96143a767683e63"
+  },
+  {
+   "name": "Dask",
+   "cat": "dev_tools",
+   "desc": "Parallel computing library for Python arrays, dataframes and task graphs on a laptop or cluster.",
+   "url": "https://github.com/dask/dask",
+   "license": "BSD-3-Clause",
+   "id": "it_569392c4cbe588a2fc24"
+  },
+  {
+   "name": "python-kraken-sdk",
+   "cat": "biz_crypto",
+   "desc": "Python client for Kraken spot and futures APIs with REST and WebSocket support for market data.",
+   "url": "https://github.com/btschwertfeger/python-kraken-sdk",
+   "license": "Apache-2.0",
+   "id": "it_0f3e05f79ba62c02fc10"
+  },
+  {
+   "name": "cuDF",
+   "cat": "dev_tools",
+   "desc": "GPU dataframe library for loading, joining, transforming and analyzing tabular data with a pandas-like API.",
+   "url": "https://github.com/NVIDIA/cudf",
+   "license": "Apache-2.0",
+   "aliases": [
+    "https://github.com/rapidsai/cudf"
+   ],
+   "id": "it_56ecd29038caaaffe460"
+  },
+  {
+   "name": "Apache DataFusion",
+   "cat": "infra_db",
+   "desc": "Extensible SQL query engine written in Rust that processes Apache Arrow data and columnar files.",
+   "url": "https://github.com/apache/datafusion",
+   "license": "Apache-2.0",
+   "id": "it_d716662eebcc439345b6"
+  },
+  {
+   "name": "Numba",
+   "cat": "dev_tools",
+   "desc": "Just-in-time compiler that accelerates numerical Python functions and NumPy operations.",
+   "url": "https://github.com/numba/numba",
+   "license": "BSD-2-Clause",
+   "id": "it_8c825e8376ec1fd3668b"
+  },
+  {
+   "name": "FLAML",
+   "cat": "ai_local",
+   "desc": "Python library for automated model selection and hyperparameter tuning under compute or time constraints.",
+   "url": "https://github.com/microsoft/FLAML",
+   "license": "MIT",
+   "id": "it_40422360a0422cd50188"
+  },
+  {
+   "name": "InterpretML",
+   "cat": "ai_local",
+   "desc": "Train interpretable machine learning models and explain predictions from black-box estimators.",
+   "url": "https://github.com/interpretml/interpret",
+   "license": "MIT",
+   "tags": [
+    "interpretml",
+    "interpret",
+    "explainable AI"
+   ],
+   "id": "it_a991cfedc618eb7dae04"
+  },
+  {
+   "name": "PyTorch Lightning",
+   "cat": "ai_local",
+   "desc": "Organize PyTorch training code and scale training and fine-tuning across devices and compute clusters.",
+   "url": "https://github.com/Lightning-AI/pytorch-lightning",
+   "license": "Apache-2.0",
+   "id": "it_10f416fb2098fe060d7a"
+  },
+  {
+   "name": "Hyperopt",
+   "cat": "dev_tools",
+   "desc": "Python library for optimizing hyperparameters over structured search spaces.",
+   "url": "https://github.com/hyperopt/hyperopt",
+   "id": "it_a300186fe4cf101723d1"
+  },
+  {
+   "name": "marimo",
+   "cat": "dev_edit",
+   "desc": "Reactive Python notebook that tracks dependencies and stores notebooks as executable Python files.",
+   "url": "https://github.com/marimo-team/marimo",
+   "license": "Apache-2.0",
+   "id": "it_2682e82df3c111fa2704"
+  },
+  {
+   "name": "Dash",
+   "cat": "dev_viz",
+   "desc": "Plotly framework for building interactive data dashboards and web applications in Python.",
+   "url": "https://github.com/plotly/dash",
+   "license": "MIT",
+   "tags": [
+    "plotly",
+    "dashboard"
+   ],
+   "id": "it_a4d81636e9a89e46b63c"
+  },
+  {
+   "name": "Pydantic",
+   "cat": "dev_tools",
+   "desc": "Python data validation and serialization using type annotations and model schemas.",
+   "url": "https://github.com/pydantic/pydantic",
+   "license": "MIT",
+   "id": "it_34c8484fd00b95fa76a3"
+  },
+  {
+   "name": "FinRobot",
+   "cat": "ai_agents",
+   "desc": "Open-source agent platform for financial research and analysis using large language models.",
+   "url": "https://github.com/AI4Finance-Foundation/FinRobot",
+   "license": "Apache-2.0",
+   "id": "it_21bd3169da7330085f79"
+  },
+  {
+   "name": "ChatDev",
+   "cat": "ai_agents",
+   "desc": "Multi-agent framework for coordinating software development and other collaborative workflows.",
+   "url": "https://github.com/OpenBMB/ChatDev",
+   "license": "Apache-2.0",
+   "id": "it_3b817fb25646ee0aa396"
+  },
+  {
+   "name": "Megatron-LM",
+   "cat": "ai_local",
+   "desc": "NVIDIA framework for research and distributed training of large transformer models across GPUs.",
+   "url": "https://github.com/NVIDIA/Megatron-LM",
+   "id": "it_4d36ddcd67598ff6d35b"
+  },
+  {
+   "name": "CUTLASS",
+   "cat": "dev_tools",
+   "desc": "NVIDIA CUDA templates and utilities for high-performance matrix multiplication and related GPU operations.",
+   "url": "https://github.com/NVIDIA/cutlass",
+   "id": "it_babb1ae25646b0d73b3b"
+  },
+  {
+   "name": "TensorRT-LLM",
+   "cat": "ai_local",
+   "desc": "NVIDIA library for optimizing and serving large language models on GPUs.",
+   "url": "https://github.com/NVIDIA/TensorRT-LLM",
+   "id": "it_4f9add53ced103949764"
+  },
+  {
+   "name": "TensorRT",
+   "cat": "ai_local",
+   "desc": "Open-source components, samples and tools for NVIDIA TensorRT deep learning inference optimization.",
+   "url": "https://github.com/NVIDIA/TensorRT",
+   "license": "Apache-2.0",
+   "id": "it_72e78e07460343c06a07"
+  },
+  {
+   "name": "NeMo Speech",
+   "cat": "ai_voice",
+   "desc": "NVIDIA NeMo toolkit for training and running speech recognition, synthesis and speaker processing models.",
+   "url": "https://github.com/NVIDIA-NeMo/Speech",
+   "license": "Apache-2.0",
+   "id": "it_751b792a392ad3178e07"
+  },
+  {
+   "name": "PersonaPlex",
+   "cat": "ai_voice",
+   "desc": "NVIDIA full-duplex conversational speech model for simultaneous listening and speaking with configurable voice and persona.",
+   "url": "https://github.com/NVIDIA/personaplex",
+   "license": "MIT",
+   "id": "it_9c448baee0244c1c0599"
+  },
+  {
+   "name": "SANA",
+   "cat": "ai_video",
+   "desc": "Generative models and training and inference tools from NVIDIA for image and video synthesis.",
+   "url": "https://github.com/NVlabs/Sana",
+   "license": "Apache-2.0",
+   "id": "it_3ca7cdf91de1e23784e8"
+  },
+  {
+   "name": "PhysicsNeMo",
+   "cat": "ai_local",
+   "desc": "NVIDIA framework for developing and training physics-informed machine learning models and scientific simulations.",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "license": "Apache-2.0",
+   "id": "it_4958176058cf2d0acae0"
   }
  ]
 }

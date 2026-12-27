@@ -4,23 +4,23 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 1174**
+**Items in this section: 1187**
 
 ## Contents
 - [Agent Memory](#agent-memory) (77)
-- [AI Agents](#ai-agents) (289)
+- [AI Agents](#ai-agents) (291)
 - [AI Images](#ai-images) (43)
 - [AI Search](#ai-search) (32)
 - [AI Security](#ai-security) (31)
-- [AI Video](#ai-video) (58)
+- [AI Video](#ai-video) (59)
 - [API & MCP](#api--mcp) (181)
 - [Avatars & Deepfakes](#avatars--deepfakes) (11)
-- [CLI Tools](#cli-tools) (53)
+- [CLI Tools](#cli-tools) (54)
 - [Collections](#collections) (42)
-- [Local Models](#local-models) (98)
+- [Local Models](#local-models) (105)
 - [Routers & Gateways](#routers--gateways) (35)
 - [Skills](#skills) (129)
-- [Voice & Transcription](#voice--transcription) (80)
+- [Voice & Transcription](#voice--transcription) (82)
 - [Other](#other) (15)
 
 ## Agent Memory
@@ -149,6 +149,7 @@
 - [CAMEL](https://github.com/camel-ai/camel) - Multi-agent framework for research and production: role-playing agents, society simulations and studies of agent collaboration and data generation.
 - [Cate](https://cate.cero-ai.com) - Infinite-canvas IDE that runs parallel AI coding agents side by side, each in its own git worktree.
 - [ChatbotsPlace: All-in-One AI Sidebar (ChatGPT, Claude & Gemini)](https://chatbotsplace.com) - Chrome extension: sidebar access to ChatGPT, Claude, Gemini, Grok and other AI models in one panel; summarize or translate pages and generate images without switching tabs.
+- [ChatDev](https://github.com/OpenBMB/ChatDev) - Multi-agent framework for coordinating software development and other collaborative workflows.
 - [Chiefofstaff](https://github.com/evanl666/chiefofstaff) - Local orchestrator that splits work across Claude Code, Codex and Copilot agents and escalates only decisions to you.
 - [Cindy](https://cindy.app) - Apache-2.0 desktop app to run Claude Code, Codex and Pi agents together with shared memory, skills and local storage.
 - [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python) - Official SDK for building agents on Claude: tool use, subagents, permissions, hooks and context management in Python.
@@ -197,6 +198,7 @@
 - [Evolver](https://evomap.ai/) - CLI that evolves agent prompts systematically, turning experiments into Genes, Capsules and auditable GEP events; GPL-3.0.
 - [Extremely Autonomous Agents](https://extremely.agency/) - Self-hosted fleet of autonomous AI agents, each with its own job, tools and schedule, running on AI you already have.
 - [Factory Droid](https://factory.com/) - AI software engineering agents that automate coding, testing, and deployment.
+- [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) - Open-source agent platform for financial research and analysis using large language models.
 - [Firebase Studio](https://firebase.google.com/docs/studio) - Google AI-powered cloud development environment for full-stack applications.
 - [FirstMate](https://github.com/kunchenguid/firstmate) - An AI assistant for code review and onboarding into a repository.
 - [Flare](https://github.com/AlgoNoRhythm/Flare) - Graph-based agentic IDE: live codebase graph of agent activity, blast-radius review of changes and a task kanban board.
@@ -555,6 +557,7 @@
 - [Popost](https://popost.ai/en) - Recreates viral TikTok, Instagram and YouTube videos and image posts from a link using your AI agent, with open-source skills.
 - [Rea Video](https://reavideo.ai/en/) - Open-source CLI that reverse-engineers any video shot by shot, classifying footage and extracting prompts plus a remake plan (VIDEO.md).
 - [Runway](https://runway.com) - Generative video platform with text-to-video, image-to-video, editing and VFX model APIs.
+- [SANA](https://github.com/NVlabs/Sana) - Generative models and training and inference tools from NVIDIA for image and video synthesis.
 - [SeeCut](https://github.com/YeJe-cpu/SeeCut) - AI skill for auto-editing talking heads: digital human/person → a short dynamic video. The agent cuts, renders and checks its own work via Gemini itself, up to 3 self-improvement iterations.
 - [Sora](https://sora.chatgpt.com) - OpenAI's text-to-video product for generating and remixing short videos from prompts and images.
 - [Tela](https://github.com/sfumato-ai/tela) - Bare-metal C++20/CUDA inference engine for MiniMax-H3 video/image generation on your NVIDIA GPU, streaming in as little as 3 GB VRAM.
@@ -791,6 +794,7 @@
 - [Codex CLI](https://github.com/openai/codex) - OpenAI's lightweight open-source coding agent for the terminal: reads the repo, edits files, runs commands and tests.
 - [Codex-X](https://codex-x.site) - Cross-platform desktop UI to manage Codex providers, prompt templates, sessions and Skills without editing TOML.
 - [Command Code](https://commandcode.ai) - Coding agent CLI for open models that continuously learns your coding taste; installs via npm as `cmd`.
+- [Cost X-Ray](https://github.com/tigerless-labs/cost-xray) - Inspect Claude Code and Codex API requests and break down token usage and cost by prompt component.
 - [Crush](https://github.com/charmbracelet/crush) - Terminal coding agent from Charm: a polished TUI, multi-model support, MCP servers and session management in a single Go binary.
 - [dsh-zen-remote](https://zen-remote.com/) - Drive your DeepSeek coding-agent sessions from a phone or another PC through an encrypted mesh; no public IP address required.
 - [Fabric](https://github.com/danielmiessler/fabric) - Open-source framework augmenting humans with AI: crowd-selected prompt patterns (summarize, extract) applied anywhere via CLI; Go; MIT.
@@ -890,6 +894,7 @@
 - [DwarfStar (ds4)](https://github.com/antirez/ds4) - Small native inference engine tuned for DeepSeek V4 Flash/PRO and GLM models on Metal, CUDA and ROCm hardware.
 - [EmbeddingGemma 2 Typed Decisions](https://huggingface.co/mrm8488/embeddinggemma-2-ft-typed-decision) - EmbeddingGemma 2 fine-tune for typed decisions: given workflow state and a question schema returns calibrated choice, score or bool answers for agent traces, tickets and alerts; Apache-2.0.
 - [ExLlamaV2](https://github.com/turboderp-org/exllamav2) - Fast inference library for running LLMs locally on consumer GPUs using EXL2 quantisation, with very high throughput.
+- [FLAML](https://github.com/microsoft/FLAML) - Python library for automated model selection and hyperparameter tuning under compute or time constraints.
 - [FreeToken](https://github.com/FlashML-org/FreeToken) - An edge-native engine for running giant MoE models (290B+, DeepSeek-V4-Flash, Qwen3.6) on home hardware: dynamically balances GPU+CPU+RAM, no quantization. Qwen 35B runs at ~39 tok/s on a laptop RTX 4060.
 - [Fullmoon](https://fullmoon.app/) - Private, fully offline LLM chat for Apple devices, optimized for Apple silicon; your prompts never leave the device.
 - [Gemma](https://deepmind.google/models/gemma/) - Google DeepMind's Gemma family of open lightweight models for text and multimodal tasks, with developer resources.
@@ -902,6 +907,7 @@
 - [Hugging Face](https://huggingface.co/) - Hub for open models, datasets, and demos, with hosting, inference endpoints, and community tooling.
 - [Hy-MT2](https://github.com/Tencent-Hunyuan/Hy-MT2) - Multilingual translation model family: 1.8B, 7B and 30B-A3B MoE, 33 languages, instruction following, GGUF/FP8, on-device quantization; HuggingFace/ModelScope; Apache-2.0.
 - [imajev-4b](https://huggingface.co/mohit67890/imajev-4b) - Small open model (4B, Apache-2.0) for business decisions from photos: checks photos against records, compares two photos, gives probabilities and an honest “don't know”. Local, MLX/PyTorch.
+- [InterpretML](https://github.com/interpretml/interpret) - Train interpretable machine learning models and explain predictions from black-box estimators.
 - [Jan](https://github.com/janhq/jan) - Open-source desktop alternative to ChatGPT that runs models 100% offline on your computer, with a local API server and model hub.
 - [Kev](https://github.com/jaredpalmer/kev) - Jev-compatible decision models runnable on your own hardware or Modal, from a 0.8B laptop model to a 27B datacenter model; Apache-2.0.
 - [Kimi K3](https://github.com/MoonshotAI/Kimi-K3) - Moonshot AI's open frontier model presented as a GitHub repository with weights, technical report and inference instructions.
@@ -920,6 +926,7 @@
 - [LocalAI](https://github.com/mudler/LocalAI) - Open-source AI engine to run LLMs, vision, voice and image models locally with an OpenAI-compatible API; no GPU required; Docker drop-in.
 - [magnitude](https://magnitude.dev/) - Local LLM inference engine for AI agents with hardware-aware model selection, speculative decoding and offline-first privacy.
 - [MatrAIx Persona 8B](https://github.com/MatrAIx-ai/MatrAIx-Persona-8B) - A local 8B model for simulating human behavior before real events: you run a scenario with AI personas before acting in reality.
+- [Megatron-LM](https://github.com/NVIDIA/Megatron-LM) - NVIDIA framework for research and distributed training of large transformer models across GPUs.
 - [Meta AI Developer Platform](https://dev.meta.ai) - Meta's developer hub for its AI models and tools, including Llama downloads and integration guides.
 - [microduck_rl](https://pollen-robotics.com/microduck/) - Reinforcement-learning training environments for the Microduck bipedal robot in MuJoCo/mjlab; export policies to ONNX for real hardware.
 - [miles](https://miles.radixark.com/) - Enterprise RL post-training framework for LLMs and VLMs at trillion-parameter scale, self-hosted on your own GPU cluster; Apache-2.0.
@@ -944,10 +951,12 @@
 - [OpenVINO](https://github.com/openvinotoolkit/openvino) - Toolkit for optimizing and deploying AI inference on CPUs, GPUs and neural processing units.
 - [PEFT](https://github.com/huggingface/peft) - Parameter-efficient fine-tuning library: LoRA, QLoRA, adapters and prompt tuning that train large models on small GPUs while keeping quality.
 - [Phi](https://azure.microsoft.com/en-us/products/phi/) - Microsoft's Phi family of small language models for efficient generative AI, available in Azure AI Foundry.
+- [PhysicsNeMo](https://github.com/NVIDIA/physicsnemo) - NVIDIA framework for developing and training physics-informed machine learning models and scientific simulations.
 - [Pirateface Cli](https://pirateface.co/) - Syncs Hugging Face model files over BitTorrent, verifying each file against its official checksum before saving.
 - [Pocketpal Ai](https://github.com/a-ghorbani/pocketpal-ai) - Runs LLMs fully offline on your phone with voice input and output, no account or cloud connection required.
 - [Project Maya](https://github.com/mw00/project-maya) - Runs 321B GLM-5.3-Flash MoE locally on 1-2 NVIDIA GPUs (Linux); tiered expert caching across GPU/RAM/NVMe. OpenAI/Anthropic-compatible API server + browser dashboard. Needs ~32GB RAM, 100GB NVMe. MIT.
 - [PyTorch](https://pytorch.org/) - Open-source deep learning framework: tensors, autograd and GPU acceleration with a library ecosystem for training and deploying models.
+- [PyTorch Lightning](https://github.com/Lightning-AI/pytorch-lightning) - Organize PyTorch training code and scale training and fine-tuning across devices and compute clusters.
 - [Qwen](https://chat.qwen.ai/) - Official chat interface for Alibaba's Qwen models: text, vision and reasoning modes, with API access from the same account.
 - [Qwen3.6-27B AEON Ultimate Uncensored](https://github.com/AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-DFlash) - A fully uncensored Qwen3.6-27B (abliteration) with DFlash speculative decoding and NVFP4 quantization: 6 variants for DGX Spark and regular graphics cards, docker-compose out of the box.
 - [Qwen3.8-27B Defiance Uncensored](https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF) - Uncensored Qwen3.8-27B GGUF (IQ4_XS 15.7 GB, Q6_K_P 25.9 GB), 40 selectable modes via chat template, MTP draft file for llama.cpp. 24 GB GPU for IQ4_XS. Apache-2.0.
@@ -959,6 +968,8 @@
 - [Splash](https://inco.ai/blog/splash/) - Local LLM inference engine for Apple silicon claiming twice the speed, self-hosted for use by coding agents.
 - [Steel-LLM](https://github.com/zhanshijinwat/Steel-LLM) - Train a 1B Chinese-language LLM from scratch (1T tokens) with fully inspectable code, checkpoints and training pipeline.
 - [TensorFold](https://tensorfold.dev/) - LLM inference engine in a single Zig binary with native Metal and CUDA kernels for Apple Silicon and NVIDIA GPUs; no Python.
+- [TensorRT](https://github.com/NVIDIA/TensorRT) - Open-source components, samples and tools for NVIDIA TensorRT deep learning inference optimization.
+- [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) - NVIDIA library for optimizing and serving large language models on GPUs.
 - [Text Generation WebUI](https://github.com/oobabooga/textgen) - Desktop app for local LLMs: text, vision and tool calling with OpenAI and Anthropic compatible APIs, plus a Gradio web interface.
 - [TinyLLaMA](https://github.com/jzhang38/TinyLlama) - Open endeavor to pretrain a compact 1.1B Llama model on 3 trillion tokens for local inference and low-cost experimentation.
 - [Tokenspeed](https://lightseek.org/blog/lightseek-tokenspeed.html) - Speed-of-light LLM inference engine built for agentic workloads, with a C++ FSM scheduler and pluggable kernels; MIT-licensed.
@@ -1174,11 +1185,13 @@
 - [Kollect Voice Agent](https://kollect.admildomanuel.com/) - Voice survey platform generating questions with AI, adapting follow-ups in conversation, and analysing feedback on your own server.
 - [LiveCaptions-Translator](https://github.com/SakiRinn/LiveCaptions-Translator) - Windows app turning any system audio into real-time translated subtitles via Windows Live Captions plus an LLM or translation API.
 - [MimVox](https://github.com/tarpetos/mimvox) - Clones your voice locally and reads any text in 60+ languages, or dubs videos into another language in your own voice, with Whisper and TTS running offline on your computer.
+- [NeMo Speech](https://github.com/NVIDIA-NeMo/Speech) - NVIDIA NeMo toolkit for training and running speech recognition, synthesis and speaker processing models.
 - [Noise Cancelling App](https://webcameffects.app/en) - Chrome extension: AI microphone noise cancellation for calls, streams and recording - removes traffic, keyboard and background noise in real time.
 - [Omi](https://www.omi.me/) - Open-source wearable pendant and screen assistant that records conversations, transcribes and summarizes them into searchable memory; MIT.
 - [openless](https://github.com/Open-Less/openless) - Local-first dictation for macOS and Windows: hold a key, speak, and get AI-polished text at the cursor using your own ASR and LLM keys.
 - [Openlive](https://openlive.dev/) - Local voice and vision layer for AI agents with on-device speech processing, barge-in support and any-model provider choice, Apache-2.0.
 - [Parrotflow](https://parrotflow.io/) - Programmable macOS dictation that turns speech into formatted text with custom rules, scripts and on-device models; no cloud audio.
+- [PersonaPlex](https://github.com/NVIDIA/personaplex) - NVIDIA full-duplex conversational speech model for simultaneous listening and speaking with configurable voice and persona.
 - [PipeVoice](https://github.com/SignalEngine/PipeVoice) - Push-to-talk voice typing for Windows with no account or subscription, transcribing into the focused app via cloud, Whisper or offline.
 - [Plainsay](https://plainsay.app/) - Free local dictation for Mac using Whisper or Parakeet models on Apple Silicon, with no account or subscription.
 - [Purr](https://purr.arunbrahma.com/) - Free offline dictation app for Mac: hold a key and speak anywhere, plus private meeting notes. No account, no cloud and no word cap. MIT licensed.
