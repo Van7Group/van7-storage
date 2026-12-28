@@ -36564,7 +36564,8 @@
    "name": "graphify",
    "desc": "Builds a local knowledge graph from a codebase that AI assistants can traverse instead of grepping files.",
    "url": "https://graphify.com/",
-   "cat": "ai_memory"
+   "cat": "ai_memory",
+   "github": "https://github.com/Graphify-Labs/graphify"
   },
   {
    "id": "it_179737736107329032",
@@ -42920,6 +42921,65 @@
    "url": "https://github.com/NVIDIA/physicsnemo",
    "license": "Apache-2.0",
    "id": "it_4958176058cf2d0acae0"
+  },
+  {
+   "name": "TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "github": "https://github.com/dkaraush/tinyasr",
+   "website": "https://dkaraush.github.io/tinyasr/web/",
+   "cat": "ai_voice",
+   "desc": "Lightweight on-device speech recognition library with INT4 models of about 30-38 MiB for 75 languages, including Russian and Ukrainian; runs on mobile, desktop and in the browser.",
+   "tags": [
+    "speech recognition",
+    "asr",
+    "on-device",
+    "webassembly"
+   ],
+   "license": "GPL-3.0",
+   "free": "oss",
+   "id": "it_d12f3d3bfcca9134c710"
+  },
+  {
+   "name": "CodeGraph (codegraph-ai)",
+   "url": "https://github.com/codegraph-ai/CodeGraph",
+   "cat": "ai_memory",
+   "desc": "Semantic code graph for AI agents with 42 MCP tools, 38 languages, persistent memory, VS Code and JetBrains plugins and a GitHub Action for pull request analysis.",
+   "tags": [
+    "code graph",
+    "mcp",
+    "vscode",
+    "jetbrains"
+   ],
+   "license": "Apache-2.0",
+   "free": "oss",
+   "id": "it_4f7b2410597f0eee5512"
+  },
+  {
+   "name": "Awesome OSINT Chrome Extensions",
+   "url": "https://github.com/ubikron/awesome-osint-chrome-extensions",
+   "cat": "osint_lists",
+   "desc": "Curated list of Chrome and Brave extensions for OSINT: social media, domains, maps, image and video checks, web archives, usernames and emails.",
+   "tags": [
+    "osint",
+    "chrome extensions",
+    "awesome list"
+   ],
+   "id": "it_f43c67a189dc5a8b9601"
+  },
+  {
+   "name": "yutu",
+   "url": "https://github.com/eat-pray-ai/yutu",
+   "website": "https://yutu.ifor.dev",
+   "cat": "biz_mkt",
+   "desc": "CLI, MCP server and AI agent that automates YouTube: uploading and optimizing videos, comments, playlists and channel branding.",
+   "tags": [
+    "youtube",
+    "mcp",
+    "cli"
+   ],
+   "license": "Apache-2.0",
+   "free": "oss",
+   "id": "it_2271d663be8409b7e97c"
   }
  ]
 }

@@ -1515,6 +1515,7 @@
   "it_179737736107329025": "rickyhoho/gpt-burger",
   "it_179737736107329026": "ford-ai-lab/gpt-lifeboat",
   "it_179737736107329027": "eleutherai/gpt-neox",
+  "it_179737736107329031": "graphify-labs/graphify",
   "it_179737736107329037": "garrytan/gstack",
   "it_179737736107329050": "pookjw/hermesenabler",
   "it_179737736107329053": "heyform/heyform",
@@ -1706,6 +1707,7 @@
   "it_1cbae4040703f1206f84": "amir1376/ab-download-manager",
   "it_21bd3169da7330085f79": "ai4finance-foundation/finrobot",
   "it_2267d7add89df685c3d4": "89luca89/distrobox",
+  "it_2271d663be8409b7e97c": "eat-pray-ai/yutu",
   "it_2426de4bc39a87cb3750": "ersinkoc/phonebox",
   "it_2682e82df3c111fa2704": "marimo-team/marimo",
   "it_28548015cdb83c4d1f25": "artificialanalysis/tokedex",
@@ -1725,6 +1727,7 @@
   "it_4d0f7855db00ad302e5e": "openvinotoolkit/openvino",
   "it_4d36ddcd67598ff6d35b": "nvidia/megatron-lm",
   "it_4df5d5d77ca596003088": "openlayers/openlayers",
+  "it_4f7b2410597f0eee5512": "codegraph-ai/codegraph",
   "it_4f9add53ced103949764": "nvidia/tensorrt-llm",
   "it_53d90cbc14e74193533e": "t8rin/imagetoolbox",
   "it_5644416ad6d15604c888": "mengxi-ream/read-frog",
@@ -1764,6 +1767,7 @@
   "it_c886bc92556a4af67651": "visgl/deck.gl",
   "it_cb68b9b7bb705fec5ed7": "artificialanalysis/optima",
   "it_cc6c0fc57827e0f3f75a": "ast-grep/ast-grep",
+  "it_d12f3d3bfcca9134c710": "dkaraush/tinyasr",
   "it_d3e09e7a1d42abf7d3a9": "microsoft/terminal",
   "it_d716662eebcc439345b6": "apache/datafusion",
   "it_d919841b9b04e5f569a2": "freika/dawarich",
@@ -1772,6 +1776,7 @@
   "it_eae9b7e0e07de7c84a6b": "tldr-pages/tldr",
   "it_eb4687cddd0a1b25cfec": "python-pillow/pillow",
   "it_f382c96143a767683e63": "afterlight-engineering/open-maker",
+  "it_f43c67a189dc5a8b9601": "ubikron/awesome-osint-chrome-extensions",
   "it_fa007ab9f411b43d275b": "raphire/win11debloat",
   "it_fd27e2f5686b07361902": "nvidia/noca",
   "it_fd3f8d7dadaad4f4144c": "assistant-ui/assistant-ui"
@@ -4901,6 +4906,15 @@
    "stars": 186,
    "url": "https://github.com/codefuturist/email-mcp"
   },
+  "codegraph-ai/codegraph": {
+   "archived": false,
+   "checked": "2026-12-28",
+   "language": "C",
+   "license": "Apache-2.0",
+   "pushed": "2026-11-15T22:59:59Z",
+   "stars": 194,
+   "url": "https://github.com/codegraph-ai/CodeGraph"
+  },
   "codexu/note-gen": {
    "archived": false,
    "checked": "2026-12-26",
@@ -5961,6 +5975,16 @@
    "stars": 3872,
    "url": "https://github.com/diwennee/openreply"
   },
+  "dkaraush/tinyasr": {
+   "archived": false,
+   "checked": "2026-12-28",
+   "homepage": "https://dkaraush.github.io/tinyasr/web/",
+   "language": "HTML",
+   "license": "GPL-3.0",
+   "pushed": "2026-12-23T10:43:28Z",
+   "stars": 2622,
+   "url": "https://github.com/dkaraush/tinyasr"
+  },
   "dnspy/dnspy": {
    "archived": true,
    "checked": "2026-12-21",
@@ -6263,6 +6287,16 @@
    "pushed": "2026-12-21T16:35:58Z",
    "stars": 128029,
    "url": "https://github.com/earendil-works/pi"
+  },
+  "eat-pray-ai/yutu": {
+   "archived": false,
+   "checked": "2026-12-28",
+   "homepage": "https://yutu.ifor.dev",
+   "language": "Go",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-26T14:42:29Z",
+   "stars": 776,
+   "url": "https://github.com/eat-pray-ai/yutu"
   },
   "ebony-vinyl/dsh-our-free-model": {
    "archived": false,
@@ -7800,6 +7834,15 @@
    "pushed": "2026-12-20T00:13:52Z",
    "stars": 1471,
    "url": "https://github.com/GrapheneOS/Camera"
+  },
+  "graphify-labs/graphify": {
+   "archived": false,
+   "checked": "2026-12-28",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed": "2026-12-28T16:10:02Z",
+   "stars": 165876,
+   "url": "https://github.com/Graphify-Labs/graphify"
   },
   "graykode/abtop": {
    "archived": false,
@@ -17049,6 +17092,13 @@
    "pushed": "2026-12-21T10:01:55Z",
    "stars": 8653,
    "url": "https://github.com/uazo/cromite"
+  },
+  "ubikron/awesome-osint-chrome-extensions": {
+   "archived": false,
+   "checked": "2026-12-28",
+   "pushed": "2026-05-05T12:31:46Z",
+   "stars": 269,
+   "url": "https://github.com/ubikron/awesome-osint-chrome-extensions"
   },
   "ucybers/phonehackscan": {
    "archived": false,

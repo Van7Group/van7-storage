@@ -9,9 +9,9 @@ description: `oss` (open source, open weights or self-hostable), `free` (usable 
 account or card) or `freemium` (a free tier exists next to paid plans). Entries without a tag
 are not listed — the catalog does not know their price, and guessing would be worse than saying so.
 
-**Items: 997** — free 41 · oss 819 · freemium 137
+**Items: 1000** — free 41 · oss 822 · freemium 137
 
-## 🤖 AI & Agents (310)
+## 🤖 AI & Agents (312)
 - [9router](https://github.com/decolua/9router) `oss` - Self-hosted MIT router for coding CLIs (Claude Code, Codex, Cursor, Cline, Copilot): one OpenAI-compatible endpoint over 40+ providers with automatic fallback to cheap or free tiers.
 - [ADK Python](https://github.com/google/adk-python) `oss` - Google Agent Development Kit for Python: code-first framework to build, evaluate and deploy AI agents and multi-agent workflows with tools and MCP; pip install google-adk; Apache-2.0.
 - [Agency Agents](https://github.com/msitarzewski/agency-agents) `oss` - Collection of role-based AI agents for Claude Code: frontend, marketing, QA and other specialists as ready-to-install markdown subagents; desktop app for macOS, Linux, Windows; MIT.
@@ -70,6 +70,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [ClickHouse MCP Server](https://github.com/ClickHouse/mcp-clickhouse) `oss` - MCP server for ClickHouse: read-only SQL queries, database and table listing and schema access for self-hosted or ClickHouse Cloud via HTTP or native; pip install mcp-clickhouse; Apache-2.0.
 - [Cloudflare Agents](https://github.com/cloudflare/agents) `oss` - Cloudflare SDK for building and deploying AI agents on Workers: agent classes with state, scheduling, human-in-the-loop, MCP client and server support; MIT.
 - [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) `freemium` - Serverless AI inference at the edge: LLMs, image models, embeddings/vectorize, fine-tuning on Workers or REST endpoint; usage-based pricing with free tier and Hobby.
+- [CodeGraph (codegraph-ai)](https://github.com/codegraph-ai/CodeGraph) `oss` - Semantic code graph for AI agents with 42 MCP tools, 38 languages, persistent memory, VS Code and JetBrains plugins and a GitHub Action for pull request analysis.
 - [Codex CLI](https://github.com/openai/codex) `oss` - OpenAI's lightweight open-source coding agent for the terminal: reads the repo, edits files, runs commands and tests.
 - [Cognee](https://github.com/topoteretes/cognee) `oss` - Open source AI memory platform giving agents persistent long term memory through knowledge graphs
 - [CogVideo](https://github.com/zai-org/CogVideo) `oss` - Text and image to video generation: CogVideoX and CogVideo models with diffusers support, fine-tuning tools and SAT transformer implementation; Python; Apache-2.0.
@@ -298,6 +299,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Tau2-Bench](https://github.com/sierra-research/tau2-bench) `oss` - Benchmark: tool-agent-user interaction in realistic customer service (airline, retail, telecom); tau-bench 2.0 adds 6 languages, full-duplex voice, post-hoc judges; live leaderboard; Python; MIT.
 - [Tavily MCP](https://github.com/tavily-ai/tavily-mcp) `oss` - Tavily MCP server: web search, extract, map and crawl tools for AI agents; local npm or remote HTTP with API key; Node/TypeScript; MIT.
 - [Thermite](https://github.com/iammrduncan/thermite) `oss` - Open-source autoresearch harness: AI agents run experiments in a loop for hours on your machines toward one metric; a hidden judge keeps only confirmed wins; dashboard with REST API and MCP.
+- [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `oss` - Lightweight on-device speech recognition library with INT4 models of about 30-38 MiB for 75 languages, including Russian and Ukrainian; runs on mobile, desktop and in the browser.
 - [TinyFish Hermes Plugin](https://hermes-agent.nousresearch.com/docs/plugins/tinyfish) `oss` - First-party Hermes Agent plugin: free TinyFish search/fetch for web_search and web_extract, plus cloud browser and goal-based tinyfish_agent; Python; API key; MIT.
 - [Tokedex](https://github.com/ArtificialAnalysis/Tokedex) `oss` - Open-source LLM gateway from Artificial Analysis for routing requests by benchmark scores, latency and cost, tracking token usage and managing model fallbacks.
 - [ToolHive](https://github.com/stacklok/toolhive) `oss` - MCP platform: runs every MCP server in an isolated container, identity and access policy per request, semantic tool search (up to 85% token savings), Kubernetes operator, OTel traces; Go; Apache-2.0.
@@ -392,7 +394,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Zen Browser](https://zen-browser.app/) `oss` - Firefox-based privacy browser with vertical tabs, workspaces and compact mode; free, MPL-2.0.
 ↑ [back to top](#)
 
-## 💼 Business (88)
+## 💼 Business (89)
 - [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) `oss` - Agentic Commerce Protocol: OpenAI and Stripe open standard connecting buyers, AI agents and merchants for checkout, payment handlers and orders; spec, RFCs; Apache-2.0.
 - [Ahrefs](https://ahrefs.com/) `freemium` - SEO platform on own web index: Site/Keywords Explorer, Rank Tracker, Site Audit, Content Explorer, Brand Radar for AI-chatbot visibility. Free tools + AI Visibility Checker; core paid.
 - [Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server) `oss` - MCP server for Alpaca Trading API: natural-language trading operations over stocks, options and crypto, portfolio and market data tools for Claude and Cursor; MIT.
@@ -481,6 +483,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [X MCP](https://github.com/xdevplatform/xMCP) `freemium` - Official X (Twitter) MCP: read/search + posting; free tier ~500 posts/mo write, Basic $200/mo; X developer account; official.
 - [x402](https://github.com/x402-foundation/x402) `oss` - Open payment protocol built on HTTP 402: charge APIs and AI agents in stablecoins or fiat across many chains; TypeScript, Python and Go SDKs; npm/pip; Apache-2.0.
 - [Xero MCP Server](https://github.com/XeroAPI/xero-mcp-server) `oss` - MCP server for the Xero accounting API: OAuth2 custom connections, contacts, chart of accounts and invoice management; Node.js 18+, npm; MIT.
+- [yutu](https://github.com/eat-pray-ai/yutu) `oss` - CLI, MCP server and AI agent that automates YouTube: uploading and optimizing videos, comments, playlists and channel branding.
 ↑ [back to top](#)
 
 ## 💬 Communications (23)

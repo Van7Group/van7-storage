@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 1187**
+**Items in this section: 1189**
 
 ## Contents
-- [Agent Memory](#agent-memory) (77)
+- [Agent Memory](#agent-memory) (78)
 - [AI Agents](#ai-agents) (291)
 - [AI Images](#ai-images) (43)
 - [AI Search](#ai-search) (32)
@@ -20,7 +20,7 @@
 - [Local Models](#local-models) (105)
 - [Routers & Gateways](#routers--gateways) (35)
 - [Skills](#skills) (129)
-- [Voice & Transcription](#voice--transcription) (82)
+- [Voice & Transcription](#voice--transcription) (83)
 - [Other](#other) (15)
 
 ## Agent Memory
@@ -36,6 +36,7 @@
 - [claude-mem](https://cmem.ai) - Persistent memory for AI agents across sessions: SQLite storage, semantic vector search and automatic capture.
 - [Cloudflare Vectorize](https://developers.cloudflare.com/vectorize/) - Serverless vector database on Cloudflare's global network: store embeddings and run similarity queries next to Workers and AI bindings.
 - [codebase-memory-mcp](https://deusdata.github.io/codebase-memory-mcp) - Indexes a codebase into a local knowledge graph that AI coding agents can search instead of re-reading files.
+- [CodeGraph (codegraph-ai)](https://github.com/codegraph-ai/CodeGraph) - Semantic code graph for AI agents with 42 MCP tools, 38 languages, persistent memory, VS Code and JetBrains plugins and a GitHub Action for pull request analysis.
 - [Cognee](https://github.com/topoteretes/cognee) - Open source AI memory platform giving agents persistent long term memory through knowledge graphs
 - [context-mode](https://contextmode.ai) - MCP plugin that sandboxes large tool output locally to cut coding agents' context use by up to 98% per session.
 - [Ctxport](https://github.com/nicepkg/ctxport) - Browser extension: copies conversations from ChatGPT, Claude, Gemini, DeepSeek and Grok as neat Markdown context bundles; one click from the sidebar, all local, no uploads.
@@ -1212,6 +1213,7 @@
 - [Tactiq: AI note taker for Google Meet, Zoom and MS Teams](https://tactiq.io) - Chrome extension: AI meeting note taker for Google Meet, Zoom and Microsoft Teams - live in-browser transcription (no bot joins), instant summaries, action items and speaker labels.
 - [Text To Speech](https://ciromaciel.click/tools/text-to-speech) - macOS text-to-speech: select text in any app, press one shortcut and hear it read aloud via online voices or offline Piper.
 - [ThunderTalk](https://thundertalk.entropinia.com/) - Free local voice input for macOS on Apple Silicon: hotkey dictation in any app and file transcription with speaker labels, no cloud.
+- [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) - Lightweight on-device speech recognition library with INT4 models of about 30-38 MiB for 75 languages, including Russian and Ukrainian; runs on mobile, desktop and in the browser.
 - [Tucky](https://tucky.ai-juicing.com/) - Run voice dictation, meeting transcription, and searchable memory on Apple Silicon Macs. All AI runs on-device with no account or cloud needed.
 - [Typealoud](https://typealoud.app/) - Run voice typing on Mac and Windows with on-device transcription, no account or subscription required.
 - [Udio](https://www.udio.com/) - AI music creation platform for full songs with vocals, extendable sections, remixing and stem downloads.

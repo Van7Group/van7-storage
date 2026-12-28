@@ -5,9 +5,9 @@
 [Search the live catalog](https://van7-moldova.com/labs/catalog/) · [Import and metadata guide](docs/catalog.md)
 
 <!-- generated:summary -->
-Public catalog of **5,384 tools** across **122 categories** for AI agents and automation.
+Public catalog of **5,388 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-5384-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-5388-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 <!-- end:summary -->
 
 Catalog data: CC0-1.0.
@@ -40,9 +40,9 @@ Raw URLs to fetch:
 <!-- generated:sections -->
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1187 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1189 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 322 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 475 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 476 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 151 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 843 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
 | 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 431 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
@@ -54,17 +54,17 @@ Raw URLs to fetch:
 | 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 69 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
 | 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 240 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
 | 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 153 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
-| 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 161 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
+| 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 162 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
 | 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 89 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
 <!-- end:sections -->
 
 ## Free and open-source picks
 
 <!-- generated:pricing -->
-[997 entries](catalog/free.md) have a tag based on their description.
+[1,000 entries](catalog/free.md) have a tag based on their description.
 
 - `free` (41) requires no key, account or payment card.
-- `oss` (819) covers open source, open weights and self-hosted tools.
+- `oss` (822) covers open source, open weights and self-hosted tools.
 - `freemium` (137) offers a free tier alongside paid plans.
 
 An untagged entry has no recorded pricing information.
@@ -82,6 +82,10 @@ An untagged entry has no recorded pricing information.
 ## Recently added
 
 <!-- generated:recent -->
+- [yutu](https://github.com/eat-pray-ai/yutu) - CLI, MCP server and AI agent that automates YouTube: uploading and optimizing videos, comments, playlists and channel branding.
+- [Awesome OSINT Chrome Extensions](https://github.com/ubikron/awesome-osint-chrome-extensions) - Curated list of Chrome and Brave extensions for OSINT: social media, domains, maps, image and video checks, web archives, usernames and emails.
+- [CodeGraph (codegraph-ai)](https://github.com/codegraph-ai/CodeGraph) - Semantic code graph for AI agents with 42 MCP tools, 38 languages, persistent memory, VS Code and JetBrains plugins and a GitHub Action for pull request analysis.
+- [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) - Lightweight on-device speech recognition library with INT4 models of about 30-38 MiB for 75 languages, including Russian and Ukrainian; runs on mobile, desktop and in the browser.
 - [PhysicsNeMo](https://github.com/NVIDIA/physicsnemo) - NVIDIA framework for developing and training physics-informed machine learning models and scientific simulations.
 - [SANA](https://github.com/NVlabs/Sana) - Generative models and training and inference tools from NVIDIA for image and video synthesis.
 - [PersonaPlex](https://github.com/NVIDIA/personaplex) - NVIDIA full-duplex conversational speech model for simultaneous listening and speaking with configurable voice and persona.
@@ -93,10 +97,6 @@ An untagged entry has no recorded pricing information.
 - [ChatDev](https://github.com/OpenBMB/ChatDev) - Multi-agent framework for coordinating software development and other collaborative workflows.
 - [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) - Open-source agent platform for financial research and analysis using large language models.
 - [Pydantic](https://github.com/pydantic/pydantic) - Python data validation and serialization using type annotations and model schemas.
-- [Dash](https://github.com/plotly/dash) - Plotly framework for building interactive data dashboards and web applications in Python.
-- [marimo](https://github.com/marimo-team/marimo) - Reactive Python notebook that tracks dependencies and stores notebooks as executable Python files.
-- [Hyperopt](https://github.com/hyperopt/hyperopt) - Python library for optimizing hyperparameters over structured search spaces.
-- [PyTorch Lightning](https://github.com/Lightning-AI/pytorch-lightning) - Organize PyTorch training code and scale training and fine-tuning across devices and compute clusters.
 <!-- end:recent -->
 
 ## How to read an entry

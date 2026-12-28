@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) ← | [🪟 Windows](win.md)
 
-**Items in this section: 161**
+**Items in this section: 162**
 
 ## Contents
 - [By Email](#by-email) (11)
@@ -12,7 +12,7 @@
 - [By Photo](#by-photo) (12)
 - [By Username](#by-username) (9)
 - [By Video](#by-video) (9)
-- [Collections](#collections) (14)
+- [Collections](#collections) (15)
 - [Frameworks](#frameworks) (24)
 - [GEOINT](#geoint) (11)
 - [Instagram](#instagram) (3)
@@ -89,6 +89,7 @@
 ## Collections
 - [Awesome OSINT](https://github.com/jivoi/awesome-osint) - Curated mega-list of OSINT tools and services organised by category, the standard starting point for open-source intelligence work.
 - [Awesome OSINT Arsenal](https://github.com/rawfilejson/awesome-osint-arsenal) - This is a big list of 1100+ tools for OSINT (open-source intelligence)
+- [Awesome OSINT Chrome Extensions](https://github.com/ubikron/awesome-osint-chrome-extensions) - Curated list of Chrome and Brave extensions for OSINT: social media, domains, maps, image and video checks, web archives, usernames and emails.
 - [Awesome OSINT Repos](https://github.com/osintshifu/awesome-osint-repos) - Continuously updated catalogue of open-source OSINT repos, skills, plugins and MCP servers, with update dates and niche analysis projects.
 - [Bellingcat Online Investigation Toolkit](https://bellingcat.gitbook.io/toolkit) - Bellingcat's toolkit for online investigations: maps and satellite imagery, image and video verification, geolocation and social media research tools.
 - [Cyber Detective OSINT Map](https://cybdetective.com/osintmap/) - Country-by-country map of OSINT sources: local company registries, cadastres, court records and other official databases for each jurisdiction.

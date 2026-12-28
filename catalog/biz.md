@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 475**
+**Items in this section: 476**
 
 ## Contents
 - [CRM](#crm) (49)
 - [Crypto & Wallets](#crypto--wallets) (63)
 - [Jobs](#jobs) (23)
-- [Marketing & SEO](#marketing--seo) (101)
+- [Marketing & SEO](#marketing--seo) (102)
 - [Payments](#payments) (47)
 - [Real Estate](#real-estate) (9)
 - [Shops](#shops) (32)
@@ -265,6 +265,7 @@
 - [X MCP](https://github.com/xdevplatform/xMCP) - Official X (Twitter) MCP: read/search + posting; free tier ~500 posts/mo write, Basic $200/mo; X developer account; official.
 - [XOutlier](https://xoutlier.com) - Chrome extension for X (Twitter) research: ranks top organic outlier posts on a profile over 180/365 days, filters boosted ads, exports to AI/CSV/JSON; local.
 - [YouTube MCP](https://github.com/pauling-ai/youtube-mcp-server) - Community YouTube MCP with 40 tools: upload, thumbnails, playlists, comments, Analytics; free, Google OAuth; official Data API underneath.
+- [yutu](https://github.com/eat-pray-ai/yutu) - CLI, MCP server and AI agent that automates YouTube: uploading and optimizing videos, comments, playlists and channel branding.
 ↑ [back to top](#)
 
 ## Payments

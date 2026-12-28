@@ -1,19 +1,19 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 5384,
+ "items_total": 5388,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 1187,
+   "count": 1189,
    "subsections": [
     {
      "id": "ai_memory",
      "name": "Agent Memory",
-     "count": 77
+     "count": 78
     },
     {
      "id": "ai_agents",
@@ -78,7 +78,7 @@
     {
      "id": "ai_voice",
      "name": "Voice & Transcription",
-     "count": 82
+     "count": 83
     }
    ],
    "json": "catalog/ai.json",
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 475,
+   "count": 476,
    "subsections": [
     {
      "id": "biz_crm",
@@ -150,7 +150,7 @@
     {
      "id": "biz_mkt",
      "name": "Marketing & SEO",
-     "count": 101
+     "count": 102
     },
     {
      "id": "biz_pay",
@@ -602,7 +602,7 @@
    "id": "osint",
    "name": "OSINT",
    "emoji": "🕵️",
-   "count": 161,
+   "count": 162,
    "subsections": [
     {
      "id": "osint_mail",
@@ -632,7 +632,7 @@
     {
      "id": "osint_lists",
      "name": "Collections",
-     "count": 14
+     "count": 15
     },
     {
      "id": "osint_fw",

@@ -1,10 +1,10 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "count": 997,
+ "count": 1000,
  "by_tag": {
   "free": 41,
-  "oss": 819,
+  "oss": 822,
   "freemium": 137
  },
  "items": [
@@ -1549,6 +1549,21 @@
    "cat": "dev_tools",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_4f7b2410597f0eee5512",
+   "name": "CodeGraph (codegraph-ai)",
+   "url": "https://github.com/codegraph-ai/CodeGraph",
+   "desc": "Semantic code graph for AI agents with 42 MCP tools, 38 languages, persistent memory, VS Code and JetBrains plugins and a GitHub Action for pull request analysis.",
+   "cat": "ai_memory",
+   "free": "oss",
+   "tags": [
+    "code graph",
+    "mcp",
+    "vscode",
+    "jetbrains"
+   ],
+   "license": "Apache-2.0"
   },
   {
    "id": "it_179518553498418",
@@ -8047,6 +8062,23 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_d12f3d3bfcca9134c710",
+   "name": "TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "desc": "Lightweight on-device speech recognition library with INT4 models of about 30-38 MiB for 75 languages, including Russian and Ukrainian; runs on mobile, desktop and in the browser.",
+   "cat": "ai_voice",
+   "free": "oss",
+   "github": "https://github.com/dkaraush/tinyasr",
+   "website": "https://dkaraush.github.io/tinyasr/web/",
+   "tags": [
+    "speech recognition",
+    "asr",
+    "on-device",
+    "webassembly"
+   ],
+   "license": "GPL-3.0"
+  },
+  {
    "id": "it_17926864222512",
    "name": "TinyFish Hermes Plugin",
    "url": "https://hermes-agent.nousresearch.com/docs/plugins/tinyfish",
@@ -8860,6 +8892,21 @@
    "cat": "ai_skills",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_2271d663be8409b7e97c",
+   "name": "yutu",
+   "url": "https://github.com/eat-pray-ai/yutu",
+   "desc": "CLI, MCP server and AI agent that automates YouTube: uploading and optimizing videos, comments, playlists and channel branding.",
+   "cat": "biz_mkt",
+   "free": "oss",
+   "website": "https://yutu.ifor.dev",
+   "tags": [
+    "youtube",
+    "mcp",
+    "cli"
+   ],
+   "license": "Apache-2.0"
   },
   {
    "id": "it_1794696484466943298",
