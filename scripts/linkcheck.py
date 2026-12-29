@@ -20,7 +20,8 @@ from `dead` to `allowed` (still printed): they serve 404 to datacenter IPs
 while being alive for real users, which the weekly CI run cannot tell apart
 from a truly dead link without a human-verified exception.
 
-Exit code 1 when at least one dead link is found, so CI can fail on it.
+Exit code 1 when at least one dead link is found. With --report-only dead links
+are printed as GitHub warnings and do not fail the run; malformed URLs still do.
 """
 from __future__ import annotations
 
@@ -148,6 +149,7 @@ def main() -> int:
     ap.add_argument("--section", help="only items whose cat starts with this prefix")
     ap.add_argument("--workers", type=int, default=24)
     ap.add_argument("--timeout", type=float, default=15.0)
+    ap.add_argument("--report-only", action="store_true", help="dead links are warnings, not a failure")
     ap.add_argument("--json", dest="out", help="write the full report here")
     args = ap.parse_args()
 
@@ -185,7 +187,12 @@ def main() -> int:
         Path(args.out).write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"\nreport written to {args.out}")
 
-    return 1 if any(r["status"] in ("dead", "bad-url") for r in report) else 0
+    if args.report_only:
+        for r in report:
+            if r["status"] == "dead":
+                print(f"::warning title=Dead link::{r['name']} {r['url']} ({r['code']})")
+    failing = {"bad-url"} if args.report_only else {"dead", "bad-url"}
+    return 1 if any(r["status"] in failing for r in report) else 0
 
 
 if __name__ == "__main__":
