@@ -15351,15 +15351,6 @@
    "free": "freemium"
   },
   {
-   "cat": "biz_jobs",
-   "desc": "Open base of job vacancies and freelance orders from boards, RSS and Telegram; self-hosted shared hub with browser extension, MCP server and Python SDK.",
-   "id": "it_17939144453273",
-   "name": "openradar",
-   "url": "https://github.com/MikhailSagalaev/openradar",
-   "free": "oss",
-   "checked": "2026-12-14"
-  },
-  {
    "cat": "design_ui",
    "desc": "Design references from real websites: colors, typography, spacing, components and rules your AI agent can follow. Built for Claude Code, Codex and Cursor.",
    "id": "it_1793971941869",
@@ -37249,13 +37240,6 @@
    "cat": "biz"
   },
   {
-   "id": "it_179737736107330014",
-   "name": "Kinoklip",
-   "desc": "GPU-accelerated video editor for Linux styled after DaVinci Resolve, with VA-API/OpenGL and free H.264/H.265 codec support.",
-   "url": "https://github.com/SeniorMatt/kinoklip",
-   "cat": "media_video"
-  },
-  {
    "id": "it_179737736107330015",
    "name": "Knotwork",
    "desc": "Wedding planning suite with twelve shared tools (seating, stationery, timeline and more) so each detail is entered once.",
@@ -38790,13 +38774,6 @@
    "desc": "AI video agent that turns any coding agent into a film studio: videos as local web folders, edited live in Studio, no account.",
    "url": "https://openfilm.dev/",
    "cat": "ai_video"
-  },
-  {
-   "id": "it_179737736107331117",
-   "name": "OpenFlags",
-   "desc": "Self-hosted feature flags for React/Bun/Node with local evaluation and SQLite storage for zero-latency flag checks.",
-   "url": "https://openflags.dev/",
-   "cat": "dev_tools"
   },
   {
    "id": "it_179737736107331118",
@@ -41454,13 +41431,6 @@
    "desc": "Run the Twake Mail backend for JMAP email, encrypted mailboxes, team mailboxes, and an official Flutter client.",
    "url": "https://twake-mail.com/",
    "cat": "chat_mail"
-  },
-  {
-   "id": "it_179737736107335026",
-   "name": "TwinDesk",
-   "desc": "Connect Mac, Windows, Linux, and Android with one mouse, keyboard, clipboard, and file transfer. GPL-3.0, no account, no cloud.",
-   "url": "https://twin-desk.vercel.app/",
-   "cat": "auto_pc"
   },
   {
    "id": "it_179737736107335027",

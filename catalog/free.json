@@ -1,10 +1,10 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "count": 1000,
+ "count": 999,
  "by_tag": {
   "free": 41,
-  "oss": 822,
+  "oss": 821,
   "freemium": 137
  },
  "items": [
@@ -6039,15 +6039,6 @@
    "url": "https://www.openproject.org/",
    "desc": "Open-source project management with task management, Gantt charts, boards, and team collaboration.",
    "cat": "biz",
-   "free": "oss",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": "it_17939144453273",
-   "name": "openradar",
-   "url": "https://github.com/MikhailSagalaev/openradar",
-   "desc": "Open base of job vacancies and freelance orders from boards, RSS and Telegram; self-hosted shared hub with browser extension, MCP server and Python SDK.",
-   "cat": "biz_jobs",
    "free": "oss",
    "checked": "2026-12-14"
   },

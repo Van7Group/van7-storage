@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) ← | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 240**
+**Items in this section: 239**
 
 ## Contents
 - [Compression](#compression) (28)
 - [Images](#images) (43)
 - [OCR](#ocr) (24)
 - [Torrents & Downloads](#torrents--downloads) (32)
-- [Video Editing](#video-editing) (95)
+- [Video Editing](#video-editing) (94)
 - [Other](#other) (18)
 
 ## Compression
@@ -197,7 +197,6 @@
 - [Kap](https://getkap.co/) - macOS screen recorder that exports GIF, MP4, WebM or APNG, made for demos, bug reports and quick product clips.
 - [KathaCut](https://kathacut.app/) - Offline video editor with AI captions and animated subtitles on a real timeline, built for Malayalam creators; GPL-3.0, no account needed.
 - [Kdenlive](https://kdenlive.org/) - KDE Non-Linear Video Editor: open-source multi-track editing with proxy workflow, effects and title tools on Linux, Windows, macOS and BSD.
-- [Kinoklip](https://github.com/SeniorMatt/kinoklip) - GPU-accelerated video editor for Linux styled after DaVinci Resolve, with VA-API/OpenGL and free H.264/H.265 codec support.
 - [LiVES](http://lives-video.com/) - Open-source Linux video editor and VJ tool for realtime effects, clip mixing and non-linear editing of video.
 - [LosslessCut](https://github.com/mifi/lossless-cut) - Swiss army knife of lossless video and audio editing: cut and trim without re-encoding, fast segment export on top of ffmpeg; Windows, macOS, Linux.
 - [MAL-Sync](https://chromewebstore.google.com/detail/mal-sync/kekjfbackdeiabghhcdklcdoekaanoel) - Chrome extension: syncs MyAnimeList, AniList, Kitsu, Simkl and MangaBaka lists into streaming sites with automatic episode tracking.

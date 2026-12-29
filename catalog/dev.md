@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 431**
+**Items in this section: 430**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (24)
 - [Data Recovery](#data-recovery) (21)
-- [Developer Tools](#developer-tools) (240)
+- [Developer Tools](#developer-tools) (239)
 - [Editors](#editors) (88)
 - [Package Managers](#package-managers) (12)
 - [Terminals](#terminals) (15)
@@ -206,7 +206,6 @@
 - [Nx](https://nx.dev) - Monorepo build system with task graph caching, generators and affected-project runs.
 - [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) - Single-binary CLI to create and edit Word, Excel and PowerPoint files without Office installed; built for developers and AI agents.
 - [Onefetch](https://onefetch.dev/) - Rust CLI that shows a Git repository summary in your terminal: languages, contributors, churn and stats, fully offline.
-- [OpenFlags](https://openflags.dev/) - Self-hosted feature flags for React/Bun/Node with local evaluation and SQLite storage for zero-latency flag checks.
 - [OpenPDF](https://github.com/LibrePDF/OpenPDF) - Java library to create, edit, render and encrypt PDFs, including HTML-to-PDF and form workflows, under LGPL/MPL licenses.
 - [OpenSpec](https://openspec.dev/) - Lightweight spec-driven framework that keeps software specifications and AI coding agents aligned, MIT-licensed.
 - [Openspout](https://github.com/openspout/openspout) - PHP library to read and write CSV, XLSX and ODS spreadsheets streaming with under 3MB memory, even for million-row files.

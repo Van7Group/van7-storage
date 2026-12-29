@@ -923,7 +923,6 @@
   "it_17939144453267": "chaseai-yt/claudex-loop",
   "it_17939144453269": "stickerdaniel/linkedin-mcp-server",
   "it_17939144453271": "eracle/openoutreach",
-  "it_17939144453273": "mikhailsagalaev/openradar",
   "it_1793971941870": "nvidia/auto-ontology",
   "it_1793971941871": "donchitos/claude-code-game-studios",
   "it_1794671930221496583": "aws/aws-emulator",
@@ -1535,7 +1534,6 @@
   "it_179737736107330008": "jaredpalmer/kev",
   "it_179737736107330010": "ds-kimi/keytremor",
   "it_179737736107330011": "kkkkhazix/khazix-skills",
-  "it_179737736107330014": "seniormatt/kinoklip",
   "it_179737736107330019": "koreader/koreader",
   "it_179737736107330020": "quer3q/kraken-mount",
   "it_179737736107330021": "pythops/kudu",
@@ -11482,16 +11480,6 @@
    "stars": 137,
    "url": "https://github.com/mikelgmh/BunDeck"
   },
-  "mikhailsagalaev/openradar": {
-   "archived": false,
-   "checked": "2026-12-21",
-   "homepage": "https://openradar.fun",
-   "language": "TypeScript",
-   "license": "AGPL-3.0",
-   "pushed": "2026-12-21T09:59:48Z",
-   "stars": 34,
-   "url": "https://github.com/MikhailSagalaev/openradar"
-  },
   "mikiarlo3/ai-copywriter": {
    "archived": false,
    "checked": "2026-12-21",
@@ -15163,16 +15151,6 @@
    "pushed": "2026-05-14T18:46:54Z",
    "stars": 1789,
    "url": "https://github.com/sendaifun/solana-agent-kit"
-  },
-  "seniormatt/kinoklip": {
-   "archived": false,
-   "checked": "2026-12-21",
-   "homepage": "https://seniormatt.github.io/kinoklip/",
-   "language": "C++",
-   "license": "GPL-3.0",
-   "pushed": "2026-12-21T18:40:25Z",
-   "stars": 312,
-   "url": "https://github.com/SeniorMatt/kinoklip"
   },
   "sensai-pt/ragmeup": {
    "archived": false,

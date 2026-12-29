@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 476**
+**Items in this section: 475**
 
 ## Contents
 - [CRM](#crm) (49)
 - [Crypto & Wallets](#crypto--wallets) (63)
-- [Jobs](#jobs) (23)
+- [Jobs](#jobs) (22)
 - [Marketing & SEO](#marketing--seo) (102)
 - [Payments](#payments) (47)
 - [Real Estate](#real-estate) (9)
@@ -151,7 +151,6 @@
 - [Jooble](https://jooble.org) - Job search engine that aggregates postings from thousands of sites by title, location and salary.
 - [LinkedIn Jobs](https://www.linkedin.com/jobs) - Professional job board; job postings and applications via LinkedIn.
 - [Monster](https://www.monster.com) - Job board and career site with listings, resume tools and salary data across industries.
-- [openradar](https://github.com/MikhailSagalaev/openradar) - Open base of job vacancies and freelance orders from boards, RSS and Telegram; self-hosted shared hub with browser extension, MCP server and Python SDK.
 - [PeoplePerHour](https://www.peopleperhour.com) - Freelance marketplace for hourly and fixed-price projects across design, development, writing and marketing.
 - [RemoteOK](https://remoteok.com) - Remote job board with curated listings for programming, design, marketing and support roles.
 - [SimplyHired](https://www.simplyhired.com) - Job search aggregator; listings from job boards and company sites.

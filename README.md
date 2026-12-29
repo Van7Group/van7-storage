@@ -5,9 +5,9 @@
 [Search the live catalog](https://van7-moldova.com/labs/catalog/) · [Import and metadata guide](docs/catalog.md)
 
 <!-- generated:summary -->
-Public catalog of **5,388 tools** across **122 categories** for AI agents and automation.
+Public catalog of **5,384 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-5388-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-5384-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 <!-- end:summary -->
 
 Catalog data: CC0-1.0.
@@ -41,18 +41,18 @@ Raw URLs to fetch:
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
 | 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1189 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
-| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 322 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 476 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 321 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
+| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 475 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 151 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 843 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
-| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 431 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
+| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 430 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
 | 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 118 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 98 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
 | 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 380 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
 | 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 357 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
 | 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 310 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
 | 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 69 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
-| 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 240 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
+| 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 239 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
 | 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 153 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
 | 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 162 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
 | 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 89 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
@@ -61,10 +61,10 @@ Raw URLs to fetch:
 ## Free and open-source picks
 
 <!-- generated:pricing -->
-[1,000 entries](catalog/free.md) have a tag based on their description.
+[999 entries](catalog/free.md) have a tag based on their description.
 
 - `free` (41) requires no key, account or payment card.
-- `oss` (822) covers open source, open weights and self-hosted tools.
+- `oss` (821) covers open source, open weights and self-hosted tools.
 - `freemium` (137) offers a free tier alongside paid plans.
 
 An untagged entry has no recorded pricing information.
@@ -76,7 +76,7 @@ An untagged entry has no recorded pricing information.
 ## Top subcategories
 
 <!-- generated:top -->
-[3D / Design](catalog/design.md#3d) (655) · [AI Agents / AI & Agents](catalog/ai.md#ai-agents) (291) · [Developer Tools / Development](catalog/dev.md#developer-tools) (240) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (181) · [Courses / Knowledge](catalog/edu.md#courses) (161) · [Pentest / Hacking](catalog/hack.md#pentest) (154) · [Defense / Hacking](catalog/hack.md#defense) (153) · [Skills / AI & Agents](catalog/ai.md#skills) (129) · [Browser / Automation](catalog/auto.md#browser) (124) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (116) · [Trading / Business](catalog/biz.md#trading) (113) · [Local Models / AI & Agents](catalog/ai.md#local-models) (105)
+[3D / Design](catalog/design.md#3d) (655) · [AI Agents / AI & Agents](catalog/ai.md#ai-agents) (291) · [Developer Tools / Development](catalog/dev.md#developer-tools) (239) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (181) · [Courses / Knowledge](catalog/edu.md#courses) (161) · [Pentest / Hacking](catalog/hack.md#pentest) (154) · [Defense / Hacking](catalog/hack.md#defense) (153) · [Skills / AI & Agents](catalog/ai.md#skills) (129) · [Browser / Automation](catalog/auto.md#browser) (124) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (116) · [Trading / Business](catalog/biz.md#trading) (113) · [Local Models / AI & Agents](catalog/ai.md#local-models) (105)
 <!-- end:top -->
 
 ## Recently added

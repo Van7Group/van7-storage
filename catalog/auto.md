@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 322**
+**Items in this section: 321**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (12)
 - [Browser](#browser) (124)
-- [PC Control](#pc-control) (11)
+- [PC Control](#pc-control) (10)
 - [Scraping](#scraping) (38)
 - [Self-hosted Tools](#self-hosted-tools) (116)
 - [Smart Home](#smart-home) (11)
@@ -167,7 +167,6 @@
 - [PowerToys](https://github.com/microsoft/PowerToys) - Microsoft's set of Windows utilities: window layouts, launcher, colour picker, OCR and bulk rename.
 - [Screen Pipe](https://github.com/screenpipe/screenpipe) - Continuous screen recording with AI search across everything seen
 - [ShareX](https://getsharex.com) - Open-source Windows tool for screenshots, screen recording, annotation and one-click sharing.
-- [TwinDesk](https://twin-desk.vercel.app/) - Connect Mac, Windows, Linux, and Android with one mouse, keyboard, clipboard, and file transfer. GPL-3.0, no account, no cloud.
 - [UI Tars Desktop](https://github.com/bytedance/UI-TARS-desktop) - GUI agent from ByteDance: AI controls the computer with eyes and a mouse
 ↑ [back to top](#)
 

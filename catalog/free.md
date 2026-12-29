@@ -9,7 +9,7 @@ description: `oss` (open source, open weights or self-hostable), `free` (usable 
 account or card) or `freemium` (a free tier exists next to paid plans). Entries without a tag
 are not listed — the catalog does not know their price, and guessing would be worse than saying so.
 
-**Items: 1000** — free 41 · oss 822 · freemium 137
+**Items: 999** — free 41 · oss 821 · freemium 137
 
 ## 🤖 AI & Agents (312)
 - [9router](https://github.com/decolua/9router) `oss` - Self-hosted MIT router for coding CLIs (Claude Code, Codex, Cursor, Cline, Copilot): one OpenAI-compatible endpoint over 40+ providers with automatic fallback to cheap or free tiers.
@@ -394,7 +394,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Zen Browser](https://zen-browser.app/) `oss` - Firefox-based privacy browser with vertical tabs, workspaces and compact mode; free, MPL-2.0.
 ↑ [back to top](#)
 
-## 💼 Business (89)
+## 💼 Business (88)
 - [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) `oss` - Agentic Commerce Protocol: OpenAI and Stripe open standard connecting buyers, AI agents and merchants for checkout, payment handlers and orders; spec, RFCs; Apache-2.0.
 - [Ahrefs](https://ahrefs.com/) `freemium` - SEO platform on own web index: Site/Keywords Explorer, Rank Tracker, Site Audit, Content Explorer, Brand Radar for AI-chatbot visibility. Free tools + AI Visibility Checker; core paid.
 - [Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server) `oss` - MCP server for Alpaca Trading API: natural-language trading operations over stocks, options and crypto, portfolio and market data tools for Claude and Cursor; MIT.
@@ -447,7 +447,6 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [OpenOutreach](https://github.com/eracle/OpenOutreach) `oss` - Self-hosted open-source AI agent for B2B lead generation: describe your product, it finds matching people and writes emails from your mailbox.
 - [OpenProfit](https://openprofit.dev/) `oss` - Open-source app that puts revenue next to OpenAI, Vercel, and other bills, showing profit per app and tax figures.
 - [OpenProject](https://www.openproject.org/) `oss` - Open-source project management with task management, Gantt charts, boards, and team collaboration.
-- [openradar](https://github.com/MikhailSagalaev/openradar) `oss` - Open base of job vacancies and freelance orders from boards, RSS and Telegram; self-hosted shared hub with browser extension, MCP server and Python SDK.
 - [OpenSEO](https://openseo.so/) `oss` - An open-source SEO platform: site audit and analytics, self-host.
 - [OpenStock](https://github.com/Open-Dev-Society/OpenStock) `oss` - free open-source alternative to paid stock market tracking services (like expensive terminals such as Bloomberg, only a simple version)
 - [PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit) `oss` - SDK for agent frameworks (OpenAI Agents SDK, LangChain, Vercel AI SDK, MCP) to call PayPal APIs: invoice, dispute, shipment and balance tools; npm, TypeScript; Apache-2.0.
