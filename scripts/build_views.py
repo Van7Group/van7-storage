@@ -151,12 +151,12 @@ def section_json(root: dict, subs: list[dict], items: list[dict]) -> str:
 def section_md(root: dict, all_roots: list[dict], groups: list[tuple[str, list[dict]]], total: int) -> str:
     nav = []
     for sec in all_roots:
-        label = f"[{sec['emoji']} {sec['name']}]({sec['id']}.md)"
+        label = f"[{sec['name']}]({sec['id']}.md)"
         if sec["id"] == root["id"]:
             label += " ←"
         nav.append(label)
     out = [
-        f"# {root['emoji']} {root['name']}",
+        f"# {root['name']}",
         "",
         "> GENERATED from data.json by scripts/build_views.py — do not edit by hand.",
         "",
@@ -197,7 +197,7 @@ def free_views(data: dict, roots: list[dict]) -> dict[str, str]:
     files = {"catalog/free.json": json.dumps(payload, ensure_ascii=False, indent=1) + "\n"}
 
     md = [
-        "# 🆓 Free and open-source picks",
+        "# Free and open-source picks",
         "",
         "> GENERATED from data.json by scripts/build_views.py — do not edit by hand.",
         "",
@@ -214,7 +214,7 @@ def free_views(data: dict, roots: list[dict]) -> dict[str, str]:
         rows = [it for it in tagged if root_of.get(it["cat"]) == root["id"]]
         if not rows:
             continue
-        md += ["", f"## {root['emoji']} {root['name']} ({len(rows)})"]
+        md += ["", f"## {root['name']} ({len(rows)})"]
         md += [f"- [{it['name']}]({it['url']}) `{it['free']}` - {it['desc']}" for it in rows]
         md.append("↑ [back to top](#)")
     files["catalog/free.md"] = "\n".join(md) + "\n"
@@ -246,11 +246,7 @@ def readme(data: dict, index: list[dict], template: str) -> str:
     items = data["items"]
     n, categories = len(items), len(data["cats"])
     summary = (
-        f"Public catalog of **{n:,} tools** across **{categories:,} categories** for AI agents and automation.\n\n"
-        f"![Items](https://img.shields.io/badge/items-{n}-blue) "
-        f"![Categories](https://img.shields.io/badge/categories-{categories}-green) "
-        "![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) "
-        "![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)"
+        f"Public catalog of **{n:,} tools** across **{categories:,} categories** for AI agents and automation."
     )
     table = ["| Section | About | Items | Subsections | Human page | Machine file |",
              "|---|---|---:|---:|---|---|"]
@@ -258,7 +254,7 @@ def readme(data: dict, index: list[dict], template: str) -> str:
     for sec in index:
         md, machine = sec["md"], sec["json"]
         table.append(
-            f"| {sec['emoji']} [{sec['name']}]({md}) | {ABOUT.get(sec['id'], '')} "
+            f"| [{sec['name']}]({md}) | {ABOUT.get(sec['id'], '')} "
             f"| {sec['count']} | {len(sec['subsections'])} | [{md}]({md}) | [{machine}]({machine}) |"
         )
         for sub in sec["subsections"]:

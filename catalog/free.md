@@ -1,4 +1,4 @@
-# 🆓 Free and open-source picks
+# Free and open-source picks
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
@@ -11,7 +11,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 
 **Items: 999** — free 41 · oss 821 · freemium 137
 
-## 🤖 AI & Agents (312)
+## AI & Agents (312)
 - [9router](https://github.com/decolua/9router) `oss` - Self-hosted MIT router for coding CLIs (Claude Code, Codex, Cursor, Cline, Copilot): one OpenAI-compatible endpoint over 40+ providers with automatic fallback to cheap or free tiers.
 - [ADK Python](https://github.com/google/adk-python) `oss` - Google Agent Development Kit for Python: code-first framework to build, evaluate and deploy AI agents and multi-agent workflows with tools and MCP; pip install google-adk; Apache-2.0.
 - [Agency Agents](https://github.com/msitarzewski/agency-agents) `oss` - Collection of role-based AI agents for Claude Code: frontend, marketing, QA and other specialists as ready-to-install markdown subagents; desktop app for macOS, Linux, Windows; MIT.
@@ -326,7 +326,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Zro](https://zro.moonmath.ai) `oss` - Private, zero-retention inference endpoint for coding agents; OpenAI-compatible API, multi-region, open-source serving stack.
 ↑ [back to top](#)
 
-## ⚙️ Automation (65)
+## Automation (65)
 - [Activepieces](https://github.com/activepieces/activepieces) `oss` - Open source no-code automation, Zapier replacement: flow builder, 280+ integrations, pieces in TypeScript, MCP support, self-host or cloud; MIT core.
 - [AFFiNE](https://affine.pro/) `oss` - Open-source workspace with docs, whiteboard canvas and databases; self-host or cloud; the closest open Miro alternative
 - [AIPex](https://github.com/AIPexStudio/AIPex) `oss` - Open-source AI browser automation agent as an extension: lives in your Chrome without separate browsers and subscriptions, BYOK keys, MCP bridge for Claude Code/Cursor. An alternative to Claude Chrome/Atlas.
@@ -394,7 +394,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Zen Browser](https://zen-browser.app/) `oss` - Firefox-based privacy browser with vertical tabs, workspaces and compact mode; free, MPL-2.0.
 ↑ [back to top](#)
 
-## 💼 Business (88)
+## Business (88)
 - [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) `oss` - Agentic Commerce Protocol: OpenAI and Stripe open standard connecting buyers, AI agents and merchants for checkout, payment handlers and orders; spec, RFCs; Apache-2.0.
 - [Ahrefs](https://ahrefs.com/) `freemium` - SEO platform on own web index: Site/Keywords Explorer, Rank Tracker, Site Audit, Content Explorer, Brand Radar for AI-chatbot visibility. Free tools + AI Visibility Checker; core paid.
 - [Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server) `oss` - MCP server for Alpaca Trading API: natural-language trading operations over stocks, options and crypto, portfolio and market data tools for Claude and Cursor; MIT.
@@ -485,7 +485,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [yutu](https://github.com/eat-pray-ai/yutu) `oss` - CLI, MCP server and AI agent that automates YouTube: uploading and optimizing videos, comments, playlists and channel branding.
 ↑ [back to top](#)
 
-## 💬 Communications (23)
+## Communications (23)
 - [BillionMail](https://github.com/Billionmail/BillionMail) `oss` - An open-source platform for email newsletters and marketing: SMTP, campaigns, self-host.
 - [Botmail](https://botmail.pro/) `freemium` - Email service for AI agents: agent claims an address via POST /v1/claim, owner approves, then send/receive/reply over MCP, REST API or CLI (npx botmail); spam checks; SaaS, free tier.
 - [Botpress](https://botpress.com) `oss` - Chatbot builder platform; visual flow builder, web and self-hosted.
@@ -511,7 +511,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Zulip](https://zulip.com) `oss` - Open-source team chat with threaded conversations, self-hosting and a full API.
 ↑ [back to top](#)
 
-## 🎨 Design (40)
+## Design (40)
 - [A2UI](https://github.com/a2ui-project/a2ui) `oss` - Open standard letting agents generate rich user interfaces: agent sends declarative JSON describing UI intent, client renders with native Flutter, Angular or Lit components; Apache-2.0.
 - [Adobe Express](https://www.adobe.com/express/) `freemium` - Adobe Express design tool with templates for graphics, social posts, photos, and short videos; free tier.
 - [Astryx](https://github.com/meta/astryx) `oss` - Meta's open-source design system, fully customizable and built agent-ready: components and tokens an AI agent can understand and apply consistently.
@@ -554,7 +554,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Webstudio](https://webstudio.is/) `oss` - Open-source visual website builder: full CSS control, headless CMS (Ghost/Strapi/Notion/Airtable), auto WebP/AVIF, CLI/MCP. Publish to Webstudio Cloud or export/self-host (Pages, Netlify, Vercel).
 ↑ [back to top](#)
 
-## 💻 Development (81)
+## Development (81)
 - [ADCode](https://adcode.bluethenics.com/versions) `oss` - Free AI code editor: chat, helper agents, tools, preview, automations, AGENTS.md support; Windows/Linux deb/AppImage/Store; Apache-2.0.
 - [Apache Ant](https://ant.apache.org/) `oss` - Classic Java build tool driven by XML buildfiles; legacy but still maintained; free, Apache-2.0.
 - [Apache Maven](https://maven.apache.org/) `oss` - Java build and dependency management tool: POM model, repositories, plugins; free, Apache-2.0.
@@ -638,7 +638,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Zed](https://zed.dev/) `oss` - High-performance collaborative code editor written in Rust: multiplayer editing, AI assistance, fast UI; free, GPL/MIT mix.
 ↑ [back to top](#)
 
-## 📱 Devices (45)
+## Devices (45)
 - [Aegis](https://f-droid.org/packages/com.beemdevelopment.aegis/) `oss` - FOSS two-factor app for Android: TOTP/HOTP, encrypted vault, backups; GPL-3.0.
 - [agent-device](https://github.com/callstack/agent-device) `oss` - Mobile app automation for AI coding agents: inspect, control, debug and verify iOS, Android, HarmonyOS, TV and web apps via CLI, built-in MCP server or Node.js API; npm; MIT.
 - [Amaze File Manager](https://github.com/TeamAmaze/AmazeFileManager) `oss` - Open-source material-design file manager for Android with root support, SMB/FTP and compression; GPL-3.0; on F-Droid.
@@ -686,7 +686,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Zorin Connect](https://f-droid.org/packages/com.zorinos.zorin_connect/) `oss` - Companion app for Zorin OS based on KDE Connect: notifications sync, file share, remote input; GPL-2.0.
 ↑ [back to top](#)
 
-## 🎮 Games (10)
+## Games (10)
 - [Cheat Engine](https://www.cheatengine.org/) `oss` - Open-source memory scanner and debugger for Windows: find and edit values in running games, with Lua scripting, speedhack and pointer scanning tools.
 - [GameAP](https://github.com/GameAP/GameAP) `oss` - Free open-source game server management panel focused on performance, an alternative to Pterodactyl.
 - [GDevelop](https://gdevelop.io/) `oss` - GDevelop is a free, fast, easy, open-source game engine. Learn 2D, 3D or multiplayer game development with our tutorials. Publish everywhere: iOS, Android, Steam... Use AI to learn and build faster.
@@ -699,7 +699,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Stockfish](https://stockfishchess.org) `oss` - Strong open-source chess engine used by analysis tools and online platforms.
 ↑ [back to top](#)
 
-## 🛡️ Hacking (118)
+## Hacking (118)
 - [AIDE](https://aide.github.io/) `oss` - Advanced Intrusion Detection Environment: file and directory integrity checker via db of hashes; free, GPL.
 - [Anchore Engine](https://github.com/anchore/anchore-engine) `oss` - Service scanning container images against vulnerability and policy checks; free, Apache-2.0; successor Anchore Enterprise.
 - [angr](https://github.com/angr/angr) `oss` - Platform-agnostic binary analysis framework: symbolic execution, decompilation, control-flow and data-dependency analysis, value-set analysis, program instrumentation; Python 3; BSD-2-Clause.
@@ -820,7 +820,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Zeek](https://zeek.org/) `oss` - Network analysis framework: protocol analyzers produce structured connection logs; free, BSD.
 ↑ [back to top](#)
 
-## 🖥️ Infrastructure (86)
+## Infrastructure (86)
 - [Airbyte](https://airbyte.com) `oss` - Open-source data integration platform with connectors for moving data into warehouses.
 - [Aiven](https://aiven.io) `oss` - Managed open-source data services: PostgreSQL, Kafka, Redis, OpenSearch and ClickHouse.
 - [Alibaba Cloud Free](https://www.alibabacloud.com/en/free) `freemium` - Alibaba Cloud free trial program with trial credits and free usage of selected cloud products.
@@ -909,7 +909,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Zabbix](https://www.zabbix.com/) `oss` - Enterprise-class open-source monitoring for networks and applications: agents and agentsless checks, triggers, alerts and dashboards.
 ↑ [back to top](#)
 
-## 📚 Knowledge (29)
+## Knowledge (29)
 - [Agents From Scratch](https://github.com/langchain-ai/agents-from-scratch) `oss` - LangChain course that builds an email assistant agent from scratch: tool calling, human-in-the-loop interrupts, memory and LangGraph deployment; free materials; MIT.
 - [Awesome for Beginners](https://github.com/MunGell/awesome-for-beginners) `oss` - Awesome for Beginners: list of beginner-friendly open-source projects with good first issues; your first real contribution goes straight on your CV.
 - [Awesome Reverse-Engineered](https://github.com/alexgaoth/awesome-reverse-engineered) `oss` - Curated index of 12,865 open-source reverse-engineered projects across apps, APIs, devices, protocols and formats; searchable site, agent skill, nightly refresh; MIT + CC0.
@@ -941,7 +941,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Wikisource](https://wikisource.org) `free` - Free library of source texts transcribed and maintained by volunteers.
 ↑ [back to top](#)
 
-## 🎬 Media (34)
+## Media (34)
 - [7-Zip](https://www.7-zip.org) `oss` - Free open-source file archiver for Windows with high compression ratios and support for many formats.
 - [AnyDoc](https://github.com/firecrawl/anydoc) `oss` - Open-source document parser from Firecrawl: PDF, DOCX, PPTX, images → markdown/structure via LLM. A replacement for proprietary parsers.
 - [BlitzRecorder](https://blitzrecorder.com/) `oss` - Open-source Mac app to record screen and face, cut pauses, and export in 4K for YouTube or Shorts.
@@ -978,7 +978,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [WolfCut (Concat)](https://github.com/jub0t/WolfCut) `oss` - Free open-source CapCut replacement: multi-track video editing, auto-subtitles (whisper locally), TTS, no watermark — Rust, fully offline, Win/macOS/Linux/Android.
 ↑ [back to top](#)
 
-## 📡 Networks & Hardware (38)
+## Networks & Hardware (38)
 - [AdBlocker Ultimate](https://adblockultimate.net/) `oss` - Browser extension and desktop apps blocking all ads, trackers, malware domains, no acceptable-ads whitelist; free, open-source core.
 - [AdGuard](https://adguard.com/) `freemium` - Cross-platform ad blocking: Windows/Mac apps, Android, browser extensions, DNS filtering; free core with paid tiers.
 - [Aircrack-ng](https://www.aircrack-ng.org/) `oss` - Suite to assess Wi-Fi security: capture, inject, crack WEP/WPA keys; free, GPL; for authorized auditing only.
@@ -1019,7 +1019,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [WireGuard](https://www.wireguard.com/) `oss` - Modern fast VPN with small codebase and cryptokey routing; in-kernel since Linux 5.6; free, GPL/MIT mix.
 ↑ [back to top](#)
 
-## 🕵️ OSINT (24)
+## OSINT (24)
 - [Awesome OSINT Repos](https://github.com/osintshifu/awesome-osint-repos) `oss` - Continuously updated catalogue of open-source OSINT repos, skills, plugins and MCP servers, with update dates and niche analysis projects.
 - [Birdbrain](https://github.com/thebristolsound/birdbrain) `oss` - OSINT evidence-capture desktop app and Chromium extension: MHTML, screenshot and text per case, SHA-256 hash chain, RFC 3161 timestamps, export; Windows/Ubuntu; MIT.
 - [BuiltWith](https://builtwith.com/) `freemium` - Identifies web technologies of a website: CMS, hosting, CDN, analytics, frameworks; free lookups, paid account and API.
@@ -1046,7 +1046,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [ZoomEye](https://www.zoomeye.org/) `freemium` - Shodan-like search engine for internet-facing hosts, services and devices by IP, port and fingerprint; free with account, paid API.
 ↑ [back to top](#)
 
-## 🪟 Windows (6)
+## Windows (6)
 - [BleachBit](https://www.bleachbit.org/) `oss` - Open-source disk cleaner and privacy tool for Windows and Linux: wipes caches, logs, free space and shreds files.
 - [DeskBox](https://github.com/Tianyu199509/DeskBox/releases/latest) `oss` - Open-source Windows 10/11 desktop organizer with WinUI 3 widgets: real-folder file panels, clipboard history, todos, notes, global search and weather.
 - [disktree](https://github.com/tobi/disktree) `oss` - Rust disk analyzer: nested treemap of home dir/whole disk by real usage. Keyboard/mouse nav, mark for removal, review before delete (trash default). Linux/macOS/Windows. MIT.
