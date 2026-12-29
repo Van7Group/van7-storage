@@ -10,7 +10,7 @@ Catalog data: CC0-1.0.
 
 ## What is this
 
-A machine-readable, login-free catalog of tools, scripts, skills and templates for AI agents and automation. Fetch any file directly — no connectors, tokens or accounts required. Use it as the "first rule" lookup before writing anything from scratch. Every entry has an `id`, `name`, `desc`, `url` and `cat`.
+A catalog of tools, scripts, skills and templates. Files can be fetched directly, without an account or token. Every entry has an `id`, `name`, `desc`, `url` and `cat`.
 
 ## Quick start for AI agents
 
