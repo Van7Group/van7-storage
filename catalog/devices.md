@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) ← | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 118**
+**Items in this section: 119**
 
 ## Contents
-- [Android](#android) (60)
+- [Android](#android) (61)
 - [Emulators](#emulators) (23)
 - [Operating Systems](#operating-systems) (24)
 - [Virtual Machines](#virtual-machines) (8)
@@ -54,6 +54,7 @@
 - [PakePlus](https://github.com/Sjj1024/PakePlus-Android?tab=readme-ov-file) - Package any website into a native app for Win/Mac/Linux/Android
 - [PCAPdroid](https://github.com/emanuele-f/PCAPdroid) - Android app capturing device traffic to PCAP without root: per-app filtering, DNS blocking, malware detection; GPL-3.0.
 - [PhoneBox](https://github.com/ersinkoc/phonebox) - Android app plus desktop agent that turns an old phone into a customizable desk panel with widgets for system stats, AI coding, media and automation; USB or Wi-Fi, no cloud.
+- [PocketNT](https://github.com/everettjf/PocketNT) - Runs Windows programs on Android without a virtual machine. ARM64 code runs natively, while Prism translates x64 and x86 code. App compatibility is still limited.
 - [Proton VPN](https://protonvpn.com/) - Swiss VPN by Proton: no-logs audited, secure core servers; open-source apps; free tier plus paid.
 - [Read You](https://f-droid.org/packages/me.ash.reader/) - Material You RSS reader for Android with local and self-hosted accounts (FreshRSS, Google Reader API); GPL-3.0.
 - [Scrcpy](https://github.com/Genymobile/scrcpy) - Displays and controls Android devices from a computer over USB or Wi-Fi with keyboard and mouse, installing nothing on the phone. Apache-2.0.

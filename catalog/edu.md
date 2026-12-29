@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) ← | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 310**
+**Items in this section: 311**
 
 ## Contents
 - [Collections](#collections) (17)
 - [Courses](#courses) (161)
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (19)
-- [Libraries](#libraries) (52)
+- [Libraries](#libraries) (53)
 - [Research](#research) (54)
 - [Other](#other) (1)
 
@@ -262,6 +262,7 @@
 - [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) - Open-source wiki platform that powers Wikipedia, available in 350+ languages and self-hostable for collaborative knowledge bases.
 - [Notesnook](https://notesnook.com/) - End-to-end encrypted private notes app with sync across desktop, mobile and web; open-source Evernote alternative.
 - [Okular](https://okular.kde.org/) - KDE's universal document viewer for PDFs, EPUBs, comics and Markdown on Linux, Windows and macOS.
+- [OneShelf](https://one-shelf.pages.dev/) - Online library with free access to more than 1.4 million books.
 - [Open Library](https://openlibrary.org) - Internet Archive project to catalogue every book, with borrowing and an open API.
 - [OpenCulture](https://openculture.com) - Directory of free educational media: online courses, audiobooks, textbooks, language lessons and films from universities and archives.
 - [OpenStax](https://openstax.org) - Free peer-reviewed college textbooks from Rice University, downloadable as PDF and readable online.

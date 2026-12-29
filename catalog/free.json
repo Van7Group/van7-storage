@@ -1,10 +1,10 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "count": 999,
+ "count": 1000,
  "by_tag": {
   "free": 41,
-  "oss": 821,
+  "oss": 822,
   "freemium": 137
  },
  "items": [
@@ -6571,6 +6571,20 @@
    "cat": "auto_selfhost",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_76c77e415bef4e09337e",
+   "name": "PocketNT",
+   "url": "https://github.com/everettjf/PocketNT",
+   "desc": "Runs Windows programs on Android without a virtual machine. ARM64 code runs natively, while Prism translates x64 and x86 code. App compatibility is still limited.",
+   "cat": "devices_android",
+   "free": "oss",
+   "tags": [
+    "android",
+    "windows",
+    "arm64"
+   ],
+   "license": "GPL-3.0"
   },
   {
    "id": "it_1797099833581000104",

@@ -3,7 +3,7 @@
 [Search the live catalog](https://van7-moldova.com/labs/catalog/) · [Import and metadata guide](docs/catalog.md)
 
 <!-- generated:summary -->
-Public catalog of **5,384 tools** across **122 categories** for AI agents and automation.
+Public catalog of **5,386 tools** across **122 categories** for AI agents and automation.
 <!-- end:summary -->
 
 Catalog data: CC0-1.0.
@@ -42,11 +42,11 @@ Raw URLs to fetch:
 | [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 151 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 843 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
 | [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 430 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
-| [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 118 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
+| [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 119 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 98 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
 | [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 380 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
 | [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 357 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
-| [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 310 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
+| [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 311 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
 | [Life](catalog/life.md) | Moldova, sports and travel tools. | 69 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
 | [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 239 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
 | [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 153 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
@@ -57,10 +57,10 @@ Raw URLs to fetch:
 ## Free and open-source picks
 
 <!-- generated:pricing -->
-[999 entries](catalog/free.md) have a tag based on their description.
+[1,000 entries](catalog/free.md) have a tag based on their description.
 
 - `free` (41) requires no key, account or payment card.
-- `oss` (821) covers open source, open weights and self-hosted tools.
+- `oss` (822) covers open source, open weights and self-hosted tools.
 - `freemium` (137) offers a free tier alongside paid plans.
 
 An untagged entry has no recorded pricing information.
@@ -78,6 +78,8 @@ An untagged entry has no recorded pricing information.
 ## Recently added
 
 <!-- generated:recent -->
+- [PocketNT](https://github.com/everettjf/PocketNT) - Runs Windows programs on Android without a virtual machine. ARM64 code runs natively, while Prism translates x64 and x86 code. App compatibility is still limited.
+- [OneShelf](https://one-shelf.pages.dev/) - Online library with free access to more than 1.4 million books.
 - [yutu](https://github.com/eat-pray-ai/yutu) - CLI, MCP server and AI agent that automates YouTube: uploading and optimizing videos, comments, playlists and channel branding.
 - [Awesome OSINT Chrome Extensions](https://github.com/ubikron/awesome-osint-chrome-extensions) - Curated list of Chrome and Brave extensions for OSINT: social media, domains, maps, image and video checks, web archives, usernames and emails.
 - [CodeGraph (codegraph-ai)](https://github.com/codegraph-ai/CodeGraph) - Semantic code graph for AI agents with 42 MCP tools, 38 languages, persistent memory, VS Code and JetBrains plugins and a GitHub Action for pull request analysis.
@@ -91,8 +93,6 @@ An untagged entry has no recorded pricing information.
 - [CUTLASS](https://github.com/NVIDIA/cutlass) - NVIDIA CUDA templates and utilities for high-performance matrix multiplication and related GPU operations.
 - [Megatron-LM](https://github.com/NVIDIA/Megatron-LM) - NVIDIA framework for research and distributed training of large transformer models across GPUs.
 - [ChatDev](https://github.com/OpenBMB/ChatDev) - Multi-agent framework for coordinating software development and other collaborative workflows.
-- [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) - Open-source agent platform for financial research and analysis using large language models.
-- [Pydantic](https://github.com/pydantic/pydantic) - Python data validation and serialization using type annotations and model schemas.
 <!-- end:recent -->
 
 ## How to read an entry

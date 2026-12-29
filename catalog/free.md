@@ -9,7 +9,7 @@ description: `oss` (open source, open weights or self-hostable), `free` (usable 
 account or card) or `freemium` (a free tier exists next to paid plans). Entries without a tag
 are not listed — the catalog does not know their price, and guessing would be worse than saying so.
 
-**Items: 999** — free 41 · oss 821 · freemium 137
+**Items: 1000** — free 41 · oss 822 · freemium 137
 
 ## AI & Agents (312)
 - [9router](https://github.com/decolua/9router) `oss` - Self-hosted MIT router for coding CLIs (Claude Code, Codex, Cursor, Cline, Copilot): one OpenAI-compatible endpoint over 40+ providers with automatic fallback to cheap or free tiers.
@@ -638,7 +638,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Zed](https://zed.dev/) `oss` - High-performance collaborative code editor written in Rust: multiplayer editing, AI assistance, fast UI; free, GPL/MIT mix.
 ↑ [back to top](#)
 
-## Devices (45)
+## Devices (46)
 - [Aegis](https://f-droid.org/packages/com.beemdevelopment.aegis/) `oss` - FOSS two-factor app for Android: TOTP/HOTP, encrypted vault, backups; GPL-3.0.
 - [agent-device](https://github.com/callstack/agent-device) `oss` - Mobile app automation for AI coding agents: inspect, control, debug and verify iOS, Android, HarmonyOS, TV and web apps via CLI, built-in MCP server or Node.js API; npm; MIT.
 - [Amaze File Manager](https://github.com/TeamAmaze/AmazeFileManager) `oss` - Open-source material-design file manager for Android with root support, SMB/FTP and compression; GPL-3.0; on F-Droid.
@@ -671,6 +671,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Nova Video Player](https://github.com/nova-video-player/aos-AVP) `oss` - Open-source video player for Android (AOSP Videos fork): hardware acceleration, network streams, PiP; GPL-3.0.
 - [OpenBoard](https://github.com/openboard-team/openboard) `oss` - Privacy keyboard based on AOSP LatinIME, offline, no telemetry; last upstream release 2024, actively developed fork HeliBoard; GPL-3.0.
 - [PCAPdroid](https://github.com/emanuele-f/PCAPdroid) `oss` - Android app capturing device traffic to PCAP without root: per-app filtering, DNS blocking, malware detection; GPL-3.0.
+- [PocketNT](https://github.com/everettjf/PocketNT) `oss` - Runs Windows programs on Android without a virtual machine. ARM64 code runs natively, while Prism translates x64 and x86 code. App compatibility is still limited.
 - [Proton VPN](https://protonvpn.com/) `oss` - Swiss VPN by Proton: no-logs audited, secure core servers; open-source apps; free tier plus paid.
 - [Proxmox](https://www.proxmox.com) `oss` - Open-source server virtualisation platform with KVM, LXC containers, clustering and backup server.
 - [QEMU](https://www.qemu.org) `oss` - Open-source machine emulator and virtualiser that runs operating systems for many architectures.

@@ -42950,6 +42950,32 @@
    "license": "Apache-2.0",
    "free": "oss",
    "id": "it_2271d663be8409b7e97c"
+  },
+  {
+   "name": "OneShelf",
+   "url": "https://one-shelf.pages.dev/",
+   "cat": "edu_lib",
+   "desc": "Online library with free access to more than 1.4 million books.",
+   "tags": [
+    "books",
+    "library",
+    "reading"
+   ],
+   "id": "it_9be05f602ef864ddb95c"
+  },
+  {
+   "name": "PocketNT",
+   "url": "https://github.com/everettjf/PocketNT",
+   "cat": "devices_android",
+   "desc": "Runs Windows programs on Android without a virtual machine. ARM64 code runs natively, while Prism translates x64 and x86 code. App compatibility is still limited.",
+   "tags": [
+    "android",
+    "windows",
+    "arm64"
+   ],
+   "license": "GPL-3.0",
+   "free": "oss",
+   "id": "it_76c77e415bef4e09337e"
   }
  ]
 }

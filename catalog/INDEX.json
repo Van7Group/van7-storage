@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 5384,
+ "items_total": 5386,
  "categories_total": 122,
  "sections": [
   {
@@ -324,12 +324,12 @@
    "id": "devices",
    "name": "Devices",
    "emoji": "📱",
-   "count": 118,
+   "count": 119,
    "subsections": [
     {
      "id": "devices_android",
      "name": "Android",
-     "count": 60
+     "count": 61
     },
     {
      "id": "devices_emu",
@@ -468,7 +468,7 @@
    "id": "edu",
    "name": "Knowledge",
    "emoji": "📚",
-   "count": 310,
+   "count": 311,
    "subsections": [
     {
      "id": "edu_lists",
@@ -493,7 +493,7 @@
     {
      "id": "edu_lib",
      "name": "Libraries",
-     "count": 52
+     "count": 53
     },
     {
      "id": "edu_res",
