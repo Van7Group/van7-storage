@@ -2,6 +2,7 @@
 "section": {"id": "games", "name": "Games", "emoji": "🎮"},
 "cats": [{"color":"#c084fc","emoji":"🎮","icon":null,"id":"games","name":"Games","parentId":null},{"color":"#c084fc","emoji":"🚀","icon":null,"id":"games_claim","name":"Claimers","parentId":"games"},{"color":"#c084fc","emoji":"🕹️","icon":null,"id":"games_lib","name":"Libraries","parentId":"games"},{"color":"#c084fc","emoji":"🧩","icon":null,"id":"games_mods","name":"Mods","parentId":"games"},{"color":"#c084fc","emoji":"🔌","icon":null,"id":"games_srv","name":"Servers","parentId":"games"}],
 "items": [
+{"id":"it_fa278f2d1e46fb88f4ff","name":"Chess.com","url":"https://www.chess.com/","desc":"Online chess platform for playing games, puzzles, lessons and tournaments with AI analysis.","cat":"games","tags":["chess","games","puzzles"]},
 {"id":"it_1794698831724161780","name":"EA App","url":"https://www.ea.com/ea-app","desc":"EA app; Electronic Arts games store, library and launcher, Windows.","cat":"games","checked":"2026-12-14"},
 {"id":"it_1794698831724161782","name":"Heroic Games Launcher","url":"https://heroicgameslauncher.com","desc":"Game launcher for Epic, GOG and Amazon Games; desktop, open source.","cat":"games","free":"oss","checked":"2026-12-14"},
 {"id":"it_1794698831724161781","name":"itch app","url":"https://itch.io/app","desc":"Desktop client for itch.io: browse, download and auto-update indie games from your library.","cat":"games","checked":"2026-12-14"},
@@ -9,6 +10,7 @@
 {"id":"it_1794698831724161783","name":"Lutris","url":"https://lutris.net","desc":"Open gaming platform; manage and install games, Linux desktop.","cat":"games","checked":"2026-12-14"},
 {"id":"it_1794698831724161785","name":"Minecraft Launcher","url":"https://www.minecraft.net/en-us/download","desc":"Minecraft Java and Bedrock launcher; download from minecraft.net.","cat":"games","checked":"2026-12-14"},
 {"id":"it_1793733331825079838","name":"NVIDIA GeForce NOW","url":"https://www.nvidia.com/en-us/geforce-now/","desc":"NVIDIA cloud gaming service for streaming PC games to supported devices; free tier.","cat":"games","free":"freemium","checked":"2026-12-14"},
+{"id":"it_3d09f0f281c5f182db09","name":"Roblox","url":"https://www.roblox.com/","desc":"Online gaming platform where users play and create 3D experiences and games.","cat":"games","tags":["games","platform","3d"]},
 {"id":"it_1794698831724161784","name":"SteamCMD","url":"https://developer.valvesoftware.com/wiki/SteamCMD","desc":"Steam command-line tool; dedicated servers and game downloads.","cat":"games","checked":"2026-12-14"},
 {"id":"it_1794698831724161748","name":"CubeCraft","url":"https://www.cubecraft.net","desc":"Minecraft minigame network; multiplayer server, Java and Bedrock.","cat":"games_srv","checked":"2026-12-14"},
 {"id":"it_1794698839498295369","name":"GameAP","url":"https://github.com/GameAP/GameAP","desc":"Free open-source game server management panel focused on performance, an alternative to Pterodactyl.","cat":"games_srv","free":"oss","checked":"2026-12-14"},

@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) ← | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 239**
+**Items in this section: 246**
 
 ## Contents
 - [Compression](#compression) (28)
-- [Images](#images) (43)
+- [Images](#images) (45)
 - [OCR](#ocr) (24)
 - [Torrents & Downloads](#torrents--downloads) (32)
-- [Video Editing](#video-editing) (94)
-- [Other](#other) (18)
+- [Video Editing](#video-editing) (97)
+- [Other](#other) (20)
 
 ## Compression
 - [7-Zip](https://www.7-zip.org) - Free open-source file archiver for Windows with high compression ratios and support for many formats.
@@ -55,7 +55,9 @@
 - [Fireshot](https://getfireshot.com) - Takes full-page screenshots and turns them into images or PDFs directly in the browser, with annotation and upload.
 - [Flameshot](https://flameshot.org/) - Open-source screenshot tool with annotation and editing features for fast visual communication on desktop.
 - [GoFullPage](https://gofullpage.com) - Takes a screenshot of an entire scrolling webpage in one click and exports it as PNG, JPEG or PDF.
+- [Google Photos](https://photos.google.com/) - Google photo library with backup, search, albums and AI editing features like Magic Eraser.
 - [Hover Zoom+](https://chromewebstore.google.com/detail/hover-zoom+/pccckmaobkjjboncdfnnofkonhgpceea) - Chrome extension: enlarges images and videos on hover to full-size on sites like Facebook and Amazon; open-source clean version with no spyware or tracking by default.
+- [iLoveIMG](https://www.iloveimg.com/) - Free web app to resize, crop, compress, convert and edit images in seconds.
 - [Image downloader - Imageye](https://imageye.net) - Chrome extension: find, filter by size/URL, preview and bulk download all images on a web page; convert WebP/JPG/PNG, copy URLs, side panel.
 - [Image Toolbox](https://github.com/T8RIN/ImageToolbox) - Android image manipulation app with crop, filters, OCR, background removal, upscaling, and format conversion, built with Kotlin and Jetpack Compose.
 - [ImageMagick](https://imagemagick.org/) - Open-source suite for creating, editing, converting and manipulating images in 200+ formats, usable from the command line and many languages.
@@ -163,6 +165,7 @@
 - [BlitzRecorder](https://blitzrecorder.com/) - Open-source Mac app to record screen and face, cut pauses, and export in 4K for YouTube or Shorts.
 - [BridgeClip](https://github.com/bridge-mind/bridgeclip) - Open-source desktop app that turns long videos into captioned short clips using your own AI key
 - [Cap](https://cap.so) - Open-source screen recorder and async video messenger for macOS and Windows, with custom S3 storage support.
+- [CapCut](https://www.capcut.com/) - Free online and desktop video editor with AI tools for auto captions, trimming and effects.
 - [Capso](https://www.awesomemacapp.com/app/capso) - Free native macOS screenshot and screen-recording app in Swift, positioned as a CleanShot X alternative.
 - [Cinelerra GG Infinity](https://www.cinelerra-gg.org/en) - Free professional video editor for Linux with a full post-production feature set.
 - [Clipchamp](https://app.clipchamp.com/) - Free video editor and video maker from Microsoft with a web app: edit video, audio and images from scratch or start from templates.
@@ -244,6 +247,8 @@
 - [Video Editor](https://github.com/trykimu/videoeditor) - Browser video editor with an AI copilot built on Remotion: cut, caption and export timeline projects conversationally.
 - [Video Popout](https://chromewebstore.google.com/detail/video-popout/lomlmaamgdjplnhhgnoajlbnlgnpkobl) - Chrome extension: pops the playing video element out of its tab into a floating always-on-top picture-in-picture window that stays visible across tabs.
 - [WolfCut (Concat)](https://github.com/jub0t/WolfCut) - Free open-source CapCut replacement: multi-track video editing, auto-subtitles (whisper locally), TTS, no watermark — Rust, fully offline, Win/macOS/Linux/Android.
+- [Wondershare](https://wondershare.com/) - Creative software maker behind Filmora video editor, PDF, data and AI-powered content tools.
+- [YouTube](https://www.youtube.com/) - Video sharing platform to watch, upload and live stream videos, with AI tools for creators.
 - [YouTube Row Fixer](https://chromewebstore.google.com/detail/youtube-row-fixer/kehjfphhkfppnnjhdfhanmehkegdppho) - Chrome extension: customize YouTube layout with videos, posts and Shorts per row, hide Shorts and channel profiles, and show full video titles.
 - [Youtube TV On PC](https://chromewebstore.google.com/detail/youtube-tv-on-pc/jldjbkccldgbegjpggphaeikombjmnkh) - Chrome extension: enables YouTube TV leanback mode on a PC with auto HD, so YouTube can be controlled from a phone app or a game controller.
 - [Youtube-shorts block](https://chromewebstore.google.com/detail/youtube-shorts-block/jiaopdjbehhjgokpphdfgmapkobbnmjp) - Chrome extension: redirects YouTube Shorts to the regular watch page player and can hide Shorts shelves and the Shorts tab for desktop viewing.
@@ -252,6 +257,7 @@
 
 ## Other
 - [AHA Music - Song Finder for Browser](https://aha-music.com) - Chrome extension: identify songs playing in any browser tab or video with ACRCloud audio recognition, with streaming links to the track.
+- [BandLab](https://www.bandlab.com/) - Cloud music creation platform for recording, mixing, sharing and collaborating on songs.
 - [Castopod](https://castopod.org) - Self-hosted podcast hosting with fediverse integration, IABv2 analytics and Podcasting 2.0 support.
 - [Fooyin](https://fooyin.org/) - Highly customisable music player for local collections, with plugins and scripting, for Linux and Windows.
 - [Kaset](https://sozercan.github.io/kaset/) - Native macOS app combining YouTube Music and YouTube in one window, with a 6-band EQ, synced lyrics, smart shuffle and AppleScript support.
@@ -266,6 +272,7 @@
 - [Senthym](https://fabox-os.github.io/Senthym/) - Spotify-style music player written in Rust for Linux, Windows and macOS, streaming from YouTube Music, Deezer and SoundCloud with no ads, accounts or API keys.
 - [Sloop Fm1](https://github.com/isod89/sloop-fm1) - Firmware that turns an M-VAVE FM-1 into a four-track live groovebox with twelve synthesis engines and 153 factory sounds.
 - [Spotifast](https://spotifast.rocks/) - Native Rust Spotify client for Linux, macOS and Windows with no browser engine, using under 250 MB of RAM.
+- [Spotify](https://open.spotify.com/) - Music and podcast streaming service with personalized playlists and AI recommendations.
 - [Spotui](https://github.com/spotui/spotui) - Android Spotify app with synced lyrics, autoplay radio and lossless audio downloads via a connected Spotify account.
 - [Suhina](https://github.com/suhina-daw/suhina-daw) - Free open-source DAW in Rust that works like Ableton Live, clip-launching included, and opens existing project files.
 - [ytm-rs](https://grapedjuice.github.io/ytm-rs/) - Fast native YouTube Music desktop client in Rust for Windows, macOS and Linux, no Electron, with word-by-word karaoke lyrics.

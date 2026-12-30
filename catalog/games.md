@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) ← | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 98**
+**Items in this section: 100**
 
 ## Contents
 - [Claimers](#claimers) (14)
 - [Libraries](#libraries) (35)
 - [Mods](#mods) (27)
 - [Servers](#servers) (14)
-- [Other](#other) (8)
+- [Other](#other) (10)
 
 ## Claimers
 - [Epic Store Free Games](https://store.epicgames.com/en-US/free-games) - Weekly free game giveaways on the Epic Games Store, claimed from the store page and kept forever.
@@ -116,6 +116,7 @@
 ↑ [back to top](#)
 
 ## Other
+- [Chess.com](https://www.chess.com/) - Online chess platform for playing games, puzzles, lessons and tournaments with AI analysis.
 - [EA App](https://www.ea.com/ea-app) - EA app; Electronic Arts games store, library and launcher, Windows.
 - [Heroic Games Launcher](https://heroicgameslauncher.com) - Game launcher for Epic, GOG and Amazon Games; desktop, open source.
 - [itch app](https://itch.io/app) - Desktop client for itch.io: browse, download and auto-update indie games from your library.
@@ -123,5 +124,6 @@
 - [Lutris](https://lutris.net) - Open gaming platform; manage and install games, Linux desktop.
 - [Minecraft Launcher](https://www.minecraft.net/en-us/download) - Minecraft Java and Bedrock launcher; download from minecraft.net.
 - [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) - NVIDIA cloud gaming service for streaming PC games to supported devices; free tier.
+- [Roblox](https://www.roblox.com/) - Online gaming platform where users play and create 3D experiences and games.
 - [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD) - Steam command-line tool; dedicated servers and game downloads.
 ↑ [back to top](#)

@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) ← | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 475**
+**Items in this section: 500**
 
 ## Contents
-- [CRM](#crm) (49)
-- [Crypto & Wallets](#crypto--wallets) (63)
-- [Jobs](#jobs) (22)
-- [Marketing & SEO](#marketing--seo) (102)
+- [CRM](#crm) (52)
+- [Crypto & Wallets](#crypto--wallets) (81)
+- [Jobs](#jobs) (24)
+- [Marketing & SEO](#marketing--seo) (104)
 - [Payments](#payments) (47)
 - [Real Estate](#real-estate) (9)
 - [Shops](#shops) (32)
@@ -52,6 +52,8 @@
 - [Laravel Crm](https://krayincrm.com/) - Self-hosted Laravel CRM for leads, customers and sales pipelines with no per-seat pricing, aimed at teams leaving HubSpot.
 - [LobbyStack](https://github.com/lobbystack/lobbystack) - Open-source AI receptionist software for handling phone calls, texts, and appointment booking.
 - [Mailtrack - Email Tracker for Gmail](https://mailsuite.com/en) - Chrome extension for Gmail: email open tracking with per-recipient alerts, open-spike and revival alerts, and follow-up reminders sent from your own Gmail account.
+- [Medallia](https://www.medallia.com/) - Experience management software for collecting and analyzing customer and employee feedback.
+- [monday.com](https://monday.com/) - Work management platform where AI agents and people plan projects, track tasks and automate workflows.
 - [Monica](https://monicahq.com/en/) - Self-hosted personal CRM (PRM) for friends and family: contacts, notes, activities, reminders and belongings; AGPL-3.0.
 - [Odoo](https://www.odoo.com) - Open-source ERP suite with CRM, sales, accounting, inventory and an XML-RPC/JSON-RPC API.
 - [Ordi](https://ordi.one/) - All-in-one ops app for small agencies: projects, CRM, time tracking, invoicing and knowledge base on Postgres, AGPL-3.0 self-hosted.
@@ -60,6 +62,7 @@
 - [Papermark](https://www.papermark.com/) - Open-source DocSend alternative for secure document sharing and data rooms with per-viewer analytics, branding and permissions.
 - [Plane](https://plane.so) - Open-source project and issue tracker with cycles, modules and a self-hosted option.
 - [Request Tracker](https://requesttracker.com/request-tracker/) - Request Tracker is an enterprise-grade open-source ticketing system for support requests and approvals, built around email workflows and self-hosting.
+- [Salesforce](https://www.salesforce.com/) - Cloud CRM platform with AI agents for sales, service, marketing and commerce.
 - [Salesforce Developer Edition](https://developer.salesforce.com/signup) - Free Salesforce developer environment for building and testing CRM apps with sample data and APIs.
 - [SignuDoc](https://github.com/NYLLON-SOFTWARE/signudoc) - Open-source e-signature platform you deploy to your own Vercel account: upload PDFs, place fields, send signing links, keep sealed copies with audit certificates.
 - [Snipe It](https://snipeitapp.com/) - Self-hosted IT asset, software license and consumables manager, AGPL-licensed and in active development for over a decade.
@@ -89,43 +92,60 @@
 - [CoinGecko](https://www.coingecko.com/) - Independent crypto data aggregator: prices, market caps, exchanges, derivatives and a free public API.
 - [Coinglass](https://www.coinglass.com) - Market data terminal for crypto and derivatives: liquidations, open interest, funding rates, ETF flows and exchange reserves.
 - [CoinMarketCap](https://coinmarketcap.com) - Crypto price tracker with market capitalisation rankings, historical charts, supply data and coin listings.
+- [Collector Crypt](https://collectorcrypt.com/) - Tokenized trading cards on-chain: vaulted Pokemon, One Piece and sports cards with marketplace liquidity.
 - [Crossmint](https://www.crossmint.com/) - Stablecoin platform and APIs for wallets, payments, onramps and virtual accounts, including scoped agent wallets for x402 and MPP spending.
 - [CryptoQuant](https://cryptoquant.com/) - On-chain and exchange data platform: miner flows, exchange reserves, stablecoin and derivatives metrics for market analysis.
 - [DeBank](https://debank.com/) - Portfolio tracker for Ethereum and EVM chains: DeFi positions, token balances, transaction history and wallet comparisons.
 - [DeFiLlama](https://defillama.com/) - DeFi analytics dashboard: TVL by protocol and chain, yields, stablecoins, fees and open API for all metrics.
+- [Derive](https://www.derive.xyz/) - On-chain crypto options and perpetuals trading venue with a custom chain built for derivatives.
 - [DEX Screener](https://dexscreener.com/) - Real-time charts and liquidity data for tokens on decentralised exchanges across dozens of chains.
 - [Dune](https://dune.com) - Onchain analytics platform with SQL queries, dashboards and an API over decoded blockchain data.
 - [dYdX](https://www.dydx.xyz/) - Decentralized perpetuals trading platform: order books and perpetual futures on-chain with self-custody, pro trading tools and API.
 - [Etherscan](https://etherscan.io) - Ethereum block explorer: search addresses, transactions, tokens and contracts, read and verify smart contract source.
 - [Etherscan API](https://docs.etherscan.io) - Official Etherscan API for Ethereum accounts, transactions, logs, contracts and token data.
 - [Exodus](https://www.exodus.com/) - Self-custodial cryptocurrency wallet for sending, swapping and managing crypto assets
+- [Exponent](https://www.exponent.finance/) - Solana yield exchange for fixed and variable rate markets and leveraged yield trading.
 - [Fireblocks](https://www.fireblocks.com/products/agentic-payments) - Enterprise digital asset platform with an Agentic Payments Suite and hosted x402 facilitator settling via Vaults.
+- [Fomo](https://fomo.family/) - Social-first crypto trading app for memecoins, altcoins and stablecoins with wallet and web platform.
 - [Foundry](https://getfoundry.sh) - Rust toolkit for Ethereum development: compile, test, fuzz, debug and deploy with Forge and Anvil.
 - [Glassnode](https://glassnode.com/) - Institutional on-chain analytics: exchange flows, holder cohorts, market indicators and research dashboards for digital assets.
 - [Haveno](https://haveno.exchange/) - Decentralized peer-to-peer exchange built on Monero and Tor for private trading without KYC or a central operator.
+- [Hyperliquid](https://hyperliquid.xyz/) - On-chain perpetual futures and spot exchange with a high-speed order book and its own L1 blockchain.
 - [Infura](https://www.infura.io) - Hosted Ethereum and IPFS infrastructure: JSON-RPC endpoints, archive data and IPFS gateways.
 - [Jupiter](https://jup.ag/) - Solana's onchain finance hub: token swaps with best routing, perps, lending, DCA and limit orders in one interface with API.
 - [Kaiko](https://www.kaiko.com/) - Institutional crypto market data and indices: exchange liquidity, order book depth, trades and regulatory-grade reference rates.
+- [Kamino](https://kamino.com/) - Solana DeFi protocol with lending markets, liquidity vaults and leveraged looping strategies.
 - [L2BEAT (ETHBEAT)](https://ethbeat.org/) - Tracks the Ethereum ecosystem in one view: Layer 2 rollups, bridges, privacy protocols, interoperability flows and risk summaries.
 - [Laevitas](https://www.laevitas.ch) - Crypto derivatives analytics: option flows, implied volatility surfaces, funding rates and basis across 15+ exchanges.
 - [Layer3](https://layer3.xyz) - On-chain explorer and quest platform that helps users discover dapps, complete tasks and track onchain activity across chains.
 - [Ledger](https://www.ledger.com) - Hardware wallets that keep crypto private keys offline, paired with the Ledger Live app for managing and staking assets.
+- [Legion](https://legion.cc/) - Merit-based crypto fundraising platform and MiCA-compliant ICO underwriter for Web3 token sales.
+- [Loopscale](https://loopscale.com/) - Order-book lending protocol on Solana for looping, leverage and fixed-term loans.
 - [LunarCrush](https://lunarcrush.com/) - Social intelligence for crypto: ranks coins by mentions and sentiment, tracking influencer activity and community trends in real time.
+- [Magic Eden](https://magiceden.io/) - Cross-chain NFT marketplace to buy, sell and mint digital collectibles on Solana, Bitcoin and EVM chains.
 - [MarketCapOf](https://marketcapof.com) - Compares assets by market capitalisation and models what price a coin would reach at another asset's valuation.
 - [Messari](https://messari.io/) - Crypto research platform with project reports, AI news summaries, live prices, token unlock schedules and fundraising data.
+- [MetaDAO](https://metadao.fi/) - Solana launchpad where projects raise funds through futarchy-style ICOs governed by market predictions.
 - [MetaSuites](https://www.metasuites.io) - Browser extension that adds on-chain intelligence to block explorers and X, showing wallet labels and fund flows.
+- [Meteora](https://meteora.ag/) - Dynamic liquidity infrastructure on Solana for token launches, DLMM pools and yield farming.
 - [Monero](https://www.getmonero.org/) - Private untraceable cryptocurrency: ring signatures, stealth addresses and confidential amounts make payments and balances unlinkable by default.
 - [MoonPay Agents](https://www.moonpay.com/agents) - MoonAgents gives AI agents a non-custodial wallet, virtual account and zero-fee stablecoin onramps via MoonPay CLI, app and MCP skills.
 - [Nansen](https://nansen.ai/) - On-chain intelligence with 500M+ labelled wallets: tracks smart money flows, token analytics and portfolio activity with AI.
 - [Orion Terminal](https://screener.orionterminal.com) - Real-time perpetual futures screener for Binance and Hyperliquid with open interest, funding rates and price change filters.
 - [PancakeSwap](https://pancake.xyz/) - All-in-one multichain DEX: swap, earn yield, provide liquidity and trade perps across several chains from one interface.
 - [Phantom](https://phantom.com) - Self-custodial multichain wallet for Solana, Ethereum and Bitcoin with swaps, staking and NFT support in browser and mobile.
+- [Polymarket](https://polymarket.com/) - Decentralized prediction market where users trade on outcomes of politics, sports, crypto and world events.
+- [PreStocks](https://prestocks.com/) - Tokenized pre-IPO stocks: buy and track pre-IPO companies with instant on-chain access.
 - [Privy](https://www.privy.io/) - Embedded wallet infrastructure to build wallets, hold crypto and move stablecoins, with programmable agent wallets and spending policies.
+- [Pump.fun](https://pump.fun/) - Solana memecoin launchpad that lets anyone create and trade tokens along a bonding curve.
 - [python-kraken-sdk](https://github.com/btschwertfeger/python-kraken-sdk) - Python client for Kraken spot and futures APIs with REST and WebSocket support for market data.
 - [QuickNode](https://www.quicknode.com) - Blockchain infrastructure with multi-chain RPC endpoints, streams and marketplace add-ons.
+- [Rainbet](https://rainbet.com/) - Online casino and sportsbook with slots, live games and crypto deposits.
 - [Revoke.cash](https://revoke.cash) - Checks and revokes token approvals and permissions granted to DeFi contracts across many chains, protecting a wallet.
 - [RWA.xyz](https://app.rwa.xyz) - Analytics for tokenised real-world assets: tracked treasuries, private credit, funds and their on-chain supply and yields.
+- [Sanctum](https://sanctum.so/) - Solana liquid staking platform: stake SOL for optimized LST returns and manage stake accounts.
 - [Santiment](https://santiment.net/) - Crypto behavioural analytics: on-chain metrics, social data and market signals for data-driven research and trading decisions.
+- [Satrush](https://satrush.io/) - Mine Bitcoin on Solana by picking blocks and entering rounds across three mining vaults.
 - [Solana](https://solana.com) - High-performance blockchain network for low-cost, near-instant payments, stablecoins and x402 agent-to-service payments.
 - [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) - Connects AI agents to Solana protocols for swaps, transfers, token launches, NFTs and DeFi actions.
 - [Tenderly](https://docs.tenderly.co) - Ethereum developer platform for simulation, debugging, gas profiling and transaction monitoring.
@@ -134,6 +154,7 @@
 - [TokenSniffer](https://tokensniffer.com) - Token scanner that rates new contracts for scam risk, pointing out honeypots, high taxes, mint functions and locked liquidity.
 - [TradingView](https://www.tradingview.com/) - Charting platform for crypto, stocks and forex: advanced indicators, multi-asset layouts, screeners and a trader social network.
 - [Trezor](https://trezor.io) - Open-source hardware wallets for cold storage of Bitcoin and other coins, with the Trezor Suite desktop and web app.
+- [Vanta Trading](https://vantatrading.io/) - Prop firm with one-step evaluation, simulated accounts and profit splits for crypto and trading strategies.
 - [Velo Data](https://velo.xyz) - Derivatives and spot market data platform: open interest, funding, basis, liquidations and options analytics for crypto.
 ↑ [back to top](#)
 
@@ -149,8 +170,10 @@
 - [Huntr - Job Search Tracker & Autofill](https://huntr.co) - Chrome extension: Huntr collects, tracks and manages job applications from across the web with notes, dates and tasks, and autofills application forms in one click.
 - [Indeed](https://www.indeed.com) - Job search aggregator; employer and candidate job postings, web.
 - [Jooble](https://jooble.org) - Job search engine that aggregates postings from thousands of sites by title, location and salary.
+- [Lever](https://www.lever.co/) - Recruiting software and applicant tracking system (ATS) with CRM features for hiring teams.
 - [LinkedIn Jobs](https://www.linkedin.com/jobs) - Professional job board; job postings and applications via LinkedIn.
 - [Monster](https://www.monster.com) - Job board and career site with listings, resume tools and salary data across industries.
+- [Paradox](https://www.paradox.ai/) - Conversational hiring software with AI assistants for recruiting, screening and scheduling.
 - [PeoplePerHour](https://www.peopleperhour.com) - Freelance marketplace for hourly and fixed-price projects across design, development, writing and marketing.
 - [RemoteOK](https://remoteok.com) - Remote job board with curated listings for programming, design, marketing and support roles.
 - [SimplyHired](https://www.simplyhired.com) - Job search aggregator; listings from job boards and company sites.
@@ -175,6 +198,7 @@
 - [Awesome Lead Generation](https://github.com/dariubs/awesome-lead-generation) - Collection of lead generation tools and strategies: scrapers, email search, data enrichment.
 - [Awesome Open-Source SEO](https://github.com/ZensInk/awesome-open-source-seo) - Curated list: only open-source self-hostable SEO tools (crawlers, audits, rank trackers, analytics, GEO/llms.txt, agent skills); badges auto-refreshed monthly; CC0.
 - [Backlinko SEO Checker](https://backlinko.com/tools/seo-checker) - Free online SEO checker: enter any URL to get an SEO score with on-page issues, speed data and fix recommendations, no extension needed.
+- [Beacons](https://beacons.ai/) - Link-in-bio platform for creators with storefront, email marketing, media kit and AI tools.
 - [Beehiiv](https://www.beehiiv.com/) - Newsletter platform for creators and publishers: grow, publish and monetise an audience with referrals, ads and paid subscriptions.
 - [BetaList](https://betalist.com/) - upcoming startups directory; early access to tomorrow's startups; for founders; free discovery; email newsletter
 - [Better Launch](https://betterlaunch.co/) - post your product and get discovered; for builders and founders; free; community of early adopters
@@ -225,6 +249,7 @@
 - [Paperboy](https://paperboyseo.com/) - SEO article generator that reads Search Console data, researches live sources and fact-checks drafts before publishing.
 - [PeerPush](https://peerpush.net/) - product discovery platform for people and AI; structured product data; for builders; free; AI discoverability
 - [Postiz](https://github.com/gitroomhq/postiz-app) - Open-source social media scheduler: post scheduling, analytics, all platforms, self-host.
+- [Qualtrics](https://www.qualtrics.com/) - Experience management platform for customer, employee and product surveys with AI analytics.
 - [Quora](https://www.quora.com/) - Question-and-answer platform where people ask and answer questions on any topic; useful for audience and question research, content ideas and community answers.
 - [RankInPublic](https://rankinpublic.xyz/) - launch SaaS in weekly tournaments; get backlinks, traffic, votes; for SaaS founders; free and paid
 - [Redboost](https://redboost.com.ua/ru/) - Service that boosts likes, followers, views and reactions on Instagram, TikTok, Telegram and YouTube with tiered pricing.

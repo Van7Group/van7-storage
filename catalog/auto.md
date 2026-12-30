@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) ← | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 321**
+**Items in this section: 322**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (12)
-- [Browser](#browser) (124)
+- [Browser](#browser) (125)
 - [PC Control](#pc-control) (10)
 - [Scraping](#scraping) (38)
 - [Self-hosted Tools](#self-hosted-tools) (116)
@@ -55,6 +55,7 @@
 - [camofox-browser](https://github.com/jo-inc/camofox-browser) - Stealth browser for AI agents with native fingerprint spoofing to pass Cloudflare and bot checks, no JS shims.
 - [Camoufox](https://camoubrowser.com) - Anti-detect Firefox-based browser (now Camoucat/CamouBrowser) that spoofs dozens of signals for scraping and agent automation.
 - [Cat Gatekeeper](https://cat-gatekeeper.app) - Chrome extension: set a usage limit and break time for social media sites; when time is up, a cat takes over the screen until your break ends.
+- [Chrome](https://www.google.com/chrome/) - Google's fast and secure web browser for desktop and mobile.
 - [Click to Remove Element](https://chromewebstore.google.com/detail/click-to-remove-element/jcgpghgjhhahcefnfpbncdmhhddedhnk) - Chrome extension: removes any page element with one click - temporarily or permanently per site - with undo, import/export and customizable CSS selectors.
 - [CloackBrowser](https://github.com/CloakHQ/CloakBrowser) - Anti-detect browser with isolated profiles for multi-accounting
 - [Clon1X](https://clon1x.com/) - Clone-phishing platform: build and monitor cloned login pages to test protections, real-time credential capture with notifications and tracking; SaaS; proprietary.

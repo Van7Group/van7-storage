@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) ← | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 69**
+**Items in this section: 73**
 
 ## Contents
 - [Moldova](#moldova) (20)
 - [Sports](#sports) (26)
-- [Travel · World](#travel--world) (18)
-- [Other](#other) (5)
+- [Travel · World](#travel--world) (19)
+- [Other](#other) (8)
 
 ## Moldova
 - [999.md](https://999.md) - Moldova's largest classifieds board: jobs, goods, real estate and services with filters by region.
@@ -82,13 +82,17 @@
 - [Tripadvisor: Travel Reviews & Deals on Hotels, Restaurants & Attractions](https://tripadvisor.com) - Chrome extension: one-click Tripadvisor search and ratings for hotels, restaurants and attractions, plus hotel price tracking and price-drop alerts.
 - [TripChipper (TravelArrow) - Travel Better](https://travelarrow.io) - Chrome extension: travel-agent assistant that converts flight searches on Kayak/Skyscanner, checks exclusive hotel and car-rental rates, and offers trip planning help.
 - [TrypCom](https://www.tryp.com/en) - Travel search for cheap trips and deals worldwide: compare offers for tours, flights and getaways in one place.
+- [Uber](https://www.uber.com/) - Ride-hailing and delivery app connecting riders and drivers in cities worldwide.
 - [UV Weather](https://uvweather.net) - Chrome extension: UV Weather with live radar, minute-by-minute rain, multi-location forecasts, air quality index, UV index and severe weather alerts.
 ↑ [back to top](#)
 
 ## Other
 - [Activitywatch](https://activitywatch.net/) - Open-source time tracker that logs app and window use on your computer locally; all data stays on your device, nothing to cloud.
 - [Errands](https://github.com/mrvladus/Errands) - GNOME desktop task manager with sub-tasks, CalDAV sync, recurring tasks and .ics import/export.
+- [Forest](https://www.forestapp.cc/) - Focus timer app that grows a virtual tree while you work and uses gamification to reduce phone use.
+- [Google Calendar](https://calendar.google.com/) - Google's calendar app for scheduling events, sharing calendars and managing reminders.
 - [Knotwork](https://knotwork-suite.vercel.app/) - Wedding planning suite with twelve shared tools (seating, stationery, timeline and more) so each detail is entered once.
 - [MyBrain](https://github.com/mhss1/mybrain) - All-in-one Android productivity app: tasks, notes, diary, calendar and bookmarks stored on-device, with an AI assistant.
+- [MyHeritage](https://www.myheritage.com/) - Family tree and genealogy service with DNA testing, historical records and photo tools.
 - [Streak](https://inlitx.github.io/streak/) - Private habit tracker for Android, Windows and Linux with one-tap logging, a focus timer and stats stored on-device.
 ↑ [back to top](#)

@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 5386,
+ "items_total": 5573,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 1189,
+   "count": 1313,
    "subsections": [
     {
      "id": "ai_memory",
@@ -18,12 +18,12 @@
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 291
+     "count": 368
     },
     {
      "id": "ai_image",
      "name": "AI Images",
-     "count": 43
+     "count": 51
     },
     {
      "id": "ai_search",
@@ -38,17 +38,17 @@
     {
      "id": "ai_video",
      "name": "AI Video",
-     "count": 59
+     "count": 61
     },
     {
      "id": "ai_api",
      "name": "API & MCP",
-     "count": 181
+     "count": 204
     },
     {
      "id": "ai_avatar",
      "name": "Avatars & Deepfakes",
-     "count": 11
+     "count": 12
     },
     {
      "id": "ai_cli",
@@ -78,7 +78,7 @@
     {
      "id": "ai_voice",
      "name": "Voice & Transcription",
-     "count": 83
+     "count": 85
     }
    ],
    "json": "catalog/ai.json",
@@ -89,7 +89,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 321,
+   "count": 322,
    "subsections": [
     {
      "id": "auto_acc",
@@ -99,7 +99,7 @@
     {
      "id": "auto_browser",
      "name": "Browser",
-     "count": 124
+     "count": 125
     },
     {
      "id": "auto_pc",
@@ -130,27 +130,27 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 475,
+   "count": 500,
    "subsections": [
     {
      "id": "biz_crm",
      "name": "CRM",
-     "count": 49
+     "count": 52
     },
     {
      "id": "biz_crypto",
      "name": "Crypto & Wallets",
-     "count": 63
+     "count": 81
     },
     {
      "id": "biz_jobs",
      "name": "Jobs",
-     "count": 22
+     "count": 24
     },
     {
      "id": "biz_mkt",
      "name": "Marketing & SEO",
-     "count": 102
+     "count": 104
     },
     {
      "id": "biz_pay",
@@ -191,7 +191,7 @@
    "id": "chat",
    "name": "Communications",
    "emoji": "💬",
-   "count": 151,
+   "count": 163,
    "subsections": [
     {
      "id": "chat_bots",
@@ -211,7 +211,7 @@
     {
      "id": "chat_msg",
      "name": "Messengers",
-     "count": 46
+     "count": 58
     },
     {
      "id": "chat_mail",
@@ -232,12 +232,12 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 843,
+   "count": 845,
    "subsections": [
     {
      "id": "design_3d",
      "name": "3D",
-     "count": 655
+     "count": 656
     },
     {
      "id": "design_anim",
@@ -257,7 +257,7 @@
     {
      "id": "design_maps",
      "name": "Maps",
-     "count": 17
+     "count": 18
     },
     {
      "id": "design_tools",
@@ -278,7 +278,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 430,
+   "count": 431,
    "subsections": [
     {
      "id": "dev_api",
@@ -293,7 +293,7 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 239
+     "count": 240
     },
     {
      "id": "dev_edit",
@@ -324,7 +324,7 @@
    "id": "devices",
    "name": "Devices",
    "emoji": "📱",
-   "count": 119,
+   "count": 120,
    "subsections": [
     {
      "id": "devices_android",
@@ -339,7 +339,7 @@
     {
      "id": "devices_os",
      "name": "Operating Systems",
-     "count": 24
+     "count": 25
     },
     {
      "id": "devices_vm",
@@ -355,7 +355,7 @@
    "id": "games",
    "name": "Games",
    "emoji": "🎮",
-   "count": 98,
+   "count": 100,
    "subsections": [
     {
      "id": "games_claim",
@@ -427,12 +427,12 @@
    "id": "infra",
    "name": "Infrastructure",
    "emoji": "🖥️",
-   "count": 357,
+   "count": 358,
    "subsections": [
     {
      "id": "infra_cloud",
      "name": "Cloud",
-     "count": 94
+     "count": 95
     },
     {
      "id": "infra_db",
@@ -468,7 +468,7 @@
    "id": "edu",
    "name": "Knowledge",
    "emoji": "📚",
-   "count": 311,
+   "count": 318,
    "subsections": [
     {
      "id": "edu_lists",
@@ -478,7 +478,7 @@
     {
      "id": "edu_courses",
      "name": "Courses",
-     "count": 161
+     "count": 167
     },
     {
      "id": "edu_arch",
@@ -498,7 +498,7 @@
     {
      "id": "edu_res",
      "name": "Research",
-     "count": 54
+     "count": 55
     }
    ],
    "json": "catalog/edu.json",
@@ -509,7 +509,7 @@
    "id": "life",
    "name": "Life",
    "emoji": "🌍",
-   "count": 69,
+   "count": 73,
    "subsections": [
     {
      "id": "life_md",
@@ -524,7 +524,7 @@
     {
      "id": "life_travel_w",
      "name": "Travel · World",
-     "count": 18
+     "count": 19
     }
    ],
    "json": "catalog/life.json",
@@ -535,7 +535,7 @@
    "id": "media",
    "name": "Media",
    "emoji": "🎬",
-   "count": 239,
+   "count": 246,
    "subsections": [
     {
      "id": "media_comp",
@@ -545,7 +545,7 @@
     {
      "id": "media_img",
      "name": "Images",
-     "count": 43
+     "count": 45
     },
     {
      "id": "media_ocr",
@@ -560,7 +560,7 @@
     {
      "id": "media_video",
      "name": "Video Editing",
-     "count": 94
+     "count": 97
     }
    ],
    "json": "catalog/media.json",

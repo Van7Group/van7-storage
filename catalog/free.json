@@ -1,10 +1,10 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "count": 1000,
+ "count": 1011,
  "by_tag": {
   "free": 41,
-  "oss": 822,
+  "oss": 833,
   "freemium": 137
  },
  "items": [
@@ -240,6 +240,19 @@
    "cat": "ai_agents",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_6aa6a9ee40440859ae94",
+   "name": "AionUi",
+   "url": "https://aionui.com/",
+   "desc": "Free, open-source desktop app to chat with and manage multiple AI agents and models in one place.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "desktop",
+    "agents",
+    "open-source"
+   ]
   },
   {
    "id": "it_1791218836030",
@@ -545,6 +558,19 @@
    "cat": "auto_selfhost",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_03395fd925320688c078",
+   "name": "AppuBot",
+   "url": "https://appubot.com/",
+   "desc": "Open-source AI agent app for Mac, Windows and Linux that uses your own models and API keys.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "desktop",
+    "open-source"
+   ]
   },
   {
    "id": "it_179274388094518",
@@ -2201,6 +2227,19 @@
    "cat": "devices_android",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_59db0781efbf695542cb",
+   "name": "DS Bot",
+   "url": "https://dsbot.app/",
+   "desc": "Open-source, local-first team of bots with own roles, models and memory that work together.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "bots",
+    "open-source",
+    "local-first"
+   ]
   },
   {
    "id": "it_179313299559659",
@@ -4588,6 +4627,19 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_34e427766b389b615a3f",
+   "name": "MausBot",
+   "url": "https://mausbot.com/",
+   "desc": "Open-source Grok Bot alternative: a team of AI bots in one chat app on your own accounts.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "bots",
+    "chat",
+    "open-source"
+   ]
+  },
+  {
    "id": "it_17927081345975",
    "name": "MaverickMCP",
    "url": "https://github.com/wshobson/maverick-mcp",
@@ -5530,6 +5582,19 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_c7f31f921fb38a9a6960",
+   "name": "Olympus Coder",
+   "url": "https://olympuscoder.com/",
+   "desc": "Free, open-source desktop app that runs Claude Code, Codex, Gemini CLI and other coding agents in one window.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "coding-agent",
+    "desktop",
+    "open-source"
+   ]
+  },
+  {
    "id": "it_17931329955967",
    "name": "OminiBridge",
    "url": "https://github.com/AsymAlwali/OminiBridge",
@@ -6124,6 +6189,19 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_33eb6d4483625635db29",
+   "name": "OpenTeam",
+   "url": "https://openteam.so/",
+   "desc": "Open-source AI agents that run on your hardware, each with its own computer and tools.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source"
+   ]
+  },
+  {
    "id": "it_1794671930221496794",
    "name": "OpenTofu",
    "url": "https://opentofu.org",
@@ -6585,6 +6663,19 @@
     "arm64"
    ],
    "license": "GPL-3.0"
+  },
+  {
+   "id": "it_f02a5b6cd50fe4c92406",
+   "name": "PockoBots",
+   "url": "https://pockobots.com/",
+   "desc": "Open-source local AI coding agent and autonomous helpers for Android.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "android",
+    "coding-agent",
+    "open-source"
+   ]
   },
   {
    "id": "it_1797099833581000104",
@@ -7393,6 +7484,19 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_a62ba080227c62e278e5",
+   "name": "Seira",
+   "url": "https://seira.bot/",
+   "desc": "Free, open-source app for your own team of AI agents on Mac, Windows, Linux, Android and iOS.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "desktop",
+    "open-source"
+   ]
+  },
+  {
    "id": "it_1793399126323038",
    "name": "Selenium",
    "url": "https://www.selenium.dev/",
@@ -7535,6 +7639,19 @@
    "cat": "hack_def",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_0b77b67153d99201982d",
+   "name": "Sidemates",
+   "url": "https://sidemates.app/",
+   "desc": "Free, open-source AI teammates for Mac: chat with multiple AI agents on your desktop.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "macos",
+    "desktop",
+    "open-source"
+   ]
   },
   {
    "id": "it_1794671930221496725",
@@ -8058,6 +8175,19 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_f5e444aa4f18a658bd4a",
+   "name": "Threebot",
+   "url": "https://threebot.dev/",
+   "desc": "Open-source, self-hosted app for personal AI agents that run on your own computer.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source"
+   ]
+  },
+  {
    "id": "it_1794671930221496721",
    "name": "Thunderbird",
    "url": "https://www.thunderbird.net",
@@ -8109,6 +8239,19 @@
    "cat": "design",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_5d2836ec8573b7ae3fed",
+   "name": "Tobs",
+   "url": "https://tobs.ai/",
+   "desc": "Free, open-source harness for running autonomous AI agents locally.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "harness",
+    "open-source"
+   ]
   },
   {
    "id": "it_28548015cdb83c4d1f25",

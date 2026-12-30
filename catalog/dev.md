@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) ← | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 430**
+**Items in this section: 431**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (24)
 - [Data Recovery](#data-recovery) (21)
-- [Developer Tools](#developer-tools) (239)
+- [Developer Tools](#developer-tools) (240)
 - [Editors](#editors) (88)
 - [Package Managers](#package-managers) (12)
 - [Terminals](#terminals) (15)
@@ -233,6 +233,7 @@
 - [Ramulus](https://a-ahandani.github.io/ramulus/) - Local-first Git GUI with a visual branch graph, editor-grade diffs and your AI coding agent in one window. No account, cloud or telemetry.
 - [Rataflow](https://rataflow.furkankly.dev/) - Rust library for building interactive node-based flow graph editors in the terminal on top of ratatui, with pan, zoom and drag support.
 - [Ratatui](https://ratatui.rs/) - Fast Rust library for rich terminal user interfaces with a widget toolkit, constraint-based layouts and sub-millisecond rendering. MIT licensed.
+- [Raycast](https://www.raycast.com/) - Keyboard launcher for macOS and Windows: apps, files, clipboard, extensions and AI commands.
 - [REA for Web](https://github.com/sulaimwn/REA-For-Web) - Explore a web application's architecture visually and ask an AI assistant how its components work.
 - [React](https://react.dev) - JavaScript library for building user interfaces from reusable components, the base of most modern web frontends.
 - [React Developer Tools](https://react.dev/learn/react-developer-tools) - React Developer Tools: inspect React component trees, props and state live in the browser; essential once you start building with React.

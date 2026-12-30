@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) ← | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 843**
+**Items in this section: 845**
 
 ## Contents
-- [3D](#3d) (655)
+- [3D](#3d) (656)
 - [Animations](#animations) (19)
 - [Fonts](#fonts) (17)
 - [Icons](#icons) (15)
-- [Maps](#maps) (17)
+- [Maps](#maps) (18)
 - [Tools](#tools) (52)
 - [UI Libraries](#ui-libraries) (63)
 - [Other](#other) (5)
@@ -368,6 +368,7 @@
 - [Memphis design - A Second Bulb](https://cpp-3d-styles.petergostev.chatgpt.site/#71d) - Memphis design C++ 3D style: A tangerine rests beside a glowing bulb in the curved shade of a purple jointed lamp.
 - [Memphis Milano - Memphis Milano](https://cpp-3d-styles.petergostev.chatgpt.site/#150b) - At noon the pink doors of a clock cabinet open. A yellow cuckoo rides out on a blue shelf and calls twice. Its Memphis Milano rendering belongs to the Graphics collection.
 - [Mesh gradient abstraction - Mesh gradient abstraction](https://cpp-3d-styles.petergostev.chatgpt.site/#135c) - 'Mesh gradient abstraction' (Mesh gradient abstraction): a half-twist travels around a floating ribbon, drawing a peach fold through a pool of violet and back to the start.
+- [Meshy](https://www.meshy.ai/) - AI 3D generation suite: turn text or images into 3D models, textures and animations.
 - [Mexican muralism - One More Heave](https://cpp-3d-styles.petergostev.chatgpt.site/#35d) - Three dock workers haul on a thick rope attached to a large bronze propeller. Its Mexican muralism rendering belongs to the Fine art collection.
 - [Mexican papel picado - One Lime Short](https://cpp-3d-styles.petergostev.chatgpt.site/#43b) - C++ 3D style 'Mexican papel picado' - 'One Lime Short': A lime nestles in a sling of bright pink paper cut into intricate curls and diamonds.
 - [Micro-CT slice stack - Micro-CT slice stack](https://cpp-3d-styles.petergostev.chatgpt.site/#141a) - A scan reaches the centre of a chambered shell and its brightest section swings out of the stack (Micro-CT slice stack; 'Micro-CT slice stack').
@@ -737,6 +738,7 @@
 ## Maps
 - [CesiumJS](https://github.com/CesiumGS/cesium) - Open-source JavaScript library for creating 3D globes and 2D maps in the browser using WebGL, supporting 3D Tiles, CZML, and GLTF formats.
 - [ExportMyMap - Export Google Maps Saved Places](https://exportmymap.com) - Chrome extension: exports your saved Google Maps places as spreadsheets, data/map files, printable pages, PDFs or shareable links.
+- [Google Maps](https://maps.google.com/) - Google's web mapping service for navigation, local search, directions and street view.
 - [Google Maps Extended Routes](https://chromewebstore.google.com/detail/google-maps-extended-rout/okeampldbdmpachkggljgpngbooaclal) - Chrome extension: extends Google Maps routes beyond 10 stops for cycling and motorbike trips, with route optimization, bookmarks and GPX/KML export.
 - [Google Maps Platform](https://mapsplatform.google.com/) - Google APIs and SDKs for maps, routing, places, geocoding, and geospatial analytics.
 - [kepler.gl](https://github.com/keplergl/kepler.gl) - Interactive geospatial analysis and visualization of large location datasets.

@@ -9,9 +9,9 @@ description: `oss` (open source, open weights or self-hostable), `free` (usable 
 account or card) or `freemium` (a free tier exists next to paid plans). Entries without a tag
 are not listed — the catalog does not know their price, and guessing would be worse than saying so.
 
-**Items: 1000** — free 41 · oss 822 · freemium 137
+**Items: 1011** — free 41 · oss 833 · freemium 137
 
-## AI & Agents (312)
+## AI & Agents (323)
 - [9router](https://github.com/decolua/9router) `oss` - Self-hosted MIT router for coding CLIs (Claude Code, Codex, Cursor, Cline, Copilot): one OpenAI-compatible endpoint over 40+ providers with automatic fallback to cheap or free tiers.
 - [ADK Python](https://github.com/google/adk-python) `oss` - Google Agent Development Kit for Python: code-first framework to build, evaluate and deploy AI agents and multi-agent workflows with tools and MCP; pip install google-adk; Apache-2.0.
 - [Agency Agents](https://github.com/msitarzewski/agency-agents) `oss` - Collection of role-based AI agents for Claude Code: frontend, marketing, QA and other specialists as ready-to-install markdown subagents; desktop app for macOS, Linux, Windows; MIT.
@@ -24,6 +24,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [AI Short Video Factory](https://github.com/YILS-LIN/short-video-factory) `oss` - Desktop app that turns a text prompt plus clips into product marketing shorts: AI script, TTS voice, batch auto editing, subtitle effects; Electron and TypeScript, Windows/macOS/Linux; AGPL-3.0.
 - [AI Telephony Demo](https://github.com/videosdk-community/ai-telephony-demo) `oss` - A demo of an AI phone agent from VideoSDK: receiving and making calls with a voice AI; real-time conversations, Twilio-style on an open-source stack.
 - [Ailin](https://github.com/ailinone/collective-intelligence) `oss` - Open-source collective intelligence engine: tens of thousands of AI models collaborate through dozens of coordination strategies for reliability and auditability; AGPL-3.0.
+- [AionUi](https://aionui.com/) `oss` - Free, open-source desktop app to chat with and manage multiple AI agents and models in one place.
 - [Alysis Code](https://alysiscode.com) `oss` - Open-source, multi-model coding agent CLI and desktop app; sandboxed by default, bring your own model or run locally.
 - [AnimateDiff](https://github.com/guoyww/AnimateDiff) `oss` - Animate personalized text-to-image diffusion models without training: motion module plugs into Stable Diffusion checkpoints for animated generation; Apache-2.0.
 - [Animation Principles Skills](https://github.com/dylantarre/animation-principles) `oss` - Marketplace of 144 Claude Code skills teaching Disney's 12 principles of animation and their application across UI, games, loading states and complex sequences; markdown skills; MIT.
@@ -31,6 +32,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Apache Cassandra](https://cassandra.apache.org/) `oss` - Open-source distributed NoSQL database for large-scale data, with vector search support in recent releases.
 - [APInex CLI](https://github.com/Apinex-AI/APInex-CLI) `oss` - Zero-config autonomous terminal coding assistant for APInex: full-screen TUI, native tools (write_file, shell, package managers), animated pixel mascot; npm apinex-cli, Node >=20; MIT.
 - [APInexGate Reseller](https://apinex.bond/resell) `oss` - Open-source AI API gateway and reseller storefront: branded API platform from one upstream key, billing, subscriptions, vouchers, admin panel; web.
+- [AppuBot](https://appubot.com/) `oss` - Open-source AI agent app for Mac, Windows and Linux that uses your own models and API keys.
 - [ART (Agent Reinforcement Trainer)](https://github.com/OpenPipe/ART) `oss` - Train multi-step agents with GRPO for real-world tasks: LLM and RAG integrations, vLLM rollouts, W&B serverless RL backend; pip install openpipe-art; Python; Apache-2.0.
 - [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) `oss` - Local-first AI agent: browser control, file edits, approved shell commands, memory, MCP, local/cloud models and Fusion mode; TypeScript/Node, llama.cpp; MIT.
 - [Audacity](https://www.audacityteam.org) `oss` - Free open-source audio editor and recorder for multitrack editing, cleanup and format conversion.
@@ -88,6 +90,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Dify](https://dify.ai/) `oss` - Open-source platform for LLM applications: RAG, agents, visual workflow builder, API. Self-host or cloud.
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) `oss` - Docker CLI plugin (docker-mcp) running MCP servers in isolated containers: unified gateway, secrets management, OAuth flows, dynamic tool discovery, catalog; works with Docker Desktop or standalone; Go; MIT.
 - [Dream by Wombo](https://dream.ai/) `freemium` - AI art generator app (Wombo): style-prompted images on web, iOS and Android; free to use with premium options.
+- [DS Bot](https://dsbot.app/) `oss` - Open-source, local-first team of bots with own roles, models and memory that work together.
 - [dsh Our Free Model](https://github.com/Ebony-Vinyl/dsh-our-free-model) `oss` - Plugin for the dsh CLI that exposes third-party public free gateways (OpenCode Zen, Kilo) as OpenAI-compatible local endpoints; no own account needed; MIT.
 - [dsh-data-quality](https://github.com/PerryLink/dsh-data-quality) `oss` - DeepSeek Harness plugin for deterministic data profiling, cleaning and verification of datasets used by dsh agents; npm dsh-data-quality; TypeScript; Apache-2.0.
 - [dsh-fund-research](https://github.com/PerryLink/dsh-fund-research) `oss` - DeepSeek Harness plugin producing deterministic Chinese mutual-fund research reports: every key number traces to a hashed source snapshot; Node 22; Apache-2.0.
@@ -165,6 +168,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Lovable](https://lovable.dev/) `freemium` - AI full-stack app builder: prompt to React web apps with GitHub sync and database; free tier plus paid plans.
 - [LTX-Video](https://github.com/Lightricks/LTX-Video) `oss` - Lightricks real-time DiT video generation: text-to-video and image-to-video faster than playback, up to 1080p, Python pipelines and ComfyUI nodes; Apache-2.0.
 - [Mantis](https://github.com/google/mantis) `oss` - Google ADK toolkit for AI agents to find, reproduce and patch vulnerabilities: threat modelling, review, patching, reporting, GitHub Action, knowledge base; Python skills; Apache-2.0.
+- [MausBot](https://mausbot.com/) `oss` - Open-source Grok Bot alternative: a team of AI bots in one chat app on your own accounts.
 - [MCP Email Server](https://github.com/Wh1isper/mcp-email-server) `oss` - Full-featured multi-account MCP email server: read, search, organize and send via IMAP and SMTP on Windows, macOS and Linux; scheduled actions; Python; BSD-3-Clause.
 - [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) `oss` - Reference MCP server implementations by the MCP steering group: filesystem, fetch, memory, git and time servers as educational examples, plus community links; Python/Node; Apache-2.0/MIT.
 - [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) `oss` - Open-source MCP server from Google that connects AI agents to databases with managed connection pooling and auth.
@@ -209,6 +213,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) `oss` - Teams-first multi-agent orchestration layer for Claude Code: agent teams, hooks, slash commands and workflow automations installed as plugins; MIT.
 - [Ollama](https://ollama.com/) `oss` - Model runner for local and cloud LLMs: 257 models (21 cloud) with tools, thinking, vision, embedding support; ollama pull and run, local REST API, one binary; Go; MIT.
 - [oly (Open Relay)](https://github.com/slaveOftime/open-relay) `oss` - Local-first session supervisor for coding agents and REPLs: daemon owns the PTY, TUI/web dashboard, attach/send input, recordings, remote access; Rust/Node; MIT.
+- [Olympus Coder](https://olympuscoder.com/) `oss` - Free, open-source desktop app that runs Claude Code, Codex, Gemini CLI and other coding agents in one window.
 - [OminiBridge](https://github.com/AsymAlwali/OminiBridge) `oss` - Ultra-lightweight open-source proxy abstraction layer unifying AI models and live search behind one API/SDK for humans and autonomous agents; SSRF-safe; TypeScript and Python; MIT.
 - [OmniRoute](https://github.com/cheaper-inference/OmniRoute) `oss` - Free open-source (MIT) AI gateway: one OpenAI-compatible endpoint, 505 providers (76 with free access), quota-aware fallback, caching and token compression.
 - [Open Code Review (Alibaba)](https://github.com/alibaba/open-code-review) `oss` - Alibaba's code review system blending deterministic pipelines with LLM agents, battle-tested at Alibaba scale; Apache-2.0; 49k stars; active.
@@ -244,6 +249,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [OpenReview (Vercel)](https://github.com/vercel-labs/openreview) `oss` - An open-source self-hosted AI bot for code review from Vercel: automatic reviews on PRs, runs on the AI SDK.
 - [OpenSearch](https://opensearch.org/) `oss` - Open-source search and analytics suite with vector search, dashboards, and log observability.
 - [OpenShell](https://github.com/NVIDIA/OpenShell) `oss` - Safe private runtime for autonomous AI agent fleets: kernel-enforced sandbox, formally verified policy changes, gateway, secrets only for approved endpoints; Docker; Rust; Apache-2.0.
+- [OpenTeam](https://openteam.so/) `oss` - Open-source AI agents that run on your hardware, each with its own computer and tools.
 - [OpenWork](https://openworklabs.com/) `oss` - Open-source desktop replacement for Claude Cowork: chat over files, browser automation, scheduled tasks, skills, 50+ providers + an MCP gateway for the team.
 - [Opik](https://github.com/comet-ml/opik) `oss` - LLM observability and evaluation platform: agent tracing, datasets, LLM-as-judge metrics, prompt playground, production dashboards; Python SDK; Docker self-host; Apache-2.0.
 - [Orca (Stably AI)](https://github.com/stablyai/orca) `oss` - Desktop AI orchestrator: runs Codex, Claude Code, OpenCode, Pi in parallel git worktrees, terminal splits, embedded browser/design mode, SSH worktrees, mobile companion; macOS/Windows/Linux; MIT.
@@ -261,6 +267,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [PixelRAG](https://github.com/StarTrail-org/PixelRAG) `oss` - Pixel-native RAG search: indexes web pages as screenshots and retrieves by pixels instead of parsing, scalable visual search for agents; research paper at pixelrag.ai; Apache-2.0.
 - [Playground AI](https://playground.com/) `freemium` - AI design tool in-browser: logos, t-shirts and social media graphics with AI editing and free tier.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) `free` - Microsoft official MCP server for browser automation via Playwright: click, type, screenshot using accessibility tree; free, no key; very active (~37k stars).
+- [PockoBots](https://pockobots.com/) `oss` - Open-source local AI coding agent and autonomous helpers for Android.
 - [Postgres MCP Pro](https://github.com/crystaldba/postgres-mcp) `oss` - Postgres MCP server for the whole dev cycle: index tuning, EXPLAIN plan analysis, health checks and safe-mode SQL execution; Docker image or pip install postgres-mcp; MIT.
 - [Project Maya](https://github.com/mw00/project-maya) `oss` - Runs 321B GLM-5.3-Flash MoE locally on 1-2 NVIDIA GPUs (Linux); tiered expert caching across GPU/RAM/NVMe. OpenAI/Anthropic-compatible API server + browser dashboard. Needs ~32GB RAM, 100GB NVMe. MIT.
 - [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) `oss` - Guide and reference: papers, learning guides, lectures and tools on prompting LLMs (zero-shot, CoT, RAG, agents); 13 languages, web version promptingguide.ai; MIT.
@@ -283,9 +290,11 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Respan](https://www.respan.ai) `oss` - Open-source AI gateway to route, monitor and evaluate every agent run; observability, traces and red-teaming through one API.
 - [Roo Code](https://github.com/RooCodeInc/Roo-Code) `oss` - Open-source AI coding agent for VS Code, a Cline fork with multiple modes and a whole virtual dev team.
 - [Scenario](https://github.com/langwatch/scenario) `oss` - Agent testing framework based on simulations: simulated users in scenarios and edge cases, multi-turn control, judges at any point, works with any eval framework via one call() method; Python/TS/Go; Apache-2.0.
+- [Seira](https://seira.bot/) `oss` - Free, open-source app for your own team of AI agents on Mac, Windows, Linux, Android and iOS.
 - [Semgrep MCP](https://github.com/semgrep/mcp) `freemium` - Security scanning MCP for code diffs: finds vulnerabilities in PRs and local changes; freemium with free tier; official Semgrep, active.
 - [Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) `free` - Official reference MCP server for step-by-step reasoning scaffold: structured thinking tool for agents; free, no key; maintained by MCP team.
 - [ShowAI](https://github.com/Renaissance-Mind/ShowAI) `oss` - Evolving interface between humans and agents: Claude Code and Codex answer with interactive pages you can edit, keep and share; MIT.
+- [Sidemates](https://sidemates.app/) `oss` - Free, open-source AI teammates for Mac: chat with multiple AI agents on your desktop.
 - [Slack MCP Server (korotovsky)](https://github.com/korotovsky/slack-mcp-server) `oss` - MCP server for Slack that needs no extra permissions: channels, DMs, group DMs, apps and smart history fetching; MIT.
 - [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) `oss` - 14 agent skills for social research via ScrapeCreators API: outlier posts, comment mining, transcripts, competitor teardown, ad libraries, trends, influencers; npx skills add; MIT.
 - [Social Media Skills](https://github.com/charlie947/social-media-skills) `oss` - 17 markdown skills for Codex/Claude: LinkedIn profile/posts, post scoring, niche research, content planning, Reel/YouTube thumbnails, carousels/infographics. Plugin/skill/zipped install. MIT.
@@ -299,8 +308,10 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Tau2-Bench](https://github.com/sierra-research/tau2-bench) `oss` - Benchmark: tool-agent-user interaction in realistic customer service (airline, retail, telecom); tau-bench 2.0 adds 6 languages, full-duplex voice, post-hoc judges; live leaderboard; Python; MIT.
 - [Tavily MCP](https://github.com/tavily-ai/tavily-mcp) `oss` - Tavily MCP server: web search, extract, map and crawl tools for AI agents; local npm or remote HTTP with API key; Node/TypeScript; MIT.
 - [Thermite](https://github.com/iammrduncan/thermite) `oss` - Open-source autoresearch harness: AI agents run experiments in a loop for hours on your machines toward one metric; a hidden judge keeps only confirmed wins; dashboard with REST API and MCP.
+- [Threebot](https://threebot.dev/) `oss` - Open-source, self-hosted app for personal AI agents that run on your own computer.
 - [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) `oss` - Lightweight on-device speech recognition library with INT4 models of about 30-38 MiB for 75 languages, including Russian and Ukrainian; runs on mobile, desktop and in the browser.
 - [TinyFish Hermes Plugin](https://hermes-agent.nousresearch.com/docs/plugins/tinyfish) `oss` - First-party Hermes Agent plugin: free TinyFish search/fetch for web_search and web_extract, plus cloud browser and goal-based tinyfish_agent; Python; API key; MIT.
+- [Tobs](https://tobs.ai/) `oss` - Free, open-source harness for running autonomous AI agents locally.
 - [Tokedex](https://github.com/ArtificialAnalysis/Tokedex) `oss` - Open-source LLM gateway from Artificial Analysis for routing requests by benchmark scores, latency and cost, tracking token usage and managing model fallbacks.
 - [ToolHive](https://github.com/stacklok/toolhive) `oss` - MCP platform: runs every MCP server in an isolated container, identity and access policy per request, semantic tool search (up to 85% token savings), Kubernetes operator, OTel traces; Go; Apache-2.0.
 - [ToolUniverse](https://github.com/mims-harvard/ToolUniverse) `oss` - MCP server ecosystem for AI scientists: 1000+ ML models, datasets, APIs and scientific packages via AI-Tool Interaction Protocol; tool composition, async ops; Harvard MIMS; Python; Apache-2.0.

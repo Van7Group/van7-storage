@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) ← | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 311**
+**Items in this section: 318**
 
 ## Contents
 - [Collections](#collections) (17)
-- [Courses](#courses) (161)
+- [Courses](#courses) (167)
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (19)
 - [Libraries](#libraries) (53)
-- [Research](#research) (54)
+- [Research](#research) (55)
 - [Other](#other) (1)
 
 ## Collections
@@ -85,6 +85,7 @@
 - [DeepTutor](https://github.com/HKUDS/DeepTutor) - Multi-agent AI tutoring system with adaptive learning paths and citation-grounded feedback for students at scale.
 - [Digital Defynd](https://digitaldefynd.com/best-free-certification-course-training-online/) - a catalog of the best free courses with certificates from Google, Harvard and others
 - [Duolingo](https://www.duolingo.com) - Language learning app that teaches through short game-like lessons and streaks in dozens of languages.
+- [Duplichecker](https://www.duplichecker.com/) - Plagiarism checker and text analysis toolkit with paraphrasing and AI detection tools.
 - [edpuzzle](https://edpuzzle.com) - Chrome extension: turn YouTube videos into interactive lessons with embedded questions and AI assistance, ad-free playback, plus a screen recording tool for teachers.
 - [edX](https://www.edx.org/) - courses from MIT, Harvard and other top universities, free, with certificates for a fee
 - [Elements of AI](https://www.elementsofai.com/) - Learn more about MinnaLearn's and the University of Helsinki's AI course - no programming or complicated math required.
@@ -115,6 +116,7 @@
 - [HubSpot Academy](https://academy.hubspot.com/) - HubSpot Academy: completely free certifications in social media, digital marketing, content and sales; most courses take 3 to 8 hours to finish.
 - [Hugging Face AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) - Hugging Face's free AI Agents course: build agents with smolagents, LlamaIndex and LangGraph, finish a real certification project; both certificates are free.
 - [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1) - Hugging Face LLM Course: free course from Hugging Face on transformers, tokenizers, fine-tuning and how LLMs actually work, chapter by chapter, with no ads.
+- [Humanize AI](https://www.humanizeai.pro/) - AI text humanizer that rewrites AI-generated text to sound natural and pass AI detectors.
 - [IBM Quantum Learning](https://quantum.cloud.ibm.com/learning) - Kickstart your quantum learning journey with a selection of courses designed to help you learn the basics or explore more focused topics.
 - [IBM SkillsBuild](https://skillsbuild.org/) - Build in-demand skills in AI, cybersecurity, data, and more. Whether you're starting your career or pivoting to something new, IBM SkillsBuild offers 100% free learning from a global leader in.
 - [InsertLearning](https://insertlearning.com) - Chrome extension for teachers: overlay questions, discussions, videos and notes on any web page so students respond and take notes in place.
@@ -161,6 +163,7 @@
 - [Project Euler](https://projecteuler.net/) - Project Euler: hundreds of maths and programming puzzles that get seriously hard, solved by writing code in any language; for math fans and big brains.
 - [Prompting Guide](https://www.promptingguide.ai/) - Prompting Guide: comprehensive free guide to prompt engineering techniques, from basics to advanced methods, each with worked examples.
 - [Quantum Flytrap](https://quantumflytrap.com/) - Virtual Lab is a free, browser-based optical table for learning and teaching quantum physics.
+- [QuillBot](https://quillbot.com/) - AI paraphrasing, grammar checking, summarizing, citation and translation tools for writing.
 - [Quirk](https://algassert.com/quirk) - Quirk is an open-source drag-and-drop quantum circuit simulator for exploring and understanding small quantum circuits.
 - [Quizlet](https://quizlet.com) - Flashcards and study tools with spaced repetition, practice tests and shared decks.
 - [Raspberry Pi Projects](https://projects.raspberrypi.org/) - Raspberry Pi Projects: over 200 free step-by-step projects from the Raspberry Pi Foundation - games, music, space and robots for young creators.
@@ -190,13 +193,16 @@
 - [Torollo](https://torollo.app/) - Build real backend architectures on a local canvas where every node is a live Docker container, with roadmaps that grade each step against your running system.
 - [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) - An interactive visualization tool showing you how transformer models work in large language models (LLM) like GPT.
 - [Transpose: pitch - speed - loop](https://transpose.video) - Chrome extension: practice music on YouTube and Spotify by changing pitch and speed (25%-400%), A-B looping sections, separating stems, and detecting chords, key and tempo.
+- [Turnitin](https://www.turnitin.com/) - Originality and plagiarism checking platform for schools and universities with feedback tools.
 - [TypeWords](https://typewords.cc/) - Learn English vocabulary through typing, with FSRS spaced repetition, 7 practice modes, and 50+ built-in word lists. GPL-3.0 licensed, self-hostable.
 - [Udemy](https://www.udemy.com/) - the largest online course platform: from programming to design, frequent sales
 - [USFCA Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html) - University of San Francisco algorithm visualizations: animated data structures and algorithms - stacks, trees, heaps, hashing, sorting and graphs.
 - [VimGolf](https://www.vimgolf.com/) - VimGolf: edit text in the fewest keystrokes possible and compare your score with Vim pros; a competitive way to build Vim muscle memory.
 - [VisuAlgo](https://visualgo.net/en/sorting) - VisuAlgo: algorithms run step by step visually - sorting, graphs, trees and more - with your own input; built by a professor at NUS.
 - [Visualizing Git](https://github.com/git-school/visualizing-git) - Interactive visualizer that shows how common Git commands affect the commit graph, making branches, merges and rebase easier to understand.
+- [Wayground](https://www.wayground.com/) - Formerly Quizizz: teacher AI and standards-aligned classroom quizzes, lessons and activities.
 - [Wokwi](https://wokwi.com/) - IoT and Embedded System Simulator: ESP32, STM32, Arduino, Raspberry Pi Pico, displays, sensors, motors and WiFi simulation.
+- [ZeroGPT](https://www.zerogpt.com/) - AI text detector and ChatGPT checker that estimates whether text was generated by an AI model.
 ↑ [back to top](#)
 
 ## Data Archives
@@ -328,6 +334,7 @@
 - [OpenScholar](https://openscholar.ai/) - AI assistant for scientific literature from AI2: search across 300M+ papers, synthesis, citations with verification. Open models and dataset.
 - [OrbitNote](https://orbit.texthelp.com) - Chrome extension: read, annotate, listen to and collaboratively mark up PDFs and documents with text, highlights, comments, drawing and synchronized TTS highlighting.
 - [pandas](https://pandas.pydata.org/) - The main Python library for tabular data: DataFrame, reading CSV/Excel, cleaning, grouping, merge — the foundation of data science.
+- [Papago](https://papago.naver.com/) - Naver's AI translation service with text, voice, image and conversation translation.
 - [PubMed](https://pubmed.ncbi.nlm.nih.gov) - NCBI database of biomedical and life-science literature with an E-utilities API.
 - [RSS Feed Reader](https://feeder.co) - Chrome extension: Feeder RSS and Atom reader for the toolbar - track feeds, mark all read, organize folders, export backups and get update notifications.
 - [SciPy](https://scipy.org/) - Fundamental Python library for scientific computing: optimization, integration, statistics, signals, sparse matrices.

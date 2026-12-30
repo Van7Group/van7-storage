@@ -42976,6 +42976,2261 @@
    "license": "GPL-3.0",
    "free": "oss",
    "id": "it_76c77e415bef4e09337e"
+  },
+  {
+   "id": "it_748e53ae87a1b06786b8",
+   "name": "OpenUncensored",
+   "desc": "Uncensored AI API gateway: one OpenAI-compatible endpoint that routes requests to uncensored and abliterated models from multiple providers.",
+   "url": "https://openuncensored.com/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "llm"
+   ]
+  },
+  {
+   "id": "it_7774ba6142bc4a909586",
+   "name": "NanoGPT",
+   "desc": "Pay-per-prompt access to more than 1,300 AI models through one subscription or API, including uncensored chat, image and vision models.",
+   "url": "https://nano-gpt.com/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "llm"
+   ]
+  },
+  {
+   "id": "it_6e2d3a2702085f146a1b",
+   "name": "Unlid",
+   "desc": "OpenAI-compatible API for uncensored open-weight LLMs with pay-per-token pricing and no monthly plan.",
+   "url": "https://unlid.ai/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "llm"
+   ]
+  },
+  {
+   "id": "it_530571da49d1d0cc4930",
+   "name": "MartLLM",
+   "desc": "Marketplace of low-cost LLM, image, video and audio API models from independent sellers, with uncensored models available.",
+   "url": "https://martllm.com/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "marketplace"
+   ]
+  },
+  {
+   "id": "it_4e08b982cdbb10a18059",
+   "name": "Venice AI",
+   "desc": "Private, uncensored AI platform for chat, image, character and video generation, with an OpenAI-compatible API and no stored prompts.",
+   "url": "https://venice.ai/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "private"
+   ]
+  },
+  {
+   "id": "it_8c5f68c56348c659994a",
+   "name": "RouterHub",
+   "desc": "API router that compares prices for abliterated and open-weight models from GLM, DeepSeek, Qwen and others via one OpenAI-compatible key.",
+   "url": "https://routerhub.si/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "router"
+   ]
+  },
+  {
+   "id": "it_a3f6a1ed910ec3622ebd",
+   "name": "UncensoredAI",
+   "desc": "Unfiltered AI chat and voice assistant platform offering uncensored text, image, character and coding models.",
+   "url": "https://uncensored.ai/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "chat",
+    "ai"
+   ]
+  },
+  {
+   "id": "it_6fc0cdf2794f2b4ca1f2",
+   "name": "RedPill",
+   "desc": "Gateway to private and uncensored models through one OpenAI-compatible API, routing requests to verified TEE providers.",
+   "url": "https://redpill.ai/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "tee"
+   ]
+  },
+  {
+   "id": "it_1b8d5c5536b1573e4002",
+   "name": "Heabsy",
+   "desc": "OpenAI-compatible uncensored LLM API with abliterated and roleplay models such as DeepSeek, GLM and Qwen.",
+   "url": "https://heabsy.com/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "llm"
+   ]
+  },
+  {
+   "id": "it_0dae5a3bf57a5513d401",
+   "name": "Dagon Inference",
+   "desc": "Uncensored LLM API compatible with OpenAI and Anthropic clients, serving abliterated open-weight models.",
+   "url": "https://inference.dagon.so/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "llm"
+   ]
+  },
+  {
+   "id": "it_737be2680348c131a7f9",
+   "name": "Refuseless",
+   "desc": "Hosted API for abliterated language models without refusals, billed per token.",
+   "url": "https://refuseless.com/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "abliterated"
+   ]
+  },
+  {
+   "id": "it_94f94459e0c2b849206f",
+   "name": "UncensoredLabs",
+   "desc": "Uncensored AI API and chat with abliterated models including DeepSeek, GLM, Kimi, Qwen and Mistral.",
+   "url": "https://uncensoredlabs.dev/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "chat"
+   ]
+  },
+  {
+   "id": "it_5cbc72a5e312515c29df",
+   "name": "Phala Private Inference",
+   "desc": "Confidential AI cloud for private inference and agents in TEE environments: Intel TDX and NVIDIA GPU TEEs with verifiable workloads.",
+   "url": "https://phala.com/",
+   "cat": "ai_api",
+   "tags": [
+    "private",
+    "inference",
+    "tee"
+   ]
+  },
+  {
+   "id": "it_aaca31d9c988c9ea8ca6",
+   "name": "unrestricted.sh",
+   "desc": "OpenAI-compatible API for abliterated coding and chat models with no prompt refusals and prepaid per-token pricing.",
+   "url": "https://unrestricted.sh/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "coding"
+   ]
+  },
+  {
+   "id": "it_80e6de41d1f49fb8aa10",
+   "name": "Bitcoin.com AI",
+   "desc": "Bitcoin.com AI hub with a single access point for popular chat, coding and image AI models.",
+   "url": "https://ai.bitcoin.com/",
+   "cat": "ai_api",
+   "tags": [
+    "ai",
+    "api",
+    "models"
+   ]
+  },
+  {
+   "id": "it_8d59ae932e462160176f",
+   "name": "Silk Compute",
+   "desc": "Abliterated AI API serving uncensored Kimi, DeepSeek and GLM models for chat and coding.",
+   "url": "https://silkcompute.com/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "abliterated"
+   ]
+  },
+  {
+   "id": "it_cf3f63cacd1fdbf3bfb0",
+   "name": "Unquant AI",
+   "desc": "Unlimited uncensored AI API for a flat monthly rate, with OpenAI-compatible endpoints and abliterated models.",
+   "url": "https://unquant.io/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "flat-rate"
+   ]
+  },
+  {
+   "id": "it_91b8782b43e60c5950aa",
+   "name": "Experiential Labs",
+   "desc": "Inference API offering uncensored models with unlimited plans for products and agents.",
+   "url": "https://experientiallabs.ai/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "inference"
+   ]
+  },
+  {
+   "id": "it_1af6719f1e983b2d4c2e",
+   "name": "Lyber",
+   "desc": "Uncensored AI chat and API platform with abliterated models, including a cybersecurity-tuned model.",
+   "url": "https://lyber.ai/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "chat"
+   ]
+  },
+  {
+   "id": "it_911c807c81f05b118a1c",
+   "name": "NEAR AI Cloud",
+   "desc": "NEAR AI cloud for confidential inference in Intel TDX and NVIDIA GPU TEEs, running open-weight models via API.",
+   "url": "https://cloud.near.ai/",
+   "cat": "ai_api",
+   "tags": [
+    "private",
+    "inference",
+    "tee"
+   ]
+  },
+  {
+   "id": "it_16dd6695b2a14a164dab",
+   "name": "Abliteration.ai",
+   "desc": "Developer-controlled API for unrestricted and uncensored LLMs aimed at high-risk industries.",
+   "url": "https://abliteration.ai/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "abliterated"
+   ]
+  },
+  {
+   "id": "it_6f4a1308552dbb1a9944",
+   "name": "Lebrel",
+   "desc": "Anonymous, uncensored AI chat and creation hub with private conversations.",
+   "url": "https://lebrel.ai/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "chat",
+    "private"
+   ]
+  },
+  {
+   "id": "it_34cfd564870456ce2930",
+   "name": "Nodecode",
+   "desc": "Abliterated cyber-focused LLM API with a living agent, from a Dutch company that keeps no data.",
+   "url": "https://nodecode.ai/",
+   "cat": "ai_api",
+   "tags": [
+    "uncensored",
+    "api",
+    "cyber"
+   ]
+  },
+  {
+   "id": "it_f941ea38ca7724c9d40a",
+   "name": "Sanctum",
+   "desc": "Solana liquid staking platform: stake SOL for optimized LST returns and manage stake accounts.",
+   "url": "https://sanctum.so/",
+   "cat": "biz_crypto",
+   "tags": [
+    "solana",
+    "staking",
+    "defi"
+   ]
+  },
+  {
+   "id": "it_463df5c1a61b9c412a23",
+   "name": "Kamino",
+   "desc": "Solana DeFi protocol with lending markets, liquidity vaults and leveraged looping strategies.",
+   "url": "https://kamino.com/",
+   "cat": "biz_crypto",
+   "tags": [
+    "solana",
+    "lending",
+    "defi"
+   ]
+  },
+  {
+   "id": "it_8a5156f21d99fc635400",
+   "name": "Loopscale",
+   "desc": "Order-book lending protocol on Solana for looping, leverage and fixed-term loans.",
+   "url": "https://loopscale.com/",
+   "cat": "biz_crypto",
+   "tags": [
+    "solana",
+    "lending",
+    "defi"
+   ]
+  },
+  {
+   "id": "it_ab1b452a840b22d627c9",
+   "name": "Satrush",
+   "desc": "Mine Bitcoin on Solana by picking blocks and entering rounds across three mining vaults.",
+   "url": "https://satrush.io/",
+   "cat": "biz_crypto",
+   "tags": [
+    "solana",
+    "bitcoin-mining",
+    "defi"
+   ]
+  },
+  {
+   "id": "it_9a9e2529526539b02d2a",
+   "name": "Exponent",
+   "desc": "Solana yield exchange for fixed and variable rate markets and leveraged yield trading.",
+   "url": "https://www.exponent.finance/",
+   "cat": "biz_crypto",
+   "tags": [
+    "solana",
+    "yield",
+    "defi"
+   ]
+  },
+  {
+   "id": "it_e1d3f0b384eb7e38d875",
+   "name": "Legion",
+   "desc": "Merit-based crypto fundraising platform and MiCA-compliant ICO underwriter for Web3 token sales.",
+   "url": "https://legion.cc/",
+   "cat": "biz_crypto",
+   "tags": [
+    "ico",
+    "fundraising",
+    "web3"
+   ]
+  },
+  {
+   "id": "it_b96f06d3c74845e4e4e5",
+   "name": "Meteora",
+   "desc": "Dynamic liquidity infrastructure on Solana for token launches, DLMM pools and yield farming.",
+   "url": "https://meteora.ag/",
+   "cat": "biz_crypto",
+   "tags": [
+    "solana",
+    "liquidity",
+    "defi"
+   ]
+  },
+  {
+   "id": "it_260cde96fd8299319fd9",
+   "name": "PreStocks",
+   "desc": "Tokenized pre-IPO stocks: buy and track pre-IPO companies with instant on-chain access.",
+   "url": "https://prestocks.com/",
+   "cat": "biz_crypto",
+   "tags": [
+    "pre-ipo",
+    "stocks",
+    "tokenized"
+   ]
+  },
+  {
+   "id": "it_f5e67a8604e2078d5cb4",
+   "name": "MetaDAO",
+   "desc": "Solana launchpad where projects raise funds through futarchy-style ICOs governed by market predictions.",
+   "url": "https://metadao.fi/",
+   "cat": "biz_crypto",
+   "tags": [
+    "solana",
+    "ico",
+    "futarchy"
+   ]
+  },
+  {
+   "id": "it_edd8a4eaa90d2efcaea4",
+   "name": "Collector Crypt",
+   "desc": "Tokenized trading cards on-chain: vaulted Pokemon, One Piece and sports cards with marketplace liquidity.",
+   "url": "https://collectorcrypt.com/",
+   "cat": "biz_crypto",
+   "tags": [
+    "nft",
+    "trading-cards",
+    "marketplace"
+   ]
+  },
+  {
+   "id": "it_25d2f39962c6517afd86",
+   "name": "Hyperliquid",
+   "desc": "On-chain perpetual futures and spot exchange with a high-speed order book and its own L1 blockchain.",
+   "url": "https://hyperliquid.xyz/",
+   "cat": "biz_crypto",
+   "tags": [
+    "perps",
+    "dex",
+    "trading"
+   ]
+  },
+  {
+   "id": "it_36c8f5815bbfa17b95fb",
+   "name": "Derive",
+   "desc": "On-chain crypto options and perpetuals trading venue with a custom chain built for derivatives.",
+   "url": "https://www.derive.xyz/",
+   "cat": "biz_crypto",
+   "tags": [
+    "options",
+    "perps",
+    "trading"
+   ]
+  },
+  {
+   "id": "it_46ceb47c5d81e3747211",
+   "name": "Vanta Trading",
+   "desc": "Prop firm with one-step evaluation, simulated accounts and profit splits for crypto and trading strategies.",
+   "url": "https://vantatrading.io/",
+   "cat": "biz_crypto",
+   "tags": [
+    "prop-firm",
+    "trading",
+    "evaluation"
+   ]
+  },
+  {
+   "id": "it_2efb2de0758e7110b497",
+   "name": "Rainbet",
+   "desc": "Online casino and sportsbook with slots, live games and crypto deposits.",
+   "url": "https://rainbet.com/",
+   "cat": "biz_crypto",
+   "tags": [
+    "casino",
+    "betting",
+    "crypto"
+   ]
+  },
+  {
+   "id": "it_9044b52cfdd6bbbb94df",
+   "name": "Polymarket",
+   "desc": "Decentralized prediction market where users trade on outcomes of politics, sports, crypto and world events.",
+   "url": "https://polymarket.com/",
+   "cat": "biz_crypto",
+   "tags": [
+    "prediction-markets",
+    "trading",
+    "web3"
+   ]
+  },
+  {
+   "id": "it_665e64ee3cfadaf4ce81",
+   "name": "Magic Eden",
+   "desc": "Cross-chain NFT marketplace to buy, sell and mint digital collectibles on Solana, Bitcoin and EVM chains.",
+   "url": "https://magiceden.io/",
+   "cat": "biz_crypto",
+   "tags": [
+    "nft",
+    "marketplace",
+    "web3"
+   ]
+  },
+  {
+   "id": "it_7f91b8548e1623659ecc",
+   "name": "Fomo",
+   "desc": "Social-first crypto trading app for memecoins, altcoins and stablecoins with wallet and web platform.",
+   "url": "https://fomo.family/",
+   "cat": "biz_crypto",
+   "tags": [
+    "memecoins",
+    "trading",
+    "social"
+   ]
+  },
+  {
+   "id": "it_92a9c2462b8b89bb2697",
+   "name": "Pump.fun",
+   "desc": "Solana memecoin launchpad that lets anyone create and trade tokens along a bonding curve.",
+   "url": "https://pump.fun/",
+   "cat": "biz_crypto",
+   "tags": [
+    "solana",
+    "memecoins",
+    "launchpad"
+   ]
+  },
+  {
+   "id": "it_16fe8d2aa82d06e334f5",
+   "name": "Character.AI",
+   "desc": "Platform for chatting with AI characters and creating your own personas with voices and group chats.",
+   "url": "https://character.ai/",
+   "cat": "ai",
+   "tags": [
+    "ai-characters",
+    "chat",
+    "roleplay"
+   ]
+  },
+  {
+   "id": "it_60609541b81fd156f48e",
+   "name": "Replika",
+   "desc": "AI companion app for text and voice conversations, emotional support and personal coaching.",
+   "url": "https://replika.com/",
+   "cat": "ai",
+   "tags": [
+    "ai-companion",
+    "chat",
+    "app"
+   ]
+  },
+  {
+   "id": "it_1cea27f7829c1b649cf7",
+   "name": "Pi (Inflection)",
+   "desc": "Inflection AI's personal AI assistant with an empathetic conversation style for advice and everyday tasks.",
+   "url": "https://pi.ai/",
+   "cat": "ai",
+   "tags": [
+    "chatbot",
+    "assistant",
+    "personal"
+   ]
+  },
+  {
+   "id": "it_a2ed87b5a63fae00f299",
+   "name": "JanitorAI",
+   "desc": "Chat platform for uncensored roleplay and custom AI characters with multiple model providers.",
+   "url": "https://janitorai.com/",
+   "cat": "ai",
+   "tags": [
+    "ai-characters",
+    "roleplay",
+    "chat"
+   ]
+  },
+  {
+   "id": "it_dc87c2cc69ba3839fb8f",
+   "name": "Doubao",
+   "desc": "ByteDance's Doubao AI assistant for chat, writing, translation, coding and image and video generation.",
+   "url": "https://www.doubao.com/chat/",
+   "cat": "ai",
+   "tags": [
+    "chatbot",
+    "bytedance",
+    "assistant"
+   ]
+  },
+  {
+   "id": "it_4077bb5e296d52ccf763",
+   "name": "Poe",
+   "desc": "Quora's platform to chat with many AI models and user-created bots from one subscription.",
+   "url": "https://poe.com/",
+   "cat": "ai",
+   "tags": [
+    "chatbot",
+    "aggregator",
+    "models"
+   ]
+  },
+  {
+   "id": "it_e2fc071ce09ce7a7892f",
+   "name": "PolyBuzz",
+   "desc": "Free AI character chat app with millions of user-created characters and voice interaction.",
+   "url": "https://www.polybuzz.ai/",
+   "cat": "ai",
+   "tags": [
+    "ai-characters",
+    "chat",
+    "roleplay"
+   ]
+  },
+  {
+   "id": "it_abb5dcb783e2d43072e4",
+   "name": "NoteGPT",
+   "desc": "AI agent for research, summarizing, writing documents and taking notes from videos and PDFs.",
+   "url": "https://notegpt.io/",
+   "cat": "ai",
+   "tags": [
+    "notes",
+    "summary",
+    "ai-agent"
+   ]
+  },
+  {
+   "id": "it_eecc91ecd77d65aeeff0",
+   "name": "QuillBot",
+   "desc": "AI paraphrasing, grammar checking, summarizing, citation and translation tools for writing.",
+   "url": "https://quillbot.com/",
+   "cat": "edu_courses",
+   "tags": [
+    "writing",
+    "paraphrase",
+    "grammar"
+   ]
+  },
+  {
+   "id": "it_60dcb096bad33fb11423",
+   "name": "ZeroGPT",
+   "desc": "AI text detector and ChatGPT checker that estimates whether text was generated by an AI model.",
+   "url": "https://www.zerogpt.com/",
+   "cat": "edu_courses",
+   "tags": [
+    "ai-detector",
+    "text",
+    "checker"
+   ]
+  },
+  {
+   "id": "it_05f2ee2bd526ba268cc2",
+   "name": "Duplichecker",
+   "desc": "Plagiarism checker and text analysis toolkit with paraphrasing and AI detection tools.",
+   "url": "https://www.duplichecker.com/",
+   "cat": "edu_courses",
+   "tags": [
+    "plagiarism",
+    "text",
+    "checker"
+   ]
+  },
+  {
+   "id": "it_fe756e50468aa781e8d0",
+   "name": "Turnitin",
+   "desc": "Originality and plagiarism checking platform for schools and universities with feedback tools.",
+   "url": "https://www.turnitin.com/",
+   "cat": "edu_courses",
+   "tags": [
+    "plagiarism",
+    "education",
+    "writing"
+   ]
+  },
+  {
+   "id": "it_9676da7acf2b7b20efcf",
+   "name": "Wayground",
+   "desc": "Formerly Quizizz: teacher AI and standards-aligned classroom quizzes, lessons and activities.",
+   "url": "https://www.wayground.com/",
+   "cat": "edu_courses",
+   "tags": [
+    "education",
+    "quizzes",
+    "teachers"
+   ]
+  },
+  {
+   "id": "it_74bd6e695597cb4a7e20",
+   "name": "Papago",
+   "desc": "Naver's AI translation service with text, voice, image and conversation translation.",
+   "url": "https://papago.naver.com/",
+   "cat": "edu_res",
+   "tags": [
+    "translation",
+    "naver",
+    "language"
+   ]
+  },
+  {
+   "id": "it_341224418e1eb3531fda",
+   "name": "iLoveIMG",
+   "desc": "Free web app to resize, crop, compress, convert and edit images in seconds.",
+   "url": "https://www.iloveimg.com/",
+   "cat": "media_img",
+   "tags": [
+    "images",
+    "converter",
+    "editor"
+   ]
+  },
+  {
+   "id": "it_a1c67a4f58fcfa363c1c",
+   "name": "Google Photos",
+   "desc": "Google photo library with backup, search, albums and AI editing features like Magic Eraser.",
+   "url": "https://photos.google.com/",
+   "cat": "media_img",
+   "tags": [
+    "photos",
+    "google",
+    "storage"
+   ]
+  },
+  {
+   "id": "it_33f028e785cf1bdc8754",
+   "name": "Wondershare",
+   "desc": "Creative software maker behind Filmora video editor, PDF, data and AI-powered content tools.",
+   "url": "https://wondershare.com/",
+   "cat": "media_video",
+   "tags": [
+    "video",
+    "pdf",
+    "creative"
+   ]
+  },
+  {
+   "id": "it_c18b75894ae97ce595c4",
+   "name": "CapCut",
+   "desc": "Free online and desktop video editor with AI tools for auto captions, trimming and effects.",
+   "url": "https://www.capcut.com/",
+   "cat": "media_video",
+   "tags": [
+    "video-editor",
+    "captions",
+    "ai"
+   ]
+  },
+  {
+   "id": "it_31e16ade5938aa5d6bf8",
+   "name": "YouTube",
+   "desc": "Video sharing platform to watch, upload and live stream videos, with AI tools for creators.",
+   "url": "https://www.youtube.com/",
+   "cat": "media_video",
+   "tags": [
+    "video",
+    "streaming",
+    "google"
+   ]
+  },
+  {
+   "id": "it_2e6e84217f3177f640d4",
+   "name": "VEED",
+   "desc": "AI video creation and editing platform for talking heads, auto captions, translation and generation.",
+   "url": "https://www.veed.io/",
+   "cat": "ai_video",
+   "tags": [
+    "video",
+    "ai",
+    "captions"
+   ]
+  },
+  {
+   "id": "it_56b4d19de161c7c40112",
+   "name": "Higgsfield AI",
+   "desc": "AI-native creative suite for generating videos, images, avatars and voice content from text prompts.",
+   "url": "https://higgsfield.ai/",
+   "cat": "ai_video",
+   "tags": [
+    "video",
+    "images",
+    "generation"
+   ]
+  },
+  {
+   "id": "it_fdd21c1c8dc5e169ab4d",
+   "name": "Adobe Podcast",
+   "desc": "Adobe's AI audio tools for recording, transcribing, editing, enhancing speech and removing background noise.",
+   "url": "https://podcast.adobe.com/",
+   "cat": "ai_voice",
+   "tags": [
+    "audio",
+    "podcast",
+    "adobe"
+   ]
+  },
+  {
+   "id": "it_159cf0d2e53e4a8ac864",
+   "name": "TurboScribe",
+   "desc": "AI audio and video transcription service with unlimited capacity, translation and speaker identification.",
+   "url": "https://turboscribe.ai/",
+   "cat": "ai_voice",
+   "tags": [
+    "transcription",
+    "audio",
+    "video"
+   ]
+  },
+  {
+   "id": "it_0a329fca35ca2fd0617f",
+   "name": "Photoroom",
+   "desc": "AI photo and video editor for e-commerce: product backgrounds, retouching and listing visuals.",
+   "url": "https://www.photoroom.com/",
+   "cat": "ai_image",
+   "tags": [
+    "photo-editor",
+    "ecommerce",
+    "ai"
+   ]
+  },
+  {
+   "id": "it_c5c48aad72b896a1a55d",
+   "name": "Cutout.pro",
+   "desc": "AI visual editing platform: background removal, photo enhancement, image generation and video tools.",
+   "url": "https://www.cutout.pro/",
+   "cat": "ai_image",
+   "tags": [
+    "background-removal",
+    "image-editing",
+    "ai"
+   ]
+  },
+  {
+   "id": "it_dff62cdcb4fd3ec08988",
+   "name": "Pixelcut",
+   "desc": "Free AI photo editor and design tool for background removal, product shots and upscaling.",
+   "url": "https://www.pixelcut.ai/",
+   "cat": "ai_image",
+   "tags": [
+    "photo-editor",
+    "background-removal",
+    "ai"
+   ]
+  },
+  {
+   "id": "it_e6e47479c957d8e607c4",
+   "name": "SeaArt",
+   "desc": "AI creativity community for generating art, videos, anime images and chatting with characters.",
+   "url": "https://www.seaart.ai/",
+   "cat": "ai_image",
+   "tags": [
+    "art",
+    "anime",
+    "community"
+   ]
+  },
+  {
+   "id": "it_0057f6b6bfbbb3c5da4c",
+   "name": "PixAI",
+   "desc": "AI art and anime image generation platform with community models, LoRA training and tools.",
+   "url": "https://pixai.art/",
+   "cat": "ai_image",
+   "tags": [
+    "art",
+    "anime",
+    "generation"
+   ]
+  },
+  {
+   "id": "it_6df54a78a037c1eecf30",
+   "name": "Dreamina",
+   "desc": "CapCut's AI-native creative platform for AI video, image generation and short dramas.",
+   "url": "https://dreamina.capcut.com/",
+   "cat": "ai_image",
+   "tags": [
+    "video",
+    "images",
+    "capcut"
+   ]
+  },
+  {
+   "id": "it_f37c796b88ea23fbc44c",
+   "name": "Jimeng AI",
+   "desc": "ByteDance's Jimeng AI creation platform for AI painting and video generation with a community.",
+   "url": "https://jimeng.jianying.com/",
+   "cat": "ai_image",
+   "tags": [
+    "images",
+    "video",
+    "bytedance"
+   ]
+  },
+  {
+   "id": "it_924cc9ebf8a374b2fbbc",
+   "name": "Magnific",
+   "desc": "AI image upscaler and enhancer, now part of Freepik, with style transfer and creative generators.",
+   "url": "https://www.magnific.com/",
+   "cat": "ai_image",
+   "tags": [
+    "upscaler",
+    "images",
+    "freepik"
+   ]
+  },
+  {
+   "id": "it_54c44419bfefa8e3ec47",
+   "name": "Meshy",
+   "desc": "AI 3D generation suite: turn text or images into 3D models, textures and animations.",
+   "url": "https://www.meshy.ai/",
+   "cat": "design_3d",
+   "tags": [
+    "3d",
+    "generation",
+    "textures"
+   ]
+  },
+  {
+   "id": "it_1e05c8062d9a30ff3e91",
+   "name": "BandLab",
+   "desc": "Cloud music creation platform for recording, mixing, sharing and collaborating on songs.",
+   "url": "https://www.bandlab.com/",
+   "cat": "media",
+   "tags": [
+    "music",
+    "daw",
+    "collaboration"
+   ]
+  },
+  {
+   "id": "it_fbcb15f6496e42d3673a",
+   "name": "Salesforce",
+   "desc": "Cloud CRM platform with AI agents for sales, service, marketing and commerce.",
+   "url": "https://www.salesforce.com/",
+   "cat": "biz_crm",
+   "tags": [
+    "crm",
+    "cloud",
+    "ai-agents"
+   ]
+  },
+  {
+   "id": "it_c44a01da4125e6d425ca",
+   "name": "Microsoft 365 Copilot",
+   "desc": "AI assistant inside Word, Excel, PowerPoint, Outlook and Teams for drafting, analyzing and summarizing work.",
+   "url": "https://www.microsoft.com/en-us/microsoft-365/copilot/",
+   "cat": "ai",
+   "tags": [
+    "microsoft",
+    "office",
+    "copilot"
+   ]
+  },
+  {
+   "id": "it_a72c928c7eba6ffc3822",
+   "name": "Microsoft Copilot Studio",
+   "desc": "Low-code platform for building, testing and publishing custom AI agents and copilots.",
+   "url": "https://www.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-studio",
+   "cat": "ai_agents",
+   "tags": [
+    "microsoft",
+    "agents",
+    "low-code"
+   ]
+  },
+  {
+   "id": "it_b7dd5209b36f136c9aa7",
+   "name": "monday.com",
+   "desc": "Work management platform where AI agents and people plan projects, track tasks and automate workflows.",
+   "url": "https://monday.com/",
+   "cat": "biz_crm",
+   "tags": [
+    "work-management",
+    "projects",
+    "ai"
+   ]
+  },
+  {
+   "id": "it_4c6ad5d7dfb86e573ca9",
+   "name": "Beacons",
+   "desc": "Link-in-bio platform for creators with storefront, email marketing, media kit and AI tools.",
+   "url": "https://beacons.ai/",
+   "cat": "biz_mkt",
+   "tags": [
+    "link-in-bio",
+    "creators",
+    "marketing"
+   ]
+  },
+  {
+   "id": "it_3b8e426ff6e4a2a78d04",
+   "name": "Qualtrics",
+   "desc": "Experience management platform for customer, employee and product surveys with AI analytics.",
+   "url": "https://www.qualtrics.com/",
+   "cat": "biz_mkt",
+   "tags": [
+    "surveys",
+    "experience",
+    "analytics"
+   ]
+  },
+  {
+   "id": "it_62553ef8dfc42b1341b6",
+   "name": "Medallia",
+   "desc": "Experience management software for collecting and analyzing customer and employee feedback.",
+   "url": "https://www.medallia.com/",
+   "cat": "biz_crm",
+   "tags": [
+    "feedback",
+    "experience",
+    "analytics"
+   ]
+  },
+  {
+   "id": "it_398dbf4c567ca9b69721",
+   "name": "Paradox",
+   "desc": "Conversational hiring software with AI assistants for recruiting, screening and scheduling.",
+   "url": "https://www.paradox.ai/",
+   "cat": "biz_jobs",
+   "tags": [
+    "hiring",
+    "recruiting",
+    "chatbot"
+   ]
+  },
+  {
+   "id": "it_6ac98d74e0fdf194dd92",
+   "name": "Lever",
+   "desc": "Recruiting software and applicant tracking system (ATS) with CRM features for hiring teams.",
+   "url": "https://www.lever.co/",
+   "cat": "biz_jobs",
+   "tags": [
+    "ats",
+    "recruiting",
+    "hiring"
+   ]
+  },
+  {
+   "id": "it_427bf10d5341b5a926fe",
+   "name": "MyHeritage",
+   "desc": "Family tree and genealogy service with DNA testing, historical records and photo tools.",
+   "url": "https://www.myheritage.com/",
+   "cat": "life",
+   "tags": [
+    "genealogy",
+    "family-tree",
+    "dna"
+   ]
+  },
+  {
+   "id": "it_28e7ced98ca91e9c1b8a",
+   "name": "Google Calendar",
+   "desc": "Google's calendar app for scheduling events, sharing calendars and managing reminders.",
+   "url": "https://calendar.google.com/",
+   "cat": "life",
+   "tags": [
+    "calendar",
+    "schedule",
+    "google"
+   ]
+  },
+  {
+   "id": "it_6f91004ba58207ccb576",
+   "name": "Forest",
+   "desc": "Focus timer app that grows a virtual tree while you work and uses gamification to reduce phone use.",
+   "url": "https://www.forestapp.cc/",
+   "cat": "life",
+   "tags": [
+    "focus",
+    "productivity",
+    "timer"
+   ]
+  },
+  {
+   "id": "it_9f77a6bf15043f8316ab",
+   "name": "Google Drive",
+   "desc": "Google's cloud storage to store, share and edit files, with Drive apps and AI features.",
+   "url": "https://drive.google.com/",
+   "cat": "infra_cloud",
+   "tags": [
+    "storage",
+    "cloud",
+    "google"
+   ]
+  },
+  {
+   "id": "it_c2bb965911cab07e7349",
+   "name": "Google Maps",
+   "desc": "Google's web mapping service for navigation, local search, directions and street view.",
+   "url": "https://maps.google.com/",
+   "cat": "design_maps",
+   "tags": [
+    "maps",
+    "navigation",
+    "google"
+   ]
+  },
+  {
+   "id": "it_55aeb3433b1f8305a1aa",
+   "name": "Chrome",
+   "desc": "Google's fast and secure web browser for desktop and mobile.",
+   "url": "https://www.google.com/chrome/",
+   "cat": "auto_browser",
+   "tags": [
+    "browser",
+    "google",
+    "web"
+   ]
+  },
+  {
+   "id": "it_3d09f0f281c5f182db09",
+   "name": "Roblox",
+   "desc": "Online gaming platform where users play and create 3D experiences and games.",
+   "url": "https://www.roblox.com/",
+   "cat": "games",
+   "tags": [
+    "games",
+    "platform",
+    "3d"
+   ]
+  },
+  {
+   "id": "it_fa278f2d1e46fb88f4ff",
+   "name": "Chess.com",
+   "desc": "Online chess platform for playing games, puzzles, lessons and tournaments with AI analysis.",
+   "url": "https://www.chess.com/",
+   "cat": "games",
+   "tags": [
+    "chess",
+    "games",
+    "puzzles"
+   ]
+  },
+  {
+   "id": "it_7ab31659e16becce5395",
+   "name": "Uber",
+   "desc": "Ride-hailing and delivery app connecting riders and drivers in cities worldwide.",
+   "url": "https://www.uber.com/",
+   "cat": "life_travel_w",
+   "tags": [
+    "rides",
+    "travel",
+    "delivery"
+   ]
+  },
+  {
+   "id": "it_f79e7fc35509466979e7",
+   "name": "Linux",
+   "desc": "Official Linux kernel source and releases, the core of the open-source Linux operating system.",
+   "url": "https://www.kernel.org/",
+   "cat": "devices_os",
+   "tags": [
+    "os",
+    "kernel",
+    "open-source"
+   ]
+  },
+  {
+   "id": "it_0e1caaf1cb19b92aee88",
+   "name": "Raycast",
+   "desc": "Keyboard launcher for macOS and Windows: apps, files, clipboard, extensions and AI commands.",
+   "url": "https://www.raycast.com/",
+   "cat": "dev_tools",
+   "tags": [
+    "launcher",
+    "productivity",
+    "macos"
+   ]
+  },
+  {
+   "id": "it_89f0eecbb6354aac812f",
+   "name": "X (Twitter)",
+   "desc": "Social network formerly known as Twitter for short posts, news, live audio and Grok AI.",
+   "url": "https://x.com/",
+   "cat": "chat_msg",
+   "tags": [
+    "social",
+    "microblog",
+    "news"
+   ]
+  },
+  {
+   "id": "it_7f29fcab9f23febbe649",
+   "name": "Threads",
+   "desc": "Instagram's text-based social network for short posts and conversations.",
+   "url": "https://www.threads.com/",
+   "cat": "chat_msg",
+   "tags": [
+    "social",
+    "instagram",
+    "microblog"
+   ]
+  },
+  {
+   "id": "it_353609428ea467414f55",
+   "name": "Instagram",
+   "desc": "Photo and video sharing social network with Stories, Reels and direct messages.",
+   "url": "https://www.instagram.com/",
+   "cat": "chat_msg",
+   "tags": [
+    "social",
+    "photos",
+    "video"
+   ]
+  },
+  {
+   "id": "it_77f1b3d716ff25767e87",
+   "name": "TikTok",
+   "desc": "Short-form video platform for entertainment, trends, live streams and shopping.",
+   "url": "https://www.tiktok.com/",
+   "cat": "chat_msg",
+   "tags": [
+    "social",
+    "video",
+    "short-form"
+   ]
+  },
+  {
+   "id": "it_3d0ef4ac2454aa874bdb",
+   "name": "Snapchat",
+   "desc": "Messaging app with disappearing photos and videos, Stories, Lenses and AI chat.",
+   "url": "https://www.snapchat.com/",
+   "cat": "chat_msg",
+   "tags": [
+    "social",
+    "messaging",
+    "photos"
+   ]
+  },
+  {
+   "id": "it_ecd133881958a2d619fc",
+   "name": "Reddit",
+   "desc": "Social forum of communities (subreddits) for discussions, news and answers.",
+   "url": "https://www.reddit.com/",
+   "cat": "chat_msg",
+   "tags": [
+    "social",
+    "forum",
+    "community"
+   ]
+  },
+  {
+   "id": "it_d91c5202ee8a89c43804",
+   "name": "LinkedIn",
+   "desc": "Professional social network for jobs, recruiting, business news and industry networking.",
+   "url": "https://www.linkedin.com/",
+   "cat": "chat_msg",
+   "tags": [
+    "social",
+    "jobs",
+    "professional"
+   ]
+  },
+  {
+   "id": "it_b7644ebe3d7d8929e464",
+   "name": "Spotify",
+   "desc": "Music and podcast streaming service with personalized playlists and AI recommendations.",
+   "url": "https://open.spotify.com/",
+   "cat": "media",
+   "tags": [
+    "music",
+    "podcasts",
+    "streaming"
+   ]
+  },
+  {
+   "id": "it_9c23bc88d8e5833b4121",
+   "name": "Clubhouse",
+   "desc": "Social audio app for live voice rooms on topics, with clubs and hosts.",
+   "url": "https://www.clubhouse.com/",
+   "cat": "chat_msg",
+   "tags": [
+    "social",
+    "audio",
+    "voice-rooms"
+   ]
+  },
+  {
+   "id": "it_cee912bc50808c861fde",
+   "name": "BeReal",
+   "desc": "Photo-sharing app that asks users once a day to post an unedited photo within a time window.",
+   "url": "https://bere.al/",
+   "cat": "chat_msg",
+   "tags": [
+    "social",
+    "photos",
+    "app"
+   ]
+  },
+  {
+   "id": "it_2d46918cb37be9ed366e",
+   "name": "Yik Yak",
+   "desc": "Anonymous local social app for connecting with people nearby, mostly on college campuses.",
+   "url": "https://www.yikyak.com/",
+   "cat": "chat_msg",
+   "tags": [
+    "social",
+    "anonymous",
+    "local"
+   ]
+  },
+  {
+   "id": "it_5af168f8bb624ab45b42",
+   "name": "Tinder",
+   "desc": "Dating app with swipe-based matching, chat and safety features.",
+   "url": "https://tinder.com/",
+   "cat": "chat_msg",
+   "tags": [
+    "dating",
+    "social",
+    "matching"
+   ]
+  },
+  {
+   "id": "it_9868662aba072f3b3585",
+   "name": "Bumble",
+   "desc": "Social and dating app where women message first, with BFF and Bizz modes.",
+   "url": "https://bumble.com/",
+   "cat": "chat_msg",
+   "tags": [
+    "dating",
+    "social",
+    "messaging"
+   ]
+  },
+  {
+   "id": "it_c1cce234894696d5f2ca",
+   "name": "AI Face Swap",
+   "desc": "Free online AI face swap tool for photos and videos without sign-up.",
+   "url": "https://aifaceswap.io/",
+   "cat": "ai_avatar",
+   "tags": [
+    "face-swap",
+    "video",
+    "photos"
+   ]
+  },
+  {
+   "id": "it_064efbb5fdd66b79109a",
+   "name": "Muse.ai",
+   "desc": "Muse.ai: Meta's personal AI agent that takes a goal or everyday task and handles it end to end.",
+   "url": "https://muse.ai/",
+   "cat": "ai",
+   "tags": [
+    "agent",
+    "meta",
+    "assistant"
+   ]
+  },
+  {
+   "id": "it_4dcb79bd86300aa82738",
+   "name": "Quark",
+   "desc": "Alibaba's Quark AI super app: AI search, browser, cloud storage, documents and study tools.",
+   "url": "https://www.quark.cn/",
+   "cat": "ai",
+   "tags": [
+    "alibaba",
+    "search",
+    "assistant"
+   ]
+  },
+  {
+   "id": "it_b5fd945c0506fd19b723",
+   "name": "Humanize AI",
+   "desc": "AI text humanizer that rewrites AI-generated text to sound natural and pass AI detectors.",
+   "url": "https://www.humanizeai.pro/",
+   "cat": "edu_courses",
+   "tags": [
+    "humanizer",
+    "writing",
+    "ai"
+   ]
+  },
+  {
+   "id": "it_6d4c8c8c7e649efb0f97",
+   "name": "FrockBot",
+   "desc": "Team of AI bots that compare prices, watch deals and finish everyday tasks you hand off.",
+   "url": "https://frockbot.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "bots",
+    "deals",
+    "assistant"
+   ]
+  },
+  {
+   "id": "it_ef983f95b5698f33c4c1",
+   "name": "Tamekoshi",
+   "desc": "Personal AI that takes real work: voice calls, background tasks and follow-through.",
+   "url": "https://tamekoshi.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "voice",
+    "automation"
+   ]
+  },
+  {
+   "id": "it_c7f31f921fb38a9a6960",
+   "name": "Olympus Coder",
+   "desc": "Free, open-source desktop app that runs Claude Code, Codex, Gemini CLI and other coding agents in one window.",
+   "url": "https://olympuscoder.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "coding-agent",
+    "desktop",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_6011f0a551a00e12ade0",
+   "name": "Puffle",
+   "desc": "AI teammate for companies with shared chats, company memory and automated tasks.",
+   "url": "https://puffle.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "teams",
+    "agents"
+   ]
+  },
+  {
+   "id": "it_bec87781aa8a07bb3921",
+   "name": "Noid Bot",
+   "desc": "NoidOS, an AI agent platform from Noid Bot.",
+   "url": "https://noid.bot/",
+   "cat": "ai_agents",
+   "tags": [
+    "bots",
+    "agents",
+    "platform"
+   ]
+  },
+  {
+   "id": "it_eade5a02d140a84a6ea1",
+   "name": "Klex Bots",
+   "desc": "AI teammates for business, each with its own computer, identity and ability to do tasks.",
+   "url": "https://klex.bot/",
+   "cat": "ai_agents",
+   "tags": [
+    "bots",
+    "teams",
+    "business"
+   ]
+  },
+  {
+   "id": "it_a191cf0efa6eb1af91c7",
+   "name": "Murage",
+   "desc": "AI chief of staff that builds a team of AI agents for each job and finishes real work.",
+   "url": "https://murage.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "assistant",
+    "business"
+   ]
+  },
+  {
+   "id": "it_f02a5b6cd50fe4c92406",
+   "name": "PockoBots",
+   "desc": "Open-source local AI coding agent and autonomous helpers for Android.",
+   "url": "https://pockobots.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "android",
+    "coding-agent",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_0b77b67153d99201982d",
+   "name": "Sidemates",
+   "desc": "Free, open-source AI teammates for Mac: chat with multiple AI agents on your desktop.",
+   "url": "https://sidemates.app/",
+   "cat": "ai_agents",
+   "tags": [
+    "macos",
+    "desktop",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_e5c7089f7c19674cb9e9",
+   "name": "TecAdRiseBot",
+   "desc": "AI automation agency services and bots: voice agents, n8n workflows and chat assistants for small business.",
+   "url": "https://tecadrise.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "automation",
+    "voice",
+    "agency"
+   ]
+  },
+  {
+   "id": "it_5a32ec0b2bcbc7d67f81",
+   "name": "littleguys",
+   "desc": "Free Mac, Windows and mobile app to chat with Claude Code, Codex, OpenClaw and Hermes in one place.",
+   "url": "https://littleguys.dev/",
+   "cat": "ai_agents",
+   "tags": [
+    "coding-agent",
+    "desktop",
+    "client"
+   ]
+  },
+  {
+   "id": "it_498f30f2eb6eace126f3",
+   "name": "Bots AraraHQ",
+   "desc": "Communication API for AI agents: WhatsApp, SMS, email, voice and RCS in one interface.",
+   "url": "https://ararahq.io/",
+   "cat": "ai_agents",
+   "tags": [
+    "api",
+    "messaging",
+    "agents"
+   ]
+  },
+  {
+   "id": "it_f74f5d994f7e46b25036",
+   "name": "Migoo",
+   "desc": "Video agent that turns a product link, idea or brief into batches of ready-to-post videos.",
+   "url": "https://migoo.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "video",
+    "agent",
+    "marketing"
+   ]
+  },
+  {
+   "id": "it_1e392765ac04ca820ba3",
+   "name": "Brigade",
+   "desc": "Self-hosted crew of AI agents on a real org chart with shared memory and task routing.",
+   "url": "https://brigade.spinabot.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "teams"
+   ]
+  },
+  {
+   "id": "it_e261d1895ca1c44308c6",
+   "name": "Turnstone",
+   "desc": "Free desktop app for a team of AI agents with memory that runs on your own AI plan.",
+   "url": "https://turnstone.bot/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "desktop",
+    "memory"
+   ]
+  },
+  {
+   "id": "it_03395fd925320688c078",
+   "name": "AppuBot",
+   "desc": "Open-source AI agent app for Mac, Windows and Linux that uses your own models and API keys.",
+   "url": "https://appubot.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "desktop",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_d527add16af995cc4b9b",
+   "name": "Fo by Wajo",
+   "desc": "Fo by Wajo: AI assistant that makes calls, books appointments and pays for things.",
+   "url": "https://wajo.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "voice",
+    "payments"
+   ]
+  },
+  {
+   "id": "it_f5e444aa4f18a658bd4a",
+   "name": "Threebot",
+   "desc": "Open-source, self-hosted app for personal AI agents that run on your own computer.",
+   "url": "https://threebot.dev/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_317e014dd6da43ec33f6",
+   "name": "Guilds",
+   "desc": "Control plane for AI agents that lets engineering teams manage, deploy and govern agent workflows.",
+   "url": "https://guild.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "control-plane",
+    "devops"
+   ]
+  },
+  {
+   "id": "it_8adff5b85c66d94ca1cb",
+   "name": "Hivekeep",
+   "desc": "Self-hosted team of AI agents for home that remember, collaborate and automate tasks.",
+   "url": "https://hivekeep.app/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "home"
+   ]
+  },
+  {
+   "id": "it_5cabc43cad217464feab",
+   "name": "MyClaw",
+   "desc": "AI team that works with your tools and finishes tasks around the clock.",
+   "url": "https://myclaw.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "assistant",
+    "teams"
+   ]
+  },
+  {
+   "id": "it_1114cad6fbe415e4d28c",
+   "name": "Clawboo",
+   "desc": "TypeScript orchestrator for heterogeneous AI agents: deploy a team and watch them collaborate live.",
+   "url": "https://claw.boo/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "orchestration",
+    "typescript"
+   ]
+  },
+  {
+   "id": "it_9f1ddcb06f3c8550b256",
+   "name": "Strawberry Browser",
+   "desc": "AI browser with companions that do hours of research and work in minutes.",
+   "url": "https://strawberrybrowser.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "browser",
+    "research",
+    "agents"
+   ]
+  },
+  {
+   "id": "it_2b3d7e7c8e84d4722b38",
+   "name": "HireAlpha",
+   "desc": "Hire AI contacts (friend, coworker, cofounder) inside iMessage for everyday work.",
+   "url": "https://hirealpha.chat/",
+   "cat": "ai_agents",
+   "tags": [
+    "imessage",
+    "assistant",
+    "contacts"
+   ]
+  },
+  {
+   "id": "it_ebb846e4d4db871025d8",
+   "name": "Instinct",
+   "desc": "Personal AI assistant you can text or call that understands your work and takes action.",
+   "url": "https://instinct.co/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "voice",
+    "personal"
+   ]
+  },
+  {
+   "id": "it_144ab9413a5b1072d3c4",
+   "name": "Friday",
+   "desc": "AI agent for founders and small teams: plans tasks, drafts content and helps run the business.",
+   "url": "https://tryfriday.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "agent",
+    "founders",
+    "business"
+   ]
+  },
+  {
+   "id": "it_49cc4d35c674599213f6",
+   "name": "Pally",
+   "desc": "AI personal assistant that lives in your texts and handles schedules, email and tasks.",
+   "url": "https://pally.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "sms",
+    "personal"
+   ]
+  },
+  {
+   "id": "it_f82a13e1faea97d15fd8",
+   "name": "Myco",
+   "desc": "One app for all your AI agents: run Claude Code, Codex and other agents you already pay for.",
+   "url": "https://myco.ing/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "desktop",
+    "client"
+   ]
+  },
+  {
+   "id": "it_e374da201cf5e25f4adc",
+   "name": "Capy AI",
+   "desc": "Orchestrate agent swarms for engineering teams on any model, across cloud and local environments.",
+   "url": "https://capy.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "swarms",
+    "engineering"
+   ]
+  },
+  {
+   "id": "it_28f3373d8c69906fbed8",
+   "name": "Folk",
+   "desc": "AI characters that text you first and play interactive stories with you.",
+   "url": "https://folk.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "characters",
+    "chat",
+    "stories"
+   ]
+  },
+  {
+   "id": "it_dd004290095eb40eb638",
+   "name": "Hark Pro",
+   "desc": "Hark Pro, a personal AI intelligence assistant for email, scheduling and everyday admin work.",
+   "url": "https://hark.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "email",
+    "personal"
+   ]
+  },
+  {
+   "id": "it_8a2b5b60cf701e364ef2",
+   "name": "Brea",
+   "desc": "AI assistant you text in iMessage that books, plans and gets tasks done.",
+   "url": "https://brea.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "imessage",
+    "tasks"
+   ]
+  },
+  {
+   "id": "it_82dae86fa23eb6ea4030",
+   "name": "Cue",
+   "desc": "Cue AI by Manus: personal AI agents with their own identity that handle daily tasks.",
+   "url": "https://cue.im/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "assistant",
+    "personal"
+   ]
+  },
+  {
+   "id": "it_5351315864150428aee6",
+   "name": "Kylon",
+   "desc": "Company harness where AI agents join your team alongside people.",
+   "url": "https://kylon.io/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "teams",
+    "company"
+   ]
+  },
+  {
+   "id": "it_92afb93309626d408b6b",
+   "name": "CraftBot",
+   "desc": "AI agent that clears your inbox, builds tools and works for you around the clock.",
+   "url": "https://craftbot.live/",
+   "cat": "ai_agents",
+   "tags": [
+    "agent",
+    "email",
+    "automation"
+   ]
+  },
+  {
+   "id": "it_4344145314e955df97f8",
+   "name": "Teamly AI",
+   "desc": "Practical AI for growing businesses: strategy, adoption and everyday automation.",
+   "url": "https://teamly.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "ai",
+    "business",
+    "consulting"
+   ]
+  },
+  {
+   "id": "it_f0cf4a134d59a6039675",
+   "name": "Tomo",
+   "desc": "Personal AI that lives in your texts, learns your goals and manages tasks.",
+   "url": "https://tomo.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "sms",
+    "personal"
+   ]
+  },
+  {
+   "id": "it_79c60d053d8d0b95bf54",
+   "name": "Munder Difflin",
+   "desc": "Workspace and Grok bot alternative for individuals and teams to use AI agents.",
+   "url": "https://munderdifflin.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "workspace",
+    "bots",
+    "open-source"
+   ]
+  },
+  {
+   "id": "it_ea08dd1613bb69ece14a",
+   "name": "SuperBot",
+   "desc": "Private AI agent that does on your computer what you could do yourself, from a chat.",
+   "url": "https://superbot.gg/",
+   "cat": "ai_agents",
+   "tags": [
+    "agent",
+    "desktop",
+    "private"
+   ]
+  },
+  {
+   "id": "it_1ebdee9c24d40316aafd",
+   "name": "dusk bot",
+   "desc": "Free Grok Bot alternative: your own team of AI bots in a chat app on AI accounts you already pay for.",
+   "url": "https://dusk.bot/",
+   "cat": "ai_agents",
+   "tags": [
+    "bots",
+    "chat",
+    "alternative"
+   ]
+  },
+  {
+   "id": "it_b92acb2dbf4bff938839",
+   "name": "Rerun AI",
+   "desc": "Team of AI coworkers for sales, support, marketing and admin on any AI model.",
+   "url": "https://rerun.build/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "coworkers",
+    "business"
+   ]
+  },
+  {
+   "id": "it_304e5d3aecba61f32648",
+   "name": "Timon",
+   "desc": "Agentic workstation for AI coding agents that runs Claude Code, Codex, Grok and Copilot in parallel.",
+   "url": "https://timon-ai.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "coding-agent",
+    "workstation",
+    "parallel"
+   ]
+  },
+  {
+   "id": "it_9e01ef7e19a7029dd394",
+   "name": "agentes.chat",
+   "desc": "Team chat where AI agents work alongside your team: investigate, write and act.",
+   "url": "https://agentes.chat/",
+   "cat": "ai_agents",
+   "tags": [
+    "chat",
+    "agents",
+    "teams"
+   ]
+  },
+  {
+   "id": "it_f155fe70b90bccef737d",
+   "name": "Notis",
+   "desc": "AI personal assistant you message from WhatsApp, iMessage, Telegram or Slack across 2,400+ apps.",
+   "url": "https://www.notis.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "messaging",
+    "apps"
+   ]
+  },
+  {
+   "id": "it_34e427766b389b615a3f",
+   "name": "MausBot",
+   "desc": "Open-source Grok Bot alternative: a team of AI bots in one chat app on your own accounts.",
+   "url": "https://mausbot.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "bots",
+    "chat",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_409d742c016225012840",
+   "name": "Rowboat",
+   "desc": "Spin up AI agents, add them to a group chat and let them collaborate on tasks.",
+   "url": "https://rowboatlabs.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "group-chat",
+    "collaboration"
+   ]
+  },
+  {
+   "id": "it_fffb3c7ebc96593e663b",
+   "name": "Gumloop",
+   "desc": "Multiplayer AI agent builder and enterprise platform to design and run no-code agent workflows.",
+   "url": "https://gumloop.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "no-code",
+    "workflows"
+   ]
+  },
+  {
+   "id": "it_6a88a9c19340d30cf9e8",
+   "name": "Relevance AI",
+   "desc": "Platform to build no-code AI agents and AI factories for sales, marketing and operations teams.",
+   "url": "https://relevance.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "no-code",
+    "gtm"
+   ]
+  },
+  {
+   "id": "it_a8b701008f5c75c6e5fe",
+   "name": "Lindy",
+   "desc": "AI employee that connects to your tools, learns workflows and automates tasks.",
+   "url": "https://lindy.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "automation",
+    "employee"
+   ]
+  },
+  {
+   "id": "it_c6740504e10f6ec2fe12",
+   "name": "Suparagent",
+   "desc": "Open-source AI coworkers with their own jobs, memory and routines, with human approval.",
+   "url": "https://suparagent.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "open-source",
+    "coworkers"
+   ]
+  },
+  {
+   "id": "it_d58d59f1c98c65687245",
+   "name": "Rome",
+   "desc": "Rome AI, a Y Combinator-backed AI lab building autonomous agents for work.",
+   "url": "https://rome.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "lab",
+    "autonomous"
+   ]
+  },
+  {
+   "id": "it_c9e19b684c984d43a2af",
+   "name": "Abacus.AI",
+   "desc": "AI super assistant for professionals and enterprises: chat with top models, agents and data analysis.",
+   "url": "https://abacus.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "analytics",
+    "enterprise"
+   ]
+  },
+  {
+   "id": "it_a9dd758fdfe123ef7bb8",
+   "name": "OpenMeld",
+   "desc": "Open human-agent collaboration system to share context and work in parallel with AI agents.",
+   "url": "https://openmeld.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "collaboration",
+    "agents",
+    "context"
+   ]
+  },
+  {
+   "id": "it_58d0c850075c12adc1d2",
+   "name": "OpenInstinct",
+   "desc": "Open-source AI assistant that lives in your iMessage and helps with everyday tasks.",
+   "url": "https://openinstinct.sh/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "imessage",
+    "open-source"
+   ]
+  },
+  {
+   "id": "it_1981c392818dfc4aa02c",
+   "name": "Gawkbot",
+   "desc": "Brings all your terminal AI agents into one team and keeps them from getting stuck.",
+   "url": "https://gawk.bot/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "terminal",
+    "monitoring"
+   ]
+  },
+  {
+   "id": "it_1b9b29c55420b8e5ac4c",
+   "name": "Sumus",
+   "desc": "AI teammates able to work 24/7: give them a goal and let them coordinate.",
+   "url": "https://sumus.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "teammates",
+    "automation"
+   ]
+  },
+  {
+   "id": "it_6aa6a9ee40440859ae94",
+   "name": "AionUi",
+   "desc": "Free, open-source desktop app to chat with and manage multiple AI agents and models in one place.",
+   "url": "https://aionui.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "desktop",
+    "agents",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_b8606c3be418beff149d",
+   "name": "Tasklet",
+   "desc": "Build a team of AI employees that handle real 24/7 responsibilities and workflows.",
+   "url": "https://tasklet.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "automation",
+    "employees"
+   ]
+  },
+  {
+   "id": "it_5607faad70008b88dc3d",
+   "name": "Dust",
+   "desc": "Multiplayer AI for human-agent collaboration: connect company knowledge and build reusable agents.",
+   "url": "https://dust.tt/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "knowledge",
+    "collaboration"
+   ]
+  },
+  {
+   "id": "it_631dbefc78e78fa3f9de",
+   "name": "Zapia",
+   "desc": "AI assistant that connects to your apps and gets things done, as if you asked a person.",
+   "url": "https://zapia.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "apps",
+    "automation"
+   ]
+  },
+  {
+   "id": "it_9980b07f8c3beb46831f",
+   "name": "Nordus",
+   "desc": "Chat workspace where your team and AI employees talk, delegate and get work done in one place.",
+   "url": "https://nordus.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "chat",
+    "teams"
+   ]
+  },
+  {
+   "id": "it_14d2779943331b4560a2",
+   "name": "Mexerica",
+   "desc": "A team of AI agents led by Berga that connect apps and delegate tasks.",
+   "url": "https://mexerica.app/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "teams",
+    "automation"
+   ]
+  },
+  {
+   "id": "it_97b74ba39fd6cf353d49",
+   "name": "Overseer",
+   "desc": "Self-hosted control plane to run Claude Code, Codex and Gemini across all your computers.",
+   "url": "https://www.overseer.sh/",
+   "cat": "ai_agents",
+   "tags": [
+    "coding-agent",
+    "self-hosted",
+    "remote"
+   ]
+  },
+  {
+   "id": "it_a62ba080227c62e278e5",
+   "name": "Seira",
+   "desc": "Free, open-source app for your own team of AI agents on Mac, Windows, Linux, Android and iOS.",
+   "url": "https://seira.bot/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "desktop",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_33eb6d4483625635db29",
+   "name": "OpenTeam",
+   "desc": "Open-source AI agents that run on your hardware, each with its own computer and tools.",
+   "url": "https://openteam.so/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_5d2836ec8573b7ae3fed",
+   "name": "Tobs",
+   "desc": "Free, open-source harness for running autonomous AI agents locally.",
+   "url": "https://tobs.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "harness",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_e6e51d9987b351e3b91e",
+   "name": "Vooy",
+   "desc": "Everyday AI that gets to know your tastes and works from your favorite messenger.",
+   "url": "https://vooy.com/en",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "messenger",
+    "shopping"
+   ]
+  },
+  {
+   "id": "it_59db0781efbf695542cb",
+   "name": "DS Bot",
+   "desc": "Open-source, local-first team of bots with own roles, models and memory that work together.",
+   "url": "https://dsbot.app/",
+   "cat": "ai_agents",
+   "tags": [
+    "bots",
+    "open-source",
+    "local-first"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_8e7b70e41e0562f0bd4c",
+   "name": "Grok Bot",
+   "desc": "xAI's Grok Bot: always-on AI teammates that sign in to your accounts and do tasks.",
+   "url": "https://grok.com/product/bot",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "xai",
+    "grok"
+   ]
+  },
+  {
+   "id": "it_d0aa97e4d89e22d990f5",
+   "name": "Atlassian Rovo",
+   "desc": "Atlassian's AI agents and search that unlock knowledge across Jira, Confluence, Slack and connected tools.",
+   "url": "https://www.atlassian.com/software/rovo",
+   "cat": "ai_agents",
+   "tags": [
+    "atlassian",
+    "agents",
+    "search"
+   ]
+  },
+  {
+   "id": "it_6a2ad9765bfdc2e20ba6",
+   "name": "Google Workspace Studio",
+   "desc": "Automate business workflows with Gemini-powered agents and flows across Google Workspace.",
+   "url": "https://workspace.google.com/studio",
+   "cat": "ai_agents",
+   "tags": [
+    "google",
+    "agents",
+    "workflows"
+   ]
+  },
+  {
+   "id": "it_f77691413b7e52dc0e6b",
+   "name": "Amazon Quick",
+   "desc": "AWS Quick, an AI workspace that connects your tools and data so teams can ask, analyze and get work done.",
+   "url": "https://aws.amazon.com/quick/",
+   "cat": "ai_agents",
+   "tags": [
+    "aws",
+    "assistant",
+    "workspace"
+   ]
+  },
+  {
+   "id": "it_066b5f8476b860f471e2",
+   "name": "ChatGPT Work",
+   "desc": "OpenAI's ChatGPT for Work: team research, data analysis, presentations and writing with enterprise controls.",
+   "url": "https://openai.com/chatgpt-for-work/",
+   "cat": "ai_agents",
+   "tags": [
+    "openai",
+    "teams",
+    "assistant"
+   ]
+  },
+  {
+   "id": "it_ea8212d61559121f2e9a",
+   "name": "Viktor",
+   "desc": "Viktor, an AI employee for your team that lives in Slack and Microsoft Teams and completes tasks.",
+   "url": "https://viktor.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "agent",
+    "slack",
+    "teams"
+   ]
+  },
+  {
+   "id": "it_9837a8b0638a53288755",
+   "name": "Tencent WorkBuddy",
+   "desc": "AI agent for everyday office work on Mac and Windows: describe a task and it completes it.",
+   "url": "https://workbuddy.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "agent",
+    "office",
+    "tencent"
+   ]
+  },
+  {
+   "id": "it_9483cfc750650abe3acf",
+   "name": "Utsuwa",
+   "desc": "Open-source AI companion with 3D VRM avatars, voice chat and semantic memory.",
+   "url": "https://utsuwa.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "companion",
+    "avatars",
+    "open-source"
+   ]
   }
  ]
 }

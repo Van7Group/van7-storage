@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) ← | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 119**
+**Items in this section: 120**
 
 ## Contents
 - [Android](#android) (61)
 - [Emulators](#emulators) (23)
-- [Operating Systems](#operating-systems) (24)
+- [Operating Systems](#operating-systems) (25)
 - [Virtual Machines](#virtual-machines) (8)
 - [Other](#other) (3)
 
@@ -118,6 +118,7 @@
 - [Kodachi](https://kodachi.cloud/) - Privacy Linux distribution booting from USB: Tor and VPN routing plus preinstalled anonymity and forensics tools, leaving no traces on the host disk.
 - [Lineage OS](https://lineageos.org/) - Lightweight open-source Android distribution without Google services, extending device support with regular updates.
 - [Lingmo OS](https://lingmo.org/) - Lightweight Linux distribution with an elegant macOS-like desktop, aiming to be fast and simple for everyday use.
+- [Linux](https://www.kernel.org/) - Official Linux kernel source and releases, the core of the open-source Linux operating system.
 - [omarchy](https://omarchy.org/) - DHH's opinionated Arch Linux desktop setup for your own hardware: preconfigured Neovim, shell tools and themes.
 - [Onepluspad 2pro Macos](https://github.com/yzddmr6/onepluspad-2pro-macos) - Experimental project booting native macOS on the OnePlus Pad 2 Pro tablet with touch, stylus, keyboard and GPU drivers.
 - [Qubes OS](https://www.qubes-os.org) - Security-oriented desktop OS that isolates workloads in separate virtual machines.

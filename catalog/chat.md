@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) ← | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 151**
+**Items in this section: 163**
 
 ## Contents
 - [Bots & API](#bots--api) (18)
 - [Clients](#clients) (36)
 - [Mailing](#mailing) (16)
-- [Messengers](#messengers) (46)
+- [Messengers](#messengers) (58)
 - [Temporary Email](#temporary-email) (19)
 - [Virtual Numbers](#virtual-numbers) (14)
 - [Other](#other) (2)
@@ -97,10 +97,13 @@
 ## Messengers
 - [Adapt](https://adapt.chat/) - Open-source chat platform for building private communities with a customizable interface, as an alternative to Teams/Google Chat.
 - [Beeper](https://www.beeper.com) - Universal chat app that unifies WhatsApp, Telegram, Signal, Slack and others in one inbox.
+- [BeReal](https://bere.al/) - Photo-sharing app that asks users once a day to post an unedited photo within a time window.
 - [BitChat](https://bitchat.free/) - Offline mesh messenger that works over Bluetooth between nearby devices with no internet, accounts or phone numbers.
 - [Bluesky](https://bsky.app/) - Decentralized social app on the AT Protocol with portable identity and self-hostable PDS; MIT-licensed code.
 - [Briar](https://briarproject.org/) - Peer-to-peer messenger that syncs directly over Tor, Wi-Fi or Bluetooth, so chats keep working when the internet is down and no server holds your data.
+- [Bumble](https://bumble.com/) - Social and dating app where women message first, with BFF and Bizz modes.
 - [Campfire](https://once.com/campfire) - Basecamp ONCE Campfire: super-simple self-hosted group chat for your team, MIT-licensed code with no subscription fees.
+- [Clubhouse](https://www.clubhouse.com/) - Social audio app for live voice rooms on topics, with clubs and hosts.
 - [Commy](https://commy.chat) - Open-source voice, text and screen-sharing chat for friends and communities, with no company in the middle.
 - [Discourse](https://www.discourse.org/) - Self-hosted forum and community platform with live chat, AI moderation and portable data; GPL-2.0, runs on Docker.
 - [Dotwire](https://dotwire.dev/) - Self-hosted realtime chat backend with private rooms, history, typing indicators, presence and AES-256-GCM encryption at rest.
@@ -115,7 +118,9 @@
 - [Haven](https://haven-app.com/) - Self-host your own private chat server with channels, voice, screen sharing and encrypted DMs; no company in the middle.
 - [Hiroba](https://hirobaoffice.com/) - Virtual office floor for remote teams with spatial voice chat, presence indicators and one-click calls; Gather alternative.
 - [Hotly](https://www.hotly.com/) - Self-hosted paid inbox where fans pay to message you and Stripe pays you directly, with no platform commission.
+- [Instagram](https://www.instagram.com/) - Photo and video sharing social network with Stories, Reels and direct messages.
 - [Libredesk](https://libredesk.io/) - Self-hosted omnichannel customer support desk for handling conversations across channels in one shared inbox.
+- [LinkedIn](https://www.linkedin.com/) - Professional social network for jobs, recruiting, business news and industry networking.
 - [Mastodon](https://joinmastodon.org/) - Decentralized social networking server software: self-hosted microblogging with user and community control instead of one central platform.
 - [Matrix](https://matrix.org/) - Open protocol for secure decentralised real-time communication: federated chat, bridges to other networks and self-hostable homeservers.
 - [Mattermost](https://mattermost.com/) - Open-source messenger for teams: a Slack alternative, channels, CI/CD integrations, self-host.
@@ -124,12 +129,17 @@
 - [Mumble](https://www.mumble.info/) - Free open-source low-latency voice chat for gaming and communities, with self-hosted Murmur servers and high-quality audio.
 - [Nerimity](https://nerimity.com/) - Self-hosted community chat (Discord-style) with servers, custom emoji, bots and themes; open-source sleek chat app.
 - [Orwell](https://orwell.pt/) - End-to-end encrypted community chat with voice calls and a friends feed, an open-source European alternative to Discord.
+- [Reddit](https://www.reddit.com/) - Social forum of communities (subreddits) for discussions, news and answers.
 - [Rocket.Chat](https://rocket.chat) - Open-source team messaging platform with channels, video calls, bots and a REST API.
 - [Session](https://getsession.org/) - Private messenger with no phone number and no metadata: messages are routed through an onion network and stored on decentralised nodes, not a central server.
 - [Signal](https://signal.org) - End-to-end encrypted messenger and calling app with open-source clients and desktop linking.
+- [Snapchat](https://www.snapchat.com/) - Messaging app with disappearing photos and videos, Stories, Lenses and AI chat.
 - [Spacebar](https://spacebar.chat/) - Self-hosted Discord-compatible chat server that works with existing bots, apps and clients; AGPL-licensed backend.
 - [Task Bert](https://github.com/anngbaum/task-bert) - Local macOS app that indexes iMessage conversations, surfaces follow-ups and action items, and keeps message data on-device.
 - [TG WebSocket Proxy](https://github.com/Flowseal/tg-ws-proxy) - WebSocket proxy for Telegram MTProto: bypassing blocks via ws endpoints, works with tdesktop (Flowseal).
+- [Threads](https://www.threads.com/) - Instagram's text-based social network for short posts and conversations.
+- [TikTok](https://www.tiktok.com/) - Short-form video platform for entertainment, trends, live streams and shopping.
+- [Tinder](https://tinder.com/) - Dating app with swipe-based matching, chat and safety features.
 - [Tinode](https://tinode.co/) - Open-source instant messaging platform with a Go backend and multi-platform clients for embedding private chat in apps; GPL-3.0.
 - [Tox](https://tox.chat/) - Secure private messaging, voice, and file sharing with a distributed peer-to-peer communication protocol.
 - [Twake Chat](https://twake-chat.com/) - Run Matrix-based team chat with an official Flutter client and ToM identity server companion.
@@ -139,7 +149,9 @@
 - [WAIncognito - Incognito for WhatsApp](https://chromewebstore.google.com/detail/waincognito-incognito-for/alhmbbnlcggfcjjfihglopfopcbigmil) - Chrome extension for WhatsApp Web: control read receipts, last seen and typing indicators - read chats invisibly, even in groups and statuses.
 - [Whatsapp Backup Tools](https://github.com/auanasgheps/whatsapp-backup-tools) - Manage WhatsApp backups by sorting media into a folder tree and browsing chats offline in a local web viewer that mirrors WhatsApp Web.
 - [Wire](https://wire.com/en/) - Secure team messaging, calls, and file sharing with end-to-end encryption and self-hosting options for regulated organizations.
+- [X (Twitter)](https://x.com/) - Social network formerly known as Twitter for short posts, news, live audio and Grok AI.
 - [XMPP](https://xmpp.org/) - Open messaging standard behind Jabber: federated chats, presence and group chat, with extensions for OMEMO encryption, file transfer and voice calls.
+- [Yik Yak](https://www.yikyak.com/) - Anonymous local social app for connecting with people nearby, mostly on college campuses.
 - [Zulip](https://zulip.com) - Open-source team chat with threaded conversations, self-hosting and a full API.
 ↑ [back to top](#)
 
