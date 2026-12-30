@@ -12,8 +12,8 @@ jobs:
     name: views are in sync
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: python scripts/build_views.py --check
@@ -22,8 +22,8 @@ jobs:
     name: links are alive
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Check every URL
@@ -32,7 +32,7 @@ jobs:
         run: python scripts/linkcheck.py --report-only --json linkcheck.json
       - name: Upload the report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: linkcheck-report
           path: linkcheck.json
