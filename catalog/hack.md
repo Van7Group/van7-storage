@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) ← | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 380**
+**Items in this section: 381**
 
 ## Contents
 - [Brute Force](#brute-force) (11)
 - [DDoS](#ddos) (2)
-- [Defense](#defense) (153)
+- [Defense](#defense) (154)
 - [Pentest](#pentest) (154)
 - [Phishing](#phishing) (10)
 - [Tools](#tools) (37)
@@ -167,6 +167,7 @@
 - [Snort](https://www.snort.org/) - Open-source intrusion prevention system: signature rules, packet logging; free, GPL; for authorized use.
 - [Socket](https://socket.dev) - Dependency security tool that detects malicious packages and risky supply-chain behaviour.
 - [SOPS](https://github.com/getsops/sops) - Secrets management for encrypted files: encrypt values in YAML/JSON/ENV with KMS or age keys; free, MPL-2.0.
+- [Splunk](https://www.splunk.com/) - Platform for searching logs, monitoring applications and infrastructure, and investigating security incidents.
 - [SSHGuard](https://www.sshguard.net/) - Brute-force blocker monitoring logs and firewalling offending addresses; free, BSD.
 - [Suricata](https://suricata.io/) - High-performance IDS/IPS with protocol parsing, file extraction, Lua; OISF; free, GPL.
 - [Syft](https://github.com/anchore/syft) - SBOM generator that inventories packages in container images and directories.

@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) ← | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 557**
+**Items in this section: 562**
 
 ## Contents
 - [CRM](#crm) (52)
@@ -14,7 +14,7 @@
 - [Payments](#payments) (47)
 - [Real Estate](#real-estate) (9)
 - [Shops](#shops) (32)
-- [Startup Funds](#startup-funds) (15)
+- [Startup Funds](#startup-funds) (20)
 - [Tenders & Procurement](#tenders--procurement) (11)
 - [Trading](#trading) (129)
 - [Other](#other) (12)
@@ -432,8 +432,10 @@
 
 ## Startup Funds
 - [500.co](https://500.co/) - Global venture capital firm, formerly 500 Startups, investing in early-stage founders with a global outlook across many markets.
+- [Andreessen Horowitz (a16z)](https://a16z.com/) - Venture capital firm investing in technology startups. Browse its portfolio, investment themes and resources for founders.
 - [Antler](https://www.antler.co/) - A global venture studio: assembles teams and builds startups from scratch
 - [AWS Activate](https://aws.amazon.com/startups/credits/) - AWS startup program offering credits, technical support, and partner resources for eligible startups.
+- [Benchmark](https://benchmark.com/) - Early-stage venture capital firm investing in technology startups.
 - [Crunchbase](https://crunchbase.com/) - private company data and funding insights; for investors and founders; free and paid; AI-powered predictions
 - [Joinef](https://www.joinef.com/) - European talent investor that funds individuals before they have a company, then helps them find a co-founder and reach Silicon Valley.
 - [Kumbara](https://kumbara-demo.armanckeser.com/) - Self-hosted household budgeting app: file transactions by merchant in one tap, sync US/Canadian banks and track investments; Docker deploy.
@@ -443,7 +445,10 @@
 - [Ray (rayfinance.app)](https://rayfinance.app/) - Local AI finance advisor that connects your real bank data and turns spending, goals and account context into concrete next-step guidance.
 - [Securo](https://www.usesecuro.com/en) - Open-source, privacy-first personal finance and expense manager you self-host, with bank sync across Europe, the US and Brazil. AGPL licensed.
 - [Seed Camp](https://seedcamp.com/) - London-based pre-seed fund and accelerator that backs European founders from day one with capital, mentorship and network.
+- [Sequoia Capital](https://sequoiacap.com/) - Venture capital firm backing technology founders. Explore portfolio companies, founder stories and guides to building startups.
 - [SMERGERS](https://www.smergers.com/) - online platform that connects owners of small and medium-sized businesses with investors, buyers and M&A advisors around the world
+- [Thrive Capital](https://www.thrivecap.com/) - Investment firm focused on building and investing in technology companies.
+- [Tiger Global Management](https://www.tigerglobal.com/) - Investment firm focused on public and private companies in technology and related sectors.
 - [Wellfound](https://wellfound.com/) - startup jobs and AI recruiting platform; post jobs and hire talent; for startups and job seekers; free and paid
 - [YCombinator](https://www.ycombinator.com/) - Legendary accelerator: Airbnb, Dropbox, Stripe came out of here
 ↑ [back to top](#)

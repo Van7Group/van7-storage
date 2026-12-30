@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) ← | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 153**
+**Items in this section: 154**
 
 ## Contents
 - [Hardware Monitoring](#hardware-monitoring) (22)
 - [Remote Access](#remote-access) (27)
 - [Traffic & Firewall](#traffic--firewall) (86)
 - [Wi-Fi](#wi-fi) (16)
-- [Other](#other) (2)
+- [Other](#other) (3)
 
 ## Hardware Monitoring
 - [airstats](https://airstats.app/) - Menu-bar system monitor for macOS tracking 16 metrics at near-zero idle CPU; MIT, Apple silicon, no account or paid tier.
@@ -179,4 +179,5 @@
 ## Other
 - [AT Protocol](https://atproto.com/) - Open social network protocol (the basis of Bluesky): federated identity, feeds on the subscriber's algorithms, PDS hosting. SDK, docs.
 - [LiveKit](https://livekit.com/) - Scalable distributed WebRTC SFU for voice, video and AI agents, self-hostable on Docker or Kubernetes; Apache-2.0 licensed.
+- [SoftBank](https://www.softbank.jp/en/) - Japanese mobile operator offering smartphones, mobile plans, broadband and support for customers in Japan.
 ↑ [back to top](#)

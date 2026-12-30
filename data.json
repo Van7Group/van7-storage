@@ -46838,6 +46838,106 @@
     "open-source"
    ],
    "free": "oss"
+  },
+  {
+   "name": "SoftBank",
+   "url": "https://www.softbank.jp/en/",
+   "desc": "Japanese mobile operator offering smartphones, mobile plans, broadband and support for customers in Japan.",
+   "cat": "net",
+   "tags": [
+    "japan",
+    "mobile",
+    "telecom",
+    "broadband"
+   ],
+   "id": "it_b72be597b4e75cc4d9d5"
+  },
+  {
+   "name": "Andreessen Horowitz (a16z)",
+   "url": "https://a16z.com/",
+   "desc": "Venture capital firm investing in technology startups. Browse its portfolio, investment themes and resources for founders.",
+   "cat": "biz_fund",
+   "tags": [
+    "a16z",
+    "startups",
+    "venture-capital",
+    "founders"
+   ],
+   "id": "it_9d47c61e702c0d6b9e8e"
+  },
+  {
+   "name": "Thrive Capital",
+   "url": "https://www.thrivecap.com/",
+   "desc": "Investment firm focused on building and investing in technology companies.",
+   "cat": "biz_fund",
+   "tags": [
+    "startups",
+    "venture-capital",
+    "technology"
+   ],
+   "id": "it_3b69befbe4fbb0f80872"
+  },
+  {
+   "name": "Sequoia Capital",
+   "url": "https://sequoiacap.com/",
+   "desc": "Venture capital firm backing technology founders. Explore portfolio companies, founder stories and guides to building startups.",
+   "cat": "biz_fund",
+   "tags": [
+    "startups",
+    "venture-capital",
+    "founders"
+   ],
+   "id": "it_372bb668d080166f23d4"
+  },
+  {
+   "name": "Benchmark",
+   "url": "https://benchmark.com/",
+   "desc": "Early-stage venture capital firm investing in technology startups.",
+   "cat": "biz_fund",
+   "tags": [
+    "startups",
+    "venture-capital",
+    "early-stage"
+   ],
+   "id": "it_bb1b9b9ba6a4fbafc26f"
+  },
+  {
+   "name": "Tiger Global Management",
+   "url": "https://www.tigerglobal.com/",
+   "desc": "Investment firm focused on public and private companies in technology and related sectors.",
+   "cat": "biz_fund",
+   "tags": [
+    "investments",
+    "technology",
+    "growth"
+   ],
+   "id": "it_639e28e396c8bf3d75e5"
+  },
+  {
+   "name": "Splunk",
+   "url": "https://www.splunk.com/",
+   "desc": "Platform for searching logs, monitoring applications and infrastructure, and investigating security incidents.",
+   "cat": "hack_def",
+   "tags": [
+    "siem",
+    "monitoring",
+    "logs",
+    "observability"
+   ],
+   "id": "it_9d84591d41f0e175e6f7"
+  },
+  {
+   "name": "OpenAI Apps SDK Examples",
+   "url": "https://github.com/openai/openai-apps-sdk-examples",
+   "desc": "Example ChatGPT apps built with the OpenAI Apps SDK, including MCP servers and interactive interface components.",
+   "cat": "dev_tools",
+   "tags": [
+    "openai",
+    "apps-sdk",
+    "examples",
+    "mcp"
+   ],
+   "id": "it_261ae2429f4b5c9f90b5"
   }
  ]
 }

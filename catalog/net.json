@@ -4,6 +4,7 @@
 "items": [
 {"id":"it_1790793363862","name":"AT Protocol","url":"https://atproto.com/","desc":"Open social network protocol (the basis of Bluesky): federated identity, feeds on the subscriber's algorithms, PDS hosting. SDK, docs.","cat":"net","checked":"2026-12-14"},
 {"id":"it_179737736107330063","name":"LiveKit","url":"https://livekit.com/","desc":"Scalable distributed WebRTC SFU for voice, video and AI agents, self-hostable on Docker or Kubernetes; Apache-2.0 licensed.","cat":"net"},
+{"id":"it_b72be597b4e75cc4d9d5","name":"SoftBank","url":"https://www.softbank.jp/en/","desc":"Japanese mobile operator offering smartphones, mobile plans, broadband and support for customers in Japan.","cat":"net","tags":["japan","mobile","telecom","broadband"]},
 {"id":"it_1793399821391003","name":"Aircrack-ng","url":"https://www.aircrack-ng.org/","desc":"Suite to assess Wi-Fi security: capture, inject, crack WEP/WPA keys; free, GPL; for authorized auditing only.","cat":"net_wifi","free":"oss"},
 {"id":"it_1795191432753042","name":"Airgeddon","url":"https://github.com/v1s1t0r1sh3r3/airgeddon","desc":"Multi-use bash script for auditing wireless networks: handshake capture, evil twin, WPS attacks and PMKID, all from one menu.","cat":"net_wifi","checked":"2026-12-14"},
 {"id":511,"name":"AtEar","url":"https://github.com/NORMA-Inc/AtEar","desc":"A Wi-Fi auditing framework: cracking wireless networks, vulnerability analysis and pentesting. JavaScript, tuned for wireless security.","cat":"net_wifi","checked":"2026-12-14"},
