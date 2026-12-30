@@ -3,7 +3,7 @@
 [Search the live catalog](https://van7-moldova.com/labs/catalog/) · [Import and metadata guide](docs/catalog.md)
 
 <!-- generated:summary -->
-Public catalog of **5,702 tools** across **122 categories** for AI agents and automation.
+Public catalog of **5,735 tools** across **122 categories** for AI agents and automation.
 <!-- end:summary -->
 
 Catalog data: CC0-1.0.
@@ -36,7 +36,7 @@ Raw URLs to fetch:
 <!-- generated:sections -->
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1372 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1405 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 322 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 562 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 163 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
@@ -78,21 +78,21 @@ An untagged entry has no recorded pricing information.
 ## Recently added
 
 <!-- generated:recent -->
-- [OpenAI Apps SDK Examples](https://github.com/openai/openai-apps-sdk-examples) - Example ChatGPT apps built with the OpenAI Apps SDK, including MCP servers and interactive interface components.
-- [Splunk](https://www.splunk.com/) - Platform for searching logs, monitoring applications and infrastructure, and investigating security incidents.
-- [Tiger Global Management](https://www.tigerglobal.com/) - Investment firm focused on public and private companies in technology and related sectors.
-- [Benchmark](https://benchmark.com/) - Early-stage venture capital firm investing in technology startups.
-- [Sequoia Capital](https://sequoiacap.com/) - Venture capital firm backing technology founders. Explore portfolio companies, founder stories and guides to building startups.
-- [Thrive Capital](https://www.thrivecap.com/) - Investment firm focused on building and investing in technology companies.
-- [Andreessen Horowitz (a16z)](https://a16z.com/) - Venture capital firm investing in technology startups. Browse its portfolio, investment themes and resources for founders.
-- [SoftBank](https://www.softbank.jp/en/) - Japanese mobile operator offering smartphones, mobile plans, broadband and support for customers in Japan.
-- [Void](https://voideditor.com/) - Open-source AI IDE: bring swarms of agents and shared memory to your coding team in a fork of VS Code.
-- [Treg Free](https://freeapi.now/) - API gateway for AI agents offering a daily free quota for search, email and data enrichment services.
-- [HyperFrames (OpenAI plugin)](https://github.com/openai/plugins/tree/main/plugins/hyperframes) - OpenAI Codex plugin for HyperFrames: author and render videos from HTML, CSS and GSAP with skills for captions, audio visuals and blocks.
-- [Speech (OpenAI skill)](https://github.com/openai/skills/tree/main/skills/.curated/speech) - OpenAI curated Codex skill for text-to-speech: narration, voiceovers and batch speech clips via the OpenAI Audio API and a bundled CLI.
-- [OpenAI Plugins](https://github.com/openai/plugins) - Official OpenAI plugin catalog for Codex and ChatGPT: integrations for Figma, Remotion, Slack, Stripe, Canva and other tools.
-- [Sora Sample App](https://github.com/openai/openai-sora-sample-app) - OpenAI sample app to get started with the Video API and Sora: generate and remix AI videos from prompts and images.
-- [Shap-E](https://github.com/openai/shap-e) - OpenAI research model that generates 3D objects conditioned on text or images; MIT-licensed code for text-to-3D.
+- [Ares (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#ares) - Glossary entry for Ares in the AICloudReport infographic, position 46 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
+- [VulnBot (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#vulnbot) - Glossary entry for VulnBot in the AICloudReport infographic, position 45 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
+- [AutoPT (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#autopt) - Glossary entry for AutoPT in the AICloudReport infographic, position 44 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
+- [hackingBuddyGPT (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#hackingbuddygpt) - Glossary entry for hackingBuddyGPT in the AICloudReport infographic, position 43 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
+- [HackSynth (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#hacksynth) - Glossary entry for HackSynth in the AICloudReport infographic, position 42 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
+- [Incalmo (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#incalmo) - Glossary entry for Incalmo in the AICloudReport infographic, position 41 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
+- [Mergen MCP (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#mergen-mcp) - Glossary entry for Mergen MCP in the AICloudReport infographic, position 39 of 46. Topic: Security tool integration (MCP). Russian notes on terminology and source context.
+- [CAI (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cai) - Glossary entry for CAI in the AICloudReport infographic, position 38 of 46. Topic: Broader agent frameworks. Russian notes on terminology and source context.
+- [cyber-harness (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cyber-harness) - Glossary entry for cyber-harness in the AICloudReport infographic, position 36 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
+- [CYBERMES (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cybermes) - Glossary entry for CYBERMES in the AICloudReport infographic, position 34 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
+- [Nebula (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#nebula) - Glossary entry for Nebula in the AICloudReport infographic, position 32 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
+- [RAPTOR (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#raptor) - Glossary entry for RAPTOR in the AICloudReport infographic, position 31 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
+- [FORANG (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#forang) - Glossary entry for FORANG in the AICloudReport infographic, position 30 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
+- [Pojun (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pojun) - Glossary entry for Pojun in the AICloudReport infographic, position 29 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
+- [virga (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#virga) - Glossary entry for virga in the AICloudReport infographic, position 28 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
 <!-- end:recent -->
 
 ## How to read an entry

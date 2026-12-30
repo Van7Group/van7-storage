@@ -46938,6 +46938,402 @@
     "mcp"
    ],
    "id": "it_261ae2429f4b5c9f90b5"
+  },
+  {
+   "name": "ycode (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#ycode",
+   "cat": "ai_security",
+   "desc": "Glossary entry for ycode in the AICloudReport infographic, position 3 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_be9b71a4c905a8f2ee68"
+  },
+  {
+   "name": "RedAmon (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#redamon",
+   "cat": "ai_security",
+   "desc": "Glossary entry for RedAmon in the AICloudReport infographic, position 5 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_8f0cd0d2d2c2171573a4"
+  },
+  {
+   "name": "Xalgorix (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#xalgorix",
+   "cat": "ai_security",
+   "desc": "Glossary entry for Xalgorix in the AICloudReport infographic, position 6 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_239a496e93009717ba9b"
+  },
+  {
+   "name": "Pentest-Swarm-AI (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentest-swarm-ai",
+   "cat": "ai_security",
+   "desc": "Glossary entry for Pentest-Swarm-AI in the AICloudReport infographic, position 7 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_99a767c11330c9bce42b"
+  },
+  {
+   "name": "LuaN1aoAgent (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#luan1aoagent",
+   "cat": "ai_security",
+   "desc": "Glossary entry for LuaN1aoAgent in the AICloudReport infographic, position 8 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_eb37e74eeba0bcfab4e4"
+  },
+  {
+   "name": "REDCELL (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#redcell",
+   "cat": "ai_security",
+   "desc": "Glossary entry for REDCELL in the AICloudReport infographic, position 10 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_5a6fa6b34abf69f901d7"
+  },
+  {
+   "name": "cain-agent (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cain-agent",
+   "cat": "ai_security",
+   "desc": "Glossary entry for cain-agent in the AICloudReport infographic, position 12 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_0e7b11840c1ad21cbc9c"
+  },
+  {
+   "name": "DARKMOON (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#darkmoon",
+   "cat": "ai_security",
+   "desc": "Glossary entry for DARKMOON in the AICloudReport infographic, position 13 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_ba5fe612cfbb59ab9059"
+  },
+  {
+   "name": "sapper-v2 (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#sapper-v2",
+   "cat": "ai_security",
+   "desc": "Glossary entry for sapper-v2 in the AICloudReport infographic, position 15 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_ed05a1b51fb404ef0d8e"
+  },
+  {
+   "name": "CAIRN (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cairn",
+   "cat": "ai_security",
+   "desc": "Glossary entry for CAIRN in the AICloudReport infographic, position 16 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_ccd9b924ea45d08e12c6"
+  },
+  {
+   "name": "PentestGPT (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentestgpt",
+   "cat": "ai_security",
+   "desc": "Glossary entry for PentestGPT in the AICloudReport infographic, position 17 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_f236d26c2f83c3d65798"
+  },
+  {
+   "name": "AutoRedTeam (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#autoredteam",
+   "cat": "ai_security",
+   "desc": "Glossary entry for AutoRedTeam in the AICloudReport infographic, position 18 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_3acae8bfaa85ad51b376"
+  },
+  {
+   "name": "pentest-ai (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentest-ai",
+   "cat": "ai_security",
+   "desc": "Glossary entry for pentest-ai in the AICloudReport infographic, position 20 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_cf9150ea96962ac9ab6a"
+  },
+  {
+   "name": "Apex (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#apex",
+   "cat": "ai_security",
+   "desc": "Glossary entry for Apex in the AICloudReport infographic, position 22 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_7071fe074e5b6d1cbad4"
+  },
+  {
+   "name": "PentesterFlow (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentesterflow",
+   "cat": "ai_security",
+   "desc": "Glossary entry for PentesterFlow in the AICloudReport infographic, position 24 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_0428afb65d194c09e904"
+  },
+  {
+   "name": "deadend-cli (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#deadend-cli",
+   "cat": "ai_security",
+   "desc": "Glossary entry for deadend-cli in the AICloudReport infographic, position 25 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_f92a27565fb393c5baab"
+  },
+  {
+   "name": "Sage (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#sage",
+   "cat": "ai_security",
+   "desc": "Glossary entry for Sage in the AICloudReport infographic, position 26 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_4cf29513fe713c49782e"
+  },
+  {
+   "name": "echidna (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#echidna",
+   "cat": "ai_security",
+   "desc": "Glossary entry for echidna in the AICloudReport infographic, position 27 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_5e870303897e98fba866"
+  },
+  {
+   "name": "virga (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#virga",
+   "cat": "ai_security",
+   "desc": "Glossary entry for virga in the AICloudReport infographic, position 28 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_7e1386714dce1914a35a"
+  },
+  {
+   "name": "Pojun (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pojun",
+   "cat": "ai_security",
+   "desc": "Glossary entry for Pojun in the AICloudReport infographic, position 29 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_9af0c4d2ec726bb3eca7"
+  },
+  {
+   "name": "FORANG (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#forang",
+   "cat": "ai_security",
+   "desc": "Glossary entry for FORANG in the AICloudReport infographic, position 30 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_19bb7054896e88bad22f"
+  },
+  {
+   "name": "RAPTOR (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#raptor",
+   "cat": "ai_security",
+   "desc": "Glossary entry for RAPTOR in the AICloudReport infographic, position 31 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_23a01910f4eeb3702d32"
+  },
+  {
+   "name": "Nebula (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#nebula",
+   "cat": "ai_security",
+   "desc": "Glossary entry for Nebula in the AICloudReport infographic, position 32 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_df9b5a39c8d08aa04720"
+  },
+  {
+   "name": "CYBERMES (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cybermes",
+   "cat": "ai_security",
+   "desc": "Glossary entry for CYBERMES in the AICloudReport infographic, position 34 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_563c94e25ad30b1054a8"
+  },
+  {
+   "name": "cyber-harness (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cyber-harness",
+   "cat": "ai_security",
+   "desc": "Glossary entry for cyber-harness in the AICloudReport infographic, position 36 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_9423d06100f4cfc4a1e8"
+  },
+  {
+   "name": "CAI (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cai",
+   "cat": "ai_security",
+   "desc": "Glossary entry for CAI in the AICloudReport infographic, position 38 of 46. Topic: Broader agent frameworks. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_424fab90c890b6dc3c1b"
+  },
+  {
+   "name": "Mergen MCP (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#mergen-mcp",
+   "cat": "ai_security",
+   "desc": "Glossary entry for Mergen MCP in the AICloudReport infographic, position 39 of 46. Topic: Security tool integration (MCP). Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_b95a17d94f0b74c2a3ab"
+  },
+  {
+   "name": "Incalmo (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#incalmo",
+   "cat": "ai_security",
+   "desc": "Glossary entry for Incalmo in the AICloudReport infographic, position 41 of 46. Topic: Research prototypes. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_ecdd5e9d64aa0a53367c"
+  },
+  {
+   "name": "HackSynth (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#hacksynth",
+   "cat": "ai_security",
+   "desc": "Glossary entry for HackSynth in the AICloudReport infographic, position 42 of 46. Topic: Research prototypes. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_4ba9fdfc82feb36229cf"
+  },
+  {
+   "name": "hackingBuddyGPT (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#hackingbuddygpt",
+   "cat": "ai_security",
+   "desc": "Glossary entry for hackingBuddyGPT in the AICloudReport infographic, position 43 of 46. Topic: Research prototypes. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_78304990204db66c9411"
+  },
+  {
+   "name": "AutoPT (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#autopt",
+   "cat": "ai_security",
+   "desc": "Glossary entry for AutoPT in the AICloudReport infographic, position 44 of 46. Topic: Research prototypes. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_bff5b2f79c65bf07c8ff"
+  },
+  {
+   "name": "VulnBot (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#vulnbot",
+   "cat": "ai_security",
+   "desc": "Glossary entry for VulnBot in the AICloudReport infographic, position 45 of 46. Topic: Research prototypes. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_01740500f83c9bfe7423"
+  },
+  {
+   "name": "Ares (AICloudReport reference)",
+   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#ares",
+   "cat": "ai_security",
+   "desc": "Glossary entry for Ares in the AICloudReport infographic, position 46 of 46. Topic: Research prototypes. Russian notes on terminology and source context.",
+   "tags": [
+    "reference",
+    "glossary",
+    "aicloudreport"
+   ],
+   "id": "it_7821bce3e1d7f9ad091f"
   }
  ]
 }

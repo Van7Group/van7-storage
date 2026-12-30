@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) ← | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 1372**
+**Items in this section: 1405**
 
 ## Contents
 - [Agent Memory](#agent-memory) (78)
 - [AI Agents](#ai-agents) (411)
 - [AI Images](#ai-images) (51)
 - [AI Search](#ai-search) (35)
-- [AI Security](#ai-security) (31)
+- [AI Security](#ai-security) (64)
 - [AI Video](#ai-video) (62)
 - [API & MCP](#api--mcp) (204)
 - [Avatars & Deepfakes](#avatars--deepfakes) (12)
@@ -616,32 +616,65 @@
 - [AI-Infra-Guard](https://github.com/tencent/AI-Infra-Guard) - Full-stack AI red teaming platform scanning AI ecosystems and evaluating LLM jailbreaks.
 - [AiSOC](https://beenuar.github.io/AiSOC/) - Self-hostable AI SOC for threat detection and response; every agent decision lands in an auditable Investigation Ledger. MIT.
 - [Anthropic-Cybersecurity-Skills](https://www.mahipal.engineer/Anthropic-Cybersecurity-Skills/) - Library of 817 cybersecurity skills for AI agents, mapped to MITRE ATT&CK workflows; Apache-2.0 for security teams.
+- [Apex (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#apex) - Glossary entry for Apex in the AICloudReport infographic, position 22 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.
+- [Ares (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#ares) - Glossary entry for Ares in the AICloudReport infographic, position 46 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
+- [AutoPT (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#autopt) - Glossary entry for AutoPT in the AICloudReport infographic, position 44 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
+- [AutoRedTeam (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#autoredteam) - Glossary entry for AutoRedTeam in the AICloudReport infographic, position 18 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
 - [AWS Bedrock Guardrails](https://aws.amazon.com/bedrock/guardrails/) - Configurable guardrails for generative AI on AWS: harmful content filters, denied topics, word filters, PII redaction and contextual grounding checks.
 - [Azure AI Content Safety](https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety) - Azure service detecting offensive, violent or inappropriate text and images, with prompt shield for jailbreak attempts and groundedness detection.
+- [CAI (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cai) - Glossary entry for CAI in the AICloudReport infographic, position 38 of 46. Topic: Broader agent frameworks. Russian notes on terminology and source context.
+- [cain-agent (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cain-agent) - Glossary entry for cain-agent in the AICloudReport infographic, position 12 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
+- [CAIRN (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cairn) - Glossary entry for CAIRN in the AICloudReport infographic, position 16 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
 - [Codex Security](https://learn.chatgpt.com/docs/security) - OpenAI Codex Security docs: scan code, investigate findings and review AI-generated fixes via CLI, SDK or GitHub Actions.
 - [Cybedefend](https://www.cybedefend.com/en) - One-command security scanning inside your coding agent: all scanners at once, every finding returned as a proven test.
+- [cyber-harness (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cyber-harness) - Glossary entry for cyber-harness in the AICloudReport infographic, position 36 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
+- [CYBERMES (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cybermes) - Glossary entry for CYBERMES in the AICloudReport infographic, position 34 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
+- [DARKMOON (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#darkmoon) - Glossary entry for DARKMOON in the AICloudReport infographic, position 13 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
+- [deadend-cli (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#deadend-cli) - Glossary entry for deadend-cli in the AICloudReport infographic, position 25 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.
 - [Doberman-Core](https://pypi.org/project/doberman-core/) - Runtime guardrail for AI coding agents: adaptive authorization blocks risky tool calls before they run; Apache-2.0, pip package, local-first.
+- [echidna (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#echidna) - Glossary entry for echidna in the AICloudReport infographic, position 27 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
 - [Fairlearn](https://github.com/fairlearn/fairlearn) - Microsoft toolkit for assessing and improving fairness in ML models: disparity metrics, mitigation algorithms and interactive fairness dashboards.
+- [FORANG (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#forang) - Glossary entry for FORANG in the AICloudReport infographic, position 30 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
 - [Garak](https://github.com/NVIDIA/garak) - NVIDIA's LLM vulnerability scanner: probes models for jailbreaks, prompt injection, hallucination and data leakage with hundreds of detectors.
 - [Giskard](https://github.com/Giskard-AI/giskard-oss) - LLM eval, red-teaming and test generation for agents: dynamic multi-turn tests, vulnerability scanner (giskard-scan), RAG evaluation, async-first modular design; Python 3.12+; Apache-2.0.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Validate and control LLM output: define schemas and validators, enforce structured responses, retry or fix bad generations; open-source Python framework.
+- [hackingBuddyGPT (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#hackingbuddygpt) - Glossary entry for hackingBuddyGPT in the AICloudReport infographic, position 43 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
+- [HackSynth (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#hacksynth) - Glossary entry for HackSynth in the AICloudReport infographic, position 42 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
 - [HIVE Moderation](https://hivemoderation.com) - AI content moderation and deepfake detection; API and dashboard.
 - [Holistic AI](https://www.holisticai.com/) - AI governance platform: automated bias audits, risk assessments and compliance documentation for AI systems and EU AI Act readiness.
 - [iFixAi](https://www.ifixai.ai/) - Independent Python audit tool that watches AI agents for unauthorized actions, hidden data and policy violations.
+- [Incalmo (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#incalmo) - Glossary entry for Incalmo in the AICloudReport infographic, position 41 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
 - [IronClaw](https://www.ironclaw.com/) - Runtime for secure tool-using AI agents with encrypted execution, vault-backed secrets and NEAR AI Cloud deployment.
 - [Lakera Guard](https://www.lakera.ai/) - AI-native security platform that screens prompts and model traffic in real time for prompt injection, jailbreaks, data leakage and harmful content.
 - [Llama Guard](https://github.com/meta-llama/PurpleLlama) - Meta's Llama Guard and PurpleLlama tools: input and output safeguarding models that classify prompts and responses as safe or unsafe.
 - [LLM Attacks](https://github.com/llm-attacks/llm-attacks) - Reference implementation of universal and transferable adversarial attacks on aligned language models (GCG), recreating published jailbreak research.
 - [LLM Guard](https://github.com/protectai/llm-guard) - Protect AI's security toolkit for LLM interactions: sanitizes input, detects prompt injection, blocks sensitive data leaks and scans output; modular Python scanners.
+- [LuaN1aoAgent (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#luan1aoagent) - Glossary entry for LuaN1aoAgent in the AICloudReport infographic, position 8 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
+- [Mergen MCP (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#mergen-mcp) - Glossary entry for Mergen MCP in the AICloudReport infographic, position 39 of 46. Topic: Security tool integration (MCP). Russian notes on terminology and source context.
 - [Microsoft Presidio](https://github.com/microsoft/presidio) - Open-source data privacy framework for detecting, redacting, masking and anonymizing PII in text, images and structured data; Python.
+- [Nebula (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#nebula) - Glossary entry for Nebula in the AICloudReport infographic, position 32 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - Open-source library from NVIDIA for programmable safety rails on LLM apps: control dialogue flow, block unsafe topics and validate model output.
 - [opencode-vibeguard](https://www.npmjs.com/package/opencode-vibeguard) - OpenCode plugin that auto-redacts secrets/PII before they reach the AI; free, no key; community.
+- [pentest-ai (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentest-ai) - Glossary entry for pentest-ai in the AICloudReport infographic, position 20 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.
+- [Pentest-Swarm-AI (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentest-swarm-ai) - Glossary entry for Pentest-Swarm-AI in the AICloudReport infographic, position 7 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
+- [PentesterFlow (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentesterflow) - Glossary entry for PentesterFlow in the AICloudReport infographic, position 24 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.
+- [PentestGPT (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentestgpt) - Glossary entry for PentestGPT in the AICloudReport infographic, position 17 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
+- [Pojun (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pojun) - Glossary entry for Pojun in the AICloudReport infographic, position 29 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
 - [Privacy Scan](https://github.com/oye-collective/actvt-privacy-scan) - On-device scanner that searches Claude Code, Codex and Pi agent session transcripts for leaked API keys, emails and other personal data. Nothing leaves the machine.
 - [Prompt Security](https://prompt.security/) - AI runtime security, now part of SentinelOne: protects LLM apps and AI copilots from prompt injection, data leaks and shadow AI use.
 - [PromptBench](https://github.com/microsoftarchive/promptbench) - Microsoft's unified evaluation framework for LLMs: benchmarks models against prompting methods, adversarial attacks and prompt injection across datasets.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - LLM eval and red-teaming CLI/library: test prompts, models and agents before release, vulnerability scanning, CI integration, web viewer; npm/pip/brew; TypeScript; MIT (now part of OpenAI).
+- [RAPTOR (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#raptor) - Glossary entry for RAPTOR in the AICloudReport infographic, position 31 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
+- [RedAmon (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#redamon) - Glossary entry for RedAmon in the AICloudReport infographic, position 5 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
+- [REDCELL (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#redcell) - Glossary entry for REDCELL in the AICloudReport infographic, position 10 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
+- [Sage (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#sage) - Glossary entry for Sage in the AICloudReport infographic, position 26 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
 - [Sandchest](https://www.sandchest.com/) - AI security reviewer that embeds an unrestricted-model hacker agent in your team to find real, exploitable vulnerabilities in code before attackers do.
+- [sapper-v2 (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#sapper-v2) - Glossary entry for sapper-v2 in the AICloudReport infographic, position 15 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
 - [ship-safe](https://shipsafe.sh/) - AI agent security scanner that runs 29 parallel agents over codebases to find LLM vulnerabilities, MCP misconfigurations, secrets and dependency CVEs.
+- [virga (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#virga) - Glossary entry for virga in the AICloudReport infographic, position 28 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
+- [VulnBot (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#vulnbot) - Glossary entry for VulnBot in the AICloudReport infographic, position 45 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
+- [Xalgorix (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#xalgorix) - Glossary entry for Xalgorix in the AICloudReport infographic, position 6 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
+- [ycode (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#ycode) - Glossary entry for ycode in the AICloudReport infographic, position 3 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
 ↑ [back to top](#)
 
 ## AI Video
