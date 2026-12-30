@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) ← | [Windows](win.md)
 
-**Items in this section: 162**
+**Items in this section: 161**
 
 ## Contents
 - [By Email](#by-email) (11)
@@ -18,7 +18,7 @@
 - [Instagram](#instagram) (3)
 - [Leaks](#leaks) (11)
 - [Telegram](#telegram) (4)
-- [Website Analysis](#website-analysis) (39)
+- [Website Analysis](#website-analysis) (38)
 - [Other](#other) (5)
 
 ## By Email
@@ -207,8 +207,7 @@
 - [Vulners Scanner](https://vulners.com) - Vulnerability database search with exploits, CVEs and advisories, plus a browser extension for passive scanning.
 - [Wayback Machine](https://web.archive.org) - Extension and archive that opens the historical snapshot of any page, revealing deleted content and old versions.
 - [Web Archives](https://github.com/dessant/web-archives) - Browser extension (Chrome/Edge/Firefox/Safari) that finds archived and cached versions of the current page across 20+ archive services; free.
-- [Web Check](https://github.com/lissy93/web-check) - Full website analysis in one click: technologies, risks, infrastructure
-- [WebCheck-OSINT](https://web-check.xyz/) - All-in-one OSINT and security tool for analyzing any website: DNS, SSL, TLS, ports, tech stack, HTTP headers and CVE checks in one report.
+- [Web Check](https://github.com/lissy93/web-check) - All-in-one OSINT and website analysis: DNS, SSL, TLS, ports, tech stack, HTTP headers, CVE checks and risk report; MIT.
 - [WHOIS](https://who.is) - Domain lookup service showing registration data, RDAP records, DNS, hosting and ownership history for any domain.
 - [Whoxy](https://www.whoxy.com/) - WHOIS service: domain, historical and reverse WHOIS with cheap API and free web lookups.
 - [ZoomEye](https://www.zoomeye.org/) - Shodan-like search engine for internet-facing hosts, services and devices by IP, port and fingerprint; free with account, paid API.

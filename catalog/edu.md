@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) ← | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 318**
+**Items in this section: 317**
 
 ## Contents
 - [Collections](#collections) (17)
-- [Courses](#courses) (167)
+- [Courses](#courses) (166)
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (19)
 - [Libraries](#libraries) (53)
@@ -161,7 +161,6 @@
 - [Practical Deep Learning for Coders](https://course.fast.ai/) - A free course designed for people with some coding experience, who want to learn how to apply deep learning and machine learning to practical problems.
 - [Private Grammar & Spell Checker - Harper](https://writewithharper.com) - Chrome extension: private grammar and spell checker for English that runs on your device - no text sent to servers, unlike cloud writing assistants.
 - [Project Euler](https://projecteuler.net/) - Project Euler: hundreds of maths and programming puzzles that get seriously hard, solved by writing code in any language; for math fans and big brains.
-- [Prompting Guide](https://www.promptingguide.ai/) - Prompting Guide: comprehensive free guide to prompt engineering techniques, from basics to advanced methods, each with worked examples.
 - [Quantum Flytrap](https://quantumflytrap.com/) - Virtual Lab is a free, browser-based optical table for learning and teaching quantum physics.
 - [QuillBot](https://quillbot.com/) - AI paraphrasing, grammar checking, summarizing, citation and translation tools for writing.
 - [Quirk](https://algassert.com/quirk) - Quirk is an open-source drag-and-drop quantum circuit simulator for exploring and understanding small quantum circuits.

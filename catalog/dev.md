@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) ← | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 434**
+**Items in this section: 438**
 
 ## Contents
-- [API Catalogs](#api-catalogs) (24)
+- [API Catalogs](#api-catalogs) (25)
 - [Data Recovery](#data-recovery) (21)
 - [Developer Tools](#developer-tools) (242)
-- [Editors](#editors) (89)
+- [Editors](#editors) (92)
 - [Package Managers](#package-managers) (12)
 - [Terminals](#terminals) (15)
 - [Visualization](#visualization) (21)
@@ -22,6 +22,7 @@
 - [Fiddler](https://www.telerik.com/fiddler) - Telerik HTTP debugging proxy: capture, inspect and replay traffic; free classic edition plus paid Pro.
 - [Frankfurter](https://frankfurter.dev/) - Free exchange-rate API covering 219 currencies from 111 central banks, with daily history back to 1948 and no API key.
 - [GrowthBook](https://www.growthbook.io/) - Open-core platform for feature flags and warehouse-native A/B experiments tied to product impact metrics.
+- [hurl](https://github.com/Orange-OpenSource/hurl) - Command-line tool to run and test HTTP requests defined in a plain text format, with chaining, captures, and assertions on JSONPath/XPath, headers, and status codes.
 - [Insomnia](https://insomnia.rest/) - Desktop REST and GraphQL API client by Kong with environments and code generation; free tier plus paid.
 - [jsreport](https://jsreport.net/) - JavaScript reporting service generating PDF, Excel and DOCX from templates, with designer, REST API and scheduling.
 - [Kuzzle](https://kuzzle.io/kuzzle-backend/) - Self-hosted open-source backend platform with real-time API, database abstraction, authentication and permissions; a Firebase alternative.
@@ -322,6 +323,7 @@
 - [Atom](https://github.com/atom/atom) - GitHub's hackable text editor; development archived in 2022, repository kept for reference; free, MIT.
 - [bb](https://getbb.app/) - Local-first agentic IDE orchestrating multiple coding agents in parallel, each in its own git worktree; MIT.
 - [Bitbucket](https://bitbucket.org/product/) - Atlassian Git hosting with Pipelines CI/CD and Jira integration; free tier for small teams plus paid plans.
+- [blood](https://github.com/anomalyco/blood) - Blood is a general-purpose programming language compiling to native code and WebAssembly, with compile-time ownership checking, incremental checks, property-based testing, and structured concurrency.
 - [Bolt.diy Open Source AI App Builder](https://stackblitz-labs.github.io/bolt.diy/) - Open-source AI app builder that generates and edits full-stack web apps with your own model keys; separate from hosted Bolt.
 - [Caret](https://caretai.cloud) - Visual editor that edits React UI on a live canvas backed by your repo and writes changes to source files.
 - [ClickUp](https://clickup.com/) - All-in-one productivity workspace: tasks, docs, goals, chat; free tier plus paid plans.
@@ -339,6 +341,7 @@
 - [Eclipse IDE](https://www.eclipse.org/ide/) - Open-source Java and polyglot IDE platform with plugin ecosystem; free, Eclipse Foundation.
 - [Expo](https://expo.dev/) - Develop, validate, deploy and monitor iOS, Android, and web apps from one codebase. Expo gives your team and its agents the infrastructure to ship apps to production.
 - [Flutter](https://flutter.dev/) - Google UI framework for cross-platform apps (iOS/Android/web/desktop) with a single codebase in Dart, hot reload and a rich set of widgets.
+- [frappe](https://github.com/frappe/frappe) - Low-code full-stack web framework in Python/JavaScript with MariaDB/Postgres, auto REST APIs, admin UI, role permissions, and an MCP server for agents.
 - [GDB](https://www.sourceware.org/gdb/) - GNU debugger for C/C++ and other languages: breakpoints, stepping, inspection; free, GPL.
 - [Gedit](https://gedit-text-editor.org/) - GNOME text editor for Linux: simple GUI editor with syntax highlighting and plugin support for everyday editing.
 - [Git](https://git-scm.com/) - Distributed version control system: branches, remotes, tagging; CLI plus GUI clients; free, GPL.
@@ -400,6 +403,7 @@
 - [Visual Studio Code](https://code.visualstudio.com/) - Microsoft free source-code editor: IntelliSense, debugging, Git integration, extensions marketplace; Windows/macOS/Linux.
 - [Vitest](https://vitest.dev) - Vite-powered JavaScript test runner with Jest-compatible API, coverage and snapshots.
 - [Void](https://voideditor.com/) - Open-source AI IDE: bring swarms of agents and shared memory to your coding team in a fork of VS Code.
+- [zeal](https://github.com/zealdocs/zeal) - Offline documentation browser for developers; downloads and searches docsets (Dash format) locally with instant search, Qt-based desktop app for Linux/Windows.
 - [Zed](https://zed.dev/) - High-performance collaborative code editor written in Rust: multiplayer editing, AI assistance, fast UI; free, GPL/MIT mix.
 - [Zettlr](https://zettlr.com/) - GPL-licensed Markdown workbench for researchers and long-form writers, producing citation-ready notes and papers locally.
 ↑ [back to top](#)

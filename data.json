@@ -1544,11 +1544,17 @@
   },
   {
    "cat": "auto_pc",
-   "desc": "Local coding agent for open models such as Kimi and GLM that executes code and shell commands on your own computer.",
+   "desc": "Free, open-source AI agent for your desktop and terminal; runs open models via OpenRouter, local models or your own provider; Apache-2.0.",
    "id": 73,
-   "name": "Open Interprener",
-   "url": "https://github.com/OpenInterpreter/open-interpreter",
-   "checked": "2026-12-14"
+   "name": "Open Interpreter",
+   "url": "https://github.com/openinterpreter/openinterpreter",
+   "checked": "2026-12-30",
+   "website": "https://www.openinterpreter.com/",
+   "aliases": [
+    "https://github.com/OpenInterpreter/open-interpreter"
+   ],
+   "license": "Apache-2.0",
+   "free": "oss"
   },
   {
    "cat": "auto_pc",
@@ -2181,11 +2187,14 @@
   },
   {
    "cat": "osint_web",
-   "desc": "Full website analysis in one click: technologies, risks, infrastructure",
+   "desc": "All-in-one OSINT and website analysis: DNS, SSL, TLS, ports, tech stack, HTTP headers, CVE checks and risk report; MIT.",
    "id": 155,
    "name": "Web Check",
    "url": "https://github.com/lissy93/web-check",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "website": "https://web-check.xyz/",
+   "license": "MIT",
+   "free": "oss"
   },
   {
    "cat": "osint_fw",
@@ -3596,11 +3605,14 @@
   },
   {
    "cat": "design_ui",
-   "desc": "Animated React components and page templates for landing pages, built on Tailwind CSS and Motion.",
+   "desc": "Animated React components and page templates built on Tailwind CSS and Motion; copy-paste UI library for design engineers; MIT.",
    "id": 338,
    "name": "MagicUI Design",
    "url": "https://magicui.design/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "github": "https://github.com/magicuidesign/magicui",
+   "license": "MIT",
+   "free": "oss"
   },
   {
    "cat": "ai_local",
@@ -6955,12 +6967,13 @@
   },
   {
    "cat": "devices_android",
-   "desc": "SteamOS-style Android: Steam Big Picture with Windows games via ARM64 Proton/DXVK, plus GOG/Epic/Amazon. Android 9+, Adreno 730+ GPU. GPL-3.0, not Valve-affiliated.",
+   "desc": "Runs Valve's ARM64 Linux Steam client on Android with gamescope, proot and an in-app Wayland compositor; GPL-3.0, not affiliated with Valve.",
    "id": "it_1791895568003",
    "name": "DroidDeck",
-   "url": "https://github.com/Droid-Deck/DroidDeck",
+   "url": "https://github.com/The412Banner/DroidDeck",
    "free": "oss",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "website": "https://droid-deck.dev/"
   },
   {
    "cat": "infra_cloud",
@@ -8192,7 +8205,11 @@
    "name": "prompts.chat",
    "url": "https://prompts.chat/",
    "free": "oss",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "github": "https://github.com/f/prompts.chat",
+   "aliases": [
+    "https://github.com/f/awesome-chatgpt-prompts"
+   ]
   },
   {
    "cat": "ai_router",
@@ -8910,7 +8927,9 @@
    "name": "Prompt Engineering Guide",
    "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
    "free": "oss",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "website": "https://www.promptingguide.ai/",
+   "license": "MIT"
   },
   {
    "cat": "ai_lists",
@@ -10999,7 +11018,9 @@
    "name": "OpenMausBot",
    "url": "https://github.com/milind-soni/OpenMausBot",
    "free": "oss",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "website": "https://www.mausbot.com/",
+   "license": "Apache-2.0"
   },
   {
    "cat": "ai_cli",
@@ -12733,12 +12754,14 @@
   },
   {
    "cat": "hack_def",
-   "desc": "Malware scanner for Linux hosts: signature-based detection from threat data, inotify monitoring; free, GPL-like.",
+   "desc": "Malware scanner for Linux hosts: signature-based detection (MD5, HEX, YARA, ClamAV), inotify monitoring and quarantine; GPL-2.0.",
    "id": "it_1793399413115033",
    "name": "Linux Malware Detect",
    "url": "https://www.rfxn.com/projects/linux-malware-detect/",
    "free": "oss",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "github": "https://github.com/rfxn/linux-malware-detect",
+   "license": "GPL-2.0"
   },
   {
    "cat": "hack_def",
@@ -17697,11 +17720,14 @@
   },
   {
    "cat": "infra_cloud",
-   "desc": "GitOps toolkit that keeps Kubernetes clusters in sync with Git and OCI artifacts.",
+   "desc": "GitOps continuous delivery toolkit that keeps Kubernetes clusters in sync with Git and OCI artifacts, with automatic drift correction; Apache-2.0.",
    "id": "it_1794671930221496789",
    "name": "Flux CD",
    "url": "https://fluxcd.io",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "github": "https://github.com/fluxcd/flux2",
+   "license": "Apache-2.0",
+   "free": "oss"
   },
   {
    "cat": "infra_cloud",
@@ -19474,7 +19500,8 @@
    "id": "it_1794698831724161734",
    "name": "BorgBackup",
    "url": "https://www.borgbackup.org",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "github": "https://github.com/borgbackup/borg"
   },
   {
    "cat": "dev_backup",
@@ -21388,15 +21415,6 @@
    "checked": "2026-12-14"
   },
   {
-   "cat": "ai_lists",
-   "desc": "prompts.chat: the largest open-source AI prompt library, works with ChatGPT, Claude, Gemini, Llama and Mistral; role prompts ready to copy; formerly Awesome ChatGPT Prompts.",
-   "id": "it_17948522792775",
-   "name": "Awesome ChatGPT Prompts",
-   "url": "https://github.com/f/awesome-chatgpt-prompts",
-   "free": "oss",
-   "checked": "2026-12-14"
-  },
-  {
    "cat": "edu_courses",
    "desc": "Curated list of 20,000+ hours of free courses with certificates across IT, computer science, design and business; organized by platform and searchable.",
    "id": "it_17948522792776",
@@ -21559,15 +21577,6 @@
    "id": "it_17951225762523",
    "name": "Astryx",
    "url": "https://github.com/meta/astryx",
-   "free": "oss",
-   "checked": "2026-12-14"
-  },
-  {
-   "cat": "design_ui",
-   "desc": "UI library for design engineers: animated components and effects you copy and paste into React and Tailwind apps; free and open source.",
-   "id": "it_17951225762524",
-   "name": "Magic UI",
-   "url": "https://github.com/magicuidesign/magicui",
    "free": "oss",
    "checked": "2026-12-14"
   },
@@ -22697,14 +22706,6 @@
    "id": "it_179518553498440",
    "name": "Helm",
    "url": "https://github.com/helm/helm",
-   "checked": "2026-12-14"
-  },
-  {
-   "cat": "infra_cloud",
-   "desc": "GitOps continuous delivery for Kubernetes: reconciles cluster state from Git and OCI artifacts with automatic drift correction.",
-   "id": "it_179518553498441",
-   "name": "Flux CD (fluxcd)",
-   "url": "https://github.com/fluxcd/flux2",
    "checked": "2026-12-14"
   },
   {
@@ -24433,14 +24434,6 @@
   },
   {
    "cat": "hack_def",
-   "desc": "Linux malware detector that scans files with MD5, hex pattern, YARA and ClamAV engines and quarantines hits.",
-   "id": "it_1795192154209038",
-   "name": "LMD",
-   "url": "https://github.com/rfxn/linux-malware-detect",
-   "checked": "2026-12-14"
-  },
-  {
-   "cat": "hack_def",
    "desc": "Open-source security incident response platform for managing alerts, cases, observables and collaboration between analysts.",
    "id": "it_1795192154209039",
    "name": "TheHive",
@@ -25275,8 +25268,8 @@
    "desc": "Free Windows utility that lists TAPI lines, phones and telephony service providers in real time and traces TAPI messages and active call states.",
    "id": "it_1795770916735007",
    "name": "MiTeC TAPI Monitor",
-   "url": "https://www.mitec.cz/tapimon.html",
-   "checked": "2026-12-14"
+   "url": "https://www.mitec.cz/app_tapimon.html",
+   "checked": "2026-12-30"
   },
   {
    "cat": "win",
@@ -26357,14 +26350,6 @@
    "id": "it_1797099833581000093",
    "name": "Learn Prompting",
    "url": "https://learnprompting.org/",
-   "checked": "2026-12-14"
-  },
-  {
-   "cat": "edu_courses",
-   "desc": "Prompting Guide: comprehensive free guide to prompt engineering techniques, from basics to advanced methods, each with worked examples.",
-   "id": "it_1797099833581000094",
-   "name": "Prompting Guide",
-   "url": "https://www.promptingguide.ai/",
    "checked": "2026-12-14"
   },
   {
@@ -34344,13 +34329,6 @@
    "cat": "auto"
   },
   {
-   "id": "it_179737736107326081",
-   "name": "AutoRAG",
-   "desc": "Local-first AI librarian searching your files, messengers and cloud drives, citing every answer to its source passage.",
-   "url": "https://github.com/marker-inc-korea/autorag",
-   "cat": "ai_search"
-  },
-  {
    "id": "it_179737736107326082",
    "name": "Avm",
    "desc": "Reference AV2 video codec (successor to AV1) from Alliance for Open Media: encoder, decoder and bitstream conformance tests.",
@@ -35392,9 +35370,11 @@
   {
    "id": "it_179737736107327102",
    "name": "Dazzi",
-   "desc": "Ask questions in plain language to search local files, chats and mail with a local embedding model on Mac and Windows.",
+   "desc": "AI-native Finder for Mac and File Explorer for Windows: ask in plain language across files, chats and mail, with source citations; powered by AutoRAG.",
    "url": "https://dazziapp.com",
-   "cat": "ai_search"
+   "cat": "ai_search",
+   "github": "https://github.com/Marker-Inc-Korea/AutoRAG",
+   "checked": "2026-12-30"
   },
   {
    "id": "it_179737736107327103",
@@ -38797,13 +38777,6 @@
    "cat": "life_sport"
   },
   {
-   "id": "it_179737736107332001",
-   "name": "Openinterpreter",
-   "desc": "Coding agent for open-weight models such as Kimi and DeepSeek, with tuned provider configs and drop-in compatibility with Codex-style workflows.",
-   "url": "https://github.com/openinterpreter/openinterpreter",
-   "cat": "ai_agents"
-  },
-  {
    "id": "it_179737736107332002",
    "name": "OpenInvento",
    "desc": "Self-hosted inventory tracker for households and small teams with QR and barcode scanning, custom fields and multi-user sharing via Docker.",
@@ -41875,13 +41848,6 @@
    "cat": "dev_tools"
   },
   {
-   "id": "it_179737736107335090",
-   "name": "WebCheck-OSINT",
-   "desc": "All-in-one OSINT and security tool for analyzing any website: DNS, SSL, TLS, ports, tech stack, HTTP headers and CVE checks in one report.",
-   "url": "https://web-check.xyz/",
-   "cat": "osint_web"
-  },
-  {
    "id": "it_179737736107335091",
    "name": "WeKan",
    "desc": "Open-source kanban board for teams, self-hosted with Meteor: lists, cards, due dates and access controls, with Trello import.",
@@ -44843,19 +44809,6 @@
    ]
   },
   {
-   "id": "it_34e427766b389b615a3f",
-   "name": "MausBot",
-   "desc": "Open-source Grok Bot alternative: a team of AI bots in one chat app on your own accounts.",
-   "url": "https://mausbot.com/",
-   "cat": "ai_agents",
-   "tags": [
-    "bots",
-    "chat",
-    "open-source"
-   ],
-   "free": "oss"
-  },
-  {
    "id": "it_409d742c016225012840",
    "name": "Rowboat",
    "desc": "Spin up AI agents, add them to a group chat and let them collaborate on tasks.",
@@ -46940,400 +46893,324 @@
    "id": "it_261ae2429f4b5c9f90b5"
   },
   {
-   "name": "ycode (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#ycode",
+   "name": "ycode-auto-pentest",
+   "url": "https://github.com/2561769445/ycode-auto-pentest",
    "cat": "ai_security",
-   "desc": "Glossary entry for ycode in the AICloudReport infographic, position 3 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_be9b71a4c905a8f2ee68"
+   "desc": "ARTEX-derived AI pentesting platform for automated security assessment and reporting workflows; AGPL-3.0.",
+   "id": "it_be9b71a4c905a8f2ee68",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0",
+   "free": "oss"
   },
   {
-   "name": "RedAmon (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#redamon",
+   "name": "RedAmon",
+   "url": "https://github.com/samugit83/redamon",
    "cat": "ai_security",
-   "desc": "Glossary entry for RedAmon in the AICloudReport infographic, position 5 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_8f0cd0d2d2c2171573a4"
+   "desc": "Automates attack-surface discovery, vulnerability testing and remediation using graph-based attack context; MIT.",
+   "id": "it_8f0cd0d2d2c2171573a4",
+   "checked": "2026-12-30",
+   "license": "MIT",
+   "free": "oss"
   },
   {
-   "name": "Xalgorix (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#xalgorix",
+   "name": "Xalgorix",
+   "url": "https://github.com/xalgorix/xalgorix",
    "cat": "ai_security",
-   "desc": "Glossary entry for Xalgorix in the AICloudReport infographic, position 6 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_239a496e93009717ba9b"
+   "desc": "Autonomous AI pentesting agent with 22-phase workflows that exploit-verifies every finding on web apps and networks; Apache-2.0.",
+   "id": "it_239a496e93009717ba9b",
+   "checked": "2026-12-30",
+   "license": "Apache-2.0",
+   "free": "oss"
   },
   {
-   "name": "Pentest-Swarm-AI (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentest-swarm-ai",
+   "name": "Pentest-Swarm-AI",
+   "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
    "cat": "ai_security",
-   "desc": "Glossary entry for Pentest-Swarm-AI in the AICloudReport infographic, position 7 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_99a767c11330c9bce42b"
+   "desc": "Multi-agent swarm architecture for coordinating reconnaissance and penetration-testing tasks with autonomous AI agents; AGPL-3.0.",
+   "id": "it_99a767c11330c9bce42b",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0",
+   "free": "oss"
   },
   {
-   "name": "LuaN1aoAgent (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#luan1aoagent",
+   "name": "LuaN1aoAgent",
+   "url": "https://github.com/SanMuzZzZz/LuaN1aoAgent",
    "cat": "ai_security",
-   "desc": "Glossary entry for LuaN1aoAgent in the AICloudReport infographic, position 8 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_eb37e74eeba0bcfab4e4"
+   "desc": "Fully autonomous AI-driven penetration-testing agent powered by graph-based cognitive reasoning; AGPL-3.0.",
+   "id": "it_eb37e74eeba0bcfab4e4",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0",
+   "free": "oss"
   },
   {
-   "name": "REDCELL (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#redcell",
+   "name": "REDCELL",
+   "url": "https://github.com/martian56/redcell",
    "cat": "ai_security",
-   "desc": "Glossary entry for REDCELL in the AICloudReport infographic, position 10 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_5a6fa6b34abf69f901d7"
+   "desc": "AI red-team platform: autonomous LLM agents run end-to-end pentests inside a Kali container and write PDF/JSON/SARIF reports; MIT.",
+   "id": "it_5a6fa6b34abf69f901d7",
+   "checked": "2026-12-30",
+   "license": "MIT",
+   "free": "oss"
   },
   {
-   "name": "cain-agent (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cain-agent",
+   "name": "cain-agent",
+   "url": "https://github.com/cdxiaodong/cain-agent",
    "cat": "ai_security",
-   "desc": "Glossary entry for cain-agent in the AICloudReport infographic, position 12 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_0e7b11840c1ad21cbc9c"
+   "desc": "Real-world AI penetration-testing engineer with built-in cloud modules for AWS/Azure/GCP and assessment workflows; Apache-2.0.",
+   "id": "it_0e7b11840c1ad21cbc9c",
+   "checked": "2026-12-30",
+   "license": "Apache-2.0",
+   "free": "oss"
   },
   {
-   "name": "DARKMOON (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#darkmoon",
+   "name": "DARKMOON",
+   "url": "https://github.com/ASCIT31/Dark-Moon",
    "cat": "ai_security",
-   "desc": "Glossary entry for DARKMOON in the AICloudReport infographic, position 13 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_ba5fe612cfbb59ab9059"
+   "desc": "Multi-agent offensive platform with 50 specialist agents covering web, API, cloud, Active Directory, Kubernetes and CI/CD; AGPL-3.0.",
+   "id": "it_ba5fe612cfbb59ab9059",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0",
+   "free": "oss"
   },
   {
-   "name": "sapper-v2 (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#sapper-v2",
+   "name": "sapper-v2",
+   "url": "https://github.com/N1nEmAn/sapper-v2",
    "cat": "ai_security",
-   "desc": "Glossary entry for sapper-v2 in the AICloudReport infographic, position 15 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_ed05a1b51fb404ef0d8e"
+   "desc": "Agentic assessment platform organizing security investigations and autonomous pentest attack paths.",
+   "id": "it_ed05a1b51fb404ef0d8e",
+   "checked": "2026-12-30"
   },
   {
-   "name": "CAIRN (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cairn",
+   "name": "CAIRN",
+   "url": "https://github.com/oritera/Cairn",
    "cat": "ai_security",
-   "desc": "Glossary entry for CAIRN in the AICloudReport infographic, position 16 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_ccd9b924ea45d08e12c6"
+   "desc": "Coordinates autonomous security agents through shared findings and an attack-knowledge graph; general AI state-space search engine; AGPL-3.0.",
+   "id": "it_ccd9b924ea45d08e12c6",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0",
+   "free": "oss"
   },
   {
-   "name": "PentestGPT (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentestgpt",
+   "name": "PentestGPT",
+   "url": "https://github.com/GreyDGL/PentestGPT",
    "cat": "ai_security",
-   "desc": "Glossary entry for PentestGPT in the AICloudReport infographic, position 17 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_f236d26c2f83c3d65798"
+   "desc": "Research-backed LLM penetration-testing agentic framework, evolved toward more autonomous automated pentest workflows; MIT.",
+   "id": "it_f236d26c2f83c3d65798",
+   "checked": "2026-12-30",
+   "license": "MIT",
+   "free": "oss"
   },
   {
-   "name": "AutoRedTeam (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#autoredteam",
+   "name": "AutoRedTeam",
+   "url": "https://github.com/Mustafa-Caliskan/AutoRedTeam",
    "cat": "ai_security",
-   "desc": "Glossary entry for AutoRedTeam in the AICloudReport infographic, position 18 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_3acae8bfaa85ad51b376"
+   "desc": "Dual-engine autonomous red-teaming and pentest framework: multi-tier agents, root privesc and OWASP LLM Top 10 auditing; MIT.",
+   "id": "it_3acae8bfaa85ad51b376",
+   "checked": "2026-12-30",
+   "license": "MIT",
+   "free": "oss"
   },
   {
-   "name": "pentest-ai (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentest-ai",
+   "name": "pentest-ai",
+   "url": "https://github.com/0xSteph/pentest-ai",
    "cat": "ai_security",
-   "desc": "Glossary entry for pentest-ai in the AICloudReport infographic, position 20 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_cf9150ea96962ac9ab6a"
+   "desc": "Open-source AI pentester that proves every finding: machine oracles re-run each exploit and verified bugs ship a proof capsule; MIT.",
+   "id": "it_cf9150ea96962ac9ab6a",
+   "checked": "2026-12-30",
+   "license": "MIT",
+   "free": "oss"
   },
   {
-   "name": "Apex (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#apex",
+   "name": "Apex",
+   "url": "https://github.com/pensarai/apex",
    "cat": "ai_security",
-   "desc": "Glossary entry for Apex in the AICloudReport infographic, position 22 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_7071fe074e5b6d1cbad4"
+   "desc": "AI-powered offensive security testing using autonomous agents directly in your terminal, for black-box and white-box assessments; Apache-2.0.",
+   "id": "it_7071fe074e5b6d1cbad4",
+   "checked": "2026-12-30",
+   "license": "Apache-2.0",
+   "free": "oss"
   },
   {
-   "name": "PentesterFlow (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentesterflow",
+   "name": "PentesterFlow",
+   "url": "https://github.com/PentesterFlow/agent",
    "cat": "ai_security",
-   "desc": "Glossary entry for PentesterFlow in the AICloudReport infographic, position 24 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_0428afb65d194c09e904"
+   "desc": "Agentic offensive-security testing in the terminal: agent-based web security testing and workflow automation; Apache-2.0.",
+   "id": "it_0428afb65d194c09e904",
+   "checked": "2026-12-30",
+   "license": "Apache-2.0",
+   "free": "oss"
   },
   {
-   "name": "deadend-cli (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#deadend-cli",
+   "name": "deadend-cli",
+   "url": "https://github.com/straylabs-ai/deadend-cli",
    "cat": "ai_security",
-   "desc": "Glossary entry for deadend-cli in the AICloudReport infographic, position 25 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_f92a27565fb393c5baab"
+   "desc": "CLI-oriented agentic AI penetration-testing tool for application investigation and testing workflows; AGPL-3.0.",
+   "id": "it_f92a27565fb393c5baab",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0",
+   "free": "oss"
   },
   {
-   "name": "Sage (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#sage",
+   "name": "Sage",
+   "url": "https://github.com/MythicAgents/sage",
    "cat": "ai_security",
-   "desc": "Glossary entry for Sage in the AICloudReport infographic, position 26 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_4cf29513fe713c49782e"
+   "desc": "Virtual Mythic agent: an LLM-driven agentic operator that uses AI to operate Mythic C2 and agents on compromised hosts; GPL-3.0.",
+   "id": "it_4cf29513fe713c49782e",
+   "checked": "2026-12-30",
+   "license": "GPL-3.0",
+   "free": "oss"
   },
   {
-   "name": "echidna (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#echidna",
+   "name": "echidna",
+   "url": "https://github.com/Echidna-Pentest/Echidna",
    "cat": "ai_security",
-   "desc": "Glossary entry for echidna in the AICloudReport infographic, position 27 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_5e870303897e98fba866"
+   "desc": "Penetration test assist and collaboration tool: tracks attack progress, recommends next actions from a knowledge base and adds optional ChatGPT analysis.",
+   "id": "it_5e870303897e98fba866",
+   "checked": "2026-12-30"
   },
   {
-   "name": "virga (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#virga",
+   "name": "virga",
+   "url": "https://github.com/r74tech/virga",
    "cat": "ai_security",
-   "desc": "Glossary entry for virga in the AICloudReport infographic, position 28 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_7e1386714dce1914a35a"
+   "desc": "Experimental C2 framework with a local LLM embedded in beacon implants for autonomous post-exploitation; MIT.",
+   "id": "it_7e1386714dce1914a35a",
+   "checked": "2026-12-30",
+   "license": "MIT",
+   "free": "oss"
   },
   {
-   "name": "Pojun (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pojun",
+   "name": "Pojun",
+   "url": "https://github.com/chu0119/Pojun",
    "cat": "ai_security",
-   "desc": "Glossary entry for Pojun in the AICloudReport infographic, position 29 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_9af0c4d2ec726bb3eca7"
+   "desc": "ARTEX-derived multi-agent autonomous pentesting and red-team platform with exploit intelligence, post-exploitation and C2 support; AGPL-3.0.",
+   "id": "it_9af0c4d2ec726bb3eca7",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0",
+   "free": "oss"
   },
   {
-   "name": "FORANG (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#forang",
+   "name": "FORANG",
+   "url": "https://github.com/F0ran9/forang",
    "cat": "ai_security",
-   "desc": "Glossary entry for FORANG in the AICloudReport infographic, position 30 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_19bb7054896e88bad22f"
+   "desc": "ARTEX-derived AI offensive framework: multi-agent recon, vulnerability discovery, webshell and C2 workflows with auditable attack graph; AGPL-3.0.",
+   "id": "it_19bb7054896e88bad22f",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0",
+   "free": "oss"
   },
   {
-   "name": "RAPTOR (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#raptor",
+   "name": "RAPTOR",
+   "url": "https://github.com/gadievron/raptor",
    "cat": "ai_security",
-   "desc": "Glossary entry for RAPTOR in the AICloudReport infographic, position 31 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_23a01910f4eeb3702d32"
+   "desc": "Offensive security harness that turns Claude Code into a general-purpose AI offensive/defensive security agent with rules and sub-agents.",
+   "id": "it_23a01910f4eeb3702d32",
+   "checked": "2026-12-30"
   },
   {
-   "name": "Nebula (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#nebula",
+   "name": "Nebula",
+   "url": "https://github.com/berylliumsec/nebula",
    "cat": "ai_security",
-   "desc": "Glossary entry for Nebula in the AICloudReport infographic, position 32 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_df9b5a39c8d08aa04720"
+   "desc": "Local-first AI security testing workbench and cybersecurity harness combining an agent interface with security tools; BSD-2-Clause.",
+   "id": "it_df9b5a39c8d08aa04720",
+   "checked": "2026-12-30",
+   "license": "BSD-2-Clause",
+   "free": "oss"
   },
   {
-   "name": "CYBERMES (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cybermes",
+   "name": "CYBERMES",
+   "url": "https://github.com/Zyrexnn/Cybermes",
    "cat": "ai_security",
-   "desc": "Glossary entry for CYBERMES in the AICloudReport infographic, position 34 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_563c94e25ad30b1054a8"
+   "desc": "Autonomous offensive security, bug-bounty and red-teaming agent framework with specialized reasoning and offensive coding-agent harness; Apache-2.0.",
+   "id": "it_563c94e25ad30b1054a8",
+   "checked": "2026-12-30",
+   "license": "Apache-2.0",
+   "free": "oss"
   },
   {
-   "name": "cyber-harness (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cyber-harness",
+   "name": "cyber-harness",
+   "url": "https://github.com/chainreactors/cyber-harness",
    "cat": "ai_security",
-   "desc": "Glossary entry for cyber-harness in the AICloudReport infographic, position 36 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_9423d06100f4cfc4a1e8"
+   "desc": "Cross-platform single-binary security harness connecting coding agents with offensive tools and auditable distributed workflows; AGPL-3.0.",
+   "id": "it_9423d06100f4cfc4a1e8",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0",
+   "free": "oss"
   },
   {
-   "name": "CAI (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cai",
+   "name": "CAI",
+   "url": "https://github.com/aliasrobotics/cai",
    "cat": "ai_security",
-   "desc": "Glossary entry for CAI in the AICloudReport infographic, position 38 of 46. Topic: Broader agent frameworks. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_424fab90c890b6dc3c1b"
+   "desc": "Cybersecurity AI (CAI): framework for AI security agents used in offensive and defensive security research; repository archived; by Alias Robotics.",
+   "id": "it_424fab90c890b6dc3c1b",
+   "checked": "2026-12-30"
   },
   {
-   "name": "Mergen MCP (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#mergen-mcp",
+   "name": "Mergen",
+   "url": "https://github.com/TiaMEOWS/mergen",
    "cat": "ai_security",
-   "desc": "Glossary entry for Mergen MCP in the AICloudReport infographic, position 39 of 46. Topic: Security tool integration (MCP). Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_b95a17d94f0b74c2a3ab"
+   "desc": "AI offensive-security harness: agentic TUI with 40+ attack disciplines, 7.7K-file knowledge base and MCP guard; AGPL-3.0 fork of CyberStrike.",
+   "id": "it_b95a17d94f0b74c2a3ab",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0",
+   "free": "oss"
   },
   {
-   "name": "Incalmo (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#incalmo",
+   "name": "Incalmo",
+   "url": "https://github.com/cylabcyberautonomy/Incalmo",
    "cat": "ai_security",
-   "desc": "Glossary entry for Incalmo in the AICloudReport infographic, position 41 of 46. Topic: Research prototypes. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_ecdd5e9d64aa0a53367c"
+   "desc": "Research framework and autonomous LLM-assisted red teaming for multi-host network penetration testing; MIT.",
+   "id": "it_ecdd5e9d64aa0a53367c",
+   "checked": "2026-12-30",
+   "license": "MIT",
+   "free": "oss"
   },
   {
-   "name": "HackSynth (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#hacksynth",
+   "name": "HackSynth",
+   "url": "https://github.com/aielte-research/HackSynth",
    "cat": "ai_security",
-   "desc": "Glossary entry for HackSynth in the AICloudReport infographic, position 42 of 46. Topic: Research prototypes. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_4ba9fdfc82feb36229cf"
+   "desc": "LLM agent and evaluation framework for autonomous penetration testing research; AGPL-3.0.",
+   "id": "it_4ba9fdfc82feb36229cf",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0",
+   "free": "oss"
   },
   {
-   "name": "hackingBuddyGPT (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#hackingbuddygpt",
+   "name": "hackingBuddyGPT",
+   "url": "https://github.com/ipa-lab/hackingBuddyGPT",
    "cat": "ai_security",
-   "desc": "Glossary entry for hackingBuddyGPT in the AICloudReport infographic, position 43 of 46. Topic: Research prototypes. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_78304990204db66c9411"
+   "desc": "Research platform and tooling exploring how LLMs assist with offensive security and penetration testing, in 50 lines of code or less; MIT.",
+   "id": "it_78304990204db66c9411",
+   "checked": "2026-12-30",
+   "license": "MIT",
+   "free": "oss"
   },
   {
-   "name": "AutoPT (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#autopt",
+   "name": "AutoPT",
+   "url": "https://github.com/Dizzy-K/AutoPT",
    "cat": "ai_security",
-   "desc": "Glossary entry for AutoPT in the AICloudReport infographic, position 44 of 46. Topic: Research prototypes. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_bff5b2f79c65bf07c8ff"
+   "desc": "Academic framework and LLM agent system for fully automated web penetration testing (IEEE T-IFS); Python.",
+   "id": "it_bff5b2f79c65bf07c8ff",
+   "checked": "2026-12-30"
   },
   {
-   "name": "VulnBot (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#vulnbot",
+   "name": "VulnBot",
+   "url": "https://github.com/KHenryAegis/VulnBot",
    "cat": "ai_security",
-   "desc": "Glossary entry for VulnBot in the AICloudReport infographic, position 45 of 46. Topic: Research prototypes. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_01740500f83c9bfe7423"
+   "desc": "Research project: autonomous penetration testing with a multi-agent collaborative framework; MIT.",
+   "id": "it_01740500f83c9bfe7423",
+   "checked": "2026-12-30",
+   "license": "MIT",
+   "free": "oss"
   },
   {
-   "name": "Ares (AICloudReport reference)",
-   "url": "https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#ares",
+   "name": "Ares",
+   "url": "https://github.com/dreadnode/ares",
    "cat": "ai_security",
-   "desc": "Glossary entry for Ares in the AICloudReport infographic, position 46 of 46. Topic: Research prototypes. Russian notes on terminology and source context.",
-   "tags": [
-    "reference",
-    "glossary",
-    "aicloudreport"
-   ],
-   "id": "it_7821bce3e1d7f9ad091f"
+   "desc": "Autonomous security operations platform where LLM-driven red-team and blue-team agents operate against each other on live infrastructure; MIT.",
+   "id": "it_7821bce3e1d7f9ad091f",
+   "checked": "2026-12-30",
+   "license": "MIT",
+   "free": "oss"
   },
   {
    "name": "Gemini API CLI",
@@ -47399,6 +47276,147 @@
    "cat": "biz_pay",
    "desc": "Billing and payments platform for AI and SaaS products with subscriptions, usage metering and prepaid credits.",
    "id": "it_3826b58d22b6946fef3f"
+  },
+  {
+   "name": "voice-pro",
+   "url": "https://github.com/abus-aikorea/voice-pro",
+   "cat": "ai_voice",
+   "desc": "Gradio WebUI for TTS (Edge-TTS, kokoro), zero-shot voice cloning (E2/F5-TTS, CosyVoice), Whisper transcription, translation, and audio processing.",
+   "license": "GPL-3.0",
+   "id": "it_27021fae40ce7c1bc345"
+  },
+  {
+   "name": "blood",
+   "url": "https://github.com/anomalyco/blood",
+   "cat": "dev_edit",
+   "desc": "Blood is a general-purpose programming language compiling to native code and WebAssembly, with compile-time ownership checking, incremental checks, property-based testing, and structured concurrency.",
+   "license": "MIT",
+   "id": "it_be2846b8847f917ed939"
+  },
+  {
+   "name": "AstrBot",
+   "url": "https://github.com/AstrBotDevs/AstrBot",
+   "cat": "ai_agents",
+   "desc": "Open-source AI agent assistant and development framework that connects LLMs, plugins, and IM platforms (QQ, Telegram, Discord, etc.) for building chat bots.",
+   "license": "AGPL-3.0",
+   "id": "it_523270d6c602ba845a8b"
+  },
+  {
+   "name": "bottom",
+   "url": "https://github.com/ClementTsang/bottom",
+   "cat": "infra_mon",
+   "desc": "Cross-platform terminal-based graphical process and system monitor written in Rust, with CPU/RAM/swap/VRAM usage graphs and process management.",
+   "license": "MIT",
+   "id": "it_22c1a3270bca82340d73"
+  },
+  {
+   "name": "loop-engineering",
+   "url": "https://github.com/cobusgreyling/loop-engineering",
+   "cat": "ai_agents",
+   "desc": "Pattern library and CLI tools for designing, auditing, and orchestrating AI coding-agent loops (loop-audit, loop-init, loop-cost) with starters for Claude, Codex, Grok.",
+   "license": "MIT",
+   "id": "it_1cb19204473c7ac591be"
+  },
+  {
+   "name": "frappe",
+   "url": "https://github.com/frappe/frappe",
+   "cat": "dev_edit",
+   "desc": "Low-code full-stack web framework in Python/JavaScript with MariaDB/Postgres, auto REST APIs, admin UI, role permissions, and an MCP server for agents.",
+   "license": "MIT",
+   "id": "it_10e6652b458e83488307"
+  },
+  {
+   "name": "basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "cat": "ai_local",
+   "desc": "Local LLM inference engine optimized for NVIDIA Blackwell GPUs, running models like Qwen, DeepSeek, and Mistral with OpenAI/Anthropic API compatibility on Linux/Windows x64 and Arm64.",
+   "license": "MIT",
+   "id": "it_94a541489f6365dafe98"
+  },
+  {
+   "name": "kubeshark",
+   "url": "https://github.com/kubeshark/kubeshark",
+   "cat": "infra_mon",
+   "desc": "eBPF-based network observability for Kubernetes: captures L4/L7 traffic with K8s context, decrypts TLS, offers dashboard and MCP access for AI agents.",
+   "license": "Apache-2.0",
+   "id": "it_6c1ad4e04d38613372c7"
+  },
+  {
+   "name": "mapbox-gl-js",
+   "url": "https://github.com/mapbox/mapbox-gl-js",
+   "cat": "design_maps",
+   "desc": "JavaScript library for interactive, customizable vector maps in the browser, rendering Mapbox styles and vector tiles via WebGL.",
+   "id": "it_e1f48d5e5c4ed0d095b8"
+  },
+  {
+   "name": "MudBlazor",
+   "url": "https://github.com/MudBlazor/MudBlazor",
+   "cat": "design_ui",
+   "desc": "MudBlazor is a Material Design component library for Blazor (.NET), written entirely in C# with minimal JavaScript, offering UI components like DataGrid for web apps.",
+   "license": "MIT",
+   "id": "it_4283c2f043b168332e30"
+  },
+  {
+   "name": "opencti",
+   "url": "https://github.com/OpenCTI-Platform/opencti",
+   "cat": "hack_def",
+   "desc": "OpenCTI is an open-source cyber threat intelligence platform that builds a knowledge graph of adversaries, campaigns, indicators, and ATT&CK techniques for CTEM workflows.",
+   "id": "it_acea732b5c2e4d929761"
+  },
+  {
+   "name": "openscad",
+   "url": "https://github.com/openscad/openscad",
+   "cat": "design_3d",
+   "desc": "OpenSCAD is a free, script-based solid 3D CAD modeller using constructive solid geometry and 2D extrusion, with DXF/STL/OFF support, cross-platform (Linux, Windows, macOS).",
+   "id": "it_a6331f7286a0d9f1eb3a"
+  },
+  {
+   "name": "hurl",
+   "url": "https://github.com/Orange-OpenSource/hurl",
+   "cat": "dev_api",
+   "desc": "Command-line tool to run and test HTTP requests defined in a plain text format, with chaining, captures, and assertions on JSONPath/XPath, headers, and status codes.",
+   "license": "Apache-2.0",
+   "id": "it_503680a73b4143495db7"
+  },
+  {
+   "name": "locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "cat": "ai_local",
+   "desc": "Open-source desktop app for local AI: chat, image/video generation, and a coding agent, running on Windows/Linux/macOS/Android without Docker or cloud.",
+   "license": "AGPL-3.0",
+   "id": "it_6de24ea5eb4d77ff9988"
+  },
+  {
+   "name": "dufs",
+   "url": "https://github.com/sigoden/dufs",
+   "cat": "auto_selfhost",
+   "desc": "Dufs is a Rust-based self-hosted file server supporting static serving, uploads, search, access control, HTTPS, and WebDAV, runnable via CLI, Docker, or binaries.",
+   "license": "Apache-2.0",
+   "id": "it_a41df191ed8c33f9cc7f"
+  },
+  {
+   "name": "Octop",
+   "url": "https://github.com/TencentCloud/Octop",
+   "cat": "ai_agents",
+   "desc": "Self-hosted multi-user, multi-agent AI assistant with long-term memory, expert library, and chat/IM integrations; runs locally via Docker or single process.",
+   "license": "MIT",
+   "id": "it_41a4a55949fe8d583ec3"
+  },
+  {
+   "name": "xiaozhi-esp32-server",
+   "url": "https://github.com/xinnan-tech/xiaozhi-esp32-server",
+   "cat": "ai_api",
+   "desc": "Self-hosted backend server for the xiaozhi-esp32 AI device, supporting MQTT+UDP, WebSocket, MCP access point, Dify integration, voiceprint recognition, and knowledge base.",
+   "license": "MIT",
+   "id": "it_6ec0119a76a2962d71bf"
+  },
+  {
+   "name": "zeal",
+   "url": "https://github.com/zealdocs/zeal",
+   "cat": "dev_edit",
+   "desc": "Offline documentation browser for developers; downloads and searches docsets (Dash format) locally with instant search, Qt-based desktop app for Linux/Windows.",
+   "license": "GPL-3.0",
+   "id": "it_a87d7c7ab42d3a54a030"
   }
  ]
 }

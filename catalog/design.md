@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) ← | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 848**
+**Items in this section: 850**
 
 ## Contents
-- [3D](#3d) (657)
+- [3D](#3d) (658)
 - [Animations](#animations) (20)
 - [Fonts](#fonts) (17)
 - [Icons](#icons) (15)
-- [Maps](#maps) (18)
+- [Maps](#maps) (19)
 - [Tools](#tools) (52)
 - [UI Libraries](#ui-libraries) (64)
 - [Other](#other) (5)
@@ -405,6 +405,7 @@
 - [Open bite etching - Two Big Mouths](https://cpp-3d-styles.petergostev.chatgpt.site/#26c) - 'Two Big Mouths' (Open bite etching): A tiny blue hippo yawns beside a brass plughole, showing curved white tusks and a pink tongue.
 - [Open Maker](https://github.com/afterlight-engineering/open-maker) - Create CAD models for 3D printing from text prompts using coding agents on macOS or Windows.
 - [Open3D](https://github.com/isl-org/open3d) - Modern library for 3D data processing: point clouds, meshes and scenes in Python/C++ with GPU-accelerated physically based rendering.
+- [openscad](https://github.com/openscad/openscad) - OpenSCAD is a free, script-based solid 3D CAD modeller using constructive solid geometry and 2D extrusion, with DXF/STL/OFF support, cross-platform (Linux, Windows, macOS).
 - [Orbital backlight - The Hole in the Ring](https://cpp-3d-styles.petergostev.chatgpt.site/#06a) - Orbital backlight C++ 3D style: A cratered moon hangs among chunks of ice in the pale rings of a striped planet.
 - [OrcaSlicer](https://www.orcaslicer.com/) - FDM 3D printer slicer generating G-code with calibration tools, per-feature overrides and tuned profiles for Bambu, Prusa, Creality and more.
 - [Pacdora](https://www.pacdora.com/) - Library of packaging mockups and dielines: design 3D boxes, bottles and pouches and export realistic product renders.
@@ -746,6 +747,7 @@
 - [kepler.gl](https://github.com/keplergl/kepler.gl) - Interactive geospatial analysis and visualization of large location datasets.
 - [Leaflet](https://leafletjs.com) - Lightweight open-source JavaScript library for interactive maps.
 - [Mapbox](https://www.mapbox.com) - Mapping platform with vector tiles, geocoding, directions and static map APIs.
+- [mapbox-gl-js](https://github.com/mapbox/mapbox-gl-js) - JavaScript library for interactive, customizable vector maps in the browser, rendering Mapbox styles and vector tiles via WebGL.
 - [Mapcn](https://www.mapcn.dev/) - Map components built on MapLibre GL and styled with Tailwind CSS, compatible with shadcn/ui and easy to theme.
 - [MapLibre](https://maplibre.org) - Open-source fork of Mapbox GL for rendering vector maps in web and mobile apps.
 - [OpenFreeMap](https://openfreemap.org/) - Free maps for the web with no limits or API keys: open-source stack, your own hosting or their CDN, MapLibre styles. A Mapbox alternative.
@@ -846,11 +848,11 @@
 - [Lazyweb](https://www.lazyweb.com/) - Design research library: browse real product interfaces and patterns by element to copy proven layouts into your own work.
 - [Liquid Glass Design](https://liquidglassdesign.com/) - Resource on “liquid glass” style design (Apple's glassmorphism 2.0): collection of CSS effects, examples, tools for iOS 26 style.
 - [Magic MCP](https://github.com/21st-dev/magic-mcp) - MCP server that puts v0-style UI generation inside Cursor, Claude Code or Windsurf: search 10000+ React/Tailwind components, generate UI and publish your own.
-- [Magic UI](https://github.com/magicuidesign/magicui) - UI library for design engineers: animated components and effects you copy and paste into React and Tailwind apps; free and open source.
-- [MagicUI Design](https://magicui.design/) - Animated React components and page templates for landing pages, built on Tailwind CSS and Motion.
+- [MagicUI Design](https://magicui.design/) - Animated React components and page templates built on Tailwind CSS and Motion; copy-paste UI library for design engineers; MIT.
 - [Marko](https://github.com/marko-js/marko) - HTML-based framework for building interactive web applications with server and client rendering.
 - [material-ui](https://mui.com/material-ui/) - React component library implementing Google Material Design (MUI), production-ready and MIT licensed.
 - [MotionSites Claude Skill](https://github.com/Motionsites-AI/claude-skill) - Free Claude skill from MotionSites that makes the agent build award-level, cinematic landing pages with motion instead of generic AI layouts.
+- [MudBlazor](https://github.com/MudBlazor/MudBlazor) - MudBlazor is a Material Design component library for Blazor (.NET), written entirely in C# with minimal JavaScript, offering UI components like DataGrid for web apps.
 - [Open UI](https://github.com/21ar/open-ui) - Curated examples of real-world UI interactions, motion patterns and design guides for developers and designers.
 - [Opensource UI](https://opensourceui.in/) - Copy-paste React and Next.js component library: 200+ TypeScript + Tailwind CSS v4 components with device mockups and live previews, MIT.
 - [Penpot](https://penpot.app/) - Open-source design platform for UI/UX: prototypes, design systems, works in the browser, self-host — a Figma alternative.

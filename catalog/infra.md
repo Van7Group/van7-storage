@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) ← | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 358**
+**Items in this section: 359**
 
 ## Contents
-- [Cloud](#cloud) (95)
+- [Cloud](#cloud) (94)
 - [Databases](#databases) (68)
 - [Domains](#domains) (15)
 - [Hosting](#hosting) (42)
-- [Monitoring](#monitoring) (92)
+- [Monitoring](#monitoring) (94)
 - [VPS](#vps) (45)
 - [Other](#other) (1)
 
@@ -58,8 +58,7 @@
 - [Docker](https://www.docker.com/) - Container platform: build, ship and run containers locally and on registries; free Docker Engine, paid plans.
 - [DriveBase](https://github.com/drivebase/drivebase) - Cloud-agnostic file manager for people and teams using several storage providers: browse, search and move files between clouds.
 - [Fastly](https://www.fastly.com) - Edge cloud platform for content delivery, caching, image optimisation and web application security.
-- [Flux CD](https://fluxcd.io) - GitOps toolkit that keeps Kubernetes clusters in sync with Git and OCI artifacts.
-- [Flux CD (fluxcd)](https://github.com/fluxcd/flux2) - GitOps continuous delivery for Kubernetes: reconciles cluster state from Git and OCI artifacts with automatic drift correction.
+- [Flux CD](https://fluxcd.io) - GitOps continuous delivery toolkit that keeps Kubernetes clusters in sync with Git and OCI artifacts, with automatic drift correction; Apache-2.0.
 - [Forkbase](https://forkbase.tech/) - Self-hosted backend for AI agent apps where every write lands on its own data fork, merged by policy and undoable per row.
 - [GMI Cloud](https://gmicloud.ai) - AI cloud for GPU compute, inference and agents on NVIDIA infrastructure
 - [Google Cloud Free](https://cloud.google.com/free) - Google Cloud free trial and always-free tier with credits and limited usage of core products.
@@ -254,6 +253,7 @@
 - [Argus](https://github.com/release-argus/Argus) - Software release monitoring: tracks new versions on GitHub/Docker/GitLab and notifies via Apprise/webhooks. Self-hosted.
 - [Beszel](https://beszel.dev/) - Lightweight server and Docker monitoring hub with history, alerts and multi-user support; a self-hosted monitoring alternative.
 - [Better Stack](https://betterstack.com) - Uptime monitoring, on-call alerting and log management platform with status pages.
+- [bottom](https://github.com/ClementTsang/bottom) - Cross-platform terminal-based graphical process and system monitor written in Rust, with CPU/RAM/swap/VRAM usage graphs and process management.
 - [Breadcrumb](https://breadcrumb.sh/) - Open-source LLM tracing you own: end-to-end agent observability with automatic issue detection, self-hosted for Vercel AI SDK teams.
 - [Bugsink](https://www.bugsink.com) - Self-hosted error tracking with full stack traces and local variables, compatible with Sentry SDKs.
 - [Cacti](https://www.cacti.net/) - RRDtool-based network graphing and monitoring with templates and polling; free, GPL.
@@ -291,6 +291,7 @@
 - [InfluxDB](https://www.influxdata.com) - Time-series database and platform for metrics, events and sensor data with Flux queries.
 - [Jaeger](https://www.jaegertracing.io) - Open-source distributed tracing system with a UI for inspecting request flows.
 - [Kener](https://kener.ing/) - Self-hosted status page and uptime monitoring: publish incidents, maintenance windows and service health from your own server.
+- [kubeshark](https://github.com/kubeshark/kubeshark) - eBPF-based network observability for Kubernetes: captures L4/L7 traffic with K8s context, decrypts TLS, offers dashboard and MCP access for AI agents.
 - [Kwatch](https://kwatch.dev/) - Kubernetes monitoring that traces failures to a root cause and posts one clear incident alert to Slack or 50+ other channels.
 - [LibreNMS](https://www.librenms.org/) - Auto-discovering network monitoring: SNMP, alerts, billing, API; free, GPL-3.0.
 - [LogicMonitor](https://www.logicmonitor.com/) - SaaS observability for infrastructure and apps: dashboards, alerts, AIOps; paid.

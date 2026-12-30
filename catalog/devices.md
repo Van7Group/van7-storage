@@ -25,7 +25,7 @@
 - [CleanYourTV](https://cleanyour.tv) - Debloat Android TV and Google TV over Wi-Fi by removing bloatware and installing your chosen apps.
 - [Cromite](https://github.com/uazo/cromite) - Chromium fork with built-in adblock and privacy patches, successor of Bromite (unmaintained since 2024); Android/Windows/Linux; GPL-3.0.
 - [dex2jar](https://github.com/pxb1988/dex2jar) - Converts Android .dex files to Java .class files and back so APKs can be inspected in a Java decompiler.
-- [DroidDeck](https://github.com/Droid-Deck/DroidDeck) - SteamOS-style Android: Steam Big Picture with Windows games via ARM64 Proton/DXVK, plus GOG/Epic/Amazon. Android 9+, Adreno 730+ GPU. GPL-3.0, not Valve-affiliated.
+- [DroidDeck](https://github.com/The412Banner/DroidDeck) - Runs Valve's ARM64 Linux Steam client on Android with gamescope, proot and an in-app Wayland compositor; GPL-3.0, not affiliated with Valve.
 - [Droidspaces](https://github.com/ravindu644/Droidspaces-OSS) - Lightweight LXC-like container runtime for Android and Linux that runs full Linux distributions natively without a performance penalty, with Docker, namespaces and KernelSU support.
 - [DuckDuckGo for Android](https://duckduckgo.com/android) - Privacy browser and search app: tracker blocking, app tracking protection; free.
 - [F-Droid](https://f-droid.org/en/) - Free and open-source Android app store with reproducible builds, no tracking and no account required.

@@ -1,10 +1,10 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "count": 1045,
+ "count": 1074,
  "by_tag": {
   "free": 41,
-  "oss": 867,
+  "oss": 896,
   "freemium": 137
  },
  "items": [
@@ -516,6 +516,16 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_7071fe074e5b6d1cbad4",
+   "name": "Apex",
+   "url": "https://github.com/pensarai/apex",
+   "desc": "AI-powered offensive security testing using autonomous agents directly in your terminal, for black-box and white-box assessments; Apache-2.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "Apache-2.0"
+  },
+  {
    "id": "it_17926864222515",
    "name": "Apify",
    "url": "https://fluyeporlaweb.com/herramientas/apify/",
@@ -608,6 +618,16 @@
    "cat": "infra_db",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_7821bce3e1d7f9ad091f",
+   "name": "Ares",
+   "url": "https://github.com/dreadnode/ares",
+   "desc": "Autonomous security operations platform where LLM-driven red-team and blue-team agents operate against each other on live infrastructure; MIT.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "MIT"
   },
   {
    "id": "it_1791217649086",
@@ -754,6 +774,16 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_3acae8bfaa85ad51b376",
+   "name": "AutoRedTeam",
+   "url": "https://github.com/Mustafa-Caliskan/AutoRedTeam",
+   "desc": "Dual-engine autonomous red-teaming and pentest framework: multi-tier agents, root privesc and OWASP LLM Top 10 auditing; MIT.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "MIT"
+  },
+  {
    "id": "it_1792598542564",
    "name": "AutoSubs",
    "url": "https://github.com/tmoroney/auto-subs",
@@ -767,15 +797,6 @@
    "name": "Awesome AI Startups",
    "url": "https://github.com/nowork-studio/awesome-ai-startups",
    "desc": "Curated directory of 2,000+ independent AI startups in 18 categories: agents, coding, video, design, infra, finance; Markdown list with PR submissions; CC0-1.0.",
-   "cat": "ai_lists",
-   "free": "oss",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": "it_17948522792775",
-   "name": "Awesome ChatGPT Prompts",
-   "url": "https://github.com/f/awesome-chatgpt-prompts",
-   "desc": "prompts.chat: the largest open-source AI prompt library, works with ChatGPT, Claude, Gemini, Llama and Mistral; role prompts ready to copy; formerly Awesome ChatGPT Prompts.",
    "cat": "ai_lists",
    "free": "oss",
    "checked": "2026-12-14"
@@ -1213,6 +1234,26 @@
    "desc": "RRDtool-based network graphing and monitoring with templates and polling; free, GPL.",
    "cat": "infra_mon",
    "free": "oss"
+  },
+  {
+   "id": "it_0e7b11840c1ad21cbc9c",
+   "name": "cain-agent",
+   "url": "https://github.com/cdxiaodong/cain-agent",
+   "desc": "Real-world AI penetration-testing engineer with built-in cloud modules for AWS/Azure/GCP and assessment workflows; Apache-2.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "Apache-2.0"
+  },
+  {
+   "id": "it_ccd9b924ea45d08e12c6",
+   "name": "CAIRN",
+   "url": "https://github.com/oritera/Cairn",
+   "desc": "Coordinates autonomous security agents through shared findings and an attack-knowledge graph; general AI state-space search engine; AGPL-3.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0"
   },
   {
    "id": "it_178982395593124",
@@ -1895,6 +1936,26 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_9423d06100f4cfc4a1e8",
+   "name": "cyber-harness",
+   "url": "https://github.com/chainreactors/cyber-harness",
+   "desc": "Cross-platform single-binary security harness connecting coding agents with offensive tools and auditable distributed workflows; AGPL-3.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0"
+  },
+  {
+   "id": "it_563c94e25ad30b1054a8",
+   "name": "CYBERMES",
+   "url": "https://github.com/Zyrexnn/Cybermes",
+   "desc": "Autonomous offensive security, bug-bounty and red-teaming agent framework with specialized reasoning and offensive coding-agent harness; Apache-2.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "Apache-2.0"
+  },
+  {
    "id": "it_1793399126323041",
    "name": "Cypress",
    "url": "https://www.cypress.io/",
@@ -1920,6 +1981,16 @@
    "cat": "dev_tools",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_ba5fe612cfbb59ab9059",
+   "name": "DARKMOON",
+   "url": "https://github.com/ASCIT31/Dark-Moon",
+   "desc": "Multi-agent offensive platform with 50 specialist agents covering web, API, cloud, Active Directory, Kubernetes and CI/CD; AGPL-3.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0"
   },
   {
    "id": 35,
@@ -1956,6 +2027,16 @@
    "cat": "ai_api",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_f92a27565fb393c5baab",
+   "name": "deadend-cli",
+   "url": "https://github.com/straylabs-ai/deadend-cli",
+   "desc": "CLI-oriented agentic AI penetration-testing tool for application investigation and testing workflows; AGPL-3.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0"
   },
   {
    "id": "it_17927069541597",
@@ -2306,11 +2387,12 @@
   {
    "id": "it_1791895568003",
    "name": "DroidDeck",
-   "url": "https://github.com/Droid-Deck/DroidDeck",
-   "desc": "SteamOS-style Android: Steam Big Picture with Windows games via ARM64 Proton/DXVK, plus GOG/Epic/Amazon. Android 9+, Adreno 730+ GPU. GPL-3.0, not Valve-affiliated.",
+   "url": "https://github.com/The412Banner/DroidDeck",
+   "desc": "Runs Valve's ARM64 Linux Steam client on Android with gamescope, proot and an in-app Wayland compositor; GPL-3.0, not affiliated with Valve.",
    "cat": "devices_android",
    "free": "oss",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "website": "https://droid-deck.dev/"
   },
   {
    "id": "it_59db0781efbf695542cb",
@@ -2808,6 +2890,17 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_1794671930221496789",
+   "name": "Flux CD",
+   "url": "https://fluxcd.io",
+   "desc": "GitOps continuous delivery toolkit that keeps Kubernetes clusters in sync with Git and OCI artifacts, with automatic drift correction; Apache-2.0.",
+   "cat": "infra_cloud",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "github": "https://github.com/fluxcd/flux2",
+   "license": "Apache-2.0"
+  },
+  {
    "id": "it_1794698839498295440",
    "name": "Font Awesome",
    "url": "https://fontawesome.com",
@@ -2842,6 +2935,16 @@
    "cat": "design_fonts",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_19bb7054896e88bad22f",
+   "name": "FORANG",
+   "url": "https://github.com/F0ran9/forang",
+   "desc": "ARTEX-derived AI offensive framework: multi-agent recon, vulnerability discovery, webshell and C2 workflows with auditable attack graph; AGPL-3.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0"
   },
   {
    "id": "it_1790941178330",
@@ -3489,6 +3592,26 @@
    "free": "oss"
   },
   {
+   "id": "it_78304990204db66c9411",
+   "name": "hackingBuddyGPT",
+   "url": "https://github.com/ipa-lab/hackingBuddyGPT",
+   "desc": "Research platform and tooling exploring how LLMs assist with offensive security and penetration testing, in 50 lines of code or less; MIT.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "MIT"
+  },
+  {
+   "id": "it_4ba9fdfc82feb36229cf",
+   "name": "HackSynth",
+   "url": "https://github.com/aielte-research/HackSynth",
+   "desc": "LLM agent and evaluation framework for autonomous penetration testing research; AGPL-3.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0"
+  },
+  {
    "id": "it_1794671930221496857",
    "name": "HandBrake",
    "url": "https://handbrake.fr",
@@ -3981,6 +4104,16 @@
    "cat": "chat_clients",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_ecdd5e9d64aa0a53367c",
+   "name": "Incalmo",
+   "url": "https://github.com/cylabcyberautonomy/Incalmo",
+   "desc": "Research framework and autonomous LLM-assisted red teaming for multi-host network penetration testing; MIT.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "MIT"
   },
   {
    "id": "it_1794698831724161791",
@@ -4536,10 +4669,12 @@
    "id": "it_1793399413115033",
    "name": "Linux Malware Detect",
    "url": "https://www.rfxn.com/projects/linux-malware-detect/",
-   "desc": "Malware scanner for Linux hosts: signature-based detection from threat data, inotify monitoring; free, GPL-like.",
+   "desc": "Malware scanner for Linux hosts: signature-based detection (MD5, HEX, YARA, ClamAV), inotify monitoring and quarantine; GPL-2.0.",
    "cat": "hack_def",
    "free": "oss",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "github": "https://github.com/rfxn/linux-malware-detect",
+   "license": "GPL-2.0"
   },
   {
    "id": "it_178982395593114",
@@ -4689,6 +4824,16 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_eb37e74eeba0bcfab4e4",
+   "name": "LuaN1aoAgent",
+   "url": "https://github.com/SanMuzZzZz/LuaN1aoAgent",
+   "desc": "Fully autonomous AI-driven penetration-testing agent powered by graph-based cognitive reasoning; AGPL-3.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0"
+  },
+  {
    "id": "it_1794698839498295437",
    "name": "Lucide",
    "url": "https://lucide.dev",
@@ -4725,13 +4870,15 @@
    "checked": "2026-12-14"
   },
   {
-   "id": "it_17951225762524",
-   "name": "Magic UI",
-   "url": "https://github.com/magicuidesign/magicui",
-   "desc": "UI library for design engineers: animated components and effects you copy and paste into React and Tailwind apps; free and open source.",
+   "id": 338,
+   "name": "MagicUI Design",
+   "url": "https://magicui.design/",
+   "desc": "Animated React components and page templates built on Tailwind CSS and Motion; copy-paste UI library for design engineers; MIT.",
    "cat": "design_ui",
    "free": "oss",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "github": "https://github.com/magicuidesign/magicui",
+   "license": "MIT"
   },
   {
    "id": "it_1793376660851009",
@@ -4863,19 +5010,6 @@
    "cat": "chat_msg",
    "free": "oss",
    "checked": "2026-12-14"
-  },
-  {
-   "id": "it_34e427766b389b615a3f",
-   "name": "MausBot",
-   "url": "https://mausbot.com/",
-   "desc": "Open-source Grok Bot alternative: a team of AI bots in one chat app on your own accounts.",
-   "cat": "ai_agents",
-   "free": "oss",
-   "tags": [
-    "bots",
-    "chat",
-    "open-source"
-   ]
   },
   {
    "id": "it_17927081345975",
@@ -5011,6 +5145,16 @@
    "cat": "ai_agents",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_b95a17d94f0b74c2a3ab",
+   "name": "Mergen",
+   "url": "https://github.com/TiaMEOWS/mergen",
+   "desc": "AI offensive-security harness: agentic TUI with 40+ attack disciplines, 7.7K-file knowledge base and MCP guard; AGPL-3.0 fork of CyberStrike.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0"
   },
   {
    "id": "it_1794671930221496774",
@@ -5506,6 +5650,16 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_df9b5a39c8d08aa04720",
+   "name": "Nebula",
+   "url": "https://github.com/berylliumsec/nebula",
+   "desc": "Local-first AI security testing workbench and cybersecurity harness combining an agent interface with security tools; BSD-2-Clause.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "BSD-2-Clause"
+  },
+  {
    "id": "it_17951227411931",
    "name": "NeMo Guardrails",
    "url": "https://github.com/NVIDIA/NeMo-Guardrails",
@@ -5928,6 +6082,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": 73,
+   "name": "Open Interpreter",
+   "url": "https://github.com/openinterpreter/openinterpreter",
+   "desc": "Free, open-source AI agent for your desktop and terminal; runs open models via OpenRouter, local models or your own provider; Apache-2.0.",
+   "cat": "auto_pc",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "website": "https://www.openinterpreter.com/",
+   "aliases": [
+    "https://github.com/OpenInterpreter/open-interpreter"
+   ],
+   "license": "Apache-2.0"
+  },
+  {
    "id": "it_17898239559312",
    "name": "Open News",
    "url": "https://github.com/alphap365/open-news",
@@ -6322,7 +6490,9 @@
    "desc": "Open-source Grok Bot alternative: chat app where every bot is a local Claude/Codex/Grok agent with its own VM, apps and approval dialogs; Apache-2.0.",
    "cat": "ai_agents",
    "free": "oss",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "website": "https://www.mausbot.com/",
+   "license": "Apache-2.0"
   },
   {
    "id": 331,
@@ -6784,6 +6954,26 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_cf9150ea96962ac9ab6a",
+   "name": "pentest-ai",
+   "url": "https://github.com/0xSteph/pentest-ai",
+   "desc": "Open-source AI pentester that proves every finding: machine oracles re-run each exploit and verified bugs ship a proof capsule; MIT.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "MIT"
+  },
+  {
+   "id": "it_99a767c11330c9bce42b",
+   "name": "Pentest-Swarm-AI",
+   "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+   "desc": "Multi-agent swarm architecture for coordinating reconnaissance and penetration-testing tasks with autonomous AI agents; AGPL-3.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0"
+  },
+  {
    "id": "it_1792598566291",
    "name": "PentestCode",
    "url": "https://github.com/s0ld13rr/pentestcode",
@@ -6791,6 +6981,26 @@
    "cat": "hack_pentest",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_0428afb65d194c09e904",
+   "name": "PentesterFlow",
+   "url": "https://github.com/PentesterFlow/agent",
+   "desc": "Agentic offensive-security testing in the terminal: agent-based web security testing and workflow automation; Apache-2.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "Apache-2.0"
+  },
+  {
+   "id": "it_f236d26c2f83c3d65798",
+   "name": "PentestGPT",
+   "url": "https://github.com/GreyDGL/PentestGPT",
+   "desc": "Research-backed LLM penetration-testing agentic framework, evolved toward more autonomous automated pentest workflows; MIT.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "MIT"
   },
   {
    "id": "it_1793733331825079800",
@@ -7000,6 +7210,16 @@
    ]
   },
   {
+   "id": "it_9af0c4d2ec726bb3eca7",
+   "name": "Pojun",
+   "url": "https://github.com/chu0119/Pojun",
+   "desc": "ARTEX-derived multi-agent autonomous pentesting and red-team platform with exploit intelligence, post-exploitation and C2 support; AGPL-3.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0"
+  },
+  {
    "id": "it_1797099833581000104",
    "name": "PokeAPI",
    "url": "https://pokeapi.co/",
@@ -7159,7 +7379,9 @@
    "desc": "Guide and reference: papers, learning guides, lectures and tools on prompting LLMs (zero-shot, CoT, RAG, agents); 13 languages, web version promptingguide.ai; MIT.",
    "cat": "ai_lists",
    "free": "oss",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "website": "https://www.promptingguide.ai/",
+   "license": "MIT"
   },
   {
    "id": "it_17927069541596",
@@ -7177,7 +7399,11 @@
    "desc": "Open-source prompt library and community: browse, share, collect prompts, skills and workflows; self-host, CLI/App Store/Raycast clients; MIT code, CC0 content.",
    "cat": "ai_skills",
    "free": "oss",
-   "checked": "2026-12-14"
+   "checked": "2026-12-30",
+   "github": "https://github.com/f/prompts.chat",
+   "aliases": [
+    "https://github.com/f/awesome-chatgpt-prompts"
+   ]
   },
   {
    "id": "it_1793399286136032",
@@ -7540,6 +7766,26 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_8f0cd0d2d2c2171573a4",
+   "name": "RedAmon",
+   "url": "https://github.com/samugit83/redamon",
+   "desc": "Automates attack-surface discovery, vulnerability testing and remediation using graph-based attack context; MIT.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "MIT"
+  },
+  {
+   "id": "it_5a6fa6b34abf69f901d7",
+   "name": "REDCELL",
+   "url": "https://github.com/martian56/redcell",
+   "desc": "AI red-team platform: autonomous LLM agents run end-to-end pentests inside a Kali container and write PDF/JSON/SARIF reports; MIT.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "MIT"
+  },
+  {
    "id": "it_1792597175189",
    "name": "Reddrix",
    "url": "https://github.com/Coding-Doctor-Omar/reddrix",
@@ -7739,6 +7985,16 @@
    "cat": "edu_courses",
    "free": "free",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_4cf29513fe713c49782e",
+   "name": "Sage",
+   "url": "https://github.com/MythicAgents/sage",
+   "desc": "Virtual Mythic agent: an LLM-driven agentic operator that uses AI to operate Mythic C2 and agents on compromised hosts; GPL-3.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "GPL-3.0"
   },
   {
    "id": "it_1797099833581000033",
@@ -9153,6 +9409,16 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_7e1386714dce1914a35a",
+   "name": "virga",
+   "url": "https://github.com/r74tech/virga",
+   "desc": "Experimental C2 framework with a local LLM embedded in beacon implants for autonomous post-exploitation; MIT.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "MIT"
+  },
+  {
    "id": "it_1793207870015019",
    "name": "VirusTotal MCP",
    "url": "https://github.com/w0h1v/mcp-virustotal",
@@ -9233,6 +9499,16 @@
     "iphone",
     "open-source"
    ]
+  },
+  {
+   "id": "it_01740500f83c9bfe7423",
+   "name": "VulnBot",
+   "url": "https://github.com/KHenryAegis/VulnBot",
+   "desc": "Research project: autonomous penetration testing with a multi-agent collaborative framework; MIT.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "MIT"
   },
   {
    "id": "it_1793375614090005",
@@ -9323,6 +9599,17 @@
    "cat": "ai_memory",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": 155,
+   "name": "Web Check",
+   "url": "https://github.com/lissy93/web-check",
+   "desc": "All-in-one OSINT and website analysis: DNS, SSL, TLS, ports, tech stack, HTTP headers, CVE checks and risk report; MIT.",
+   "cat": "osint_web",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "website": "https://web-check.xyz/",
+   "license": "MIT"
   },
   {
    "id": "it_17926864222518",
@@ -9491,6 +9778,16 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_239a496e93009717ba9b",
+   "name": "Xalgorix",
+   "url": "https://github.com/xalgorix/xalgorix",
+   "desc": "Autonomous AI pentesting agent with 22-phase workflows that exploit-verifies every finding on web apps and networks; Apache-2.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "Apache-2.0"
+  },
+  {
    "id": "it_17927081345977",
    "name": "Xero MCP Server",
    "url": "https://github.com/XeroAPI/xero-mcp-server",
@@ -9507,6 +9804,16 @@
    "cat": "hack_def",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_be9b71a4c905a8f2ee68",
+   "name": "ycode-auto-pentest",
+   "url": "https://github.com/2561769445/ycode-auto-pentest",
+   "desc": "ARTEX-derived AI pentesting platform for automated security assessment and reporting workflows; AGPL-3.0.",
+   "cat": "ai_security",
+   "free": "oss",
+   "checked": "2026-12-30",
+   "license": "AGPL-3.0"
   },
   {
    "id": "it_17931329955965",

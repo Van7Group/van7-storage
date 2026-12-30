@@ -4,23 +4,23 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) ← | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 1407**
+**Items in this section: 1410**
 
 ## Contents
 - [Agent Memory](#agent-memory) (79)
-- [AI Agents](#ai-agents) (411)
+- [AI Agents](#ai-agents) (412)
 - [AI Images](#ai-images) (51)
-- [AI Search](#ai-search) (35)
+- [AI Search](#ai-search) (34)
 - [AI Security](#ai-security) (64)
 - [AI Video](#ai-video) (62)
-- [API & MCP](#api--mcp) (204)
+- [API & MCP](#api--mcp) (205)
 - [Avatars & Deepfakes](#avatars--deepfakes) (12)
 - [CLI Tools](#cli-tools) (56)
-- [Collections](#collections) (42)
-- [Local Models](#local-models) (105)
+- [Collections](#collections) (41)
+- [Local Models](#local-models) (107)
 - [Routers & Gateways](#routers--gateways) (36)
 - [Skills](#skills) (137)
-- [Voice & Transcription](#voice--transcription) (86)
+- [Voice & Transcription](#voice--transcription) (87)
 - [Other](#other) (27)
 
 ## Agent Memory
@@ -142,6 +142,7 @@
 - [AppuBot](https://appubot.com/) - Open-source AI agent app for Mac, Windows and Linux that uses your own models and API keys.
 - [Armada](https://github.com/rafmacalaba/armada) - Turns any repository into a self-organising AI engineering team: eight specialist agents coordinating on a shared codebase.
 - [ART (Agent Reinforcement Trainer)](https://github.com/OpenPipe/ART) - Train multi-step agents with GRPO for real-world tasks: LLM and RAG integrations, vLLM rollouts, W&B serverless RL backend; pip install openpipe-art; Python; Apache-2.0.
+- [AstrBot](https://github.com/AstrBotDevs/AstrBot) - Open-source AI agent assistant and development framework that connects LLMs, plugins, and IM platforms (QQ, Telegram, Discord, etc.) for building chat bots.
 - [Atlassian Rovo](https://www.atlassian.com/software/rovo) - Atlassian's AI agents and search that unlock knowledge across Jira, Confluence, Slack and connected tools.
 - [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) - Local-first AI agent: browser control, file edits, approved shell commands, memory, MCP, local/cloud models and Fusion mode; TypeScript/Node, llama.cpp; MIT.
 - [Atomic Bot](https://atomicbot.ai/) - Guided installer and runner for a local personal AI assistant (OpenClaw) across chat, voice and device channels.
@@ -307,6 +308,7 @@
 - [LobeHub](https://github.com/lobehub/lobehub) - Platform for running a team of AI agents around the clock across Discord, Slack and Telegram, with scheduling, memory and 10,000+ tools.
 - [Local Operator](https://github.com/damianvtran/local-operator) - Open-source AI agent hub for your own machine: build organizations of collaborating agents that message each other, run around the clock and share existing AI subscriptions; MIT.
 - [Locals](https://github.com/Generated-Computers/Locals) - Mac utility running many local AI coding agents at once, up to 3x faster, with everything processed on-device and no cloud fees.
+- [loop-engineering](https://github.com/cobusgreyling/loop-engineering) - Pattern library and CLI tools for designing, auditing, and orchestrating AI coding-agent loops (loop-audit, loop-init, loop-cost) with starters for Claude, Codex, Grok.
 - [Looper](https://github.com/nexu-io/looper) - Autonomous AI dev team for GitHub and Forgejo repos: planner, reviewer, fixer and worker loops that plan, review, fix and ship pull requests.
 - [Lorca](https://lorca.app/) - Open-source AI bots on computers you own: desktop app with providers, auto-review and access controls.
 - [Lovable](https://lovable.dev/) - AI full-stack app builder: prompt to React web apps with GitHub sync and database; free tier plus paid plans.
@@ -320,7 +322,6 @@
 - [Martin](https://www.trymartin.com/) - AI personal assistant you can call, text or email: manages inbox, calendar, reminders and wake-up calls.
 - [Mastra](https://mastra.ai/) - TypeScript AI framework for agents with memory, tools, MCP, and observability.
 - [MateClaw](https://github.com/mateaix/mateclaw) - an AI agent for Clawdh/Cloudflare: automation through natural language
-- [MausBot](https://mausbot.com/) - Open-source Grok Bot alternative: a team of AI bots in one chat app on your own accounts.
 - [Meetily](https://github.com/Zackriya-Solutions/meetily) - This is an AI secretary for meetings, but a private one: it listens to the conversation, recognizes speech and makes notes right on your computer; nothing flies off to the cloud, unlike Zoom-like services.
 - [Mercury Agent](https://github.com/cosmicstack-labs/mercury-agent) - Self-hosted agent with own personality, local memory, permission rules and daily token budget; reachable from terminal, Telegram, Discord, Slack, Signal; npm @cosmicstack/mercury-agent; MIT.
 - [Mexerica](https://mexerica.app/) - A team of AI agents led by Berga that connect apps and delegate tasks.
@@ -355,6 +356,7 @@
 - [Notis](https://www.notis.ai/) - AI personal assistant you message from WhatsApp, iMessage, Telegram or Slack across 2,400+ apps.
 - [Nuphos](https://nuphos.ai/) - Team workspace that runs Claude Code/Codex agents as always-on teammates with shared memory, tool sync and persistent sessions.
 - [NVIDIA Open Computer Agent (NOCA)](https://github.com/NVIDIA/NOCA) - NVIDIA agent and CLI for automating desktop, browser and terminal workflows on isolated target machines.
+- [Octop](https://github.com/TencentCloud/Octop) - Self-hosted multi-user, multi-agent AI assistant with long-term memory, expert library, and chat/IM integrations; runs locally via Docker or single process.
 - [Oh My Pi](https://github.com/can1357/oh-my-pi) - Coding agent with IDE integration built on the Pi agent toolkit.
 - [Olympus Coder](https://olympuscoder.com/) - Free, open-source desktop app that runs Claude Code, Codex, Gemini CLI and other coding agents in one window.
 - [OmegaStar](https://github.com/itsfutsy/OmegaStar) - Desktop app that runs Claude Code as a team of AI employees with roles, schedules and a shared inbox for one-person companies.
@@ -377,7 +379,6 @@
 - [OpenHands](https://github.com/OpenHands/openhands) - This is an AI agent that writes and edits code for you on its own, like a personal programmer you give a task to, and it opens files, edits and runs commands itself, like Claude Code or Devin.
 - [OpenHuman](https://github.com/tinyhumansai/openhuman) - Open-source agent harness to run hundreds of AI agents on a small VPS.
 - [OpenInstinct](https://openinstinct.sh/) - Open-source AI assistant that lives in your iMessage and helps with everyday tasks.
-- [Openinterpreter](https://github.com/openinterpreter/openinterpreter) - Coding agent for open-weight models such as Kimi and DeepSeek, with tuned provider configs and drop-in compatibility with Codex-style workflows.
 - [openInvest](https://github.com/longsizhuo/openInvest) - Self-hosted investment decision engine for AI agents: verifiable multi-agent committee, evidence-based reasoning, long-horizon backtesting, auditable decision trail; Python 3.13, MCP server; MIT.
 - [OpenLIT](https://github.com/openlit/openlit) - Agent harness engineering platform: OpenTelemetry tracing, evals, guardrails, prompt and context management, cost and GPU monitoring for agents; 70+ integrations; self-host; Apache-2.0.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry instrumentations for LLM apps: standards for LLM providers, vector DBs, frameworks; Traceloop SDK; outputs OpenTelemetry data to any observability stack; Python/TS; Apache-2.0.
@@ -576,10 +577,9 @@
 ## AI Search
 - [Alexandria AI Papers](https://alexandria.firecrawl.dev/go/aipapers) - Alexandria by Firecrawl: every major AI/ML paper, updated daily; agents connect via Firecrawl MCP, connector or CLI to research papers, read full text and check claims.
 - [Automated-AI-Web-Researcher-Ollama](https://github.com/TheBlewish/Automated-AI-Web-Researcher-Ollama) - Ollama-powered web researcher: splits a query into focus areas, scrapes sources, saves findings with URLs.
-- [AutoRAG](https://github.com/marker-inc-korea/autorag) - Local-first AI librarian searching your files, messengers and cloud drives, citing every answer to its source passage.
 - [Brave Search](https://search.brave.com) - Private search engine with its own index; free web search, API available.
 - [Coveo](https://www.coveo.com) - Enterprise search and relevance platform; AI search for workplaces, web.
-- [Dazzi](https://dazziapp.com) - Ask questions in plain language to search local files, chats and mail with a local embedding model on Mac and Windows.
+- [Dazzi](https://dazziapp.com) - AI-native Finder for Mac and File Explorer for Windows: ask in plain language across files, chats and mail, with source citations; powered by AutoRAG.
 - [DuckDuckGo](https://duckduckgo.com) - Privacy-focused search engine that does not profile users, available on web and in apps with instant answers.
 - [Exa](https://exa.ai) - Neural search API for AI agents: web search, research, similar-link and content extraction endpoints.
 - [Firecrawl Alexandria People](https://alexandria.firecrawl.dev/categories/people) - Firecrawl Alexandria: indexed directory of people-data providers for AI agents; person/company enrichment and work-email lookup.
@@ -617,65 +617,65 @@
 - [AI-Infra-Guard](https://github.com/tencent/AI-Infra-Guard) - Full-stack AI red teaming platform scanning AI ecosystems and evaluating LLM jailbreaks.
 - [AiSOC](https://beenuar.github.io/AiSOC/) - Self-hostable AI SOC for threat detection and response; every agent decision lands in an auditable Investigation Ledger. MIT.
 - [Anthropic-Cybersecurity-Skills](https://www.mahipal.engineer/Anthropic-Cybersecurity-Skills/) - Library of 817 cybersecurity skills for AI agents, mapped to MITRE ATT&CK workflows; Apache-2.0 for security teams.
-- [Apex (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#apex) - Glossary entry for Apex in the AICloudReport infographic, position 22 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.
-- [Ares (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#ares) - Glossary entry for Ares in the AICloudReport infographic, position 46 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
-- [AutoPT (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#autopt) - Glossary entry for AutoPT in the AICloudReport infographic, position 44 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
-- [AutoRedTeam (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#autoredteam) - Glossary entry for AutoRedTeam in the AICloudReport infographic, position 18 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
+- [Apex](https://github.com/pensarai/apex) - AI-powered offensive security testing using autonomous agents directly in your terminal, for black-box and white-box assessments; Apache-2.0.
+- [Ares](https://github.com/dreadnode/ares) - Autonomous security operations platform where LLM-driven red-team and blue-team agents operate against each other on live infrastructure; MIT.
+- [AutoPT](https://github.com/Dizzy-K/AutoPT) - Academic framework and LLM agent system for fully automated web penetration testing (IEEE T-IFS); Python.
+- [AutoRedTeam](https://github.com/Mustafa-Caliskan/AutoRedTeam) - Dual-engine autonomous red-teaming and pentest framework: multi-tier agents, root privesc and OWASP LLM Top 10 auditing; MIT.
 - [AWS Bedrock Guardrails](https://aws.amazon.com/bedrock/guardrails/) - Configurable guardrails for generative AI on AWS: harmful content filters, denied topics, word filters, PII redaction and contextual grounding checks.
 - [Azure AI Content Safety](https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety) - Azure service detecting offensive, violent or inappropriate text and images, with prompt shield for jailbreak attempts and groundedness detection.
-- [CAI (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cai) - Glossary entry for CAI in the AICloudReport infographic, position 38 of 46. Topic: Broader agent frameworks. Russian notes on terminology and source context.
-- [cain-agent (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cain-agent) - Glossary entry for cain-agent in the AICloudReport infographic, position 12 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
-- [CAIRN (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cairn) - Glossary entry for CAIRN in the AICloudReport infographic, position 16 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
+- [CAI](https://github.com/aliasrobotics/cai) - Cybersecurity AI (CAI): framework for AI security agents used in offensive and defensive security research; repository archived; by Alias Robotics.
+- [cain-agent](https://github.com/cdxiaodong/cain-agent) - Real-world AI penetration-testing engineer with built-in cloud modules for AWS/Azure/GCP and assessment workflows; Apache-2.0.
+- [CAIRN](https://github.com/oritera/Cairn) - Coordinates autonomous security agents through shared findings and an attack-knowledge graph; general AI state-space search engine; AGPL-3.0.
 - [Codex Security](https://learn.chatgpt.com/docs/security) - OpenAI Codex Security docs: scan code, investigate findings and review AI-generated fixes via CLI, SDK or GitHub Actions.
 - [Cybedefend](https://www.cybedefend.com/en) - One-command security scanning inside your coding agent: all scanners at once, every finding returned as a proven test.
-- [cyber-harness (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cyber-harness) - Glossary entry for cyber-harness in the AICloudReport infographic, position 36 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
-- [CYBERMES (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cybermes) - Glossary entry for CYBERMES in the AICloudReport infographic, position 34 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
-- [DARKMOON (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#darkmoon) - Glossary entry for DARKMOON in the AICloudReport infographic, position 13 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
-- [deadend-cli (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#deadend-cli) - Glossary entry for deadend-cli in the AICloudReport infographic, position 25 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.
+- [cyber-harness](https://github.com/chainreactors/cyber-harness) - Cross-platform single-binary security harness connecting coding agents with offensive tools and auditable distributed workflows; AGPL-3.0.
+- [CYBERMES](https://github.com/Zyrexnn/Cybermes) - Autonomous offensive security, bug-bounty and red-teaming agent framework with specialized reasoning and offensive coding-agent harness; Apache-2.0.
+- [DARKMOON](https://github.com/ASCIT31/Dark-Moon) - Multi-agent offensive platform with 50 specialist agents covering web, API, cloud, Active Directory, Kubernetes and CI/CD; AGPL-3.0.
+- [deadend-cli](https://github.com/straylabs-ai/deadend-cli) - CLI-oriented agentic AI penetration-testing tool for application investigation and testing workflows; AGPL-3.0.
 - [Doberman-Core](https://pypi.org/project/doberman-core/) - Runtime guardrail for AI coding agents: adaptive authorization blocks risky tool calls before they run; Apache-2.0, pip package, local-first.
-- [echidna (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#echidna) - Glossary entry for echidna in the AICloudReport infographic, position 27 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
+- [echidna](https://github.com/Echidna-Pentest/Echidna) - Penetration test assist and collaboration tool: tracks attack progress, recommends next actions from a knowledge base and adds optional ChatGPT analysis.
 - [Fairlearn](https://github.com/fairlearn/fairlearn) - Microsoft toolkit for assessing and improving fairness in ML models: disparity metrics, mitigation algorithms and interactive fairness dashboards.
-- [FORANG (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#forang) - Glossary entry for FORANG in the AICloudReport infographic, position 30 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
+- [FORANG](https://github.com/F0ran9/forang) - ARTEX-derived AI offensive framework: multi-agent recon, vulnerability discovery, webshell and C2 workflows with auditable attack graph; AGPL-3.0.
 - [Garak](https://github.com/NVIDIA/garak) - NVIDIA's LLM vulnerability scanner: probes models for jailbreaks, prompt injection, hallucination and data leakage with hundreds of detectors.
 - [Giskard](https://github.com/Giskard-AI/giskard-oss) - LLM eval, red-teaming and test generation for agents: dynamic multi-turn tests, vulnerability scanner (giskard-scan), RAG evaluation, async-first modular design; Python 3.12+; Apache-2.0.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Validate and control LLM output: define schemas and validators, enforce structured responses, retry or fix bad generations; open-source Python framework.
-- [hackingBuddyGPT (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#hackingbuddygpt) - Glossary entry for hackingBuddyGPT in the AICloudReport infographic, position 43 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
-- [HackSynth (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#hacksynth) - Glossary entry for HackSynth in the AICloudReport infographic, position 42 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
+- [hackingBuddyGPT](https://github.com/ipa-lab/hackingBuddyGPT) - Research platform and tooling exploring how LLMs assist with offensive security and penetration testing, in 50 lines of code or less; MIT.
+- [HackSynth](https://github.com/aielte-research/HackSynth) - LLM agent and evaluation framework for autonomous penetration testing research; AGPL-3.0.
 - [HIVE Moderation](https://hivemoderation.com) - AI content moderation and deepfake detection; API and dashboard.
 - [Holistic AI](https://www.holisticai.com/) - AI governance platform: automated bias audits, risk assessments and compliance documentation for AI systems and EU AI Act readiness.
 - [iFixAi](https://www.ifixai.ai/) - Independent Python audit tool that watches AI agents for unauthorized actions, hidden data and policy violations.
-- [Incalmo (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#incalmo) - Glossary entry for Incalmo in the AICloudReport infographic, position 41 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
+- [Incalmo](https://github.com/cylabcyberautonomy/Incalmo) - Research framework and autonomous LLM-assisted red teaming for multi-host network penetration testing; MIT.
 - [IronClaw](https://www.ironclaw.com/) - Runtime for secure tool-using AI agents with encrypted execution, vault-backed secrets and NEAR AI Cloud deployment.
 - [Lakera Guard](https://www.lakera.ai/) - AI-native security platform that screens prompts and model traffic in real time for prompt injection, jailbreaks, data leakage and harmful content.
 - [Llama Guard](https://github.com/meta-llama/PurpleLlama) - Meta's Llama Guard and PurpleLlama tools: input and output safeguarding models that classify prompts and responses as safe or unsafe.
 - [LLM Attacks](https://github.com/llm-attacks/llm-attacks) - Reference implementation of universal and transferable adversarial attacks on aligned language models (GCG), recreating published jailbreak research.
 - [LLM Guard](https://github.com/protectai/llm-guard) - Protect AI's security toolkit for LLM interactions: sanitizes input, detects prompt injection, blocks sensitive data leaks and scans output; modular Python scanners.
-- [LuaN1aoAgent (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#luan1aoagent) - Glossary entry for LuaN1aoAgent in the AICloudReport infographic, position 8 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
-- [Mergen MCP (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#mergen-mcp) - Glossary entry for Mergen MCP in the AICloudReport infographic, position 39 of 46. Topic: Security tool integration (MCP). Russian notes on terminology and source context.
+- [LuaN1aoAgent](https://github.com/SanMuzZzZz/LuaN1aoAgent) - Fully autonomous AI-driven penetration-testing agent powered by graph-based cognitive reasoning; AGPL-3.0.
+- [Mergen](https://github.com/TiaMEOWS/mergen) - AI offensive-security harness: agentic TUI with 40+ attack disciplines, 7.7K-file knowledge base and MCP guard; AGPL-3.0 fork of CyberStrike.
 - [Microsoft Presidio](https://github.com/microsoft/presidio) - Open-source data privacy framework for detecting, redacting, masking and anonymizing PII in text, images and structured data; Python.
-- [Nebula (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#nebula) - Glossary entry for Nebula in the AICloudReport infographic, position 32 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
+- [Nebula](https://github.com/berylliumsec/nebula) - Local-first AI security testing workbench and cybersecurity harness combining an agent interface with security tools; BSD-2-Clause.
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - Open-source library from NVIDIA for programmable safety rails on LLM apps: control dialogue flow, block unsafe topics and validate model output.
 - [opencode-vibeguard](https://www.npmjs.com/package/opencode-vibeguard) - OpenCode plugin that auto-redacts secrets/PII before they reach the AI; free, no key; community.
-- [pentest-ai (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentest-ai) - Glossary entry for pentest-ai in the AICloudReport infographic, position 20 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.
-- [Pentest-Swarm-AI (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentest-swarm-ai) - Glossary entry for Pentest-Swarm-AI in the AICloudReport infographic, position 7 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
-- [PentesterFlow (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentesterflow) - Glossary entry for PentesterFlow in the AICloudReport infographic, position 24 of 46. Topic: Web application and API testing. Russian notes on terminology and source context.
-- [PentestGPT (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pentestgpt) - Glossary entry for PentestGPT in the AICloudReport infographic, position 17 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
-- [Pojun (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pojun) - Glossary entry for Pojun in the AICloudReport infographic, position 29 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
+- [pentest-ai](https://github.com/0xSteph/pentest-ai) - Open-source AI pentester that proves every finding: machine oracles re-run each exploit and verified bugs ship a proof capsule; MIT.
+- [Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) - Multi-agent swarm architecture for coordinating reconnaissance and penetration-testing tasks with autonomous AI agents; AGPL-3.0.
+- [PentesterFlow](https://github.com/PentesterFlow/agent) - Agentic offensive-security testing in the terminal: agent-based web security testing and workflow automation; Apache-2.0.
+- [PentestGPT](https://github.com/GreyDGL/PentestGPT) - Research-backed LLM penetration-testing agentic framework, evolved toward more autonomous automated pentest workflows; MIT.
+- [Pojun](https://github.com/chu0119/Pojun) - ARTEX-derived multi-agent autonomous pentesting and red-team platform with exploit intelligence, post-exploitation and C2 support; AGPL-3.0.
 - [Privacy Scan](https://github.com/oye-collective/actvt-privacy-scan) - On-device scanner that searches Claude Code, Codex and Pi agent session transcripts for leaked API keys, emails and other personal data. Nothing leaves the machine.
 - [Prompt Security](https://prompt.security/) - AI runtime security, now part of SentinelOne: protects LLM apps and AI copilots from prompt injection, data leaks and shadow AI use.
 - [PromptBench](https://github.com/microsoftarchive/promptbench) - Microsoft's unified evaluation framework for LLMs: benchmarks models against prompting methods, adversarial attacks and prompt injection across datasets.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - LLM eval and red-teaming CLI/library: test prompts, models and agents before release, vulnerability scanning, CI integration, web viewer; npm/pip/brew; TypeScript; MIT (now part of OpenAI).
-- [RAPTOR (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#raptor) - Glossary entry for RAPTOR in the AICloudReport infographic, position 31 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
-- [RedAmon (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#redamon) - Glossary entry for RedAmon in the AICloudReport infographic, position 5 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
-- [REDCELL (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#redcell) - Glossary entry for REDCELL in the AICloudReport infographic, position 10 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
-- [Sage (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#sage) - Glossary entry for Sage in the AICloudReport infographic, position 26 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
+- [RAPTOR](https://github.com/gadievron/raptor) - Offensive security harness that turns Claude Code into a general-purpose AI offensive/defensive security agent with rules and sub-agents.
+- [RedAmon](https://github.com/samugit83/redamon) - Automates attack-surface discovery, vulnerability testing and remediation using graph-based attack context; MIT.
+- [REDCELL](https://github.com/martian56/redcell) - AI red-team platform: autonomous LLM agents run end-to-end pentests inside a Kali container and write PDF/JSON/SARIF reports; MIT.
+- [Sage](https://github.com/MythicAgents/sage) - Virtual Mythic agent: an LLM-driven agentic operator that uses AI to operate Mythic C2 and agents on compromised hosts; GPL-3.0.
 - [Sandchest](https://www.sandchest.com/) - AI security reviewer that embeds an unrestricted-model hacker agent in your team to find real, exploitable vulnerabilities in code before attackers do.
-- [sapper-v2 (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#sapper-v2) - Glossary entry for sapper-v2 in the AICloudReport infographic, position 15 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
+- [sapper-v2](https://github.com/N1nEmAn/sapper-v2) - Agentic assessment platform organizing security investigations and autonomous pentest attack paths.
 - [ship-safe](https://shipsafe.sh/) - AI agent security scanner that runs 29 parallel agents over codebases to find LLM vulnerabilities, MCP misconfigurations, secrets and dependency CVEs.
-- [virga (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#virga) - Glossary entry for virga in the AICloudReport infographic, position 28 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
-- [VulnBot (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#vulnbot) - Glossary entry for VulnBot in the AICloudReport infographic, position 45 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
-- [Xalgorix (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#xalgorix) - Glossary entry for Xalgorix in the AICloudReport infographic, position 6 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
-- [ycode (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#ycode) - Glossary entry for ycode in the AICloudReport infographic, position 3 of 46. Topic: Multi-stage pentesting and orchestration. Russian notes on terminology and source context.
+- [virga](https://github.com/r74tech/virga) - Experimental C2 framework with a local LLM embedded in beacon implants for autonomous post-exploitation; MIT.
+- [VulnBot](https://github.com/KHenryAegis/VulnBot) - Research project: autonomous penetration testing with a multi-agent collaborative framework; MIT.
+- [Xalgorix](https://github.com/xalgorix/xalgorix) - Autonomous AI pentesting agent with 22-phase workflows that exploit-verifies every finding on web apps and networks; Apache-2.0.
+- [ycode-auto-pentest](https://github.com/2561769445/ycode-auto-pentest) - ARTEX-derived AI pentesting platform for automated security assessment and reporting workflows; AGPL-3.0.
 ↑ [back to top](#)
 
 ## AI Video
@@ -946,6 +946,7 @@
 - [X MCP Servers](https://docs.x.com/tools/mcp) - Official X API MCP servers for AI tools to access X data with your own account.
 - [x402stock](https://x402stock.xyz/) - Market and economic data API for AI agents: stocks, crypto, perps, commodities, macro and SEC filings, pay per request in USDC, no API keys.
 - [xAI API](https://docs.x.ai) - Official xAI documentation for the Grok API: chat, image and video generation endpoints.
+- [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) - Self-hosted backend server for the xiaozhi-esp32 AI device, supporting MQTT+UDP, WebSocket, MCP access point, Dify integration, voiceprint recognition, and knowledge base.
 - [Z.ai API Docs](https://docs.z.ai) - Z.ai (Zhipu) developer documentation for GLM models: chat, embeddings, vision and tool calling.
 - [Zotero MCP](https://github.com/54yyyu/zotero-mcp) - Connects a Zotero research library to Claude and AI assistants via MCP for paper discussion, summaries, and citations.
 ↑ [back to top](#)
@@ -1032,7 +1033,6 @@
 - [Artemis](https://github.com/google/artemis) - Google's framework for comparing LLM models: a single run (WebDev, agentic GPU, ADS, etc.), reproducible rankings.
 - [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) - Large curated directory of AI agents by e2b: hundreds of agent projects with descriptions and links across coding, autonomy and automation categories; regularly updated.
 - [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) - Curated directory of 2,000+ independent AI startups in 18 categories: agents, coding, video, design, infra, finance; Markdown list with PR submissions; CC0-1.0.
-- [Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts) - prompts.chat: the largest open-source AI prompt library, works with ChatGPT, Claude, Gemini, Llama and Mistral; role prompts ready to copy; formerly Awesome ChatGPT Prompts.
 - [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) - the most complete catalog of everything for Claude Code: commands, hooks, MCP, skills, guides
 - [Awesome Claude Connectors](https://github.com/rdmgator12/awesome-claude-connectors) - Community directory of 841 MCP integrations from Anthropic's Claude Connectors catalog, in 30 categories with a description and use case for each. Refreshed weekly, CC0-1.0, not affiliated with Anthropic.
 - [Awesome Copilot](https://github.com/github/awesome-copilot) - GitHub's curated list of prompts, custom instructions and chat modes for GitHub Copilot.
@@ -1074,6 +1074,7 @@
 - [AirLLM](https://github.com/0xSojalSec/airllm) - library that lets you run huge language models (even the 405-billion Llama 3.1) on weak graphics cards down to 8 GB of video memory, without loss of accuracy through quantization/distillation
 - [Amazon Nova](https://aws.amazon.com/nova/) - AWS family of foundation models and services for generative AI across text, image, and video.
 - [Argus (LLM cluster)](https://github.com/slopmaster1884/Project-argus) - Runs large LLMs on weak hardware by splitting model layers across GPU, CPU and old Android phones over USB or Wi-Fi, no root, fully offline with an OpenAI-compatible API.
+- [basalt](https://github.com/jesdga95/basalt) - Local LLM inference engine optimized for NVIDIA Blackwell GPUs, running models like Qwen, DeepSeek, and Mistral with OpenAI/Anthropic API compatibility on Linux/Windows x64 and Arm64.
 - [Bonsai 27B](https://huggingface.co/collections/prism-ml/bonsai-27b) - Bonsai 27B is a heavily compressed (down to 1-2 bit) language model with 27 billion parameters that can run locally, including right in the browser.
 - [Can I Run AI](https://www.canirun.ai/) - site that detects your computer's hardware and tells you which AI models you can run locally
 - [Candle](https://github.com/huggingface/candle) - Minimalist ML framework for Rust: run models like LLMs, Whisper and image pipelines natively with GPU support and no Python runtime.
@@ -1119,6 +1120,7 @@
 - [LobsterAI](https://github.com/netease-youdao/LobsterAI) - Desktop-grade open-source AI agent for headless servers that does data analysis, slides, documents and web research.
 - [local deep research](https://github.com/LearningCircuit/local-deep-research) - local "deep research" assistant: you ask a complex question and it searches arXiv, PubMed, Google, your personal documents, etc. on its own
 - [LocalAI](https://github.com/mudler/LocalAI) - Open-source AI engine to run LLMs, vision, voice and image models locally with an OpenAI-compatible API; no GPU required; Docker drop-in.
+- [locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) - Open-source desktop app for local AI: chat, image/video generation, and a coding agent, running on Windows/Linux/macOS/Android without Docker or cloud.
 - [magnitude](https://magnitude.dev/) - Local LLM inference engine for AI agents with hardware-aware model selection, speculative decoding and offline-first privacy.
 - [MatrAIx Persona 8B](https://github.com/MatrAIx-ai/MatrAIx-Persona-8B) - A local 8B model for simulating human behavior before real events: you run a scenario with AI personas before acting in reality.
 - [Megatron-LM](https://github.com/NVIDIA/Megatron-LM) - NVIDIA framework for research and distributed training of large transformer models across GPUs.
@@ -1430,6 +1432,7 @@
 - [Voice Assistant](https://ciromaciel.click/tools/voice-assistant) - Voice assistant for Claude Code on Mac: wake it by name, give spoken tasks, and it answers by voice while working in your repositories, using local Whisper.
 - [Voice Control for ChatGPT](https://voicecontrol.chat) - Chrome extension: adds fast multilingual voice control to ChatGPT - push-to-talk dictation, hands-free mode, custom voice commands and read-aloud of replies.
 - [Voice In - Voice Typing & Speech-to-Text Dictation](https://dictanote.co) - Chrome extension: voice typing and speech-to-text dictation in any web text field - Gmail, Docs, ChatGPT and 10,000+ sites - in 50+ languages with voice punctuation commands.
+- [voice-pro](https://github.com/abus-aikorea/voice-pro) - Gradio WebUI for TTS (Edge-TTS, kokoro), zero-shot voice cloning (E2/F5-TTS, CosyVoice), Whisper transcription, translation, and audio processing.
 - [Voicebox](https://github.com/jamiepine/voicebox) - An open-source AI voice studio: cloning, dictation, speech generation. Whisper + Qwen3-TTS, runs on CUDA and MLX (Mac).
 - [VoiceInk](https://tryvoiceink.com/) - Run accurate voice-to-text on any Mac app using on-device AI models that require no subscription, no cloud, and no privacy compromises.
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio) - a voice cloning studio: speech synthesis, conversion and dubbing in one app

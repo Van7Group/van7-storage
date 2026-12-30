@@ -102,7 +102,7 @@
 - [Balena Etcher](https://etcher.balena.io) - Cross-platform tool that flashes OS images to SD cards and USB drives with verification.
 - [DeskBox](https://github.com/Tianyu199509/DeskBox/releases/latest) - Open-source Windows 10/11 desktop organizer with WinUI 3 widgets: real-folder file panels, clipboard history, todos, notes, global search and weather.
 - [DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) - Windows tool that encodes images as optical-disc data so a picture becomes visible on a burned CD, DVD or Blu-ray.
-- [MiTeC TAPI Monitor](https://www.mitec.cz/tapimon.html) - Free Windows utility that lists TAPI lines, phones and telephony service providers in real time and traces TAPI messages and active call states.
+- [MiTeC TAPI Monitor](https://www.mitec.cz/app_tapimon.html) - Free Windows utility that lists TAPI lines, phones and telephony service providers in real time and traces TAPI messages and active call states.
 - [Ninite](https://ninite.com/) - Software installer site: pick apps, one Ninite per-app installer updates them without toolbars and bloatware; free tier and Pro for business management; proprietary web service.
 - [PortableApps](https://portableapps.com) - Portable Windows apps store; software for USB and cloud drives.
 - [Rufus](https://rufus.ie) - Small Windows utility that writes ISO images to USB drives to create bootable installers.

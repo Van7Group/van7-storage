@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 5744,
+ "items_total": 5753,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 1407,
+   "count": 1410,
    "subsections": [
     {
      "id": "ai_memory",
@@ -18,7 +18,7 @@
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 411
+     "count": 412
     },
     {
      "id": "ai_image",
@@ -28,7 +28,7 @@
     {
      "id": "ai_search",
      "name": "AI Search",
-     "count": 35
+     "count": 34
     },
     {
      "id": "ai_security",
@@ -43,7 +43,7 @@
     {
      "id": "ai_api",
      "name": "API & MCP",
-     "count": 204
+     "count": 205
     },
     {
      "id": "ai_avatar",
@@ -58,12 +58,12 @@
     {
      "id": "ai_lists",
      "name": "Collections",
-     "count": 42
+     "count": 41
     },
     {
      "id": "ai_local",
      "name": "Local Models",
-     "count": 105
+     "count": 107
     },
     {
      "id": "ai_router",
@@ -78,7 +78,7 @@
     {
      "id": "ai_voice",
      "name": "Voice & Transcription",
-     "count": 86
+     "count": 87
     }
    ],
    "json": "catalog/ai.json",
@@ -89,7 +89,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 322,
+   "count": 323,
    "subsections": [
     {
      "id": "auto_acc",
@@ -114,7 +114,7 @@
     {
      "id": "auto_selfhost",
      "name": "Self-hosted Tools",
-     "count": 116
+     "count": 117
     },
     {
      "id": "auto_home",
@@ -232,12 +232,12 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 848,
+   "count": 850,
    "subsections": [
     {
      "id": "design_3d",
      "name": "3D",
-     "count": 657
+     "count": 658
     },
     {
      "id": "design_anim",
@@ -257,7 +257,7 @@
     {
      "id": "design_maps",
      "name": "Maps",
-     "count": 18
+     "count": 19
     },
     {
      "id": "design_tools",
@@ -278,12 +278,12 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 434,
+   "count": 438,
    "subsections": [
     {
      "id": "dev_api",
      "name": "API Catalogs",
-     "count": 24
+     "count": 25
     },
     {
      "id": "dev_backup",
@@ -298,7 +298,7 @@
     {
      "id": "dev_edit",
      "name": "Editors",
-     "count": 89
+     "count": 92
     },
     {
      "id": "dev_pkg",
@@ -427,12 +427,12 @@
    "id": "infra",
    "name": "Infrastructure",
    "emoji": "🖥️",
-   "count": 358,
+   "count": 359,
    "subsections": [
     {
      "id": "infra_cloud",
      "name": "Cloud",
-     "count": 95
+     "count": 94
     },
     {
      "id": "infra_db",
@@ -452,7 +452,7 @@
     {
      "id": "infra_mon",
      "name": "Monitoring",
-     "count": 92
+     "count": 94
     },
     {
      "id": "infra_vps",
@@ -468,7 +468,7 @@
    "id": "edu",
    "name": "Knowledge",
    "emoji": "📚",
-   "count": 318,
+   "count": 317,
    "subsections": [
     {
      "id": "edu_lists",
@@ -478,7 +478,7 @@
     {
      "id": "edu_courses",
      "name": "Courses",
-     "count": 167
+     "count": 166
     },
     {
      "id": "edu_arch",
@@ -602,7 +602,7 @@
    "id": "osint",
    "name": "OSINT",
    "emoji": "🕵️",
-   "count": 162,
+   "count": 161,
    "subsections": [
     {
      "id": "osint_mail",
@@ -662,7 +662,7 @@
     {
      "id": "osint_web",
      "name": "Website Analysis",
-     "count": 39
+     "count": 38
     }
    ],
    "json": "catalog/osint.json",

@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) ← | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 322**
+**Items in this section: 323**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (12)
 - [Browser](#browser) (125)
 - [PC Control](#pc-control) (10)
 - [Scraping](#scraping) (38)
-- [Self-hosted Tools](#self-hosted-tools) (116)
+- [Self-hosted Tools](#self-hosted-tools) (117)
 - [Smart Home](#smart-home) (11)
 - [Other](#other) (10)
 
@@ -164,7 +164,7 @@
 - [ClickClickClick](https://github.com/instavm/clickclickclick) - Autonomous control of Android and a computer through any LLM (local or cloud): the agent clicks, types and works with the UI by itself.
 - [Listary](https://www.listary.com) - Windows file search and app launcher that finds files and folders instantly from any window.
 - [Muxin](https://github.com/LumaryLabsLLC/muxin) - Hub for all your machines: agent sessions, live desktops, file/clipboard sync, GitHub, self-hosted runners, health; MCP server for agents; GPUI app; Apache-2.0.
-- [Open Interprener](https://github.com/OpenInterpreter/open-interpreter) - Local coding agent for open models such as Kimi and GLM that executes code and shell commands on your own computer.
+- [Open Interpreter](https://github.com/openinterpreter/openinterpreter) - Free, open-source AI agent for your desktop and terminal; runs open models via OpenRouter, local models or your own provider; Apache-2.0.
 - [PowerToys](https://github.com/microsoft/PowerToys) - Microsoft's set of Windows utilities: window layouts, launcher, colour picker, OCR and bulk rename.
 - [Screen Pipe](https://github.com/screenpipe/screenpipe) - Continuous screen recording with AI search across everything seen
 - [ShareX](https://getsharex.com) - Open-source Windows tool for screenshots, screen recording, annotation and one-click sharing.
@@ -239,6 +239,7 @@
 - [Directus](https://directus.com) - Open-source headless CMS and data platform that puts REST and GraphQL APIs over any SQL database.
 - [Dokploy](https://github.com/dokploy/dokploy) - Self-hosted alternative to Vercel, Netlify and Heroku: deploy Docker apps and databases with Git integration, TLS and monitoring.
 - [Dovecot](https://www.dovecot.org/) - Open-source IMAP/POP3 mail server with high performance, full-text search, Sieve; free, MIT/LGPL mix.
+- [dufs](https://github.com/sigoden/dufs) - Dufs is a Rust-based self-hosted file server supporting static serving, uploads, search, access control, HTTPS, and WebDAV, runnable via CLI, Docker, or binaries.
 - [ejabberd](https://www.ejabberd.im/) - Erlang-based XMPP server used by WhatsApp early on: clustering, MQTT and SIP support, a web admin panel and a long record in production deployments.
 - [Ente](https://ente.com/) - End-to-end encrypted photo storage that is open source and self-hostable: cross-platform apps, 10GB free tier, no plaintext on the server.
 - [Exim](https://www.exim.org/) - Flexible message transfer agent with rich routing/rewrite configuration, Debian default MTA; free, GPL.

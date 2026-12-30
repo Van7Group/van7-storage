@@ -106,8 +106,7 @@
 - [kube-bench](https://github.com/aquasecurity/kube-bench) - Checks whether Kubernetes is deployed according to CIS benchmark best practices, with automated jobs and JSON reports.
 - [Landlock](https://landlock.io/) - Unprivileged sandboxing LSM: processes self-restrict filesystem and network access; in-kernel; free, GPL.
 - [LetsDefend](https://letsdefend.io/) - Online soc analyst and incident response training platform for blue team members.
-- [Linux Malware Detect](https://www.rfxn.com/projects/linux-malware-detect/) - Malware scanner for Linux hosts: signature-based detection from threat data, inotify monitoring; free, GPL-like.
-- [LMD](https://github.com/rfxn/linux-malware-detect) - Linux malware detector that scans files with MD5, hex pattern, YARA and ClamAV engines and quarantines hits.
+- [Linux Malware Detect](https://www.rfxn.com/projects/linux-malware-detect/) - Malware scanner for Linux hosts: signature-based detection (MD5, HEX, YARA, ClamAV), inotify monitoring and quarantine; GPL-2.0.
 - [Location Guard (V3)](https://chromewebstore.google.com/detail/location-guard-v3/hhnhplojcganfmfimkeboiipphklcbih) - Chrome extension privacy tool: reports a fake, noise-added or fixed location to websites through the JavaScript geolocation API instead of your accurate location; does not mask IP location.
 - [logwatch](https://sourceforge.net/projects/logwatch/) - Perl log analyzer sending daily summaries of system logs by mail; free, GPL-like.
 - [Lynis](https://cisofy.com/lynis/) - Security auditing and hardening tool for UNIX-like systems: compliance checks, suggestions; free, GPL-3.0.
@@ -122,6 +121,7 @@
 - [NetworkMiner](https://www.netresec.com/?page=NetworkMiner) - Network forensic analysis tool parsing PCAP: files, credentials, sessions, OS fingerprint; free community plus paid pro.
 - [Nexpose](https://www.rapid7.com/products/nexpose/) - Rapid7 vulnerability management: scan, prioritize with risk scores; paid, free community time-limited.
 - [NordPass Password Manager & Digital Vault](https://chromewebstore.google.com/detail/nordpass-password-manage/eiaeiblijfjekdanodkjadfinkhbfgcd) - Chrome extension: password manager and digital vault to generate, autosave and autofill strong passwords and passkeys, plus cards, notes and secure document storage.
+- [opencti](https://github.com/OpenCTI-Platform/opencti) - OpenCTI is an open-source cyber threat intelligence platform that builds a knowledge graph of adversaries, campaigns, indicators, and ATT&CK techniques for CTEM workflows.
 - [OpenEDR](https://github.com/ComodoSecurity/openedr) - Comodo open-source EDR agent for Windows: process, file and network telemetry to backend; free, Apache-2.0.
 - [OpenSCAP](https://www.open-scap.org/) - Open-source SCAP compliance scanner: vulnerabilities and policy checks with SCAP content; free, LGPL.
 - [OpenVAS / GVM](https://www.greenbone.net/) - Open-source vulnerability scanner by Greenbone (GVM framework): authenticated scans, CVE feeds, web UI; free; for authorized testing.
