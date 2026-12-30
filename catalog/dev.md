@@ -115,7 +115,7 @@
 - [Dask](https://github.com/dask/dask) - Parallel computing library for Python arrays, dataframes and task graphs on a laptop or cluster.
 - [Dbos Transact Java](https://www.dbos.dev) - Durable workflows and background jobs on Postgres in Java, with no separate orchestration server to run.
 - [Deno](https://deno.com) - JavaScript/TypeScript runtime with permissions, built-in tooling and npm compatibility.
-- [Dependabot](https://docs.github.com/en/code-security/dependabot) - GitHub's dependency update and security alert service that opens automated pull requests.
+- [Dependabot](https://github.com/dependabot/dependabot-core) - GitHub's dependency update and security alert service that opens automated pull requests.
 - [DevToys](https://devtoys.app) - Cross-platform offline toolbox with 30+ privacy-focused utilities to convert, format and test developer data.
 - [direnv](https://direnv.net) - Shell extension that loads and unloads environment variables automatically when you enter a directory.
 - [Distrobox](https://github.com/89luca89/distrobox) - Run Linux distributions in containers with access to your home directory and desktop applications.
@@ -189,7 +189,7 @@
 - [Llvm Project](https://github.com/llvm/llvm-project) - Modular compiler infrastructure (LLVM IR and toolchains) powering Clang, Rust and Swift; Apache-2.0 with LLVM exceptions.
 - [Locust](https://locust.io/) - Open-source load testing tool: define user behaviour in Python and swarm your system with millions of simulated users, with a web UI.
 - [Lowcoder](https://www.lowcoder.cloud/) - Open-source low-code builder with 120+ drag-and-drop components for internal tools and customer-facing apps, self-hostable; AGPL-3.0.
-- [Luciole](https://docs.noctalia.dev/) - Wayland-native file manager for Linux with GPU rendering, tabs, split view and previews that load in the background.
+- [Luciole](https://noctalia.dev/luciole) - Wayland-native file manager for Linux with GPU rendering, tabs, split view and previews that load in the background.
 - [MarkItDown](https://github.com/microsoft/markitdown) - Microsoft lightweight Python utility converting PDFs, Office documents, images, audio and more to Markdown for LLM pipelines.
 - [Milvaion](https://portal.milvasoft.com/docs/milvaion/1.6/milvaion-doc-guide) - Self-hosted dashboard and scheduler for distributed .NET background jobs, with decoupled workers and drop-in Hangfire monitoring.
 - [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) - Material Design theme for MkDocs documentation sites with search, tabs and plugins.
@@ -301,7 +301,7 @@
 - [Vite](https://vite.dev) - Fast frontend build tool and dev server with instant hot module replacement and native ES modules.
 - [VoidZero](https://voidzero.dev/) - JavaScript tooling company behind Vite, Rolldown and the Void platform; the homepage is the company site rather than a single repository.
 - [Vx](https://vxlang.org/) - Build programs for CPU, GPU, and AI chips from one codebase, with memory placement checked at compile time instead of crashing at runtime.
-- [Web Developer](https://chrispederick.com) - Chrome extension: toolbar with web developer tools for inspecting, editing and validating pages, the official port of the long-standing Firefox extension.
+- [Web Developer](https://chromewebstore.google.com/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm) - Chrome extension: toolbar with web developer tools for inspecting, editing and validating pages, the official port of the long-standing Firefox extension.
 - [Web To App](https://shiaho777.github.io/web-to-app/) - Build signed Android APKs from web projects on your phone, with on-device Node.js, PHP, Python, Go, and WordPress runtimes. No PC needed.
 - [Window Resizer](https://chromewebstore.google.com/detail/window-resizer/kkelicaakdanhinjdeammmilcgefonfh) - Chrome extension: resizes the browser window to emulate preset screen resolutions (phone, tablet, laptop, desktop) for testing responsive layouts.
 - [WinGit](https://wgit.cz/) - Manage Git repositories on Windows and Linux with a visual history graph, side-by-side diffs, and staging in a single desktop window.
@@ -340,7 +340,7 @@
 - [Expo](https://expo.dev/) - Develop, validate, deploy and monitor iOS, Android, and web apps from one codebase. Expo gives your team and its agents the infrastructure to ship apps to production.
 - [Flutter](https://flutter.dev/) - Google UI framework for cross-platform apps (iOS/Android/web/desktop) with a single codebase in Dart, hot reload and a rich set of widgets.
 - [GDB](https://www.sourceware.org/gdb/) - GNU debugger for C/C++ and other languages: breakpoints, stepping, inspection; free, GPL.
-- [Gedit](https://wiki.gnome.org/Apps/Gedit) - GNOME text editor for Linux: simple GUI editor with syntax highlighting and plugin support for everyday editing.
+- [Gedit](https://gedit-text-editor.org/) - GNOME text editor for Linux: simple GUI editor with syntax highlighting and plugin support for everyday editing.
 - [Git](https://git-scm.com/) - Distributed version control system: branches, remotes, tagging; CLI plus GUI clients; free, GPL.
 - [GitHub Copilot](https://github.com/features/copilot) - AI coding assistant in VS Code/JetBrains/neovim: completions, chat, agent mode; free tier with limited completions plus paid plans.
 - [GitLab](https://about.gitlab.com/) - DevOps platform: Git hosting, CI/CD pipelines, issues, container registry; free tier plus paid plans and self-hosted CE.

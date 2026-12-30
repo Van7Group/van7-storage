@@ -1031,7 +1031,7 @@
   {
    "id": "it_1792598557735",
    "name": "Bitwarden",
-   "url": "https://github.com/bitwarden",
+   "url": "https://bitwarden.com/",
    "desc": "Open-source password manager: clients for web, browser, desktop, CLI (GPL-3.0) and self-hostable server (AGPL-3.0), secrets manager, passkeys, Docker image, SDKs.",
    "cat": "infra_vps_sec",
    "free": "oss",
@@ -3689,7 +3689,7 @@
   {
    "id": 227,
    "name": "Home assistant",
-   "url": "https://github.com/home-assistant",
+   "url": "https://www.home-assistant.io/",
    "desc": "Self-hosted home automation hub with thousands of device integrations, local control, automations and dashboards.",
    "cat": "auto_home",
    "free": "oss",

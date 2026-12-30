@@ -389,7 +389,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [FreshRSS](https://freshrss.org/index.html) `oss` - Self-hosted RSS and Atom feed aggregator: lightweight, fast, with API, mobile clients and multi-user support.
 - [Gitea](https://github.com/go-gitea/gitea) `oss` - Painless self-hosted all-in-one software development service: Git hosting, code review, team collaboration, package registry and CI/CD in one lightweight Go binary; MIT.
 - [Haraka](https://haraka.github.io/) `oss` - High-performance extensible SMTP server written in Node.js with plugin architecture; free, MIT.
-- [Home assistant](https://github.com/home-assistant) `oss` - Self-hosted home automation hub with thousands of device integrations, local control, automations and dashboards.
+- [Home assistant](https://www.home-assistant.io/) `oss` - Self-hosted home automation hub with thousands of device integrations, local control, automations and dashboards.
 - [Huginn](https://github.com/huginn/huginn) `oss` - Agents that monitor and act on your behalf; self-hosted, GitHub repo.
 - [Immich](https://immich.app/) `oss` - Self-hosted photo hosting — a Google Photos replacement: auto-upload from the phone, face recognition, search, ML.
 - [iRedMail](https://iredmail.org/) `freemium` - Shell script installing a full mail server (Postfix, Dovecot, SOGo, Rspamd) on major distros; free core plus paid Pro.
@@ -880,7 +880,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [AWS Free Tier](https://aws.amazon.com/free/) `freemium` - AWS free tier program with free usage of core cloud services and trial offers for new accounts.
 - [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/) `freemium` - Official Microsoft command-line tool to manage Azure resources; free tool, Azure usage costs apply.
 - [Better Auth](https://github.com/better-auth/better-auth) `oss` - Framework-agnostic TypeScript authentication framework: email/social auth, 2FA, multi-tenant, sessions, plugin ecosystem; npm; MIT.
-- [Bitwarden](https://github.com/bitwarden) `oss` - Open-source password manager: clients for web, browser, desktop, CLI (GPL-3.0) and self-hostable server (AGPL-3.0), secrets manager, passkeys, Docker image, SDKs.
+- [Bitwarden](https://bitwarden.com/) `oss` - Open-source password manager: clients for web, browser, desktop, CLI (GPL-3.0) and self-hostable server (AGPL-3.0), secrets manager, passkeys, Docker image, SDKs.
 - [Cacti](https://www.cacti.net/) `oss` - RRDtool-based network graphing and monitoring with templates and polling; free, GPL.
 - [Cerbos](https://github.com/cerbos/cerbos) `oss` - Authorization layer (PDP): context-aware access rules in YAML policies, gitops deployment, RBAC/ABAC, CheckResources and PlanResources APIs, SDKs; Go, self-hosted; Apache-2.0.
 - [Checkmate](https://github.com/bluewave-labs/Checkmate) `oss` - Self-hosted uptime and infrastructure monitor: tracks server hardware, response times, incidents and status pages with notifications.

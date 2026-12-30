@@ -66,7 +66,7 @@
 
 ## Travel · World
 - [Airbnb Reviews Summary - Nomadomia](https://www.nomadomia.com) - Chrome extension: summarizes Airbnb listing reviews on the Airbnb page into pros, cons, key takeaways and a Nomadomia property rating.
-- [Cheap Flight Finder](https://www.trip.com) - Chrome extension: by Trip.com, compares hundreds of flight booking sites and alerts you when a cheaper price is available for the flight you are searching for.
+- [Cheap Flight Finder](https://chromewebstore.google.com/detail/cheap-flight-finder/papdhfmmdhepoeeimnkdhnadpmemeamk) - Chrome extension: by Trip.com, compares hundreds of flight booking sites and alerts you when a cheaper price is available for the flight you are searching for.
 - [Directo - Travel Deals - Save on Hotels](https://getdirecto.com) - Chrome extension: compares hotel prices across booking platforms and shows cheaper Directo Deals for the exact hotel or vacation rental while you browse, then you book direct.
 - [FlixBus](https://global.flixbus.com/) - Budget intercity bus network across Europe, North America and Asia with hundreds of thousands of daily connections.
 - [Gismeteo](https://www.gismeteo.ru) - Chrome extension: Gismeteo weather forecast - current conditions and detailed forecast for a favorite place in the toolbar icon pop-up, worldwide.

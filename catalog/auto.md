@@ -108,7 +108,7 @@
 - [Page Marker - Draw on Web](https://pagemarker.org) - Chrome extension: Page Marker lets you draw, highlight, write text and add lines or shapes on any website or PDF in real time, with undo/redo and saving the marked page.
 - [Perch](https://chromewebstore.google.com/detail/perch-arc-style-sidebar-w/gjcbiohhoapmmaigfjnoacbjnbbkbegi) - Chrome browser extension with an Arc-style sidebar, Spaces and vertical tabs, fully local with no data sent off your computer.
 - [PinchTab](https://github.com/pinchtab/pinchtab) - Browser automation bridge and multi-instance orchestrator with stealth injection and a real-time dashboard for controlling many tabs.
-- [Plugins](https://singleclickapps.com) - Chrome extension: extension manager to view, enable, disable or remove extensions and apps, with a scanner that lists granted permissions by sensitivity.
+- [Plugins](https://chromewebstore.google.com/detail/plugins/mmcblfncjaclajmegihojiekebofjcen) - Chrome extension: extension manager to view, enable, disable or remove extensions and apps, with a scanner that lists granted permissions by sensitivity.
 - [Polar](https://polarbrowser.com/) - AI browser for macOS and Windows where tasks like research, recruiting, sales, ops and running a business run automatically, including quick and hours-long scheduled workflows; commercial.
 - [Popup Tab Switcher](https://chromewebstore.google.com/detail/popup-tab-switcher/cehdjppppegalmaffcdffkkpmoflfhkc) - Chrome extension: Alt+Y popup lists most-recently-used tabs and switches by holding Alt and tapping Y, like Alt+Tab for apps; places you sensibly when you close the active tab.
 - [PostureMinder](https://postureminder.app) - Chrome extension: pop-up reminders at set intervals to sit up straight and take walk breaks, with optional sounds and settings sync across devices.
@@ -216,7 +216,7 @@
 - [Activepieces](https://github.com/activepieces/activepieces) - Open source no-code automation, Zapier replacement: flow builder, 280+ integrations, pieces in TypeScript, MCP support, self-host or cloud; MIT core.
 - [AFFiNE](https://affine.pro/) - Open-source workspace with docs, whiteboard canvas and databases; self-host or cloud; the closest open Miro alternative
 - [Airtable](https://airtable.com) - Spreadsheet-database hybrid with views, automations, forms and a REST API for apps and agents.
-- [All In One](https://nextcloud.com/blog/how-to-install-the-nextcloud-all-in-one-on-linux/) - Nextcloud All-in-One: full Nextcloud stack (PostgreSQL, Redis, TLS, backups, optional Office) in one Docker container, self-hosted.
+- [All In One](https://github.com/nextcloud/all-in-one) - Nextcloud All-in-One: full Nextcloud stack (PostgreSQL, Redis, TLS, backups, optional Office) in one Docker container, self-hosted.
 - [AppFlowy](https://appflowy.com/) - Open-source Notion alternative: documents, databases, AI, local data.
 - [Apprise](https://github.com/caronc/apprise) - A Python library for push notifications to ~100 services (Telegram, Discord, Slack, ntfy, email, SMS...) through a single URL syntax. pip install apprise, has a CLI.
 - [Arrmada](https://github.com/tristenlammi/arrmada) - One self-hosted app for a home media library: movies, TV, books, audiobooks, requests and subtitles; qBittorrent built in.
@@ -338,7 +338,7 @@
 - [ESPHome](https://esphome.io/) - Turns ESP32, ESP8266 and RP2040 boards into smart home devices from YAML configs, with OTA updates and native Home Assistant integration.
 - [Frigate](https://frigate.video/) - Local NVR for security cameras with AI object detection on your own hardware; no cloud uploads of your footage.
 - [HA-MCP](https://homeassistant-ai.github.io/ha-mcp/) - MCP server that lets AI assistants manage Home Assistant devices, automations, dashboards and scripts by natural language.
-- [Home assistant](https://github.com/home-assistant) - Self-hosted home automation hub with thousands of device integrations, local control, automations and dashboards.
+- [Home assistant](https://www.home-assistant.io/) - Self-hosted home automation hub with thousands of device integrations, local control, automations and dashboards.
 - [Localthings](https://github.com/mbillow/localthings) - Home Assistant integration connecting Samsung appliances over your local network, with no Samsung account or cloud dependency.
 - [Mealie](https://github.com/mealie-recipes/mealie) - Self-hosted recipe manager and meal planner: import recipes from URLs, plan weeks, build shopping lists, REST API and multi-user support.
 - [RecipeTables - recipe to prep table](https://recipetables.com) - Chrome extension: turns the recipe on the page into a prep table at recipetables.com - ingredients as rows, steps as columns.

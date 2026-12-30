@@ -21,7 +21,7 @@
 - [AntennaPod](https://f-droid.org/packages/de.danoeh.antennapod/) - Open-source podcast player: subscribe, download, variable speed, sync via gpodder; Android, GPL-3.0.
 - [AnySoftKeyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard) - Open-source keyboard with layouts for many languages, themes and extension packs; Android, GPL-3.0; on F-Droid.
 - [Auditor](https://attestation.app/) - Android device-integrity monitoring with hardware-backed attestation, optional remote verification and email alerts.
-- [Camera](https://grapheneos.org) - Privacy-focused Android camera from GrapheneOS, built on CameraX with QR and barcode scanning.
+- [Camera](https://github.com/GrapheneOS/Camera) - Privacy-focused Android camera from GrapheneOS, built on CameraX with QR and barcode scanning.
 - [CleanYourTV](https://cleanyour.tv) - Debloat Android TV and Google TV over Wi-Fi by removing bloatware and installing your chosen apps.
 - [Cromite](https://github.com/uazo/cromite) - Chromium fork with built-in adblock and privacy patches, successor of Bromite (unmaintained since 2024); Android/Windows/Linux; GPL-3.0.
 - [dex2jar](https://github.com/pxb1988/dex2jar) - Converts Android .dex files to Java .class files and back so APKs can be inspected in a Java decompiler.

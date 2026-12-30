@@ -1345,10 +1345,10 @@
   },
   {
    "cat": "media_down",
-   "desc": "Professional motion design and visual effects (free, rutracker)",
+   "desc": "Adobe After Effects for motion graphics, compositing and visual effects. The product page covers the current release.",
    "id": 47,
    "name": "Adobe After Effects 2025",
-   "url": "https://rutracker.org/forum/viewtopic.php?t=6680652"
+   "url": "https://www.adobe.com/products/aftereffects.html"
   },
   {
    "cat": "hack_tools",
@@ -1822,7 +1822,7 @@
    "desc": "Telegram bot that tracks crypto wallets and tokens, sending alerts about transactions and price moves.",
    "id": 109,
    "name": "Wiso Tracker",
-   "url": "https://t.co/xxB3ElFC6Q",
+   "url": "https://t.me/WisoTrackerBot",
    "checked": "2026-12-14"
   },
   {
@@ -2738,7 +2738,7 @@
    "desc": "Self-hosted home automation hub with thousands of device integrations, local control, automations and dashboards.",
    "id": 227,
    "name": "Home assistant",
-   "url": "https://github.com/home-assistant",
+   "url": "https://www.home-assistant.io/",
    "free": "oss",
    "checked": "2026-12-14"
   },
@@ -3036,7 +3036,7 @@
    "desc": "tool for AI agents (Claude, Cursor, etc.). Gives the agent access to the whole internet: read Twitter, Reddit, YouTube, GitHub, Bilibili with one command, without paid APIs",
    "id": 264,
    "name": "Agent Reach",
-   "url": "https://github.com/Panniantong/Agent-Reach/blob/main/docs/README_en.md",
+   "url": "https://github.com/Panniantong/Agent-Reach",
    "checked": "2026-12-14"
   },
   {
@@ -4895,7 +4895,7 @@
    "desc": "Google's most accurate speech-to-text model: WER 2.6%, 85+ languages, self-corrections (\"on Tuesday, no, on Wednesday\"), filler word removal, up to 3 speakers with timecodes. Live API + Interactions API.",
    "id": 501,
    "name": "Gemini 3.5 Transcribe",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/",
+   "url": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe",
    "checked": "2026-12-14"
   },
   {
@@ -7010,7 +7010,7 @@
    "desc": "Anthropic blueprint for commerce agents on Claude: reference shopping/merchant agents + Claude Code plugin; buildable with Messages API/Agent SDK, deployable via Claude API/Bedrock/Foundry/Vertex.",
    "id": "it_1791895568009",
    "name": "Claude Commerce Agents",
-   "url": "https://claude.com/blog/claude-for-commerce-agents",
+   "url": "https://github.com/anthropics/commerce-agents",
    "checked": "2026-12-14"
   },
   {
@@ -7246,10 +7246,10 @@
   },
   {
    "cat": "osint_geo",
-   "desc": "404 Media (2026-10-12) on Graylark's Raven: AI identifies home from photo via Zillow/Airbnb data, now interior analysis. LAPD/Miami-Dade Sheriff reportedly bought access. Paywalled.",
+   "desc": "Graylark's Raven uses image analysis to estimate where a photo was taken, including photos of interiors.",
    "id": "it_1792192703824",
    "name": "Raven (GeoSpy)",
-   "url": "https://www.404media.co/ai-company-lets-cops-pinpoint-specific-houses-based-on-a-single-interior-photo/",
+   "url": "https://graylark.com/raven",
    "checked": "2026-12-14"
   },
   {
@@ -7461,7 +7461,7 @@
    "desc": "Open-source password manager: clients for web, browser, desktop, CLI (GPL-3.0) and self-hostable server (AGPL-3.0), secrets manager, passkeys, Docker image, SDKs.",
    "id": "it_1792598557735",
    "name": "Bitwarden",
-   "url": "https://github.com/bitwarden",
+   "url": "https://bitwarden.com/",
    "free": "oss",
    "checked": "2026-12-14"
   },
@@ -10936,7 +10936,7 @@
    "desc": "One-command config generator pointing Claude Code, Codex, Cursor, OpenCode and other agents at a FreeLLMAPI router instance",
    "id": "it_179321232082314",
    "name": "freellmapi setup",
-   "url": "https://github.com/tashfeenahmed/freellmapi/blob/main/docs/en/clients/02-supported-agents.md",
+   "url": "https://github.com/tashfeenahmed/freellmapi/tree/main/cli",
    "checked": "2026-12-14"
   },
   {
@@ -13496,7 +13496,7 @@
    "desc": "pfSense/OPNsense package: IP and DNS blocking via feeds (GeoIP, aliases, Unbound/python); free.",
    "id": "it_1793399532693037",
    "name": "pfBlockerNG",
-   "url": "https://www.ngworks.net/?p=1344",
+   "url": "https://github.com/pfsense/FreeBSD-ports/tree/devel/net/pfSense-pkg-pfBlockerNG",
    "checked": "2026-12-14"
   },
   {
@@ -17309,7 +17309,7 @@
    "desc": "GitHub's dependency update and security alert service that opens automated pull requests.",
    "id": "it_1794671930221496741",
    "name": "Dependabot",
-   "url": "https://docs.github.com/en/code-security/dependabot",
+   "url": "https://github.com/dependabot/dependabot-core",
    "checked": "2026-12-14"
   },
   {
@@ -20510,7 +20510,7 @@
    "desc": "GNOME text editor for Linux: simple GUI editor with syntax highlighting and plugin support for everyday editing.",
    "id": "it_1794698839498295388",
    "name": "Gedit",
-   "url": "https://wiki.gnome.org/Apps/Gedit",
+   "url": "https://gedit-text-editor.org/",
    "checked": "2026-12-14"
   },
   {
@@ -27406,7 +27406,7 @@
    "id": "it_179737736107302007",
    "name": "Web Developer",
    "desc": "Chrome extension: toolbar with web developer tools for inspecting, editing and validating pages, the official port of the long-standing Firefox extension.",
-   "url": "https://chrispederick.com",
+   "url": "https://chromewebstore.google.com/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm",
    "cat": "dev_tools"
   },
   {
@@ -27595,7 +27595,7 @@
    "id": "it_179737736107303008",
    "name": "LibKey Nomad",
    "desc": "Chrome extension: one-click access to scholarly articles from your library subscriptions and open-access sources, on publisher sites, PubMed, Wikipedia and databases.",
-   "url": "https://thirdiron.com",
+   "url": "https://chromewebstore.google.com/detail/libkey-nomad/lkoeejijapdihgbegpljiehpnlkadljb",
    "cat": "edu_res"
   },
   {
@@ -28638,7 +28638,7 @@
    "id": "it_179737736107314004",
    "name": "Cheap Flight Finder",
    "desc": "Chrome extension: by Trip.com, compares hundreds of flight booking sites and alerts you when a cheaper price is available for the flight you are searching for.",
-   "url": "https://www.trip.com",
+   "url": "https://chromewebstore.google.com/detail/cheap-flight-finder/papdhfmmdhepoeeimnkdhnadpmemeamk",
    "cat": "life_travel_w"
   },
   {
@@ -29170,7 +29170,7 @@
    "id": "it_179737736107318010",
    "name": "Plugins",
    "desc": "Chrome extension: extension manager to view, enable, disable or remove extensions and apps, with a scanner that lists granted permissions by sensitivity.",
-   "url": "https://singleclickapps.com",
+   "url": "https://chromewebstore.google.com/detail/plugins/mmcblfncjaclajmegihojiekebofjcen",
    "cat": "auto_browser"
   },
   {
@@ -34017,7 +34017,7 @@
    "id": "it_179737736107326034",
    "name": "All In One",
    "desc": "Nextcloud All-in-One: full Nextcloud stack (PostgreSQL, Redis, TLS, backups, optional Office) in one Docker container, self-hosted.",
-   "url": "https://nextcloud.com/blog/how-to-install-the-nextcloud-all-in-one-on-linux/",
+   "url": "https://github.com/nextcloud/all-in-one",
    "cat": "auto_selfhost"
   },
   {
@@ -34136,7 +34136,7 @@
    "id": "it_179737736107326051",
    "name": "Apache APISIX",
    "desc": "Self-hosted API gateway for routing, auth, rate limiting and AI proxying, as a Kong/Apigee-scale alternative.",
-   "url": "https://apisix.apache.org/blog/",
+   "url": "https://apisix.apache.org/",
    "cat": "net_traffic",
    "github": "https://github.com/apache/apisix"
   },
@@ -34670,7 +34670,7 @@
    "id": "it_179737736107327010",
    "name": "Camera",
    "desc": "Privacy-focused Android camera from GrapheneOS, built on CameraX with QR and barcode scanning.",
-   "url": "https://grapheneos.org",
+   "url": "https://github.com/GrapheneOS/Camera",
    "cat": "devices_android",
    "github": "https://github.com/GrapheneOS/Camera"
   },
@@ -35178,7 +35178,7 @@
    "id": "it_179737736107327075",
    "name": "compound-engineering-plugin",
    "desc": "Compound Engineering planning and review skills and agents for Codex, Claude Code, Cursor and other harnesses.",
-   "url": "https://every.to/guides/compound-engineering",
+   "url": "https://github.com/EveryInc/compound-engineering-plugin",
    "cat": "ai_skills",
    "github": "https://github.com/EveryInc/compound-engineering-plugin"
   },
@@ -36161,7 +36161,7 @@
    "id": "it_179737736107328093",
    "name": "Forem",
    "desc": "Platform for building developer communities with articles, threaded discussions and member profiles; powers DEV Community.",
-   "url": "https://dev.to/",
+   "url": "https://github.com/forem/forem",
    "cat": "chat_msg"
   },
   {
@@ -37701,7 +37701,7 @@
    "id": "it_179737736107330080",
    "name": "Luciole",
    "desc": "Wayland-native file manager for Linux with GPU rendering, tabs, split view and previews that load in the background.",
-   "url": "https://docs.noctalia.dev/",
+   "url": "https://noctalia.dev/luciole",
    "cat": "dev_tools"
   },
   {
@@ -39495,7 +39495,7 @@
    "id": "it_179737736107332100",
    "name": "Planning With Files",
    "desc": "Markdown planning skill that stores coding-agent task plans in disk files surviving /clear, compaction and session crashes.",
-   "url": "https://gilded-laurel-c7nj.here.now/",
+   "url": "https://github.com/OthmanAdi/planning-with-files",
    "cat": "ai_memory"
   },
   {
@@ -40175,7 +40175,7 @@
    "id": "it_179737736107333079",
    "name": "scientific-agent-skills",
    "desc": "MIT-licensed Agent Skills library turning any AI agent into a research assistant, with 177 validated skills over 100+ scientific databases and Python packages.",
-   "url": "https://www.k-dense.ai/",
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
    "cat": "ai_skills"
   },
   {
@@ -40637,7 +40637,7 @@
    "id": "it_179737736107334029",
    "name": "Splash",
    "desc": "Local LLM inference engine for Apple silicon claiming twice the speed, self-hosted for use by coding agents.",
-   "url": "https://inco.ai/blog/splash/",
+   "url": "https://github.com/incoai/splash",
    "cat": "ai_local"
   },
   {
@@ -41247,7 +41247,7 @@
    "id": "it_179737736107334116",
    "name": "Tokenspeed",
    "desc": "Speed-of-light LLM inference engine built for agentic workloads, with a C++ FSM scheduler and pluggable kernels; MIT-licensed.",
-   "url": "https://lightseek.org/blog/lightseek-tokenspeed.html",
+   "url": "https://github.com/lightseekorg/tokenspeed",
    "cat": "ai_local"
   },
   {

@@ -314,7 +314,7 @@
 - [Inoreader: Read-later and RSS extension](https://inoreader.com) - Chrome extension: Inoreader read-later and RSS - save articles, follow websites/blogs/podcasts/newsletters, preview feeds and track unread counts.
 - [JabRef](https://www.jabref.org/) - Reference manager for research papers with collections and BibTeX, Word and LibreOffice citation styles.
 - [Just Read](https://justread.link) - Chrome extension: customizable reader mode that strips ads, popups and page styling into a clean article view with themes, AI summaries and auto-run rules per site.
-- [LibKey Nomad](https://thirdiron.com) - Chrome extension: one-click access to scholarly articles from your library subscriptions and open-access sources, on publisher sites, PubMed, Wikipedia and databases.
+- [LibKey Nomad](https://chromewebstore.google.com/detail/libkey-nomad/lkoeejijapdihgbegpljiehpnlkadljb) - Chrome extension: one-click access to scholarly articles from your library subscriptions and open-access sources, on publisher sites, PubMed, Wikipedia and databases.
 - [LimeSurvey](https://www.limesurvey.org/) - Self-hosted multilingual survey platform with branching logic and deep questionnaire features for research and enterprise teams.
 - [Linguist - web page translator](https://linguister.io) - Chrome extension: translate web pages, selected text and subtitles in 130+ languages - personal dictionary and history, text-to-speech, offline dictionary.
 - [Literati](https://literati.ai/) - Free IDE for writing papers in LaTeX: live compilation as you type, MCP for agents, searchable citations with real BibTeX and real-time collaboration.

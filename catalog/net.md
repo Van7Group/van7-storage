@@ -74,7 +74,7 @@
 - [AdBlock](https://getadblock.com/) - Popular browser extension blocking ads, pop-ups and YouTube ads; free, accepts donations.
 - [AdBlocker Ultimate](https://adblockultimate.net/) - Browser extension and desktop apps blocking all ads, trackers, malware domains, no acceptable-ads whitelist; free, open-source core.
 - [AdGuard](https://adguard.com/) - Cross-platform ad blocking: Windows/Mac apps, Android, browser extensions, DNS filtering; free core with paid tiers.
-- [Apache APISIX](https://apisix.apache.org/blog/) - Self-hosted API gateway for routing, auth, rate limiting and AI proxying, as a Kong/Apigee-scale alternative.
+- [Apache APISIX](https://apisix.apache.org/) - Self-hosted API gateway for routing, auth, rate limiting and AI proxying, as a Kong/Apigee-scale alternative.
 - [arpspoof](https://github.com/alandau/arpspoof) - Simple ARP spoofer for Windows that redirects traffic through the attacker machine for local network interception.
 - [Brim](https://www.brimdata.io/) - Desktop network analysis app: query PCAP and Zeek logs with Zed language (ZNG); free, BSD-3.
 - [Cloudflare Diagnostics](https://try.cloudflare.com/) - Online network diagnostics from Cloudflare: traceroute by AS, DNS resolution, port checks, WARP status — in the browser with no installation.
@@ -116,7 +116,7 @@
 - [OpenSnitch](https://github.com/evilsocket/opensnitch) - Interactive application firewall for Linux (eBPF): per-connection allow/deny prompts; GPL-3.0.
 - [OpenVPN](https://openvpn.net/) - Mature TLS VPN client/server; Access Server paid, Community Edition free; core OSS under GPL.
 - [oproxy](https://github.com/sauravrao637/oproxy) - local proxy tool for developers: it intercepts HTTP/HTTPS/SOCKS5 traffic, shows requests and responses, and lets you replace or edit them (mocks, delays, redirects)
-- [pfBlockerNG](https://www.ngworks.net/?p=1344) - pfSense/OPNsense package: IP and DNS blocking via feeds (GeoIP, aliases, Unbound/python); free.
+- [pfBlockerNG](https://github.com/pfsense/FreeBSD-ports/tree/devel/net/pfSense-pkg-pfBlockerNG) - pfSense/OPNsense package: IP and DNS blocking via feeds (GeoIP, aliases, Unbound/python); free.
 - [Pi-hole](https://pi-hole.net/) - Network-level ad and tracker blocking DNS server for your LAN with web dashboard; free, EUPL.
 - [PortCheck](https://github.com/JamiKettunen/PortCheck) - Simple Windows GUI to check IPv4 TCP ports on a host: editable target IP, adjustable timeout with F1-F4 hotkeys, single exe; C# WinForms; MIT.
 - [Portmaster](https://safing.io/) - Application firewall by Safing that shows every network connection and lets you set per-app rules to block trackers and ads.

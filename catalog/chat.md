@@ -33,7 +33,7 @@
 - [Pycord](https://docs.pycord.dev/) - Pycord is a modern, easy to use, feature-rich, and async ready API wrapper for Discord. Features: Modern Pythonic API using async/ await syntax, Sane rate limit handling that prevents 429s, Command.
 - [Rasa](https://rasa.com) - Open-source framework for conversational AI: train NLU models, define dialogue flows and deploy assistants on your own infrastructure.
 - [tiktok to youtube bot](https://github.com/Magerko/tiktok-to-youtube-bot) - Telegram bot that watches specified TikTok accounts and, when new videos appear, can automatically repost them to YouTube
-- [Wiso Tracker](https://t.co/xxB3ElFC6Q) - Telegram bot that tracks crypto wallets and tokens, sending alerts about transactions and price moves.
+- [Wiso Tracker](https://t.me/WisoTrackerBot) - Telegram bot that tracks crypto wallets and tokens, sending alerts about transactions and price moves.
 ↑ [back to top](#)
 
 ## Clients
@@ -112,7 +112,7 @@
 - [Fluffychat](https://fluffychat.im/) - Non-profit end-to-end encrypted Matrix messenger with video calls and decentralized, self-hostable servers.
 - [Flutter Client](https://github.com/fluxerapp/flutter_client) - Official open-source Fluxer client for iOS, Android, Windows, macOS and Linux, connecting to Fluxer servers and channels.
 - [Fluxer](https://fluxer.com/) - Self-hosted Discord-like community chat with voice channels, threads and screen sharing; AGPL-3.0, no ads or data selling.
-- [Forem](https://dev.to/) - Platform for building developer communities with articles, threaded discussions and member profiles; powers DEV Community.
+- [Forem](https://github.com/forem/forem) - Platform for building developer communities with articles, threaded discussions and member profiles; powers DEV Community.
 - [FxEmbed](https://docs.fxembed.com/) - Renders rich video, poll and translation embeds for X/Twitter and Bluesky links posted in Discord and Telegram.
 - [go-whatsapp-web-multidevice](https://github.com/aldinokemal/go-whatsapp-web-multidevice) - Self-hosted WhatsApp REST API in Go with multi-account support, webhooks and MCP integration; MIT licensed.
 - [Haven](https://haven-app.com/) - Self-host your own private chat server with channels, voice, screen sharing and encrypted DMs; no company in the middle.

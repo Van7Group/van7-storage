@@ -350,7 +350,7 @@
 - [Authentik](https://goauthentik.io) - Open-source identity provider with SSO, LDAP/SCIM sync and proxy auth for self-hosted apps.
 - [Better Auth](https://github.com/better-auth/better-auth) - Framework-agnostic TypeScript authentication framework: email/social auth, 2FA, multi-tenant, sessions, plugin ecosystem; npm; MIT.
 - [Biopass](https://phucvinh57.dev/biopass/) - Face and fingerprint sign-in for Linux desktops with a local app that keeps biometric data on your own machine.
-- [Bitwarden](https://github.com/bitwarden) - Open-source password manager: clients for web, browser, desktop, CLI (GPL-3.0) and self-hostable server (AGPL-3.0), secrets manager, passkeys, Docker image, SDKs.
+- [Bitwarden](https://bitwarden.com/) - Open-source password manager: clients for web, browser, desktop, CLI (GPL-3.0) and self-hostable server (AGPL-3.0), secrets manager, passkeys, Docker image, SDKs.
 - [Cerbos](https://github.com/cerbos/cerbos) - Authorization layer (PDP): context-aware access rules in YAML policies, gitops deployment, RBAC/ABAC, CheckResources and PlanResources APIs, SDKs; Go, self-hosted; Apache-2.0.
 - [Dopbase](https://dopbase.com/) - Secrets manager by project and environment; AI agents get token names but never secret values; ships as one self-hosted binary.
 - [Fail2Ban](https://github.com/fail2ban/fail2ban) - This is a protective program for servers: it watches the logs and, if someone repeatedly fails to log in (for example, guessing an SSH password), it blocks their IP address through the firewall on its own.

@@ -78,7 +78,7 @@
 - [pgvector](https://github.com/pgvector/pgvector) - Open-source vector similarity search extension for PostgreSQL, adding vector types and index support.
 - [Pinecone](https://www.pinecone.io/) - Managed vector database for AI applications: semantic search, retrieval, and a knowledge platform for RAG.
 - [PixelRAG](https://github.com/StarTrail-org/PixelRAG) - Pixel-native RAG search: indexes web pages as screenshots and retrieves by pixels instead of parsing, scalable visual search for agents; research paper at pixelrag.ai; Apache-2.0.
-- [Planning With Files](https://gilded-laurel-c7nj.here.now/) - Markdown planning skill that stores coding-agent task plans in disk files surviving /clear, compaction and session crashes.
+- [Planning With Files](https://github.com/OthmanAdi/planning-with-files) - Markdown planning skill that stores coding-agent task plans in disk files surviving /clear, compaction and session crashes.
 - [Qdrant](https://qdrant.tech/) - Vector database and semantic search engine in Rust: payload filters, hybrid/sparse search, collections and quantization.
 - [R2R](https://github.com/SciPhi-AI/R2R) - Agentic RAG retrieval system with REST API: multimodal ingestion, hybrid search, knowledge graphs, document management, Deep Research agent; pip or Docker; MIT.
 - [RAG-Anything](https://github.com/HKUDS/RAG-Anything) - All-in-one retrieval-augmented generation framework from HKUDS for building RAG pipelines over documents with multimodal content support.
@@ -172,7 +172,7 @@
 - [Cindy](https://cindy.app) - Apache-2.0 desktop app to run Claude Code, Codex and Pi agents together with shared memory, skills and local storage.
 - [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python) - Official SDK for building agents on Claude: tool use, subagents, permissions, hooks and context management in Python.
 - [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) - Turns a Claude Code session into a coordinated game development studio with 49 specialized agents, 74 skills, hooks and rules across design, programming, art, audio, narrative and QA.
-- [Claude Commerce Agents](https://claude.com/blog/claude-for-commerce-agents) - Anthropic blueprint for commerce agents on Claude: reference shopping/merchant agents + Claude Code plugin; buildable with Messages API/Agent SDK, deployable via Claude API/Bedrock/Foundry/Vertex.
+- [Claude Commerce Agents](https://github.com/anthropics/commerce-agents) - Anthropic blueprint for commerce agents on Claude: reference shopping/merchant agents + Claude Code plugin; buildable with Messages API/Agent SDK, deployable via Claude API/Bedrock/Foundry/Vertex.
 - [Claude Context](https://github.com/zilliztech/claude-context) - tool that gives Claude Code "memory" of your whole project, even if it is huge
 - [Claude Duet](https://claude.com/product/claude-duet) - Anthropic proactive AI agent that works between chats: follows up, runs tasks in the background and messages you first.
 - [Claude Octopus](https://github.com/nyldn/claude-octopus) - Claude Code extension that runs multiple AI models against the same task: 12 provider integrations (Codex, Copilot, Ollama, Grok and more) with consensus gates that flag disagreements before you ship.
@@ -800,7 +800,7 @@
 - [Fireworks AI](https://fireworks.ai) - Inference platform for running and fine-tuning open models at production speed with OpenAI-compatible APIs.
 - [Free Claude Code](https://github.com/Alishahryar1/free-claude-code) - proxy server that intercepts Claude Code requests and redirects them to any other provider: Gemini, DeepSeek, Mistral, Groq, Ollama, OpenRouter and others (17 providers in total)
 - [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) - Self-hosted router aggregating 34 free LLM providers and 635 free model endpoints behind one OpenAI-compatible API; encrypted keys, failover, per-key quota tracking
-- [freellmapi setup](https://github.com/tashfeenahmed/freellmapi/blob/main/docs/en/clients/02-supported-agents.md) - One-command config generator pointing Claude Code, Codex, Cursor, OpenCode and other agents at a FreeLLMAPI router instance
+- [freellmapi setup](https://github.com/tashfeenahmed/freellmapi/tree/main/cli) - One-command config generator pointing Claude Code, Codex, Cursor, OpenCode and other agents at a FreeLLMAPI router instance
 - [g-search + fetcher](https://github.com/jae-jae/g-search-mcp) - API-key-free Google search + JS-rendered page fetch pair: lightweight, no browser needed; free, no key; well-regarded community.
 - [GitHub MCP](https://github.com/github/github-mcp-server) - Official GitHub MCP server: repos, issues, PRs, Actions, code search from inside AI agents; free, requires GitHub OAuth/PAT; very active official maintenance.
 - [GitLab MCP Server](https://github.com/zereight/gitlab-mcp) - MCP server for GitLab: browse projects, manage merge requests, issues and pipelines from an agent.
@@ -1158,14 +1158,14 @@
 - [SillyTavern](https://sillytavern.app/) - Local LLM chat interface with character creation and prompt customization.
 - [Smolmaxxing](https://hyperion-ai.com/products/smolmaxxing) - Runs large language models on TV boxes, tablets and phones with chip-specific kernels and flash streaming for tiny RAM.
 - [Soup](https://trysoup.dev/) - Fine-tunes LLMs from a single YAML, streaming layers to train Llama-3.1-8B on a 4 GB laptop GPU; Apache-2.0.
-- [Splash](https://inco.ai/blog/splash/) - Local LLM inference engine for Apple silicon claiming twice the speed, self-hosted for use by coding agents.
+- [Splash](https://github.com/incoai/splash) - Local LLM inference engine for Apple silicon claiming twice the speed, self-hosted for use by coding agents.
 - [Steel-LLM](https://github.com/zhanshijinwat/Steel-LLM) - Train a 1B Chinese-language LLM from scratch (1T tokens) with fully inspectable code, checkpoints and training pipeline.
 - [TensorFold](https://tensorfold.dev/) - LLM inference engine in a single Zig binary with native Metal and CUDA kernels for Apple Silicon and NVIDIA GPUs; no Python.
 - [TensorRT](https://github.com/NVIDIA/TensorRT) - Open-source components, samples and tools for NVIDIA TensorRT deep learning inference optimization.
 - [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) - NVIDIA library for optimizing and serving large language models on GPUs.
 - [Text Generation WebUI](https://github.com/oobabooga/textgen) - Desktop app for local LLMs: text, vision and tool calling with OpenAI and Anthropic compatible APIs, plus a Gradio web interface.
 - [TinyLLaMA](https://github.com/jzhang38/TinyLlama) - Open endeavor to pretrain a compact 1.1B Llama model on 3 trillion tokens for local inference and low-cost experimentation.
-- [Tokenspeed](https://lightseek.org/blog/lightseek-tokenspeed.html) - Speed-of-light LLM inference engine built for agentic workloads, with a C++ FSM scheduler and pluggable kernels; MIT-licensed.
+- [Tokenspeed](https://github.com/lightseekorg/tokenspeed) - Speed-of-light LLM inference engine built for agentic workloads, with a C++ FSM scheduler and pluggable kernels; MIT-licensed.
 - [torchtune](https://github.com/meta-pytorch/torchtune) - PyTorch library for fine-tuning and post-training LLMs with readable recipes and memory-efficient techniques.
 - [transformers](https://github.com/huggingface/transformers) - Open-source Python library for defining, training, and running state-of-the-art ML models (text, vision, audio, multimodal) with PyTorch/TensorFlow/JAX.
 - [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - custom engine in Swift/Metal that lets you run the large Gemma 4 model (26 billion parameters) on an ordinary Mac with just 8 GB of memory, using ~2 GB of RAM
@@ -1216,7 +1216,7 @@
 
 ## Skills
 - [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) - Claude Code skills for literature research, drafting, review and revision of academic papers.
-- [Agent Reach](https://github.com/Panniantong/Agent-Reach/blob/main/docs/README_en.md) - tool for AI agents (Claude, Cursor, etc.). Gives the agent access to the whole internet: read Twitter, Reddit, YouTube, GitHub, Bilibili with one command, without paid APIs
+- [Agent Reach](https://github.com/Panniantong/Agent-Reach) - tool for AI agents (Claude, Cursor, etc.). Gives the agent access to the whole internet: read Twitter, Reddit, YouTube, GitHub, Bilibili with one command, without paid APIs
 - [Agent Skills (Osmani)](https://github.com/addyosmani/agent-skills) - Collection of agent skills by Addy Osmani for Claude Code and other agents.
 - [Agent Skills (standard)](https://agentskills.io/) - The official site of the open Agent Skills standard: a folder + SKILL.md with metadata and instructions, progressive disclosure. Supported by Claude Code, OpenCode, Cursor, Gemini CLI, Copilot and dozens of other agents.
 - [Agentic Awesome Skills](https://github.com/sickn33/agentic-awesome-skills) - Search reusable skills for Claude Code, Codex, Cursor and Gemini CLI through a catalog, CLI or MCP server.
@@ -1247,7 +1247,7 @@
 - [Claudex Loop](https://github.com/chaseai-yt/claudex-loop) - Claude Code and Codex skills for plan hardening: reconnaissance, adversarial review, build and independent inspection before code is written.
 - [Clean Code Skills](https://github.com/btseee/clean-code-skills) - Agent skill for clean code and clean architecture: rule packs for 21 languages and 27 frameworks, repo structure map, project context loading; works with Claude Code, Codex, Cursor; MIT.
 - [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) - Claude Code skill from Cloudflare: security audit of web projects via GraphQL/Security Graph.
-- [compound-engineering-plugin](https://every.to/guides/compound-engineering) - Compound Engineering planning and review skills and agents for Codex, Claude Code, Cursor and other harnesses.
+- [compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) - Compound Engineering planning and review skills and agents for Codex, Claude Code, Cursor and other harnesses.
 - [Corey Haines Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Marketing skills for Claude Code and AI agents: CRO, copywriting, SEO, analytics and growth engineering, packaged as reusable Agent Skills.
 - [Cronanalytics](https://github.com/8bit64k/cronalytics) - plugin for Hermes Agent (a framework for autonomous agents) that calculates how much your cron jobs cost: tokens, money, success/failure of runs, for each job
 - [Deft (UI skills)](https://usedeft.dev/) - UI skills directory for coding agents: browse agent skills by topic, framework and author, covering motion, typography, accessibility, 3D and interface craft.
@@ -1317,7 +1317,7 @@
 - [ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) - 20 Claude Code skills for careers: ATS optimization of resumes, cover letters, interview preparation, salary negotiation.
 - [Reverse Skill](https://github.com/zhaoxuya520/reverse-skill) - A skill-router pack for reversing/pentesting/security: AI task routing + a self-loading toolchain + a self-evolving knowledge base. For Claude Code, Kiro, Cursor, Cline.
 - [Ryze Marketing Skills](https://github.com/irinabuht12-oss/marketing-skills) - 49 free marketing skills for Claude Code and claude.ai: Google Ads, Meta Ads, SEO and AI visibility, plus the Ryze Google Ads and Meta Ads MCP servers.
-- [scientific-agent-skills](https://www.k-dense.ai/) - MIT-licensed Agent Skills library turning any AI agent into a research assistant, with 177 validated skills over 100+ scientific databases and Python packages.
+- [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) - MIT-licensed Agent Skills library turning any AI agent into a research assistant, with 177 validated skills over 100+ scientific databases and Python packages.
 - [Scroll World](https://github.com/oso95/scroll-world) - Agent skill that builds scroll-scrubbed fly-through landing pages for any brand or industry.
 - [Security Guidance](https://code.claude.com/docs/en/security-guidance) - makes Claude check its own code for vulnerabilities while writing it and fix the problems in the same session
 - [Skill Issue](https://skill-issue.in/) - Ranked library of agent skills (SKILL.md files) curated by actual usage with per-domain stats; filter by design, frontend, backend, motion graphics and more; account only for favorites.
@@ -1379,7 +1379,7 @@
 - [FluidVoice](https://fluidvoice.com) - On-device AI dictation that turns speech into polished text in 40+ languages; free macOS app, zero cloud dependency.
 - [FreeFlow](https://freeflow.zachlatta.com/) - AI voice dictation for macOS with context-aware cleanup and custom vocabulary; nothing is sent to a FreeFlow server.
 - [FU Flow](https://fuckyouflow.app/) - Local voice dictation for Windows and Ubuntu powered by Whisper, in 99 languages, with no account, cap or subscription.
-- [Gemini 3.5 Transcribe](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/) - Google's most accurate speech-to-text model: WER 2.6%, 85+ languages, self-corrections ("on Tuesday, no, on Wednesday"), filler word removal, up to 3 speakers with timecodes. Live API + Interactions API.
+- [Gemini 3.5 Transcribe](https://aistudio.google.com/docs/models/gemini-3.5-transcribe) - Google's most accurate speech-to-text model: WER 2.6%, 85+ languages, self-corrections ("on Tuesday, no, on Wednesday"), filler word removal, up to 3 speakers with timecodes. Live API + Interactions API.
 - [Gemini TTS (AI Studio)](https://aistudio.google.com/generate-speech?model=gemini-3.8-flash-tts) - Speech generation with Gemini 3.8 Flash TTS in AI Studio: multi-voice narration, style control via prompt.
 - [Handy](https://github.com/cjpais/Handy) - Offline speech-to-text desktop app: hotkey dictation into any text field with local Whisper models, recording history, custom vocabularies, cross-platform; Tauri; MIT.
 - [Hex](https://anoma.ly/hex/) - Local speech-to-text dictation for Mac, Windows and Linux: hold a shortcut, speak, and the transcript is pasted at the cursor.

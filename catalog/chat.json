@@ -54,7 +54,7 @@
 {"id":"it_179737736107328082","name":"Fluffychat","url":"https://fluffychat.im/","desc":"Non-profit end-to-end encrypted Matrix messenger with video calls and decentralized, self-hostable servers.","cat":"chat_msg"},
 {"id":"it_179737736107328085","name":"Flutter Client","url":"https://github.com/fluxerapp/flutter_client","desc":"Official open-source Fluxer client for iOS, Android, Windows, macOS and Linux, connecting to Fluxer servers and channels.","cat":"chat_msg"},
 {"id":"it_179737736107328086","name":"Fluxer","url":"https://fluxer.com/","desc":"Self-hosted Discord-like community chat with voice channels, threads and screen sharing; AGPL-3.0, no ads or data selling.","cat":"chat_msg"},
-{"id":"it_179737736107328093","name":"Forem","url":"https://dev.to/","desc":"Platform for building developer communities with articles, threaded discussions and member profiles; powers DEV Community.","cat":"chat_msg"},
+{"id":"it_179737736107328093","name":"Forem","url":"https://github.com/forem/forem","desc":"Platform for building developer communities with articles, threaded discussions and member profiles; powers DEV Community.","cat":"chat_msg"},
 {"id":"it_179737736107328113","name":"FxEmbed","url":"https://docs.fxembed.com/","desc":"Renders rich video, poll and translation embeds for X/Twitter and Bluesky links posted in Discord and Telegram.","cat":"chat_msg"},
 {"id":"it_179737736107329014","name":"go-whatsapp-web-multidevice","url":"https://github.com/aldinokemal/go-whatsapp-web-multidevice","desc":"Self-hosted WhatsApp REST API in Go with multi-account support, webhooks and MCP integration; MIT licensed.","cat":"chat_msg"},
 {"id":"it_179737736107329042","name":"Haven","url":"https://haven-app.com/","desc":"Self-host your own private chat server with channels, voice, screen sharing and encrypted DMs; no company in the middle.","cat":"chat_msg"},
@@ -164,6 +164,6 @@
 {"id":"it_1797099833581000135","name":"Pycord","url":"https://docs.pycord.dev/","desc":"Pycord is a modern, easy to use, feature-rich, and async ready API wrapper for Discord. Features: Modern Pythonic API using async/ await syntax, Sane rate limit handling that prevents 429s, Command.","cat":"chat_bots","checked":"2026-12-14"},
 {"id":"it_1794698831724161799","name":"Rasa","url":"https://rasa.com","desc":"Open-source framework for conversational AI: train NLU models, define dialogue flows and deploy assistants on your own infrastructure.","cat":"chat_bots","free":"oss","checked":"2026-12-14"},
 {"id":177,"name":"tiktok to youtube bot","url":"https://github.com/Magerko/tiktok-to-youtube-bot","desc":"Telegram bot that watches specified TikTok accounts and, when new videos appear, can automatically repost them to YouTube","cat":"chat_bots","checked":"2026-12-14"},
-{"id":109,"name":"Wiso Tracker","url":"https://t.co/xxB3ElFC6Q","desc":"Telegram bot that tracks crypto wallets and tokens, sending alerts about transactions and price moves.","cat":"chat_bots","checked":"2026-12-14"}
+{"id":109,"name":"Wiso Tracker","url":"https://t.me/WisoTrackerBot","desc":"Telegram bot that tracks crypto wallets and tokens, sending alerts about transactions and price moves.","cat":"chat_bots","checked":"2026-12-14"}
 ]
 }

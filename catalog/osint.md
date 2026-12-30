@@ -138,7 +138,7 @@
 - [GeoSpy](https://geospy.ai) - AI photo geolocation that estimates where an image was taken, used by investigators and analysts to place pictures.
 - [geowifi](https://github.com/GONZOsint/geowifi) - OSINT tool that finds the physical location of a wifi router by its MAC address (BSSID) or network name (SSID), querying several public geolocation databases at once
 - [Knowmad OSINT Toolkit](https://knowmad-osint.com/toolkit/) - Toolkit for placing photos and videos: pulling frames, checking sun position and shadows, and narrowing down where a picture was taken.
-- [Raven (GeoSpy)](https://www.404media.co/ai-company-lets-cops-pinpoint-specific-houses-based-on-a-single-interior-photo/) - 404 Media (2026-10-12) on Graylark's Raven: AI identifies home from photo via Zillow/Airbnb data, now interior analysis. LAPD/Miami-Dade Sheriff reportedly bought access. Paywalled.
+- [Raven (GeoSpy)](https://graylark.com/raven) - Graylark's Raven uses image analysis to estimate where a photo was taken, including photos of interiors.
 - [Sentinel Axonia](https://sentinel.axonia.us/) - Live 3D globe of open-source geopolitical intelligence: conflict zones, military aviation, naval traffic and social signals.
 - [WiGLE](https://wigle.net/) - Global Wi-Fi network database with GPS coordinates, searchable by BSSID/SSID; maps, export and API; free with account.
 - [Worldmonitor](https://www.worldmonitor.app/) - Monitor geopolitical risk with 58 live map layers, 469 OSINT feeds, maritime chokepoints, and markets, free under AGPL-3.0.

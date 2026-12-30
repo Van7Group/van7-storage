@@ -122,7 +122,7 @@
 
 ## Torrents & Downloads
 - [AB Download Manager](https://github.com/amir1376/ab-download-manager) - Desktop download manager with browser integration, queues and scheduling.
-- [Adobe After Effects 2025](https://rutracker.org/forum/viewtopic.php?t=6680652) - Professional motion design and visual effects (free, rutracker)
+- [Adobe After Effects 2025](https://www.adobe.com/products/aftereffects.html) - Adobe After Effects for motion graphics, compositing and visual effects. The product page covers the current release.
 - [AliSave Plus - Download AliExpress Images](https://alisaveplus.com) - Chrome extension: bulk-download AliExpress product images and videos, including variations and description photos, for dropshipping listings.
 - [Awesome Piracy](https://github.com/Igglybuff/awesome-piracy) - Curated list of piracy and warez resources for media, software and books, grouped by category.
 - [Cliply](https://github.com/Cliply/Cliply) - Small desktop video downloader (macOS/Windows): YouTube/TikTok/Pinterest, MP3/M4A, trimming, playlists, download queue, yt-dlp auto-update. EN/RU.
