@@ -45231,6 +45231,1218 @@
     "avatars",
     "open-source"
    ]
+  },
+  {
+   "id": "it_ace8a27c771da0e60ef3",
+   "name": "Crypto.com",
+   "desc": "Crypto.com exchange app: buy, sell and store 400+ cryptocurrencies, plus cards, Earn accounts and derivatives.",
+   "url": "https://crypto.com/en",
+   "cat": "biz_crypto",
+   "tags": [
+    "exchange",
+    "crypto",
+    "wallet",
+    "app"
+   ]
+  },
+  {
+   "id": "it_62209e23d814ed64d178",
+   "name": "Keenable",
+   "desc": "Independent web search API for AI: its own crawler and index instead of reselling results from the big search engines.",
+   "url": "https://keenable.ai/",
+   "cat": "ai_search",
+   "tags": [
+    "search-api",
+    "api",
+    "rag",
+    "web"
+   ]
+  },
+  {
+   "id": "it_38b2969f7cdd47bfaf1b",
+   "name": "Parallel",
+   "desc": "Web search and research APIs for AI agents: search at scale, read pages, monitor the web and run deep research tasks.",
+   "url": "https://parallel.ai/",
+   "cat": "ai_search",
+   "tags": [
+    "search-api",
+    "research",
+    "api",
+    "agents"
+   ]
+  },
+  {
+   "id": "it_a538c1f7bee5f9e45064",
+   "name": "TinyFish",
+   "desc": "Web infrastructure for AI agents: TinySearch web search API and TinyFish agents that browse sites and automate tasks.",
+   "url": "https://www.tinyfish.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "search-api",
+    "web",
+    "agents",
+    "automation"
+   ]
+  },
+  {
+   "id": "it_6a2a862508abdb5a3e0a",
+   "name": "Perplexity CLI",
+   "desc": "pplx command-line interface for Perplexity: web search and query answers straight from a terminal or a shell script.",
+   "url": "https://docs.perplexity.ai/docs/cli/overview",
+   "cat": "ai_cli",
+   "tags": [
+    "perplexity",
+    "cli",
+    "search",
+    "api"
+   ]
+  },
+  {
+   "id": "it_ff98900e13aba69c3213",
+   "name": "Linkup",
+   "desc": "Web search API for AI: connects LLMs to fresh, sourced web results; used by McKinsey, SNCF, Cohere and Polymarket.",
+   "url": "https://www.linkup.so/",
+   "cat": "ai_search",
+   "tags": [
+    "search-api",
+    "api",
+    "rag",
+    "web"
+   ]
+  },
+  {
+   "id": "it_ccd3679ed75b9eaff90a",
+   "name": "Kraken CLI",
+   "desc": "Open-source Kraken command-line tool made for AI agents and people: trade crypto, stocks and forex from a terminal.",
+   "url": "https://www.kraken.com/kraken-cli",
+   "cat": "biz_trade",
+   "tags": [
+    "kraken",
+    "cli",
+    "trading",
+    "exchange"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_7ecfe3d2d6d16cfc7864",
+   "name": "Polymtrade",
+   "desc": "Mobile trading terminal for Polymarket prediction markets with AI-powered research and a live market view.",
+   "url": "https://polym.trade/",
+   "cat": "biz_trade",
+   "tags": [
+    "prediction-markets",
+    "polymarket",
+    "trading",
+    "mobile"
+   ]
+  },
+  {
+   "id": "it_a72e485a2549f6672193",
+   "name": "qlib",
+   "desc": "Microsoft AI-oriented quant investment platform: data pipeline, model zoo, backtesting and portfolio research for ML trading.",
+   "url": "https://github.com/microsoft/qlib",
+   "cat": "biz_trade",
+   "tags": [
+    "quant",
+    "backtesting",
+    "python",
+    "machine-learning"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_6efe9097fd564027507f",
+   "name": "QuantConnect Lean",
+   "desc": "Open-source algorithmic trading engine in C# and Python: backtesting, research notebooks and live trading for stocks, FX and crypto.",
+   "url": "https://github.com/QuantConnect/Lean",
+   "cat": "biz_trade",
+   "tags": [
+    "trading-engine",
+    "backtesting",
+    "csharp",
+    "python"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_95048fc5faff1d05b828",
+   "name": "backtesting.py",
+   "desc": "Lightweight Python framework for backtesting trading strategies on OHLC data with interactive charts and parameter optimisation.",
+   "url": "https://github.com/kernc/backtesting.py",
+   "cat": "biz_trade",
+   "tags": [
+    "backtesting",
+    "python",
+    "trading",
+    "quant"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_30011ebcf9b592978570",
+   "name": "OpenMarket",
+   "desc": "Live canvas for stocks, crypto, futures, options, forex and prediction markets: every market and its order flow on one screen.",
+   "url": "https://openmarket.xyz",
+   "cat": "biz_trade",
+   "tags": [
+    "markets",
+    "order-flow",
+    "trading",
+    "screener"
+   ]
+  },
+  {
+   "id": "it_e39b1bd1254e784f45ce",
+   "name": "Finviz",
+   "desc": "Stock screener and market heatmaps: filters on fundamentals and technicals, sector maps, insider and futures views.",
+   "url": "https://finviz.com",
+   "cat": "biz_trade",
+   "tags": [
+    "stocks",
+    "screener",
+    "heatmap",
+    "trading"
+   ]
+  },
+  {
+   "id": "it_5b52b48ee9114c68a1f1",
+   "name": "Unusual Whales",
+   "desc": "Real-time options flow, dark pool prints and unusual stock market data with alerts, congress trades and news.",
+   "url": "https://unusualwhales.com",
+   "cat": "biz_trade",
+   "tags": [
+    "options",
+    "flow",
+    "stocks",
+    "data"
+   ]
+  },
+  {
+   "id": "it_2256cc20446bafdb2a49",
+   "name": "Forex Factory",
+   "desc": "Economic calendar and forex forum: macro events by currency, forecasts and actual values, plus trader discussion boards.",
+   "url": "https://www.forexfactory.com",
+   "cat": "biz_trade",
+   "tags": [
+    "forex",
+    "calendar",
+    "macro",
+    "trading"
+   ]
+  },
+  {
+   "id": "it_925b78bafac4eb8e8983",
+   "name": "Trading Economics",
+   "desc": "Macro data from 20 million indicators for 196 countries: rates, inflation, GDP, bonds, commodities and economic calendar.",
+   "url": "https://tradingeconomics.com",
+   "cat": "biz_trade",
+   "tags": [
+    "macro",
+    "data",
+    "economics",
+    "calendar"
+   ]
+  },
+  {
+   "id": "it_66c0919e9c081ba69163",
+   "name": "Barchart",
+   "desc": "Real-time stocks and commodities data, futures quotes, screeners, charts and market analysis tools.",
+   "url": "https://www.barchart.com",
+   "cat": "biz_trade",
+   "tags": [
+    "futures",
+    "market-data",
+    "stocks",
+    "trading"
+   ]
+  },
+  {
+   "id": "it_500b05275bf41b08fa6d",
+   "name": "Seasonax",
+   "desc": "Seasonal trading patterns for any market: spot high-probability seasonal setups and see historical seasonality charts.",
+   "url": "https://www.seasonax.com",
+   "cat": "biz_trade",
+   "tags": [
+    "seasonality",
+    "patterns",
+    "trading",
+    "charts"
+   ]
+  },
+  {
+   "id": "it_6a8ee068267f1fbb26c7",
+   "name": "Insilico Terminal",
+   "desc": "Professional crypto trading terminal: order, position and execution management built for traders who need fast order entry.",
+   "url": "https://insilicoterminal.com",
+   "cat": "biz_trade",
+   "tags": [
+    "crypto",
+    "terminal",
+    "execution",
+    "trading"
+   ]
+  },
+  {
+   "id": "it_641157a2cebf41e3c01e",
+   "name": "Coinalyze",
+   "desc": "Aggregated crypto futures data: open interest, funding rates, liquidations, CVD, volume and basis across exchanges.",
+   "url": "https://coinalyze.net",
+   "cat": "biz_crypto",
+   "tags": [
+    "crypto",
+    "futures",
+    "open-interest",
+    "funding"
+   ]
+  },
+  {
+   "id": "it_54da603560c8dd408f48",
+   "name": "Hyblock Capital",
+   "desc": "Crypto trading indicators and AI trading companion: liquidation levels, order book heatmaps, funding and autonomous execution.",
+   "url": "https://hyblockcapital.com",
+   "cat": "biz_crypto",
+   "tags": [
+    "crypto",
+    "liquidations",
+    "indicators",
+    "trading"
+   ]
+  },
+  {
+   "id": "it_f8c6044264dc3523980f",
+   "name": "The Kingfisher",
+   "desc": "Bitcoin liquidation map and heatmap: see where BTC longs and shorts get liquidated before the wick does.",
+   "url": "https://thekingfisher.io",
+   "cat": "biz_crypto",
+   "tags": [
+    "bitcoin",
+    "liquidations",
+    "heatmap",
+    "crypto"
+   ]
+  },
+  {
+   "id": "it_e50955722f55c4e0e5a1",
+   "name": "HypurrScan",
+   "desc": "Hyperliquid block explorer and analytics: track wallets, positions, orders, PnL and liquidations on Hyperliquid.",
+   "url": "https://hypurrscan.io",
+   "cat": "biz_crypto",
+   "tags": [
+    "hyperliquid",
+    "explorer",
+    "wallets",
+    "crypto"
+   ]
+  },
+  {
+   "id": "it_f45e52360492bc4f5b68",
+   "name": "Hyperdash",
+   "desc": "Trade and research global markets with live data, follow top traders and track positions across crypto, equities and FX.",
+   "url": "https://hyperdash.com/",
+   "cat": "biz_crypto",
+   "tags": [
+    "trading",
+    "hyperliquid",
+    "research",
+    "data"
+   ]
+  },
+  {
+   "id": "it_c819ec8a82acff28a07f",
+   "name": "ASXN Data",
+   "desc": "Hyperliquid analytics dashboard: protocol metrics, vaults, traders, order flow and on-chain data in one place.",
+   "url": "https://data.asxn.xyz",
+   "cat": "biz_crypto",
+   "tags": [
+    "hyperliquid",
+    "analytics",
+    "data",
+    "crypto"
+   ]
+  },
+  {
+   "id": "it_ed8aa586f28e59fc72e3",
+   "name": "FX Replay",
+   "desc": "Trading simulator and backtesting platform: replay forex, futures and crypto bar by bar, backtest ideas and practice entries.",
+   "url": "https://fxreplay.com",
+   "cat": "biz_trade",
+   "tags": [
+    "simulator",
+    "backtesting",
+    "forex",
+    "practice"
+   ]
+  },
+  {
+   "id": "it_415087f9d604186072eb",
+   "name": "TraderVue",
+   "desc": "Trading journal for stocks, options, futures and forex: imports broker trades and finds patterns in your trading behaviour.",
+   "url": "https://www.tradervue.com/",
+   "cat": "biz_trade",
+   "tags": [
+    "journal",
+    "trading",
+    "analytics",
+    "stocks"
+   ]
+  },
+  {
+   "id": "it_3df7e6c1b6280adfea1a",
+   "name": "Content Rewards",
+   "desc": "Clipping and UGC campaign platform where brands pay creators for the views their short videos earn.",
+   "url": "https://contentrewards.com",
+   "cat": "biz_jobs",
+   "tags": [
+    "creators",
+    "clipping",
+    "ugc",
+    "payouts"
+   ]
+  },
+  {
+   "id": "it_326c12c392cbccbe24aa",
+   "name": "Clipster",
+   "desc": "Clipping campaign platform for brands and creators: run clipping, UGC and music campaigns and pay only for verified views.",
+   "url": "https://www.clipster.com/",
+   "cat": "biz_jobs",
+   "tags": [
+    "creators",
+    "clipping",
+    "campaigns",
+    "payouts"
+   ]
+  },
+  {
+   "id": "it_084e383c444de70fac1c",
+   "name": "Vyro",
+   "desc": "Creator clipping platform from MrBeast: set a budget, a rate and a brief, and creators turn content into posts across platforms.",
+   "url": "https://vyro.com",
+   "cat": "biz_jobs",
+   "tags": [
+    "creators",
+    "clipping",
+    "campaigns",
+    "video"
+   ]
+  },
+  {
+   "id": "it_1f9817aaebf0a6ab3a4b",
+   "name": "Airaa",
+   "desc": "Creator marketing campaigns, bounties and clipping briefs with AI verification and USDC payouts on Base.",
+   "url": "https://airaa.xyz",
+   "cat": "biz_jobs",
+   "tags": [
+    "creators",
+    "bounties",
+    "usdc",
+    "base"
+   ]
+  },
+  {
+   "id": "it_0e42d084e763d1b13c94",
+   "name": "Kaito Studio",
+   "desc": "Creator and KOL marketing platform for X: brands launch campaigns and pick creators from a network of 200,000+.",
+   "url": "https://studio.kaito.ai",
+   "cat": "biz_mkt",
+   "tags": [
+    "creators",
+    "marketing",
+    "kol",
+    "x"
+   ]
+  },
+  {
+   "id": "it_f3d3870f57429745fde2",
+   "name": "Zealy",
+   "desc": "Community growth and quest platform: run quests, sprints and clipping campaigns with Discord integrations and payouts.",
+   "url": "https://zealy.io",
+   "cat": "biz_jobs",
+   "tags": [
+    "quests",
+    "community",
+    "web3",
+    "rewards"
+   ]
+  },
+  {
+   "id": "it_e4693e8aeab32f820b4c",
+   "name": "TaskOn",
+   "desc": "Web3 task and quest collaboration platform: projects launch campaigns and rewards, users complete tasks and earn.",
+   "url": "https://taskon.xyz",
+   "cat": "biz_jobs",
+   "tags": [
+    "quests",
+    "web3",
+    "campaigns",
+    "rewards"
+   ]
+  },
+  {
+   "id": "it_6368e5b2c49905b51345",
+   "name": "Superteam Earn",
+   "desc": "Crypto bounties, gigs and hackathons for builders, mostly on Solana: browse live listings and get paid in crypto.",
+   "url": "https://superteam.fun/earn",
+   "cat": "biz_jobs",
+   "tags": [
+    "bounties",
+    "solana",
+    "jobs",
+    "crypto"
+   ]
+  },
+  {
+   "id": "it_76a1ad9c978918fedef6",
+   "name": "Immunefi",
+   "desc": "Crypto and smart contract bug bounty platform: whitehat hackers report vulnerabilities and earn rewards; over $140M paid.",
+   "url": "https://immunefi.com",
+   "cat": "biz_jobs",
+   "tags": [
+    "bug-bounty",
+    "security",
+    "crypto",
+    "web3"
+   ]
+  },
+  {
+   "id": "it_56d9763b31716a2ce6b7",
+   "name": "Cantina",
+   "desc": "Agentic security platform: AI penetration testing, bug bounties and audit competitions for crypto protocols.",
+   "url": "https://www.cantina.security/",
+   "cat": "biz_jobs",
+   "tags": [
+    "bug-bounty",
+    "security",
+    "audits",
+    "ai"
+   ]
+  },
+  {
+   "id": "it_3a3df5aa9d0a2ff1cc6c",
+   "name": "HackenProof",
+   "desc": "Bug bounty and cybersecurity audit platform connecting companies with 82,000+ verified security researchers.",
+   "url": "https://hackenproof.com",
+   "cat": "biz_jobs",
+   "tags": [
+    "bug-bounty",
+    "security",
+    "audits",
+    "web3"
+   ]
+  },
+  {
+   "id": "it_266f78312c9bfd11f85f",
+   "name": "Sherlock (audits)",
+   "desc": "Blockchain security and smart contract auditing platform: private audits, contests and AI analysis for DeFi protocols.",
+   "url": "https://sherlock.xyz",
+   "cat": "biz_jobs",
+   "tags": [
+    "audits",
+    "security",
+    "contests",
+    "web3"
+   ]
+  },
+  {
+   "id": "it_ba1e1419896ae608043f",
+   "name": "DoraHacks",
+   "desc": "Hackathon infrastructure and builder community: online and in-person hackathons, bounties and quadratic funding for Web3.",
+   "url": "https://dorahacks.io",
+   "cat": "biz_jobs",
+   "tags": [
+    "hackathons",
+    "bounties",
+    "web3",
+    "grants"
+   ]
+  },
+  {
+   "id": "it_c3ebf724bcaaf13d2c5d",
+   "name": "ETHGlobal",
+   "desc": "Hackathons for Ethereum builders: online and in-person events with partner prizes, workshops and a project showcase.",
+   "url": "https://ethglobal.com",
+   "cat": "biz_jobs",
+   "tags": [
+    "hackathons",
+    "ethereum",
+    "web3",
+    "prizes"
+   ]
+  },
+  {
+   "id": "it_d252b586cc7654319774",
+   "name": "Binance Square",
+   "desc": "Crypto news feed and creator platform by Binance: read market updates from traders and earn USDC for writing posts.",
+   "url": "https://www.binance.com/en/square",
+   "cat": "biz_crypto",
+   "tags": [
+    "binance",
+    "news",
+    "creators",
+    "crypto"
+   ]
+  },
+  {
+   "id": "it_ff40628b5ddcd8303c2f",
+   "name": "Whop",
+   "desc": "Sell memberships, courses, software and communities: storefront, payments and payouts in one place for creators and businesses.",
+   "url": "https://whop.com",
+   "cat": "biz_jobs",
+   "tags": [
+    "creators",
+    "memberships",
+    "payments",
+    "store"
+   ]
+  },
+  {
+   "id": "it_9cb89f8b73abb9ea6c0f",
+   "name": "huntr",
+   "desc": "Bug bounty platform for AI and ML projects: researchers report vulnerabilities in AI apps and open-source models for rewards.",
+   "url": "https://huntr.com",
+   "cat": "biz_jobs",
+   "tags": [
+    "bug-bounty",
+    "ai",
+    "security",
+    "open-source"
+   ]
+  },
+  {
+   "id": "it_1008c0e12dbf52fcef75",
+   "name": "Devfolio",
+   "desc": "Hackathon platform: one application for many hackathons, plus tools for organisers to host events and manage submissions.",
+   "url": "https://devfolio.co",
+   "cat": "biz_jobs",
+   "tags": [
+    "hackathons",
+    "platform",
+    "developers",
+    "events"
+   ]
+  },
+  {
+   "id": "it_e391c99afc783e171e67",
+   "name": "Solana Hackathons",
+   "desc": "Community-driven hackathons on Solana: propose themes, fund bounties and build products for prizes.",
+   "url": "https://hackathons.solana.com",
+   "cat": "biz_jobs",
+   "tags": [
+    "solana",
+    "hackathons",
+    "bounties",
+    "web3"
+   ]
+  },
+  {
+   "id": "it_1b8642eda17895381d56",
+   "name": "Filecoin PGF R&D",
+   "desc": "Filecoin Public Goods Funding R&D program: open requests for proposals that back work closing gaps in the network.",
+   "url": "https://www.filpgf.io/rnd/",
+   "cat": "biz_crypto",
+   "tags": [
+    "filecoin",
+    "grants",
+    "rfp",
+    "web3"
+   ]
+  },
+  {
+   "id": "it_6d3b64cbd20d802165f6",
+   "name": "Obzidian",
+   "desc": "Agentic trading floor: Obzidian builds the desk and runs it, with AI agents watching markets and executing trades.",
+   "url": "https://obzidian.ai/",
+   "cat": "biz_trade",
+   "tags": [
+    "trading",
+    "agents",
+    "crypto",
+    "automation"
+   ]
+  },
+  {
+   "id": "it_1b7ca1bf13281d5c811d",
+   "name": "Zeta",
+   "desc": "Scatter Lab AI chat and interactive story app: talk to characters, play role-play stories and write your own.",
+   "url": "https://zeta-ai.io/en",
+   "cat": "ai",
+   "tags": [
+    "ai-chat",
+    "roleplay",
+    "stories",
+    "character-ai"
+   ]
+  },
+  {
+   "id": "it_e472fe475a5448a6d8a4",
+   "name": "Open Super Agent",
+   "desc": "Self-hosted, always-on AI teammate with its own computer: bots, approvals and a live view of the screen.",
+   "url": "https://github.com/kadaliao/open-super-agent",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "computer-use"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_0971791a8bd15d92e8ad",
+   "name": "Reason Agent",
+   "desc": "Proactive AI agent for work: takes on tasks, works on GitHub issues and runs long jobs while you are away.",
+   "url": "https://reason.bot/",
+   "cat": "ai_agents",
+   "tags": [
+    "agent",
+    "automation",
+    "tasks",
+    "github"
+   ]
+  },
+  {
+   "id": "it_b692dda693d90c8e8660",
+   "name": "Claude Duet",
+   "desc": "Anthropic proactive AI agent that works between chats: follows up, runs tasks in the background and messages you first.",
+   "url": "https://claude.com/product/claude-duet",
+   "cat": "ai_agents",
+   "tags": [
+    "anthropic",
+    "claude",
+    "agent",
+    "automation"
+   ]
+  },
+  {
+   "id": "it_5f2283691a884359efd0",
+   "name": "DSH Godbot",
+   "desc": "Open-source self-hosted workbench of AI bots for DeepSeek Harness: multi-agent teams, task kanban, code on a Mac and tests on Linux.",
+   "url": "https://github.com/renjiegod/godbot",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "deepseek",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_7292abb7008cbf068a03",
+   "name": "FullDots",
+   "desc": "Local-first AI coworkers with their own computers: bring any model, connect MCP tools and let agents browse and run tasks.",
+   "url": "https://github.com/asasemahmed/FullDots",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "mcp",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_10c0486be35fb4ed1125",
+   "name": "Beans",
+   "desc": "AI teammates that run on your own computer, with a phone to chat from and docs for CLI, devices and relay.",
+   "url": "https://usebeans.app/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "local",
+    "devices",
+    "assistant"
+   ]
+  },
+  {
+   "id": "it_69a5ef3fdcdd9aeb168d",
+   "name": "Mandala",
+   "desc": "AI control room for multithreaded work: orchestrate several agents and tasks from one self-hosted interface.",
+   "url": "https://mandala.pub/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "dashboard"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_3dcfb9c45b2a1a2f0898",
+   "name": "Luke",
+   "desc": "Personal AI for Mac that knows who you are: voice assistant with visible memory and skills you approve.",
+   "url": "https://www.getluke.app/",
+   "cat": "ai_agents",
+   "tags": [
+    "mac",
+    "voice",
+    "assistant",
+    "memory"
+   ]
+  },
+  {
+   "id": "it_a80955ac18dbf5e3f180",
+   "name": "Wink",
+   "desc": "Free open-source Windows and Mac app that turns AI coding subscriptions and CLIs into bots with visible workers.",
+   "url": "https://github.com/aiedwardyi/Wink",
+   "cat": "ai_agents",
+   "tags": [
+    "coding-agent",
+    "self-hosted",
+    "open-source",
+    "desktop"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_25b674fe2376e133e772",
+   "name": "Grokked Bot",
+   "desc": "Open-source host harness for AI bots: runs agents in containers with a browser and isolated workspace, alternative to Grok Bot.",
+   "url": "https://github.com/alnutile/grokked-bot",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "containers"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_b1c0e5302591c26b9443",
+   "name": "Openbots r2hu1",
+   "desc": "Self-hosted agent teams with their own cloud desktops: AI coworkers that access apps and deliver finished work.",
+   "url": "https://github.com/r2hu1/openbots",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "desktop"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_2f9bbd13df231714075f",
+   "name": "szn",
+   "desc": "Invite-only iMessage assistant that calls, emails and texts businesses for you and handles the work behind your life.",
+   "url": "https://theszn.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "imessage",
+    "assistant",
+    "calls",
+    "invite-only"
+   ]
+  },
+  {
+   "id": "it_0e6529342f054331f13f",
+   "name": "Ryu",
+   "desc": "Open-source agentic infrastructure and Grok Bot alternative: bring Claude Code, Codex, OpenClaw or your own model.",
+   "url": "https://github.com/ryuhq/ryu",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "infrastructure"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_779478a49c248f28a955",
+   "name": "Guaca",
+   "desc": "Self-hosted group of AI agents on your own machine with a Mac window and an install script.",
+   "url": "https://guaca.bot/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "mac"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_45a983524831dc659167",
+   "name": "Kuvo Code",
+   "desc": "Native Mac workspace for coding agents, bots and remote machines: all your agents in one app.",
+   "url": "https://www.kuvo.run/",
+   "cat": "ai_agents",
+   "tags": [
+    "coding-agent",
+    "desktop",
+    "mac",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_2d91cb736f26a263fbe2",
+   "name": "Invisible Dots",
+   "desc": "Open-source, self-hosted alternative to OpenAI Dots and Grok Bot that gives the agent a virtual computer.",
+   "url": "https://github.com/oss-invisible/dots",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "computer-use"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_d1248b81b5b8dc72f7d2",
+   "name": "Deskfolk",
+   "desc": "Open-source local multi-agent workbench: bot teams with checks, remote access and a GUI for Codex, Claude and Antigravity.",
+   "url": "https://github.com/Blackman99/deskfolk",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "multi-agent",
+    "open-source",
+    "desktop"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_751cdebb588d39bf94d3",
+   "name": "Vory",
+   "desc": "Native client for your Hermes agents on iPhone, iPad and Mac: chat with agents, approve actions and follow runs.",
+   "url": "https://vory.dev/",
+   "cat": "ai_agents",
+   "tags": [
+    "hermes",
+    "client",
+    "iphone",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_20dd2ff62d1a85f5dc16",
+   "name": "Otto",
+   "desc": "Free Mac workspace and personal operating system for AI agents: open source, runs local bots with subagents and connectors.",
+   "url": "https://openotto.io/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "mac",
+    "workspace",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_7836bfae9a7632e4c50a",
+   "name": "CubeBot",
+   "desc": "Self-hosted home for persistent AI agents on your own server: console, memory and an orchestrator for long-running work.",
+   "url": "https://cubebot.io/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "server"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_1a92e4c945181c040dab",
+   "name": "KepCup",
+   "desc": "Open-source local team of digital employees: private bots with separate task loops and shared workspace.",
+   "url": "https://kepcup.app/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "desktop"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_d85be709bc08f5a9af80",
+   "name": "Lorca",
+   "desc": "Open-source AI bots on computers you own: desktop app with providers, auto-review and access controls.",
+   "url": "https://lorca.app/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "desktop"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_568ce9248459d9354dee",
+   "name": "Talgent Workbench",
+   "desc": "Enterprise AI agent platform: open-source Workbench for self-hosted managed agents, plus hosted team features.",
+   "url": "https://talgent.work/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "enterprise",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_2754f3aad824f949ce3d",
+   "name": "Touri",
+   "desc": "Open-source desktop app for AI agent bots on Codex, Claude and OpenCode, each in an isolated VM with a browser.",
+   "url": "https://github.com/touri-ai/touri",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "desktop",
+    "vm",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_d502da854f93cd266078",
+   "name": "OpenSuperBot",
+   "desc": "Self-hosted AI teammates, each with its own computer: a Grok Bot alternative on your hardware with any model.",
+   "url": "https://github.com/wolfqing/OpenSuperBot",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "computer-use"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_83829f5e46ad0d66edfe",
+   "name": "OmniBots",
+   "desc": "Always-on AI team of Codex and Claude Code bots that you manage from your iPhone.",
+   "url": "https://omnibots.app/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "bots",
+    "iphone",
+    "mobile"
+   ]
+  },
+  {
+   "id": "it_657fec28e944db0ee295",
+   "name": "Today AI",
+   "desc": "Proactive personal AI agent with memory: mobile app that plans your day, follows up and keeps context.",
+   "url": "https://today.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "memory",
+    "mobile",
+    "proactive"
+   ]
+  },
+  {
+   "id": "it_9985b186965473a86a11",
+   "name": "Crew",
+   "desc": "AI work assistant for briefings, meetings and email drafts, with apps, voice mode and messenger channels.",
+   "url": "https://crew.you/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "email",
+    "meetings",
+    "productivity"
+   ]
+  },
+  {
+   "id": "it_50aca67291b538ec3ff0",
+   "name": "Go Bot",
+   "desc": "Self-hosted Go agent harness with per-account containers: open-source alternative to Muse, Grok Bot and Dots.",
+   "url": "https://github.com/xyc999-ai/go-bot",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "golang",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_b1a220cc6bbe2177e51f",
+   "name": "Noodle",
+   "desc": "Personal AI agents across your Mac and iPhone: open-source app for running bots on your own devices.",
+   "url": "https://usenoodle.app/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "mac",
+    "iphone",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_3309a6d2e86e4eb258aa",
+   "name": "Boba",
+   "desc": "Free AI assistant for group chats from humans&: helps plan, decide and get things done together.",
+   "url": "https://boba.app/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "group-chat",
+    "free",
+    "ai"
+   ]
+  },
+  {
+   "id": "it_df6a43d2415a6a25bece",
+   "name": "Orbits",
+   "desc": "Bit by Orbits: shared AI assistant for running a family home, with calendars, reminders and household tasks on phone.",
+   "url": "https://tryorbits.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "home",
+    "assistant",
+    "family",
+    "mobile"
+   ]
+  },
+  {
+   "id": "it_2b46c613bdb70d2a830f",
+   "name": "Persona",
+   "desc": "Persona AI agent, now sold as Agent with the $179 Agent Band: iMessage assistant and a screenless wearable.",
+   "url": "https://meetagent.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "wearable",
+    "imessage",
+    "assistant",
+    "hardware"
+   ]
+  },
+  {
+   "id": "it_39e3ae0e8545349570f2",
+   "name": "Martin",
+   "desc": "AI personal assistant you can call, text or email: manages inbox, calendar, reminders and wake-up calls.",
+   "url": "https://www.trymartin.com/",
+   "cat": "ai_agents",
+   "tags": [
+    "assistant",
+    "calendar",
+    "email",
+    "calls"
+   ]
+  },
+  {
+   "id": "it_540de4c67c413f7b41d9",
+   "name": "Alfi (Text.ai)",
+   "desc": "Alfi by Text.ai keeps your group chat alive: an AI participant that replies and helps in group conversations.",
+   "url": "https://www.text.ai/",
+   "cat": "ai_agents",
+   "tags": [
+    "group-chat",
+    "assistant",
+    "imessage",
+    "ai"
+   ]
+  },
+  {
+   "id": "it_1ebf8b0f02a2e8887b9d",
+   "name": "Coucou",
+   "desc": "Open-source tiny friend in your Mac notch and on iPhone that watches your AI coding agents like Claude Code and Codex.",
+   "url": "https://github.com/Louis-CFM/coucou",
+   "cat": "ai_agents",
+   "tags": [
+    "coding-agent",
+    "monitor",
+    "open-source",
+    "mac"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_18f0bf12bcc80d993d8b",
+   "name": "ChatGPT Dots",
+   "desc": "OpenAI Dots: proactive personal assistants inside ChatGPT that keep working on tasks and get to know how you work.",
+   "url": "https://chatgpt.com/dots/",
+   "cat": "ai_agents",
+   "tags": [
+    "openai",
+    "chatgpt",
+    "assistant",
+    "proactive"
+   ]
+  },
+  {
+   "id": "it_74d9b2daa1cdd87bc802",
+   "name": "Kimi Claw",
+   "desc": "Moonshot AI cloud-hosted agent: 24/7 assistant with long-term memory, Claw groups and one-click OpenClaw deployment.",
+   "url": "https://www.kimi.ai/bot",
+   "cat": "ai_agents",
+   "tags": [
+    "kimi",
+    "moonshot",
+    "agent",
+    "cloud"
+   ]
+  },
+  {
+   "id": "it_dd0c2df674b1b8f5d61e",
+   "name": "AgenticOS",
+   "desc": "Open-source self-hosted AI agent platform for company teams: workflows, channels, memory scopes and model routing.",
+   "url": "https://github.com/vstorm-co/agenticos",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "enterprise",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_470940a6757418a0eb6b",
+   "name": "Caddy AI",
+   "desc": "Personal AI you text on iMessage, RCS or WhatsApp: free in beta, with calendars, reminders and daily tasks.",
+   "url": "https://caddy.app/",
+   "cat": "ai_agents",
+   "tags": [
+    "imessage",
+    "whatsapp",
+    "assistant",
+    "beta"
+   ]
+  },
+  {
+   "id": "it_328297618c82efedf4be",
+   "name": "Tucano",
+   "desc": "Open-source multi-agent desktop app: agent teams, channels, approvals and visible control of every action.",
+   "url": "https://github.com/eduwxyz/tucano",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "desktop",
+    "multi-agent",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_e10140b2d49e7891682b",
+   "name": "OrionSpace",
+   "desc": "Pocket AI agent for Apple devices: an agent of your own that keeps things handled so you have time for yourself.",
+   "url": "https://orionspace.app/",
+   "cat": "ai_agents",
+   "tags": [
+    "agents",
+    "apple",
+    "mobile",
+    "assistant"
+   ]
   }
  ]
 }

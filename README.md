@@ -3,7 +3,7 @@
 [Search the live catalog](https://van7-moldova.com/labs/catalog/) · [Import and metadata guide](docs/catalog.md)
 
 <!-- generated:summary -->
-Public catalog of **5,573 tools** across **122 categories** for AI agents and automation.
+Public catalog of **5,664 tools** across **122 categories** for AI agents and automation.
 <!-- end:summary -->
 
 Catalog data: CC0-1.0.
@@ -36,9 +36,9 @@ Raw URLs to fetch:
 <!-- generated:sections -->
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1313 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1361 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 322 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 500 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 543 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 163 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 845 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
 | [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 431 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
@@ -57,10 +57,10 @@ Raw URLs to fetch:
 ## Free and open-source picks
 
 <!-- generated:pricing -->
-[1,011 entries](catalog/free.md) have a tag based on their description.
+[1,040 entries](catalog/free.md) have a tag based on their description.
 
 - `free` (41) requires no key, account or payment card.
-- `oss` (833) covers open source, open weights and self-hosted tools.
+- `oss` (862) covers open source, open weights and self-hosted tools.
 - `freemium` (137) offers a free tier alongside paid plans.
 
 An untagged entry has no recorded pricing information.
@@ -72,27 +72,27 @@ An untagged entry has no recorded pricing information.
 ## Top subcategories
 
 <!-- generated:top -->
-[3D / Design](catalog/design.md#3d) (656) · [AI Agents / AI & Agents](catalog/ai.md#ai-agents) (368) · [Developer Tools / Development](catalog/dev.md#developer-tools) (240) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (204) · [Courses / Knowledge](catalog/edu.md#courses) (167) · [Pentest / Hacking](catalog/hack.md#pentest) (154) · [Defense / Hacking](catalog/hack.md#defense) (153) · [Skills / AI & Agents](catalog/ai.md#skills) (129) · [Browser / Automation](catalog/auto.md#browser) (125) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (116) · [Trading / Business](catalog/biz.md#trading) (113) · [Local Models / AI & Agents](catalog/ai.md#local-models) (105)
+[3D / Design](catalog/design.md#3d) (656) · [AI Agents / AI & Agents](catalog/ai.md#ai-agents) (411) · [Developer Tools / Development](catalog/dev.md#developer-tools) (240) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (204) · [Courses / Knowledge](catalog/edu.md#courses) (167) · [Pentest / Hacking](catalog/hack.md#pentest) (154) · [Defense / Hacking](catalog/hack.md#defense) (153) · [Skills / AI & Agents](catalog/ai.md#skills) (129) · [Trading / Business](catalog/biz.md#trading) (129) · [Browser / Automation](catalog/auto.md#browser) (125) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (116) · [Local Models / AI & Agents](catalog/ai.md#local-models) (105)
 <!-- end:top -->
 
 ## Recently added
 
 <!-- generated:recent -->
-- [Utsuwa](https://utsuwa.ai/) - Open-source AI companion with 3D VRM avatars, voice chat and semantic memory.
-- [Tencent WorkBuddy](https://workbuddy.ai/) - AI agent for everyday office work on Mac and Windows: describe a task and it completes it.
-- [Viktor](https://viktor.com/) - Viktor, an AI employee for your team that lives in Slack and Microsoft Teams and completes tasks.
-- [ChatGPT Work](https://openai.com/chatgpt-for-work/) - OpenAI's ChatGPT for Work: team research, data analysis, presentations and writing with enterprise controls.
-- [Amazon Quick](https://aws.amazon.com/quick/) - AWS Quick, an AI workspace that connects your tools and data so teams can ask, analyze and get work done.
-- [Google Workspace Studio](https://workspace.google.com/studio) - Automate business workflows with Gemini-powered agents and flows across Google Workspace.
-- [Atlassian Rovo](https://www.atlassian.com/software/rovo) - Atlassian's AI agents and search that unlock knowledge across Jira, Confluence, Slack and connected tools.
-- [Grok Bot](https://grok.com/product/bot) - xAI's Grok Bot: always-on AI teammates that sign in to your accounts and do tasks.
-- [DS Bot](https://dsbot.app/) - Open-source, local-first team of bots with own roles, models and memory that work together.
-- [Vooy](https://vooy.com/en) - Everyday AI that gets to know your tastes and works from your favorite messenger.
-- [Tobs](https://tobs.ai/) - Free, open-source harness for running autonomous AI agents locally.
-- [OpenTeam](https://openteam.so/) - Open-source AI agents that run on your hardware, each with its own computer and tools.
-- [Seira](https://seira.bot/) - Free, open-source app for your own team of AI agents on Mac, Windows, Linux, Android and iOS.
-- [Overseer](https://www.overseer.sh/) - Self-hosted control plane to run Claude Code, Codex and Gemini across all your computers.
-- [Mexerica](https://mexerica.app/) - A team of AI agents led by Berga that connect apps and delegate tasks.
+- [OrionSpace](https://orionspace.app/) - Pocket AI agent for Apple devices: an agent of your own that keeps things handled so you have time for yourself.
+- [Tucano](https://github.com/eduwxyz/tucano) - Open-source multi-agent desktop app: agent teams, channels, approvals and visible control of every action.
+- [Caddy AI](https://caddy.app/) - Personal AI you text on iMessage, RCS or WhatsApp: free in beta, with calendars, reminders and daily tasks.
+- [AgenticOS](https://github.com/vstorm-co/agenticos) - Open-source self-hosted AI agent platform for company teams: workflows, channels, memory scopes and model routing.
+- [Kimi Claw](https://www.kimi.ai/bot) - Moonshot AI cloud-hosted agent: 24/7 assistant with long-term memory, Claw groups and one-click OpenClaw deployment.
+- [ChatGPT Dots](https://chatgpt.com/dots/) - OpenAI Dots: proactive personal assistants inside ChatGPT that keep working on tasks and get to know how you work.
+- [Coucou](https://github.com/Louis-CFM/coucou) - Open-source tiny friend in your Mac notch and on iPhone that watches your AI coding agents like Claude Code and Codex.
+- [Alfi (Text.ai)](https://www.text.ai/) - Alfi by Text.ai keeps your group chat alive: an AI participant that replies and helps in group conversations.
+- [Martin](https://www.trymartin.com/) - AI personal assistant you can call, text or email: manages inbox, calendar, reminders and wake-up calls.
+- [Persona](https://meetagent.com/) - Persona AI agent, now sold as Agent with the $179 Agent Band: iMessage assistant and a screenless wearable.
+- [Orbits](https://tryorbits.com/) - Bit by Orbits: shared AI assistant for running a family home, with calendars, reminders and household tasks on phone.
+- [Boba](https://boba.app/) - Free AI assistant for group chats from humans&: helps plan, decide and get things done together.
+- [Noodle](https://usenoodle.app/) - Personal AI agents across your Mac and iPhone: open-source app for running bots on your own devices.
+- [Go Bot](https://github.com/xyc999-ai/go-bot) - Self-hosted Go agent harness with per-account containers: open-source alternative to Muse, Grok Bot and Dots.
+- [Crew](https://crew.you/) - AI work assistant for briefings, meetings and email drafts, with apps, voice mode and messenger channels.
 <!-- end:recent -->
 
 ## How to read an entry

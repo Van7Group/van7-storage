@@ -1,10 +1,10 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "count": 1011,
+ "count": 1040,
  "by_tag": {
   "free": 41,
-  "oss": 833,
+  "oss": 862,
   "freemium": 137
  },
  "items": [
@@ -177,6 +177,20 @@
    "cat": "ai_api",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_dd0c2df674b1b8f5d61e",
+   "name": "AgenticOS",
+   "url": "https://github.com/vstorm-co/agenticos",
+   "desc": "Open-source self-hosted AI agent platform for company teams: workflows, channels, memory scopes and model routing.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "enterprise",
+    "open-source"
+   ]
   },
   {
    "id": "it_17928034748894",
@@ -877,6 +891,20 @@
    "cat": "infra_cloud",
    "free": "freemium",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_95048fc5faff1d05b828",
+   "name": "backtesting.py",
+   "url": "https://github.com/kernc/backtesting.py",
+   "desc": "Lightweight Python framework for backtesting trading strategies on OHLC data with interactive charts and parameter optimisation.",
+   "cat": "biz_trade",
+   "free": "oss",
+   "tags": [
+    "backtesting",
+    "python",
+    "trading",
+    "quant"
+   ]
   },
   {
    "id": "it_1794751336859868510",
@@ -1727,6 +1755,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_1ebf8b0f02a2e8887b9d",
+   "name": "Coucou",
+   "url": "https://github.com/Louis-CFM/coucou",
+   "desc": "Open-source tiny friend in your Mac notch and on iPhone that watches your AI coding agents like Claude Code and Codex.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "coding-agent",
+    "monitor",
+    "open-source",
+    "mac"
+   ]
+  },
+  {
    "id": "it_179313299559649",
    "name": "CowAgent",
    "url": "https://github.com/zhayujie/CowAgent",
@@ -1806,6 +1848,20 @@
    "cat": "biz_pay",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_7836bfae9a7632e4c50a",
+   "name": "CubeBot",
+   "url": "https://cubebot.io/",
+   "desc": "Self-hosted home for persistent AI agents on your own server: console, memory and an orchestrator for long-running work.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "server"
+   ]
   },
   {
    "id": "it_1793399413115073",
@@ -1957,6 +2013,20 @@
    "cat": "biz_crm",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_d1248b81b5b8dc72f7d2",
+   "name": "Deskfolk",
+   "url": "https://github.com/Blackman99/deskfolk",
+   "desc": "Open-source local multi-agent workbench: bot teams with checks, remote access and a GUI for Codex, Claude and Antigravity.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "multi-agent",
+    "open-source",
+    "desktop"
+   ]
   },
   {
    "id": "it_1795640379851000",
@@ -2239,6 +2309,20 @@
     "bots",
     "open-source",
     "local-first"
+   ]
+  },
+  {
+   "id": "it_5f2283691a884359efd0",
+   "name": "DSH Godbot",
+   "url": "https://github.com/renjiegod/godbot",
+   "desc": "Open-source self-hosted workbench of AI bots for DeepSeek Harness: multi-agent teams, task kanban, code on a Mac and tests on Linux.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "deepseek",
+    "open-source"
    ]
   },
   {
@@ -2888,6 +2972,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_7292abb7008cbf068a03",
+   "name": "FullDots",
+   "url": "https://github.com/asasemahmed/FullDots",
+   "desc": "Local-first AI coworkers with their own computers: bring any model, connect MCP tools and let agents browse and run tasks.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "mcp",
+    "open-source"
+   ]
+  },
+  {
    "id": "it_1792598557733",
    "name": "FunClip",
    "url": "https://github.com/modelscope/FunClip",
@@ -3074,6 +3172,20 @@
    "cat": "dev_edit",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_50aca67291b538ec3ff0",
+   "name": "Go Bot",
+   "url": "https://github.com/xyc999-ai/go-bot",
+   "desc": "Self-hosted Go agent harness with per-account containers: open-source alternative to Muse, Grok Bot and Dots.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "golang",
+    "open-source"
+   ]
   },
   {
    "id": "it_1793399821391002",
@@ -3291,6 +3403,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_25b674fe2376e133e772",
+   "name": "Grokked Bot",
+   "url": "https://github.com/alnutile/grokked-bot",
+   "desc": "Open-source host harness for AI bots: runs agents in containers with a browser and isolated workspace, alternative to Grok Bot.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "containers"
+   ]
+  },
+  {
    "id": "it_1793399532693020",
    "name": "GRR Rapid Response",
    "url": "https://github.com/google/grr",
@@ -3307,6 +3433,20 @@
    "cat": "ai_video",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_779478a49c248f28a955",
+   "name": "Guaca",
+   "url": "https://guaca.bot/",
+   "desc": "Self-hosted group of AI agents on your own machine with a Mac window and an install script.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "mac"
+   ]
   },
   {
    "id": "it_179512257625221",
@@ -3874,6 +4014,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_2d91cb736f26a263fbe2",
+   "name": "Invisible Dots",
+   "url": "https://github.com/oss-invisible/dots",
+   "desc": "Open-source, self-hosted alternative to OpenAI Dots and Grok Bot that gives the agent a virtual computer.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "computer-use"
+   ]
+  },
+  {
    "id": "it_1793399693896010",
    "name": "iRedMail",
    "url": "https://iredmail.org/",
@@ -4054,6 +4208,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_1a92e4c945181c040dab",
+   "name": "KepCup",
+   "url": "https://kepcup.app/",
+   "desc": "Open-source local team of digital employees: private bots with separate task loops and shared workspace.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "desktop"
+   ]
+  },
+  {
    "id": "it_17927082176864",
    "name": "Keploy",
    "url": "https://github.com/keploy/keploy",
@@ -4162,6 +4330,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_ccd3679ed75b9eaff90a",
+   "name": "Kraken CLI",
+   "url": "https://www.kraken.com/kraken-cli",
+   "desc": "Open-source Kraken command-line tool made for AI agents and people: trade crypto, stocks and forex from a terminal.",
+   "cat": "biz_trade",
+   "free": "oss",
+   "tags": [
+    "kraken",
+    "cli",
+    "trading",
+    "exchange"
+   ]
+  },
+  {
    "id": "it_1793376156675024",
    "name": "Krea AI",
    "url": "https://www.krea.ai/",
@@ -4178,6 +4360,20 @@
    "cat": "media_img",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_45a983524831dc659167",
+   "name": "Kuvo Code",
+   "url": "https://www.kuvo.run/",
+   "desc": "Native Mac workspace for coding agents, bots and remote machines: all your agents in one app.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "coding-agent",
+    "desktop",
+    "mac",
+    "open-source"
+   ]
   },
   {
    "id": "it_1791895567999",
@@ -4439,6 +4635,20 @@
    "free": "oss"
   },
   {
+   "id": "it_d85be709bc08f5a9af80",
+   "name": "Lorca",
+   "url": "https://lorca.app/",
+   "desc": "Open-source AI bots on computers you own: desktop app with providers, auto-review and access controls.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "desktop"
+   ]
+  },
+  {
    "id": "it_1793399532693004",
    "name": "Lovable",
    "url": "https://lovable.dev/",
@@ -4562,6 +4772,20 @@
    "cat": "auto_selfhost",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_69a5ef3fdcdd9aeb168d",
+   "name": "Mandala",
+   "url": "https://mandala.pub/",
+   "desc": "AI control room for multithreaded work: orchestrate several agents and tasks from one self-hosted interface.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "dashboard"
+   ]
   },
   {
    "id": "it_1792598485734",
@@ -5439,6 +5663,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_b1a220cc6bbe2177e51f",
+   "name": "Noodle",
+   "url": "https://usenoodle.app/",
+   "desc": "Personal AI agents across your Mac and iPhone: open-source app for running bots on your own devices.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "mac",
+    "iphone",
+    "open-source"
+   ]
+  },
+  {
    "id": "it_1795203324246026",
    "name": "NordVPN Link Checker",
    "url": "https://nordvpn.com/link-checker",
@@ -5685,6 +5923,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_e472fe475a5448a6d8a4",
+   "name": "Open Super Agent",
+   "url": "https://github.com/kadaliao/open-super-agent",
+   "desc": "Self-hosted, always-on AI teammate with its own computer: bots, approvals and a live view of the screen.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "computer-use"
+   ]
+  },
+  {
    "id": "it_1794671930221496643",
    "name": "Open WebUI",
    "url": "https://openwebui.com",
@@ -5782,6 +6034,20 @@
    "cat": "ai_agents",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_b1c0e5302591c26b9443",
+   "name": "Openbots r2hu1",
+   "url": "https://github.com/r2hu1/openbots",
+   "desc": "Self-hosted agent teams with their own cloud desktops: AI coworkers that access apps and deliver finished work.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "desktop"
+   ]
   },
   {
    "id": "it_1794698831724161756",
@@ -6189,6 +6455,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_d502da854f93cd266078",
+   "name": "OpenSuperBot",
+   "url": "https://github.com/wolfqing/OpenSuperBot",
+   "desc": "Self-hosted AI teammates, each with its own computer: a Grok Bot alternative on your hardware with any model.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "computer-use"
+   ]
+  },
+  {
    "id": "it_33eb6d4483625635db29",
    "name": "OpenTeam",
    "url": "https://openteam.so/",
@@ -6334,6 +6614,20 @@
    "desc": "Open Source SIM by AT&T AlienVault: asset discovery, vulnerability and event correlation in one server; free.",
    "cat": "hack_def",
    "free": "oss"
+  },
+  {
+   "id": "it_20dd2ff62d1a85f5dc16",
+   "name": "Otto",
+   "url": "https://openotto.io/",
+   "desc": "Free Mac workspace and personal operating system for AI agents: open source, runs local bots with subagents and connectors.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "mac",
+    "workspace",
+    "open-source"
+   ]
   },
   {
    "id": "it_17927080631675",
@@ -6983,6 +7277,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_a72e485a2549f6672193",
+   "name": "qlib",
+   "url": "https://github.com/microsoft/qlib",
+   "desc": "Microsoft AI-oriented quant investment platform: data pipeline, model zoo, backtesting and portfolio research for ML trading.",
+   "cat": "biz_trade",
+   "free": "oss",
+   "tags": [
+    "quant",
+    "backtesting",
+    "python",
+    "machine-learning"
+   ]
+  },
+  {
    "id": "it_1794696484466742802",
    "name": "Qoder",
    "url": "https://qoder.com",
@@ -6990,6 +7298,20 @@
    "cat": "dev_edit",
    "free": "freemium",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_6efe9097fd564027507f",
+   "name": "QuantConnect Lean",
+   "url": "https://github.com/QuantConnect/Lean",
+   "desc": "Open-source algorithmic trading engine in C# and Python: backtesting, research notebooks and live trading for stocks, FX and crypto.",
+   "cat": "biz_trade",
+   "free": "oss",
+   "tags": [
+    "trading-engine",
+    "backtesting",
+    "csharp",
+    "python"
+   ]
   },
   {
    "id": "it_1794671930221496809",
@@ -7366,6 +7688,20 @@
    "cat": "infra_mon",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_0e6529342f054331f13f",
+   "name": "Ryu",
+   "url": "https://github.com/ryuhq/ryu",
+   "desc": "Open-source agentic infrastructure and Grok Bot alternative: bring Claude Code, Codex, OpenClaw or your own model.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "open-source",
+    "infrastructure"
+   ]
   },
   {
    "id": "it_1797099833581000123",
@@ -8067,6 +8403,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_568ce9248459d9354dee",
+   "name": "Talgent Workbench",
+   "url": "https://talgent.work/",
+   "desc": "Enterprise AI agent platform: open-source Workbench for self-hosted managed agents, plus hosted team features.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "self-hosted",
+    "enterprise",
+    "open-source"
+   ]
+  },
+  {
    "id": "it_17927070276276",
    "name": "Tau2-Bench",
    "url": "https://github.com/sierra-research/tau2-bench",
@@ -8296,6 +8646,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_2754f3aad824f949ce3d",
+   "name": "Touri",
+   "url": "https://github.com/touri-ai/touri",
+   "desc": "Open-source desktop app for AI agent bots on Codex, Claude and OpenCode, each in an isolated VM with a browser.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "desktop",
+    "vm",
+    "open-source"
+   ]
+  },
+  {
    "id": "it_1794671930221496775",
    "name": "TradingView Lightweight Charts",
    "url": "https://www.tradingview.com/lightweight-charts/",
@@ -8420,6 +8784,20 @@
    "cat": "hack_pentest",
    "free": "freemium",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_328297618c82efedf4be",
+   "name": "Tucano",
+   "url": "https://github.com/eduwxyz/tucano",
+   "desc": "Open-source multi-agent desktop app: agent teams, channels, approvals and visible control of every action.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "agents",
+    "desktop",
+    "multi-agent",
+    "open-source"
+   ]
   },
   {
    "id": "it_1793399286136028",
@@ -8773,6 +9151,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_751cdebb588d39bf94d3",
+   "name": "Vory",
+   "url": "https://vory.dev/",
+   "desc": "Native client for your Hermes agents on iPhone, iPad and Mac: chat with agents, approve actions and follow runs.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "hermes",
+    "client",
+    "iphone",
+    "open-source"
+   ]
+  },
+  {
    "id": "it_1793375614090005",
    "name": "Vulnerator AI",
    "url": "https://github.com/irraz/vulnerator-ai",
@@ -8941,6 +9333,20 @@
    "cat": "net_traffic",
    "free": "freemium",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_a80955ac18dbf5e3f180",
+   "name": "Wink",
+   "url": "https://github.com/aiedwardyi/Wink",
+   "desc": "Free open-source Windows and Mac app that turns AI coding subscriptions and CLIs into bots with visible workers.",
+   "cat": "ai_agents",
+   "free": "oss",
+   "tags": [
+    "coding-agent",
+    "self-hosted",
+    "open-source",
+    "desktop"
+   ]
   },
   {
    "id": "it_1793399413115046",

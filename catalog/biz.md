@@ -4,19 +4,19 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) ← | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 500**
+**Items in this section: 543**
 
 ## Contents
 - [CRM](#crm) (52)
-- [Crypto & Wallets](#crypto--wallets) (81)
-- [Jobs](#jobs) (24)
-- [Marketing & SEO](#marketing--seo) (104)
+- [Crypto & Wallets](#crypto--wallets) (90)
+- [Jobs](#jobs) (41)
+- [Marketing & SEO](#marketing--seo) (105)
 - [Payments](#payments) (47)
 - [Real Estate](#real-estate) (9)
 - [Shops](#shops) (32)
 - [Startup Funds](#startup-funds) (15)
 - [Tenders & Procurement](#tenders--procurement) (11)
-- [Trading](#trading) (113)
+- [Trading](#trading) (129)
 - [Other](#other) (12)
 
 ## CRM
@@ -81,12 +81,15 @@
 - [AlphaSquared](https://alphasquared.io) - Risk metric that scores the crypto market cycle from capitulation to euphoria to help time buys and sells.
 - [Arkham](https://arkm.com) - On-chain intelligence platform that de-anonymises wallets with entity labels and tracks flows of funds, exchanges and whales.
 - [Artemis Analytics](https://www.artemis.xyz/) - Crypto fundamentals data platform: on-chain activity, fees, revenue and usage metrics for chains, apps and stablecoins.
+- [ASXN Data](https://data.asxn.xyz) - Hyperliquid analytics dashboard: protocol metrics, vaults, traders, order flow and on-chain data in one place.
 - [Axiom](https://axiom.trade) - Solana trading terminal with fast execution, wallet and social tracking, new token feeds and on-chain analytics.
 - [Base](https://www.base.org) - Coinbase-built Ethereum L2 blockchain for global finance with sub-second, low-cost stablecoin payments and settlement.
 - [Binance Agentic Wallet](https://www.binance.com/en/agentic-wallet) - Keyless MPC wallet for AI agents under a Binance account: agents swap, transfer and trade onchain only within user-set limits and rules.
+- [Binance Square](https://www.binance.com/en/square) - Crypto news feed and creator platform by Binance: read market updates from traders and earn USDC for writing posts.
 - [Bisq](https://bisq.network/) - Decentralized bitcoin exchange: open-source desktop app to buy and sell BTC for fiat or altcoins peer-to-peer, no central server and no KYC.
 - [Blockscout](https://www.blockscout.com) - Open-source multichain block explorer: search transactions, addresses, tokens and verified contracts on many EVM chains.
 - [Checkonchain](https://www.checkonchain.com) - Bitcoin on-chain market analysis with free charts on realised cap, supply in profit and cycle metrics plus paid research.
+- [Coinalyze](https://coinalyze.net) - Aggregated crypto futures data: open interest, funding rates, liquidations, CVD, volume and basis across exchanges.
 - [Coinank](https://coinank.com) - Crypto derivatives data: liquidation heatmaps, open interest, funding rates, long/short ratios and order flow across exchanges.
 - [Coinbase](https://www.coinbase.com) - Major crypto platform for buying, selling and storing cryptocurrency, with CDP wallets and x402 agent payments.
 - [CoinGecko](https://www.coingecko.com/) - Independent crypto data aggregator: prices, market caps, exchanges, derivatives and a free public API.
@@ -94,6 +97,7 @@
 - [CoinMarketCap](https://coinmarketcap.com) - Crypto price tracker with market capitalisation rankings, historical charts, supply data and coin listings.
 - [Collector Crypt](https://collectorcrypt.com/) - Tokenized trading cards on-chain: vaulted Pokemon, One Piece and sports cards with marketplace liquidity.
 - [Crossmint](https://www.crossmint.com/) - Stablecoin platform and APIs for wallets, payments, onramps and virtual accounts, including scoped agent wallets for x402 and MPP spending.
+- [Crypto.com](https://crypto.com/en) - Crypto.com exchange app: buy, sell and store 400+ cryptocurrencies, plus cards, Earn accounts and derivatives.
 - [CryptoQuant](https://cryptoquant.com/) - On-chain and exchange data platform: miner flows, exchange reserves, stablecoin and derivatives metrics for market analysis.
 - [DeBank](https://debank.com/) - Portfolio tracker for Ethereum and EVM chains: DeFi positions, token balances, transaction history and wallet comparisons.
 - [DeFiLlama](https://defillama.com/) - DeFi analytics dashboard: TVL by protocol and chain, yields, stablecoins, fees and open API for all metrics.
@@ -105,12 +109,16 @@
 - [Etherscan API](https://docs.etherscan.io) - Official Etherscan API for Ethereum accounts, transactions, logs, contracts and token data.
 - [Exodus](https://www.exodus.com/) - Self-custodial cryptocurrency wallet for sending, swapping and managing crypto assets
 - [Exponent](https://www.exponent.finance/) - Solana yield exchange for fixed and variable rate markets and leveraged yield trading.
+- [Filecoin PGF R&D](https://www.filpgf.io/rnd/) - Filecoin Public Goods Funding R&D program: open requests for proposals that back work closing gaps in the network.
 - [Fireblocks](https://www.fireblocks.com/products/agentic-payments) - Enterprise digital asset platform with an Agentic Payments Suite and hosted x402 facilitator settling via Vaults.
 - [Fomo](https://fomo.family/) - Social-first crypto trading app for memecoins, altcoins and stablecoins with wallet and web platform.
 - [Foundry](https://getfoundry.sh) - Rust toolkit for Ethereum development: compile, test, fuzz, debug and deploy with Forge and Anvil.
 - [Glassnode](https://glassnode.com/) - Institutional on-chain analytics: exchange flows, holder cohorts, market indicators and research dashboards for digital assets.
 - [Haveno](https://haveno.exchange/) - Decentralized peer-to-peer exchange built on Monero and Tor for private trading without KYC or a central operator.
+- [Hyblock Capital](https://hyblockcapital.com) - Crypto trading indicators and AI trading companion: liquidation levels, order book heatmaps, funding and autonomous execution.
+- [Hyperdash](https://hyperdash.com/) - Trade and research global markets with live data, follow top traders and track positions across crypto, equities and FX.
 - [Hyperliquid](https://hyperliquid.xyz/) - On-chain perpetual futures and spot exchange with a high-speed order book and its own L1 blockchain.
+- [HypurrScan](https://hypurrscan.io) - Hyperliquid block explorer and analytics: track wallets, positions, orders, PnL and liquidations on Hyperliquid.
 - [Infura](https://www.infura.io) - Hosted Ethereum and IPFS infrastructure: JSON-RPC endpoints, archive data and IPFS gateways.
 - [Jupiter](https://jup.ag/) - Solana's onchain finance hub: token swaps with best routing, perps, lending, DCA and limit orders in one interface with API.
 - [Kaiko](https://www.kaiko.com/) - Institutional crypto market data and indices: exchange liquidity, order book depth, trades and regulatory-grade reference rates.
@@ -150,6 +158,7 @@
 - [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) - Connects AI agents to Solana protocols for swaps, transfers, token launches, NFTs and DeFi actions.
 - [Tenderly](https://docs.tenderly.co) - Ethereum developer platform for simulation, debugging, gas profiling and transaction monitoring.
 - [The Graph](https://thegraph.com) - Indexing protocol and hosted service for querying blockchain data through GraphQL subgraphs.
+- [The Kingfisher](https://thekingfisher.io) - Bitcoin liquidation map and heatmap: see where BTC longs and shorts get liquidated before the wick does.
 - [Token Terminal](https://tokenterminal.com/) - Standardised financial metrics for blockchains and dapps: fees, revenue, users and P/E ratios for fundamental crypto research.
 - [TokenSniffer](https://tokensniffer.com) - Token scanner that rates new contracts for scam risk, pointing out honeypots, high taxes, mint functions and locked liquidity.
 - [TradingView](https://www.tradingview.com/) - Charting platform for crypto, stocks and forex: advanced indicators, multi-asset layouts, screeners and a trader social network.
@@ -159,15 +168,25 @@
 ↑ [back to top](#)
 
 ## Jobs
+- [Airaa](https://airaa.xyz) - Creator marketing campaigns, bounties and clipping briefs with AI verification and USDC payouts on Base.
+- [Cantina](https://www.cantina.security/) - Agentic security platform: AI penetration testing, bug bounties and audit competitions for crypto protocols.
 - [CareerBuilder](https://www.careerbuilder.com) - Job board and career site; job postings and applications, web.
+- [Clipster](https://www.clipster.com/) - Clipping campaign platform for brands and creators: run clipping, UGC and music campaigns and pay only for verified views.
+- [Content Rewards](https://contentrewards.com) - Clipping and UGC campaign platform where brands pay creators for the views their short videos earn.
 - [Contra](https://contra.com) - Professional network for independent work; freelance hiring platform.
 - [Cover Me](https://www.cover-me.dev) - Generate ATS-tailored resumes and cover letters from any job posting with a match score, using your own API key.
+- [Devfolio](https://devfolio.co) - Hackathon platform: one application for many hackathons, plus tools for organisers to host events and manage submissions.
 - [Dice](https://dice.com) - Tech-focused job board with IT and engineering openings, salary estimates and career resources.
+- [DoraHacks](https://dorahacks.io) - Hackathon infrastructure and builder community: online and in-person hackathons, bounties and quadratic funding for Web3.
+- [ETHGlobal](https://ethglobal.com) - Hackathons for Ethereum builders: online and in-person events with partner prizes, workshops and a project showcase.
 - [Fiverr](https://www.fiverr.com) - Freelance services marketplace; fixed-price gigs, web platform.
 - [Forage](https://forage.com/) - Forage: free virtual job simulations from companies like BCG, Goldman Sachs, Tata, Siemens and Bloomberg, each finishing with a certificate for your CV.
 - [Freehire](https://freehire.me/) - Search engine indexing 3.3M+ tech job postings from company ATS platforms, deduplicated and tagged by stack and seniority.
 - [Glassdoor](https://www.glassdoor.com) - Employer reviews and job listings; salaries and interviews, web.
+- [HackenProof](https://hackenproof.com) - Bug bounty and cybersecurity audit platform connecting companies with 82,000+ verified security researchers.
+- [huntr](https://huntr.com) - Bug bounty platform for AI and ML projects: researchers report vulnerabilities in AI apps and open-source models for rewards.
 - [Huntr - Job Search Tracker & Autofill](https://huntr.co) - Chrome extension: Huntr collects, tracks and manages job applications from across the web with notes, dates and tasks, and autofills application forms in one click.
+- [Immunefi](https://immunefi.com) - Crypto and smart contract bug bounty platform: whitehat hackers report vulnerabilities and earn rewards; over $140M paid.
 - [Indeed](https://www.indeed.com) - Job search aggregator; employer and candidate job postings, web.
 - [Jooble](https://jooble.org) - Job search engine that aggregates postings from thousands of sites by title, location and salary.
 - [Lever](https://www.lever.co/) - Recruiting software and applicant tracking system (ATS) with CRM features for hiring teams.
@@ -176,12 +195,19 @@
 - [Paradox](https://www.paradox.ai/) - Conversational hiring software with AI assistants for recruiting, screening and scheduling.
 - [PeoplePerHour](https://www.peopleperhour.com) - Freelance marketplace for hourly and fixed-price projects across design, development, writing and marketing.
 - [RemoteOK](https://remoteok.com) - Remote job board with curated listings for programming, design, marketing and support roles.
+- [Sherlock (audits)](https://sherlock.xyz) - Blockchain security and smart contract auditing platform: private audits, contests and AI analysis for DeFi protocols.
 - [SimplyHired](https://www.simplyhired.com) - Job search aggregator; listings from job boards and company sites.
+- [Solana Hackathons](https://hackathons.solana.com) - Community-driven hackathons on Solana: propose themes, fund bounties and build products for prizes.
+- [Superteam Earn](https://superteam.fun/earn) - Crypto bounties, gigs and hackathons for builders, mostly on Solana: browse live listings and get paid in crypto.
+- [TaskOn](https://taskon.xyz) - Web3 task and quest collaboration platform: projects launch campaigns and rewards, users complete tasks and earn.
 - [Toptal](https://www.toptal.com) - Freelance talent marketplace; top freelancers and developers, web.
 - [treg Jobs API](https://treg.to/jobs-api) - Job data API for agents: search open roles across Greenhouse, Lever and Ashby boards, rank fit against a resume, find the hiring manager and check posted pay; pay per call plus open source.
 - [Upwork](https://www.upwork.com) - Freelance marketplace; clients and freelancers connect via web platform.
+- [Vyro](https://vyro.com) - Creator clipping platform from MrBeast: set a budget, a rate and a brief, and creators turn content into posts across platforms.
 - [We Work Remotely](https://weworkremotely.com) - Remote job board with hand-screened listings across programming, design, marketing, support and other remote categories.
+- [Whop](https://whop.com) - Sell memberships, courses, software and communities: storefront, payments and payouts in one place for creators and businesses.
 - [Workana](https://www.workana.com) - Latin American freelance marketplace; hourly and fixed-price projects.
+- [Zealy](https://zealy.io) - Community growth and quest platform: run quests, sprints and clipping campaigns with Discord integrations and payouts.
 - [ZipRecruiter](https://www.ziprecruiter.com) - Job search marketplace; job postings distribution and applications.
 ↑ [back to top](#)
 
@@ -226,6 +252,7 @@
 - [Hermoso](https://hermoso.ai/) - AI marketing automation from ChatGPT or Claude: ads, posting to 18 channels, campaigns on 14+ ad platforms and DM replies.
 - [HTML Editor for Gmail by cloudHQ](https://www.html-editor-for-email.com) - Chrome extension for Gmail: split-screen HTML editor - code custom HTML email with tables, buttons and images directly in Gmail compose.
 - [Instance](https://github.com/Instance-sale/instance) - Self-hosted Instagram sales-funnel automation with a contact manager that keeps every lead in your own database.
+- [Kaito Studio](https://studio.kaito.ai) - Creator and KOL marketing platform for X: brands launch campaigns and pick creators from a network of 200,000+.
 - [Keywords Everywhere - Keyword Tool](https://keywordseverywhere.com) - Chrome extension: shows keyword search volume, CPC and competition on Google, YouTube and Amazon, plus website traffic, top keywords, Moz link metrics and SERP tech-stack data.
 - [Kit](https://kit.com/) - Email marketing for creators, formerly ConvertKit: visual automations, landing pages, commerce and newsletter growth tools.
 - [Launch Llama](https://tools.launchllama.co/) - free startup launch platform; submit and promote your startup; for founders; permanent free listing; backlinks
@@ -434,7 +461,9 @@
 - [Aperture (L402)](https://github.com/lightninglabs/aperture) - L402 reverse proxy: sells HTTP API access per request over Lightning, with macaroon tokens and optional MPP payment scheme; Go binary or Docker; MIT.
 - [ATAS](https://atas.net/) - Volume analysis and order flow trading platform for futures, cryptocurrency and stocks
 - [Awesome ChatGPT Trading](https://github.com/51bodila/awesome-chatgpt-trading) - Learn quant trading from zero or trade now with AI agents: 44 strategies, backtests, 100 ChatGPT prompts and a bull-vs-bear committee, with paper and live trading on Alpaca via ChatGPT or Codex.
+- [backtesting.py](https://github.com/kernc/backtesting.py) - Lightweight Python framework for backtesting trading strategies on OHLC data with interactive charts and parameter optimisation.
 - [backtrader](https://github.com/mementum/backtrader) - Python backtesting framework for trading strategies; open source, supports brokers and data feeds.
+- [Barchart](https://www.barchart.com) - Real-time stocks and commodities data, futures quotes, screeners, charts and market analysis tools.
 - [Binance API](https://developers.binance.com) - Official Binance developer center: spot, futures and wallet REST/WebSocket APIs and testnet.
 - [Bookmap](https://bookmap.com/en) - Trading platform visualizing market liquidity and the order book in real time
 - [Breadcrumbs](https://www.breadcrumbs.app/) - Open blockchain analytics platform: trace crypto address relationships and fund flows across 15+ chains, wallet watchlists, risk and sanctions API; free tier.
@@ -462,18 +491,23 @@
 - [Finnhub](https://finnhub.io) - Stock market API for real-time quotes, fundamentals, earnings, news and alternative data.
 - [FinRL](https://github.com/AI4Finance-Foundation/FinRL) - Financial reinforcement learning library for trading decision-making.
 - [FINSABER](https://github.com/waylonli/FINSABER) - Research code and data for KDD 2026 paper on LLM-based financial investing strategies; Python.
+- [Finviz](https://finviz.com) - Stock screener and market heatmaps: filters on fundamentals and technicals, sector maps, insider and futures views.
+- [Forex Factory](https://www.forexfactory.com) - Economic calendar and forex forum: macro events by currency, forecasts and actual values, plus trader discussion boards.
 - [Forex Tester](https://forextester.com/) - Market simulator that replays historical forex and stock data tick by tick so you can backtest manual strategies without risk.
 - [Freqtrade](https://github.com/freqtrade/freqtrade) - Python crypto trading bot: backtesting, dry-run, FreqAI strategy optimization, Telegram/WebUI, major spot/futures exchanges; Python 3.12+; GPL-3.0.
 - [Frequi](https://github.com/freqtrade/frequi) - Web dashboard to monitor and manage your Freqtrade crypto trading bot; bundled with Freqtrade and self-hostable via Docker.
+- [FX Replay](https://fxreplay.com) - Trading simulator and backtesting platform: replay forex, futures and crypto bar by bar, backtest ideas and practice entries.
 - [Google Ads MCP](https://github.com/googleads/google-ads-mcp) - Official Google Ads MCP: READ-ONLY campaign data (metrics, budgets, statuses); cannot change anything by design; Google Cloud OAuth + Ads account; official.
 - [gs-quant](https://github.com/goldmansachs/gs-quant) - Python toolkit for quantitative finance, derivative pricing, trading strategies, and risk management.
 - [hftbacktest](https://github.com/nkaz001/hftbacktest) - High-frequency trading backtesting library in Python/C++; open source, own strategy and market data required.
 - [HookScreener](https://hookscreener.com/) - Crypto order-book terminal streaming trades from 10 exchanges in real time.
 - [Hummingbot](https://github.com/hummingbot/hummingbot) - Open-source framework to build and deploy high-frequency crypto trading bots on 130+ exchanges: market making, arbitrage, backtesting and dashboard; Python; Apache-2.0.
 - [Hyperliquid Python SDK](https://github.com/hyperliquid-dex/hyperliquid-python-sdk) - Official Python SDK for trading on Hyperliquid: orders, positions, market data and websocket streams.
+- [Insilico Terminal](https://insilicoterminal.com) - Professional crypto trading terminal: order, position and execution management built for traders who need fast order entry.
 - [Jesse](https://github.com/jesse-ai/jesse) - Advanced crypto trading bot framework in Python: strategy definition, backtesting, optimisation and live trading.
 - [Kalshi](https://kalshi.com/) - Regulated US prediction market exchange; trade event contracts on economic and world events; real money.
 - [Kraken API](https://docs.kraken.com/api/) - Official Kraken REST and WebSocket API docs for market data, trading and funding.
+- [Kraken CLI](https://www.kraken.com/kraken-cli) - Open-source Kraken command-line tool made for AI agents and people: trade crypto, stocks and forex from a terminal.
 - [Kronos](https://github.com/shiyu-coder/Kronos) - Foundation model for financial market data: forecasts price series and volatility from candlestick history.
 - [Lean](https://www.lean.io/) - QuantConnect open-source algorithmic trading engine with backtesting, optimization and live trading across nine asset classes; Apache-2.0.
 - [Link CLI](https://github.com/stripe/link-cli) - Link CLI: lets agents request one-time or recurring payment credentials from a Link wallet without exposing card details; virtual cards, Stripe SPT; npm; MIT.
@@ -492,8 +526,10 @@
 - [Nasdaq Data Link](https://data.nasdaq.com) - Nasdaq's data marketplace and API for financial, economic and alternative datasets.
 - [NautilusTrader](https://nautilustrader.io/) - Open-source multi-asset trading engine with a Rust core and Python API for backtesting and live trading.
 - [NoFx](https://github.com/NoFxAiOS/nofx) - AI trading terminal assistant for US stocks, commodities, forex and crypto; runs locally.
+- [Obzidian](https://obzidian.ai/) - Agentic trading floor: Obzidian builds the desk and runs it, with AI agents watching markets and executing trades.
 - [OKX API](https://www.okx.com/docs-v5/en/) - Official OKX v5 API documentation for spot, derivatives, funding and account endpoints.
 - [OpenBB](https://github.com/openbq-org/OpenBB) - Open financial data platform: integrates proprietary, licensed and public data for quants, analysts and AI agents via Python API, REST, Excel and MCP; pip install openbb; Apache-2.0.
+- [OpenMarket](https://openmarket.xyz) - Live canvas for stocks, crypto, futures, options, forex and prediction markets: every market and its order flow on one screen.
 - [OpenStock](https://github.com/Open-Dev-Society/OpenStock) - free open-source alternative to paid stock market tracking services (like expensive terminals such as Bloomberg, only a simple version)
 - [PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit) - SDK for agent frameworks (OpenAI Agents SDK, LangChain, Vercel AI SDK, MCP) to call PayPal APIs: invoice, dispute, shipment and balance tools; npm, TypeScript; Apache-2.0.
 - [PokieTicker](https://github.com/owengetinfo-design/PokieTicker) - service that shows a stock chart (candles) and next to it the news, to understand "why the price moved that way"
@@ -501,14 +537,18 @@
 - [PolyHistorical](https://polyhistorical.com/) - Historical order-book data API for Polymarket backtesting: BTC/ETH/SOL UP/DOWN depth snapshots, Binance BTC spot/futures depth (Pro), strategy replay on resolved markets; REST API with tiered pricing.
 - [Polymarket Agents](https://github.com/Polymarket/agents) - Official Polymarket AI agents framework for building autonomous prediction-market trading strategies.
 - [Polymarket Insider Tracker](https://github.com/pselamy/polymarket-insider-tracker) - Detects suspicious trading on Polymarket: polls public trades, profiles wallets on Polygon, scores risk with ML plus heuristics, alerts to Discord/Telegram; Python, uv, Docker, Postgres, Redis; MIT.
+- [Polymtrade](https://polym.trade/) - Mobile trading terminal for Polymarket prediction markets with AI-powered research and a live market view.
 - [polyterm](https://github.com/NYTEMODEONLY/polyterm) - Terminal UI and CLI for Polymarket: browse markets, track positions and analyse prices without leaving the shell.
 - [Portfolio Visualizer](https://www.portfoliovisualizer.com/) - Online portfolio analysis: backtesting, Monte Carlo simulation, tactical allocation, optimisation and factor regression for investors.
+- [qlib](https://github.com/microsoft/qlib) - Microsoft AI-oriented quant investment platform: data pipeline, model zoo, backtesting and portfolio research for ML trading.
 - [Quant Data](https://quantdata.us/) - Real-time options order flow and market data platform; paid subscription for traders.
 - [Quant Trading](https://github.com/je-suis-tm/quant-trading) - Collection of quant strategies and scripts (je-suis-tm): pairs, statistical arbitrage, backtests in Python.
 - [QuantConnect](https://www.quantconnect.com) - Algorithmic trading platform with backtesting, data library and live trading in Python and C#.
+- [QuantConnect Lean](https://github.com/QuantConnect/Lean) - Open-source algorithmic trading engine in C# and Python: backtesting, research notebooks and live trading for stocks, FX and crypto.
 - [Quantower](https://www.quantower.com/) - Multi asset trading platform connected to futures, options, stocks and crypto exchanges
 - [QuickBooks Online MCP Server](https://github.com/intuit/quickbooks-online-mcp-server) - MCP server for QuickBooks Online: 145 tools, CRUD for 29 entity types, 11 financial reports, OAuth 2.0; local stdio server for MCP clients; TypeScript; Apache-2.0.
 - [Rithmic](https://www.rithmic.com/) - Trading infrastructure, market data and connectivity for futures and options
+- [Seasonax](https://www.seasonax.com) - Seasonal trading patterns for any market: spot high-probability seasonal setups and see historical seasonality charts.
 - [SEC EDGAR MCP](https://github.com/stefanoamorelli/sec-edgar-mcp) - MCP server for SEC EDGAR: company filings, financial statements and insider trading data with exact numeric precision; Docker, pip or uv; Python; AGPL-3.0.
 - [Seeking Alpha](https://seekingalpha.com) - Investing research platform with stock analysis, earnings call transcripts, dividend data and community author coverage.
 - [skfolio](https://skfolio.org/) - Python library for portfolio optimization, factor models, and risk management built on scikit-learn.
@@ -518,8 +558,10 @@
 - [Stripe AI](https://github.com/stripe/ai) - Stripe SDK collection for AI products: ai-sdk and token-meter packages for billing LLM apps, hosted MCP at mcp.stripe.com, agent skills; npm, TypeScript; MIT.
 - [Tapesurf](https://tapesurf.com) - Order book and tape analysis tool that visualises resting liquidity, spoofing layers and executed volume per price level.
 - [TensorTrade](https://github.com/tensortrade-org/tensortrade) - Open-source framework for reinforcement-learning trading agents; Python, own exchange connection required.
+- [TraderVue](https://www.tradervue.com/) - Trading journal for stocks, options, futures and forex: imports broker trades and finds patterns in your trading behaviour.
 - [TradeStation](https://www.tradestation.com/) - Online brokerage platform for stocks, options, futures and crypto; own trading platform and data.
 - [Trading Different](https://tradingdifferent.com) - Liquidation heatmaps and derivatives analytics showing where leveraged traders are exposed and where stops may trigger.
+- [Trading Economics](https://tradingeconomics.com) - Macro data from 20 million indicators for 196 countries: rates, inflation, GDP, bonds, commodities and economic calendar.
 - [TradingAgents](https://github.com/TauricResearch/TradingAgents) - Multi-agent trading framework (Tauric Research): analyst/bull/bear/trader agents debate and make trade decisions.
 - [TradingView API](https://github.com/Mathieu2301/TradingView-API) - Unofficial TradingView API in Python: screeners, charts, technical analysis, market data.
 - [TradingView MCP](https://github.com/atilaahmettaner/tradingview-mcp) - MCP server for TradingView market data: quotes, technical indicators, screeners and backtesting for MCP clients across stocks, crypto, forex, futures; MIT.
@@ -527,6 +569,7 @@
 - [TrendSpider](https://trendspider.com/) - Charting and automated technical analysis platform: dynamic price levels, multi-timeframe scans, backtesting and trading bots.
 - [Twelve Data](https://twelvedata.com) - Market data API for stocks, ETFs, forex, crypto and technical indicators.
 - [UCP](https://github.com/Universal-Commerce-Protocol/ucp) - Universal Commerce Protocol: open spec for agentic commerce, product discovery, checkout sessions and orders between platforms, businesses and payment providers; Apache-2.0.
+- [Unusual Whales](https://unusualwhales.com) - Real-time options flow, dark pool prints and unusual stock market data with alerts, congress trades and news.
 - [vectorbt](https://github.com/polakowo/vectorbt) - Vectorized backtesting library for Python; open source, works with pandas and crypto/exchange data.
 - [VeighNa (vnpy)](https://github.com/vnpy/vnpy) - Open trading platform in Python: broker/exchange connectors, backtesting, live trading, CTA strategies — the de facto standard for quant trading in China and beyond.
 - [Wealthfolio](https://wealthfolio.app/) - Track stocks, ETFs, and crypto locally with an AGPL-licensed desktop portfolio tracker that keeps holdings off third-party finance dashboards.

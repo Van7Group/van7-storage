@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 5573,
+ "items_total": 5664,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 1313,
+   "count": 1361,
    "subsections": [
     {
      "id": "ai_memory",
@@ -18,7 +18,7 @@
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 368
+     "count": 411
     },
     {
      "id": "ai_image",
@@ -28,7 +28,7 @@
     {
      "id": "ai_search",
      "name": "AI Search",
-     "count": 32
+     "count": 35
     },
     {
      "id": "ai_security",
@@ -53,7 +53,7 @@
     {
      "id": "ai_cli",
      "name": "CLI Tools",
-     "count": 54
+     "count": 55
     },
     {
      "id": "ai_lists",
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 500,
+   "count": 543,
    "subsections": [
     {
      "id": "biz_crm",
@@ -140,17 +140,17 @@
     {
      "id": "biz_crypto",
      "name": "Crypto & Wallets",
-     "count": 81
+     "count": 90
     },
     {
      "id": "biz_jobs",
      "name": "Jobs",
-     "count": 24
+     "count": 41
     },
     {
      "id": "biz_mkt",
      "name": "Marketing & SEO",
-     "count": 104
+     "count": 105
     },
     {
      "id": "biz_pay",
@@ -180,7 +180,7 @@
     {
      "id": "biz_trade",
      "name": "Trading",
-     "count": 113
+     "count": 129
     }
    ],
    "json": "catalog/biz.json",

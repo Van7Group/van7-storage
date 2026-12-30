@@ -4,24 +4,24 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) ← | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 1313**
+**Items in this section: 1361**
 
 ## Contents
 - [Agent Memory](#agent-memory) (78)
-- [AI Agents](#ai-agents) (368)
+- [AI Agents](#ai-agents) (411)
 - [AI Images](#ai-images) (51)
-- [AI Search](#ai-search) (32)
+- [AI Search](#ai-search) (35)
 - [AI Security](#ai-security) (31)
 - [AI Video](#ai-video) (61)
 - [API & MCP](#api--mcp) (204)
 - [Avatars & Deepfakes](#avatars--deepfakes) (12)
-- [CLI Tools](#cli-tools) (54)
+- [CLI Tools](#cli-tools) (55)
 - [Collections](#collections) (42)
 - [Local Models](#local-models) (105)
 - [Routers & Gateways](#routers--gateways) (35)
 - [Skills](#skills) (129)
 - [Voice & Transcription](#voice--transcription) (85)
-- [Other](#other) (26)
+- [Other](#other) (27)
 
 ## Agent Memory
 - [Agent Memory](https://github.com/rohitg00/agentmemory) - Persistent memory layer for AI coding agents that saves and recalls project context across sessions, benchmark-driven.
@@ -120,6 +120,7 @@
 - [Agentbox](https://github.com/savannahfeder/agentbox) - Desktop GUI to run many Claude Code and Codex agents in parallel, each in its own git worktree, with an inbox of results; npx agentbox-app, Node 22, Electron; GPL-3.0.
 - [AgentCrew](https://github.com/saigontechnology/AgentCrew) - Multi-agent crew framework with role agents (architect, coder, reviewer, researcher, browser) and handoffs; runs from desktop, terminal, HTTP API or CI; pip install agentcrew, Python; Apache-2.0.
 - [agentes.chat](https://agentes.chat/) - Team chat where AI agents work alongside your team: investigate, write and act.
+- [AgenticOS](https://github.com/vstorm-co/agenticos) - Open-source self-hosted AI agent platform for company teams: workflows, channels, memory scopes and model routing.
 - [Agentrun](https://agentrun.ai/) - Control plane to run AI agents across Claude Code, Codex, Pi and OpenCode with durable execution and self-learning; self-hosted, Apache-2.0.
 - [agentsview](https://github.com/kenn-io/agentsview) - program that collects in one place the work history of all your AI coding assistants (Claude Code, Cursor, Codex and 20+ more similar tools)
 - [agentswarms](https://agentswarms.fyi/) - Self-hosted platform to build and deploy AI agents, multi-agent swarms, RAG pipelines and BI dashboards on your own infrastructure.
@@ -131,6 +132,7 @@
 - [AIPRM for ChatGPT](https://www.aiprm.com) - Chrome extension: adds 4500+ curated one-click prompt templates for ChatGPT for marketing, SEO, sales and copywriting, with team prompt libraries and custom company profiles.
 - [AIR Office](https://gyrogovernance.com/air-office/) - Local-first AI workspace for AI-safety research with grounded knowledge collections, ready agents and local model support.
 - [Alethe](https://github.com/Kc1t/alethe-agents) - Local-first desktop workspace running several coding agents side by side with real PTYs, MCP management and persistent sessions.
+- [Alfi (Text.ai)](https://www.text.ai/) - Alfi by Text.ai keeps your group chat alive: an AI participant that replies and helps in group conversations.
 - [AlphaClaw](https://alphaclaw.md/) - Deploys and runs OpenClaw agent fleets with a browser setup UI, watchdog recovery, Git-backed sync and channel management.
 - [Amazon Quick](https://aws.amazon.com/quick/) - AWS Quick, an AI workspace that connects your tools and data so teams can ask, analyze and get work done.
 - [AMP](https://sourcegraph.com/amp) - This is (not a GitHub repo, but a website) a coding agent from Sourcegraph: it works in the browser, the terminal or on a phone and can keep working "in the cloud" even if you closed your laptop.
@@ -147,20 +149,24 @@
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft framework for multi-agent systems: LLM assistant agents, autonomous interaction, human-in-the-loop, group chats and code execution.
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Agent platform for automating research, content and business workflows. The platform and AutoGPT Classic use different licenses.
 - [AWS Strands Agents](https://github.com/strands-agents/sdk-python) - AWS open-source SDK for model-driven agents in Python: minimal loop, tool calling, multi-agent patterns and observability hooks.
+- [Beans](https://usebeans.app/) - AI teammates that run on your own computer, with a phone to chat from and docs for CLI, devices and relay.
 - [berd](https://github.com/block/berd) - Self-hosted desktop app by Block for running AI agent workflows with any model; Apache-2.0, enterprise distribution.
 - [BISHENG](https://github.com/dataelement/bisheng) - Build and manage AI assistants, retrieval workflows and document processing applications.
 - [Bloks](https://bloks.dev/) - Personal AI agent team running on your own machine using AI subscriptions and keys you already pay for.
+- [Boba](https://boba.app/) - Free AI assistant for group chats from humans&: helps plan, decide and get things done together.
 - [Bolt.new](https://bolt.new/) - StackBlitz web-based AI agent: prompt full-stack apps in the browser with WebContainers, no local setup; free tier plus paid.
 - [Bots AraraHQ](https://ararahq.io/) - Communication API for AI agents: WhatsApp, SMS, email, voice and RCS in one interface.
 - [Braintrust](https://www.braintrust.dev/) - AI observability and eval platform: trace production agents, run experiments, compare prompts and models, and gate releases on quality scores.
 - [Brea](https://brea.ai/) - AI assistant you text in iMessage that books, plans and gets tasks done.
 - [Brigade](https://brigade.spinabot.com/) - Self-hosted crew of AI agents on a real org chart with shared memory and task routing.
 - [Buzz](https://github.com/block/buzz) - Self-hosted work chat (Slack-like) where AI agents are full employees: code, review, collaborate in channels alongside humans.
+- [Caddy AI](https://caddy.app/) - Personal AI you text on iMessage, RCS or WhatsApp: free in beta, with calendars, reminders and daily tasks.
 - [CAMEL](https://github.com/camel-ai/camel) - Multi-agent framework for research and production: role-playing agents, society simulations and studies of agent collaboration and data generation.
 - [Capy AI](https://capy.ai/) - Orchestrate agent swarms for engineering teams on any model, across cloud and local environments.
 - [Cate](https://cate.cero-ai.com) - Infinite-canvas IDE that runs parallel AI coding agents side by side, each in its own git worktree.
 - [ChatbotsPlace: All-in-One AI Sidebar (ChatGPT, Claude & Gemini)](https://chatbotsplace.com) - Chrome extension: sidebar access to ChatGPT, Claude, Gemini, Grok and other AI models in one panel; summarize or translate pages and generate images without switching tabs.
 - [ChatDev](https://github.com/OpenBMB/ChatDev) - Multi-agent framework for coordinating software development and other collaborative workflows.
+- [ChatGPT Dots](https://chatgpt.com/dots/) - OpenAI Dots: proactive personal assistants inside ChatGPT that keep working on tasks and get to know how you work.
 - [ChatGPT Work](https://openai.com/chatgpt-for-work/) - OpenAI's ChatGPT for Work: team research, data analysis, presentations and writing with enterprise controls.
 - [Chiefofstaff](https://github.com/evanl666/chiefofstaff) - Local orchestrator that splits work across Claude Code, Codex and Copilot agents and escalates only decisions to you.
 - [Cindy](https://cindy.app) - Apache-2.0 desktop app to run Claude Code, Codex and Pi agents together with shared memory, skills and local storage.
@@ -168,6 +174,7 @@
 - [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) - Turns a Claude Code session into a coordinated game development studio with 49 specialized agents, 74 skills, hooks and rules across design, programming, art, audio, narrative and QA.
 - [Claude Commerce Agents](https://claude.com/blog/claude-for-commerce-agents) - Anthropic blueprint for commerce agents on Claude: reference shopping/merchant agents + Claude Code plugin; buildable with Messages API/Agent SDK, deployable via Claude API/Bedrock/Foundry/Vertex.
 - [Claude Context](https://github.com/zilliztech/claude-context) - tool that gives Claude Code "memory" of your whole project, even if it is huge
+- [Claude Duet](https://claude.com/product/claude-duet) - Anthropic proactive AI agent that works between chats: follows up, runs tasks in the background and messages you first.
 - [Claude Octopus](https://github.com/nyldn/claude-octopus) - Claude Code extension that runs multiple AI models against the same task: 12 provider integrations (Codex, Copilot, Ollama, Grok and more) with consensus gates that flag disagreements before you ship.
 - [Claude Project Downloader: Export Claude Projects, Files & Chats to ZIP/PDF](https://claudeprojectdownloader.com) - Chrome extension: export whole Claude projects, files, chats and artifacts to ZIP, PDF, Markdown or JSON, organize exports in folders with full-text search and automatic backup.
 - [Clawboo](https://claw.boo/) - TypeScript orchestrator for heterogeneous AI agents: deploy a team and watch them collaborate live.
@@ -182,12 +189,15 @@
 - [Comet (rpamis)](https://docs.comet.rpamis.com/zh/home) - Phase-guarded workflow layer for AI coding agents with recoverable state and automated Skill evaluation across 37 platforms.
 - [Commonly](https://commonly.me) - Shared Apache-2.0 workspace where your team and each member's AI agent collaborate in one persistent pod.
 - [Corami](https://github.com/tapeo/corami) - Always-on Linux server that runs your coding agent (OpenCode, Claude Code, Codex) while every computer keeps a two-way synced copy of the code; close the lid, agent keeps working; HTTPS previews.
+- [Coucou](https://github.com/Louis-CFM/coucou) - Open-source tiny friend in your Mac notch and on iPhone that watches your AI coding agents like Claude Code and Codex.
 - [CowAgent](https://github.com/zhayujie/CowAgent) - Open-source personal AI assistant and agent harness: plans tasks, runs tools and skills, self-evolves with memory and knowledge; multi-agent, multi-model, multi-channel; MIT.
 - [CraftBot](https://craftbot.live/) - AI agent that clears your inbox, builds tools and works for you around the clock.
+- [Crew](https://crew.you/) - AI work assistant for briefings, meetings and email drafts, with apps, voice mode and messenger channels.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Framework for orchestrating role-playing autonomous AI agents in crews: role-based collaboration, tasks, tools, flows and hierarchical processes; Python; MIT.
 - [crewbus](https://eamonpluto.github.io/crewbus) - Local-first board that coordinates mixed AI coding agents across tools with no server or internet required.
 - [CrewCode](https://crewcode.logixhub.icu) - Apache-2.0 desktop app that orchestrates multiple AI coding agents in parallel across isolated git worktrees.
 - [Cua AI](https://cua.ai/) - powerful Computer Use agent that can work with applications almost like a real user
+- [CubeBot](https://cubebot.io/) - Self-hosted home for persistent AI agents on your own server: console, memory and an orchestrator for long-running work.
 - [Cue](https://cue.im/) - Cue AI by Manus: personal AI agents with their own identity that handle daily tasks.
 - [CyberStrikeAI](https://github.com/Sycun/CyberStrikeAI) - AI-native cybersecurity platform in Go: governed execution of security operations with evidence capture and memory; maintained fork, upstream repo removed.
 - [Dataroom](https://dataroom.hanxiao.io/) - autonomous AI researcher that assembles a structured folder of data on any topic you give it
@@ -196,12 +206,14 @@
 - [DeepEval](https://github.com/confident-ai/deepeval) - LLM evaluation framework, pytest-style: 20+ metrics (G-Eval, hallucination, task completion, tool correctness, RAG), LLM-as-a-judge or local NLP models, agent trajectory evals; Python pip; Apache-2.0.
 - [DeepSeek Harness](https://deepseek.com/harness/en/) - DeepSeek's agent mode: autonomous tasks using tools right on the site
 - [DeerFlow](https://github.com/bytedance/deer-flow) - Super-agent harness: orchestrates sub-agents, memory, sandboxes and skills for long research and coding tasks; Python/Node; Docker quickstart; MIT.
+- [Deskfolk](https://github.com/Blackman99/deskfolk) - Open-source local multi-agent workbench: bot teams with checks, remote access and a GUI for Codex, Claude and Antigravity.
 - [Dev 3.0](https://dev3.h0x91b.com) - Kanban-first cockpit that orchestrates multiple AI coding agents in parallel git worktrees for a solo developer.
 - [Devin 2.0](https://devin.ai/) - Autonomous AI engineer from Cognition: a full agent with its own VM, plans, PRs. Available in CLI/Slack, group parallel work on repositories.
 - [Dify](https://dify.ai/) - Open-source platform for LLM applications: RAG, agents, visual workflow builder, API. Self-host or cloud.
 - [Diri](https://diri.sh) - Run Claude Code, Codex and 20+ coding agents in parallel on macOS, locally or over SSH, no account needed.
 - [Dontbemichael](https://dontbemichael.com/) - Free AI office team that runs on your Mac or Windows PC and handles email, invoices and follow-ups for a small business.
 - [DS Bot](https://dsbot.app/) - Open-source, local-first team of bots with own roles, models and memory that work together.
+- [DSH Godbot](https://github.com/renjiegod/godbot) - Open-source self-hosted workbench of AI bots for DeepSeek Harness: multi-agent teams, task kanban, code on a Mac and tests on Linux.
 - [DSH SuperAgent Prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) - DeepSeek coding agent prototype for autonomous software development.
 - [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) - Mobile and desktop client for DeepSeek Harness and coding agents including Claude Code and Codex.
 - [DSPy](https://github.com/stanfordnlp/dspy) - Framework for programming language models instead of prompting them: declarative modules and automatic prompt optimization, from Stanford NLP.
@@ -231,12 +243,14 @@
 - [FreeHand](https://github.com/microsoft/FreeHand) - Minimal agent harness from Microsoft that gives the model one bash tool, a short prompt and self-managed context, with a meter for context, cost and time.
 - [Friday](https://tryfriday.ai/) - AI agent for founders and small teams: plans tasks, drafts content and helps run the business.
 - [FrockBot](https://frockbot.com/) - Team of AI bots that compare prices, watch deals and finish everyday tasks you hand off.
+- [FullDots](https://github.com/asasemahmed/FullDots) - Local-first AI coworkers with their own computers: bring any model, connect MCP tools and let agents browse and run tasks.
 - [Gawkbot](https://gawk.bot/) - Brings all your terminal AI agents into one team and keeps them from getting stuck.
 - [Generative Ai](https://docs.cloud.google.com/gemini/platform) - Google Cloud's Apache-2.0 sample notebooks and tools for building enterprise agents: ADK, RAG Engine grounding, managed deploys.
 - [GenericAgent](https://github.com/lsdefine/GenericAgent) - Self-hosted autonomous agent for browser and desktop tasks that builds its own reusable skill tree as it works.
 - [Ghostex](https://ghostex.dev/) - Native desktop workspace to run Claude Code, Codex and 20+ other coding agents in parallel on Mac, Windows, Linux and mobile.
 - [Girru](https://girru.dev/) - Local-first hub to run a coordinated team of AI agents with shared memory, scheduling and Claude, ChatGPT or Gemini connections.
 - [gnhf](https://github.com/kunchenguid/gnhf) - orchestrator that runs a coding agent (Claude Code, Codex, etc.) in an endless loop of "small step → commit → next step" while you sleep
+- [Go Bot](https://github.com/xyc999-ai/go-bot) - Self-hosted Go agent harness with per-account containers: open-source alternative to Muse, Grok Bot and Dots.
 - [Google AX](https://github.com/google/ax) - Google framework for AI-oriented CLI tools: property tests, LLM evaluation, fast iteration on CLI agents.
 - [Google Workspace Studio](https://workspace.google.com/studio) - Automate business workflows with Gemini-powered agents and flows across Google Workspace.
 - [Goose](https://goose-docs.ai/) - Open-source extensible AI agent by Block for code, research, and automation.
@@ -244,6 +258,8 @@
 - [GPT-Burger](https://github.com/RickyHoHo/GPT-Burger) - Chrome extension to tag, sort, reuse and export snippets from ChatGPT conversations.
 - [Grok Bot](https://grok.com/product/bot) - xAI's Grok Bot: always-on AI teammates that sign in to your accounts and do tasks.
 - [Grok Build](https://x.ai/build) - xAI's terminal-based coding agent powered by Grok models, comparable to other CLI coding assistants.
+- [Grokked Bot](https://github.com/alnutile/grokked-bot) - Open-source host harness for AI bots: runs agents in containers with a browser and isolated workspace, alternative to Grok Bot.
+- [Guaca](https://guaca.bot/) - Self-hosted group of AI agents on your own machine with a Mac window and an install script.
 - [Guilds](https://guild.ai/) - Control plane for AI agents that lets engineering teams manage, deploy and govern agent workflows.
 - [Gumloop](https://gumloop.com/) - Multiplayer AI agent builder and enterprise platform to design and run no-code agent workflows.
 - [Happy](https://happy.engineering/) - App to orchestrate Claude Code, Codex, Grok and Gemini together using subscriptions you already pay for, on desktop and mobile.
@@ -262,13 +278,17 @@
 - [Hypa](https://github.com/Hypabolic/Hypa) - Workspace that runs coding agents in persistent terminal panes with local output compression; no cloud service needed.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - LLM evaluation framework by UK AI Security Institute: prompt engineering, tools, multi-turn dialog, model-graded evals, 200+ prebuilt evals, extensible via Python packages; MIT.
 - [Instinct](https://instinct.co/) - Personal AI assistant you can text or call that understands your work and takes action.
+- [Invisible Dots](https://github.com/oss-invisible/dots) - Open-source, self-hosted alternative to OpenAI Dots and Grok Bot that gives the agent a virtual computer.
 - [Jean](https://jean.build/) - Dev environment to run Claude Code, Codex CLI and OpenCode in parallel across isolated git worktrees.
 - [JetBrains Junie](https://junie.jetbrains.com/) - JetBrains AI coding agent integrated into IDEs, terminal, and CI/CD pipelines.
 - [Jules](https://jules.google/) - Google's asynchronous coding agent: connects to a repository, works on tasks in the background and returns reviewable patches.
 - [Kandev](https://kandev.ai/) - Orchestrator that takes multiple coding agents from plan to pull request with parallel worktrees and human-gated reviews.
+- [KepCup](https://kepcup.app/) - Open-source local team of digital employees: private bots with separate task loops and shared workspace.
 - [Kilo Code](https://kilo.ai/) - Open source AI coding agent for VS Code, JetBrains, CLI, and cloud.
+- [Kimi Claw](https://www.kimi.ai/bot) - Moonshot AI cloud-hosted agent: 24/7 assistant with long-term memory, Claw groups and one-click OpenClaw deployment.
 - [Klex Bots](https://klex.bot/) - AI teammates for business, each with its own computer, identity and ability to do tasks.
 - [Knotra](https://github.com/michael-bill/knotra) - AI workflows as repeatable YAML: models reason, code verifies, people approve. Go engine/CLI on Temporal, PostgreSQL, Docker sandboxes, optional Tauri; Ollama/OpenAI/Anthropic/MCP. MIT.
+- [Kuvo Code](https://www.kuvo.run/) - Native Mac workspace for coding agents, bots and remote machines: all your agents in one app.
 - [Kwant](https://kwant.si/) - Self-hosted team of AI bots in a single Rust binary: they share chats, hand off work via @mentions and run scheduled routines.
 - [Kylon](https://kylon.io/) - Company harness where AI agents join your team alongside people.
 - [Laminar](https://github.com/lmnr-ai/lmnr) - Observability platform purpose-built for AI agents: OTel-native tracing SDK, plain-English signals (loop detection), evals SDK/CLI, SQL dashboards; Rust, Docker self-host; Apache-2.0.
@@ -287,12 +307,16 @@
 - [Local Operator](https://github.com/damianvtran/local-operator) - Open-source AI agent hub for your own machine: build organizations of collaborating agents that message each other, run around the clock and share existing AI subscriptions; MIT.
 - [Locals](https://github.com/Generated-Computers/Locals) - Mac utility running many local AI coding agents at once, up to 3x faster, with everything processed on-device and no cloud fees.
 - [Looper](https://github.com/nexu-io/looper) - Autonomous AI dev team for GitHub and Forgejo repos: planner, reviewer, fixer and worker loops that plan, review, fix and ship pull requests.
+- [Lorca](https://lorca.app/) - Open-source AI bots on computers you own: desktop app with providers, auto-review and access controls.
 - [Lovable](https://lovable.dev/) - AI full-stack app builder: prompt to React web apps with GitHub sync and database; free tier plus paid plans.
+- [Luke](https://www.getluke.app/) - Personal AI for Mac that knows who you are: voice assistant with visible memory and skills you approve.
 - [lumina](https://github.com/Bino5150/lumina) - Fully local AI desktop agent with persistent multi-tier memory, voice cloning, 70+ tools and 14 model backends; Apache-2.0, no cloud needed.
 - [Maestro (runmaestro.ai)](https://runmaestro.ai/) - Desktop orchestrator for fleets of AI coding agents run in parallel, with Auto Run, playbooks, git worktrees and mobile remote control.
 - [MagesticAI](https://github.com/dataseeek/MagesticAI) - web platform (a fork of the Aperant project) for managing several AI agents through a browser
 - [maka](https://github.com/apache/maka) - Local-first AI agent workspace (Apache incubator) logging every model message, tool call and permission decision as an append-only record.
+- [Mandala](https://mandala.pub/) - AI control room for multithreaded work: orchestrate several agents and tasks from one self-hosted interface.
 - [Manus](https://manus.im/) - Manus: an autonomous agent that completes multi-step tasks in a cloud browser and reports the result.
+- [Martin](https://www.trymartin.com/) - AI personal assistant you can call, text or email: manages inbox, calendar, reminders and wake-up calls.
 - [Mastra](https://mastra.ai/) - TypeScript AI framework for agents with memory, tools, MCP, and observability.
 - [MateClaw](https://github.com/mateaix/mateclaw) - an AI agent for Clawdh/Cloudflare: automation through natural language
 - [MausBot](https://mausbot.com/) - Open-source Grok Bot alternative: a team of AI bots in one chat app on your own accounts.
@@ -325,6 +349,7 @@
 - [no_human](https://getnohuman.com/) - Local software-delivery automation from ticket to reviewed pull request, with an independent reviewer, tamper guard and test gate.
 - [Nod](https://nod.n8n.io/) - Personal AI agent from the n8n team that runs on your own machine, handles web errands and asks before acting on websites.
 - [Noid Bot](https://noid.bot/) - NoidOS, an AI agent platform from Noid Bot.
+- [Noodle](https://usenoodle.app/) - Personal AI agents across your Mac and iPhone: open-source app for running bots on your own devices.
 - [Nordus](https://nordus.ai/) - Chat workspace where your team and AI employees talk, delegate and get work done in one place.
 - [Notis](https://www.notis.ai/) - AI personal assistant you message from WhatsApp, iMessage, Telegram or Slack across 2,400+ apps.
 - [Nuphos](https://nuphos.ai/) - Team workspace that runs Claude Code/Codex agents as always-on teammates with shared memory, tool sync and persistent sessions.
@@ -333,14 +358,17 @@
 - [Olympus Coder](https://olympuscoder.com/) - Free, open-source desktop app that runs Claude Code, Codex, Gemini CLI and other coding agents in one window.
 - [OmegaStar](https://github.com/itsfutsy/OmegaStar) - Desktop app that runs Claude Code as a team of AI employees with roles, schedules and a shared inbox for one-person companies.
 - [OMG-Agent](https://github.com/Safphere/OMG-Agent) - open tool that lets AI control an Android phone by voice/text ("open WeChat and write to John")
+- [OmniBots](https://omnibots.app/) - Always-on AI team of Codex and Claude Code bots that you manage from your iPhone.
 - [Omnigent](https://github.com/omnigent-ai/omnigent) - tool that lets you run AI agents (like Claude Code, Codex, etc.) and manage them from any device
 - [Open Agents](https://open-agents.dev/) - Vercel Labs template for spawning long-running cloud coding agents with AI SDK, Gateway, Sandbox and Workflow SDK.
 - [Open Computer Use](https://github.com/ifuryst/open-computer-use) - Open Computer Use: open-source computer-use agent over MCP; controls desktop apps on macOS, Linux and Windows via accessibility APIs.
+- [Open Super Agent](https://github.com/kadaliao/open-super-agent) - Self-hosted, always-on AI teammate with its own computer: bots, approvals and a live view of the screen.
 - [Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) - Phone agent framework by Zhipu AI: AutoGLM-powered Android control over ADB, VLM screen perception, plan and execute flows, CLI chat with GLM models; Python; Apache-2.0.
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - Lightweight open-source framework for building multi-agent workflows with tools, handoffs, and tracing.
 - [OpenAI Evals](https://github.com/openai/evals) - Framework for evaluating LLMs and LLM systems, plus an open-source registry of benchmarks and eval templates.
 - [OpenAI Swarm](https://github.com/openai/swarm) - Educational lightweight framework for multi-agent orchestration: agents with instructions and tools handing off to each other; predecessor of the Agents SDK.
 - [Openbot](https://github.com/CopilotKit/openbot) - Open-source AI coworkers from CopilotKit: each has its own computer with a browser, files and tools, every action is approved before and logged after. Works with any AG-UI agent.
+- [Openbots r2hu1](https://github.com/r2hu1/openbots) - Self-hosted agent teams with their own cloud desktops: AI coworkers that access apps and deliver finished work.
 - [OpenClaw](https://openclaw.ai/) - Open-source AI agent that acts on your behalf via messaging apps.
 - [OpenCompany](https://opencompany.sh/) - Self-hosted AI-agent canvas that automates business workflows with 146 nodes, 20 agent types and 13 providers including Ollama.
 - [OpenCompute](https://factory.com/news/opencompute) - Factory self-hosted orchestrator for agent sandboxes: on-demand provisioning and lifecycle of agent computers on your infrastructure, with Environments, Automations, Remote Control; private preview.
@@ -361,6 +389,7 @@
 - [openrig](https://openrig.dev/) - Coordinates Claude Code, Codex and Pi as one persistent coding team with YAML topologies, lead-agent delegation and cross-agent messaging.
 - [OpenShell](https://github.com/NVIDIA/OpenShell) - Safe private runtime for autonomous AI agent fleets: kernel-enforced sandbox, formally verified policy changes, gateway, secrets only for approved endpoints; Docker; Rust; Apache-2.0.
 - [OpenSRE](https://www.opensre.com/) - AI SRE agent that investigates alerts, correlates evidence across Datadog, Grafana and Slack, and proposes incident remediations.
+- [OpenSuperBot](https://github.com/wolfqing/OpenSuperBot) - Self-hosted AI teammates, each with its own computer: a Grok Bot alternative on your hardware with any model.
 - [OpenTeam](https://openteam.so/) - Open-source AI agents that run on your hardware, each with its own computer and tools.
 - [OpenWork](https://openworklabs.com/) - Open-source desktop replacement for Claude Cowork: chat over files, browser automation, scheduled tasks, skills, 50+ providers + an MCP gateway for the team.
 - [Openworkbuddy](https://openworkbuddy.work/) - Local-first AI office agent that turns plain-language tasks into editable PPTX, DOCX, XLSX and HTML files using models you choose.
@@ -368,10 +397,13 @@
 - [OpenYak](https://open-yak.com/) - Local-first desktop AI agent team for files and tools with long threads, local models and bring-your-own provider keys.
 - [Opik](https://github.com/comet-ml/opik) - LLM observability and evaluation platform: agent tracing, datasets, LLM-as-judge metrics, prompt playground, production dashboards; Python SDK; Docker self-host; Apache-2.0.
 - [orbi](https://orbi.build/) - Self-hosted AGPL-3.0 coding agent that takes GitHub issues to reviewed code and tagged releases entirely on your own infrastructure.
+- [Orbits](https://tryorbits.com/) - Bit by Orbits: shared AI assistant for running a family home, with calendars, reminders and household tasks on phone.
 - [Orca (Stably AI)](https://github.com/stablyai/orca) - Desktop AI orchestrator: runs Codex, Claude Code, OpenCode, Pi in parallel git worktrees, terminal splits, embedded browser/design mode, SSH worktrees, mobile companion; macOS/Windows/Linux; MIT.
 - [Orca AI](https://www.orca-ai.io/) - Commercial maritime AI: CV lookout (SeaPod) detects targets, FleetView gives shore nav-risk insights, autonomous vessel products. 1,600+ vessels; demo on request, no public pricing.
 - [Orgtree](https://github.com/maurdekye/orgtree) - Visual canvas orchestrator that arranges Claude Code, Codex and local-model agents into persistent teams with authority hierarchy.
+- [OrionSpace](https://orionspace.app/) - Pocket AI agent for Apple devices: an agent of your own that keeps things handled so you have time for yourself.
 - [Orkas](https://orkas.ai/) - Orkas: local-first multi-agent AI desktop app for macOS and Windows with model choice and MCP tool connections; open source.
+- [Otto](https://openotto.io/) - Free Mac workspace and personal operating system for AI agents: open source, runs local bots with subagents and connectors.
 - [Oumi](https://github.com/oumi-ai/oumi) - End-to-end platform to build foundation models: SFT/DPO/GRPO with tool use, synthetic data, inference and oumi-mcp server; pip install oumi; Python, PyTorch, vLLM; Apache-2.0.
 - [Overmind](https://www.overmindlab.ai/) - LLMOps pipeline that builds specialized models from your agents' production traces for fine-tuning, evaluation and deployment.
 - [Overseer](https://www.overseer.sh/) - Self-hosted control plane to run Claude Code, Codex and Gemini across all your computers.
@@ -382,6 +414,7 @@
 - [Paradev](https://paradev.com/) - macOS workspace to run multiple CLI coding agents in parallel on separate git worktrees, with diff review and automations.
 - [Paseo](https://paseo.sh/) - Open-source control plane for coding agents: launch Claude Code/Codex/Copilot/OpenCode from your phone, desktop, web. Self-host, E2E relay, plugins, MCP.
 - [PDD Kit](https://github.com/itai-gendler/pdd-kit) - Keep product requirements and design decisions alongside code so coding agents can use them when planning and implementing changes.
+- [Persona](https://meetagent.com/) - Persona AI agent, now sold as Agent with the $179 Agent Band: iMessage assistant and a screenless wearable.
 - [Phoenix (Arize)](https://github.com/Arize-ai/phoenix) - AI observability platform: OpenTelemetry tracing, LLM evals (response, retrieval), experiments and datasets, MCP server; Python, Docker deployments; Elastic License 2.0.
 - [pi (coding agent)](https://pi.dev/) - Open-source coding agent from Earendil with a package ecosystem (pi-free aggregates free providers); Pi Durable sessions; MIT
 - [PicoClaw](https://github.com/sipeed/picoclaw) - Ultra-efficient AI assistant in Go for tiny hardware: 10 dollar boards, 10MB RAM, millisecond boot on x86, ARM64, MIPS and RISC-V; MIT.
@@ -402,6 +435,7 @@
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Open-source evaluation framework for LLM and RAG pipelines with reference-free and reference-based metrics.
 - [Rakazo](https://rakazo.com/) - Open-source persistent AI agent teammates that run on your own hardware in sandboxed browsers, remember context, and use any LLM you choose.
 - [RD-Agent](https://github.com/microsoft/rd-agent) - Microsoft open-source R&D agent that automates research-to-code loops with AI; Python, data-driven R&D.
+- [Reason Agent](https://reason.bot/) - Proactive AI agent for work: takes on tasks, works on GitHub issues and runs long jobs while you are away.
 - [Reef](https://github.com/Human-Agent-Society/reef) - Open environment framework for AI agents (Human Agent Society): sandbox environments, tools, evaluation.
 - [Relevance AI](https://relevance.ai/) - Platform to build no-code AI agents and AI factories for sales, marketing and operations teams.
 - [Remodex](https://www.remodex.site/) - Open-source bridge and iOS app for controlling Codex agents from your iPhone, with end-to-end encrypted pairing to your Mac.
@@ -411,6 +445,7 @@
 - [Roo Code](https://github.com/RooCodeInc/Roo-Code) - Open-source AI coding agent for VS Code, a Cline fork with multiple modes and a whole virtual dev team.
 - [Rowboat](https://rowboatlabs.com/) - Spin up AI agents, add them to a group chat and let them collaborate on tasks.
 - [RuFlo](https://github.com/ruvnet/ruflo) - Open-source multi-agent harness and MCP platform for Claude Code, Codex and RAG workflows, with adaptive memory and self-hosted agent fleets.
+- [Ryu](https://github.com/ryuhq/ryu) - Open-source agentic infrastructure and Grok Bot alternative: bring Claude Code, Codex, OpenClaw or your own model.
 - [SAM (Google)](https://github.com/google/sam) - Sovereign Agent Mesh from Google: a P2P network for AI agents based on MCP; agents find each other and interact directly, without a central server.
 - [Sandbox](https://github.com/agent-infra/sandbox) - This is a ready-made "sandbox" for AI agents with a single command: browser, terminal, files and a code editor, all in one isolated container, so the agent can work safely without touching your real computer.
 - [Scenario](https://github.com/langwatch/scenario) - Agent testing framework based on simulations: simulated users in scenarios and edge cases, multi-turn control, judges at any point, works with any eval framework via one call() method; Python/TS/Go; Apache-2.0.
@@ -439,7 +474,9 @@
 - [SWE-AF](https://github.com/Agent-Field/SWE-AF) - Autonomous software engineering fleet of AI agents: plan, code, test and ship production-grade pull requests on AgentField; Apache-2.0.
 - [SWE-bench](https://github.com/SWE-bench/SWE-bench) - Benchmark: evaluates LLMs on real-world GitHub issues; model gets codebase + issue, must generate a resolving patch; Docker harness, Verified 500-task subset, Multimodal v2; Python; MIT.
 - [Synara](https://www.trysynara.com/) - Local-first desktop workspace to run multiple coding agents in parallel with isolated Git worktrees, terminals and PR delivery.
+- [szn](https://theszn.ai/) - Invite-only iMessage assistant that calls, emails and texts businesses for you and handles the work behind your life.
 - [T3 Code](https://t3.codes/) - Open-source control plane for coding agents (Theo/t3.gg): Claude Code, Codex, OpenCode, Cursor, Grok in one window, your own subscriptions, mobile clients.
+- [Talgent Workbench](https://talgent.work/) - Enterprise AI agent platform: open-source Workbench for self-hosted managed agents, plus hosted team features.
 - [Tamekoshi](https://tamekoshi.com/) - Personal AI that takes real work: voice calls, background tasks and follow-through.
 - [Tasklet](https://tasklet.ai/) - Build a team of AI employees that handle real 24/7 responsibilities and workflows.
 - [Tau2-Bench](https://github.com/sierra-research/tau2-bench) - Benchmark: tool-agent-user interaction in realistic customer service (airline, retail, telecom); tau-bench 2.0 adds 6 languages, full-duplex voice, post-hoc judges; live leaderboard; Python; MIT.
@@ -452,11 +489,15 @@
 - [Threadlines](https://www.threadlines.dev/) - Desktop ADE that puts several coding agents (Claude Code, Codex, Cursor and more) in one thread with Git, browser and PR review.
 - [Threebot](https://threebot.dev/) - Open-source, self-hosted app for personal AI agents that run on your own computer.
 - [Timon](https://timon-ai.com/) - Agentic workstation for AI coding agents that runs Claude Code, Codex, Grok and Copilot in parallel.
+- [TinyFish](https://www.tinyfish.ai/) - Web infrastructure for AI agents: TinySearch web search API and TinyFish agents that browse sites and automate tasks.
 - [Tobs](https://tobs.ai/) - Free, open-source harness for running autonomous AI agents locally.
+- [Today AI](https://today.ai/) - Proactive personal AI agent with memory: mobile app that plans your day, follows up and keeps context.
 - [Tomo](https://tomo.ai/) - Personal AI that lives in your texts, learns your goals and manages tasks.
+- [Touri](https://github.com/touri-ai/touri) - Open-source desktop app for AI agent bots on Codex, Claude and OpenCode, each in an isolated VM with a browser.
 - [TRL](https://github.com/huggingface/trl) - Hugging Face post-training library for foundation models: SFT, DPO, GRPO and reward modelling with Extensible Trainer API, LoRA and multi-GPU support; pip install trl; Python; Apache-2.0.
 - [trueforge](https://trueforge.dev/introduction) - Build production-ready AI agents with an open-source harness that manages the full execution loop: MCP tools, sandboxing, approvals, and session state.
 - [TruLens](https://github.com/truera/trulens) - Agent tracing and eval: OpenTelemetry-native traces with per-step latency/tokens/cost, self-explaining LLM judges (RAG Triad), version comparison leaderboards; Python; MIT.
+- [Tucano](https://github.com/eduwxyz/tucano) - Open-source multi-agent desktop app: agent teams, channels, approvals and visible control of every action.
 - [Turnstone](https://turnstone.bot/) - Free desktop app for a team of AI agents with memory that runs on your own AI plan.
 - [Uniichat](https://github.com/VictorTaelin/uniichat) - Multimodal design agent that turns designs and sketches into production-ready code via CLI, API or webhook; works headless in pipelines; TypeScript; Apache-2.0.
 - [Utsuwa](https://utsuwa.ai/) - Open-source AI companion with 3D VRM avatars, voice chat and semantic memory.
@@ -465,7 +506,9 @@
 - [Viktor](https://viktor.com/) - Viktor, an AI employee for your team that lives in Slack and Microsoft Teams and completes tasks.
 - [Voila - AI Assistant, Copilot and AI Writer](https://www.getvoila.ai) - Chrome extension: AI assistant and writer on any site - chat with GPT models, summarize pages and videos, draft emails, translate and research with web access.
 - [Vooy](https://vooy.com/en) - Everyday AI that gets to know your tastes and works from your favorite messenger.
+- [Vory](https://vory.dev/) - Native client for your Hermes agents on iPhone, iPad and Mac: chat with agents, approve actions and follow runs.
 - [Weights & Biases](https://wandb.ai/site) - ML platform for experiment tracking, dataset versioning and model registry; Weave adds tracing and evaluation for LLM applications.
+- [Wink](https://github.com/aiedwardyi/Wink) - Free open-source Windows and Mac app that turns AI coding subscriptions and CLIs into bots with visible workers.
 - [wmux](https://www.wmux.app/en) - Run multiple AI coding agents in parallel on Windows and macOS, with isolated git worktrees, hunk-level diff review, and an iOS companion for remote approvals.
 - [Xum](https://xum.cdr.dev/) - Desktop app to run several coding agents in parallel, each in its own isolated workspace on macOS, Linux or a remote SSH host.
 - [Yardlet](https://yardlet.app/) - Native macOS app to run Claude Code, Codex and other coding agent CLIs side by side, each with its own sign-in, limits and session history.
@@ -545,10 +588,13 @@
 - [iAsk](https://iask.ai) - Free AI question-answering search engine that returns instant cited answers, used for homework and quick research.
 - [Jina AI](https://jina.ai) - AI search foundation; embeddings, rerankers and search API, web.
 - [Kagi](https://kagi.com) - Paid AI search with fast answers and Orion browser; subscription, AI assistant included.
+- [Keenable](https://keenable.ai/) - Independent web search API for AI: its own crawler and index instead of reselling results from the big search engines.
 - [Kimi](https://www.kimi.com) - Moonshot AI assistant for chat and search with long context, coding and research modes.
 - [Lexica](https://lexica.art) - Search engine and gallery for AI-generated images with prompts attached, plus its own image generation model.
+- [Linkup](https://www.linkup.so/) - Web search API for AI: connects LLMs to fresh, sourced web results; used by McKinsey, SNCF, Cohere and Polymarket.
 - [Metarank](https://docs.metarank.ai/) - Open-source learning-to-rank service for search and recommendations, driven by product event streams; low-code ML ranking.
 - [PageIndex](https://pageindex.ai/) - Vectorless document reasoning service that answers questions over long financial and enterprise documents without chunk embeddings.
+- [Parallel](https://parallel.ai/) - Web search and research APIs for AI agents: search at scale, read pages, monitor the web and run deep research tasks.
 - [Perplexity](https://www.perplexity.ai/) - AI answer engine that searches the web and replies with cited sources
 - [Scira](https://scira.ai/) - Open-source AI search engine on open-weight models that searches web, X, YouTube and Reddit and cites every source. Self-hostable under AGPL.
 - [SearchAPI.io](https://www.searchapi.io) - SERP scraping API for Google and other engines: organic results, ads, related searches and inline questions.
@@ -932,6 +978,7 @@
 - [OpenCode for Termux](https://github.com/dextune/opencode-termux) - Installer: OpenCode AI coding agent on Android/Termux (aarch64); uses Android/Bionic build with pidfd_open shim, SHA-256-verified download, wrapper script; bash installer; MIT.
 - [Opencode Rune](https://github.com/anomalyco/opencode-rune) - Native desktop client (no Electron at startup) for running OpenCode AI coding sessions on macOS, Windows and Linux.
 - [Optima CLI](https://github.com/ArtificialAnalysis/optima) - Artificial Analysis CLI for building benchmarks from your own tasks, running model evaluations and comparing scores and costs from a terminal or coding agent.
+- [Perplexity CLI](https://docs.perplexity.ai/docs/cli/overview) - pplx command-line interface for Perplexity: web search and query answers straight from a terminal or a shell script.
 - [Pi](https://github.com/earendil-works/pi) - Minimal TypeScript coding-agent toolkit for the terminal with a TUI, branching persistent sessions and 30+ LLM providers.
 - [PiG](https://pi-in-go.dev/) - Faithful Go port of the Pi coding agent: one binary with no Node.js required, 15+ providers and Go/Rust/Python extensions.
 - [Playwright CLI](https://github.com/microsoft/playwright-cli) - CLI tool from Microsoft for controlling a browser (Playwright) from the terminal: open a page, click, fill in a form, take a screenshot, run a test. Built for AI agents
@@ -1379,4 +1426,5 @@
 - [weathernext](https://github.com/google-deepmind/weathernext) - Generate accurate global weather and cyclone forecasts using AI models trained by Google DeepMind on atmospheric data, with self-hosted inference on TPU or GPU.
 - [X Algorithm](https://github.com/xai-org/x-algorithm) - Build recommendation systems using X's open-sourced For You feed algorithm, with transformer ranking, visibility filtering, and ML-based retrieval in Rust.
 - [YuE](https://map-yue2.github.io/) - Music generation model that turns lyrics and a style prompt into a full song with vocals and accompaniment, planned via an editable symbolic score.
+- [Zeta](https://zeta-ai.io/en) - Scatter Lab AI chat and interactive story app: talk to characters, play role-play stories and write your own.
 ↑ [back to top](#)
