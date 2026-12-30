@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) ← | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 562**
+**Items in this section: 569**
 
 ## Contents
 - [CRM](#crm) (52)
-- [Crypto & Wallets](#crypto--wallets) (97)
+- [Crypto & Wallets](#crypto--wallets) (102)
 - [Jobs](#jobs) (41)
 - [Marketing & SEO](#marketing--seo) (112)
-- [Payments](#payments) (47)
+- [Payments](#payments) (49)
 - [Real Estate](#real-estate) (9)
 - [Shops](#shops) (32)
 - [Startup Funds](#startup-funds) (20)
@@ -84,6 +84,7 @@
 - [Artemis Analytics](https://www.artemis.xyz/) - Crypto fundamentals data platform: on-chain activity, fees, revenue and usage metrics for chains, apps and stablecoins.
 - [ASXN Data](https://data.asxn.xyz) - Hyperliquid analytics dashboard: protocol metrics, vaults, traders, order flow and on-chain data in one place.
 - [Axiom](https://axiom.trade) - Solana trading terminal with fast execution, wallet and social tracking, new token feeds and on-chain analytics.
+- [Backpack Exchange](https://backpack.exchange/) - Trading platform for spot crypto markets and perpetual contracts.
 - [Base](https://www.base.org) - Coinbase-built Ethereum L2 blockchain for global finance with sub-second, low-cost stablecoin payments and settlement.
 - [Binance Agentic Wallet](https://www.binance.com/en/agentic-wallet) - Keyless MPC wallet for AI agents under a Binance account: agents swap, transfer and trade onchain only within user-set limits and rules.
 - [Binance Square](https://www.binance.com/en/square) - Crypto news feed and creator platform by Binance: read market updates from traders and earn USDC for writing posts.
@@ -147,6 +148,7 @@
 - [Orion Terminal](https://screener.orionterminal.com) - Real-time perpetual futures screener for Binance and Hyperliquid with open interest, funding rates and price change filters.
 - [PancakeSwap](https://pancake.xyz/) - All-in-one multichain DEX: swap, earn yield, provide liquidity and trade perps across several chains from one interface.
 - [Phantom](https://phantom.com) - Self-custodial multichain wallet for Solana, Ethereum and Bitcoin with swaps, staking and NFT support in browser and mobile.
+- [Photon on SOL](https://photon-sol.tinyastro.io/) - Web trading terminal for discovering and trading tokens on Solana.
 - [Polymarket](https://polymarket.com/) - Decentralized prediction market where users trade on outcomes of politics, sports, crypto and world events.
 - [PreStocks](https://prestocks.com/) - Tokenized pre-IPO stocks: buy and track pre-IPO companies with instant on-chain access.
 - [Privy](https://www.privy.io/) - Embedded wallet infrastructure to build wallets, hold crypto and move stablecoins, with programmable agent wallets and spending policies.
@@ -154,6 +156,7 @@
 - [Pyth Network](https://www.pyth.network/) - Real-time market data oracle: price feeds for crypto, equities, FX and commodities for apps, institutions and AI systems.
 - [python-kraken-sdk](https://github.com/btschwertfeger/python-kraken-sdk) - Python client for Kraken spot and futures APIs with REST and WebSocket support for market data.
 - [QuickNode](https://www.quicknode.com) - Blockchain infrastructure with multi-chain RPC endpoints, streams and marketplace add-ons.
+- [Rabby Wallet](https://rabby.io/) - Crypto wallet for Ethereum and other EVM-compatible networks.
 - [Rainbet](https://rainbet.com/) - Online casino and sportsbook with slots, live games and crypto deposits.
 - [Revoke.cash](https://revoke.cash) - Checks and revokes token approvals and permissions granted to DeFi contracts across many chains, protecting a wallet.
 - [RWA.xyz](https://app.rwa.xyz) - Analytics for tokenised real-world assets: tracked treasuries, private credit, funds and their on-chain supply and yields.
@@ -170,6 +173,8 @@
 - [TokenSniffer](https://tokensniffer.com) - Token scanner that rates new contracts for scam risk, pointing out honeypots, high taxes, mint functions and locked liquidity.
 - [TradingView](https://www.tradingview.com/) - Charting platform for crypto, stocks and forex: advanced indicators, multi-asset layouts, screeners and a trader social network.
 - [Trezor](https://trezor.io) - Open-source hardware wallets for cold storage of Bitcoin and other coins, with the Trezor Suite desktop and web app.
+- [Trojan](https://trojan.com/) - Token trading platform available through a web app and Telegram bot.
+- [Uniswap](https://app.uniswap.org/) - Web interface for swapping tokens through the Uniswap protocol using a connected wallet.
 - [Vanta Trading](https://vantatrading.io/) - Prop firm with one-step evaluation, simulated accounts and profit splits for crypto and trading strategies.
 - [Velo Data](https://velo.xyz) - Derivatives and spot market data platform: open interest, funding, basis, liquidations and options analytics for crypto.
 ↑ [back to top](#)
@@ -343,6 +348,7 @@
 - [Dexter](https://dexter.cash/facilitator) - Free public x402 facilitator verifying and settling agent API payments across Solana and ten EVM networks, no fee.
 - [documenso](https://documenso.com/) - Open-source DocuSign alternative for electronic signatures with template workflows and full self-hosting, no per-envelope fees.
 - [DocuSeal](https://www.docuseal.com/) - Document signing and PDF form platform with REST API and embeddable signing flows; self-hosted AGPL-3.0, no per-envelope fees.
+- [Dodo Payments](https://dodopayments.com/) - Billing and payments platform for AI and SaaS products with subscriptions, usage metering and prepaid credits.
 - [Firefly III](https://github.com/firefly-iii/firefly-iii) - Self-hosted personal-finance manager with double-entry bookkeeping, rules, recurring transactions and a full REST API.
 - [Flexprice](https://flexprice.io/) - Open-source billing infrastructure for AI/SaaS: usage-based, credits, real-time entitlements, invoices. Stripe integrations, on-prem.
 - [Flutterwave](https://flutterwave.com) - African payments platform with APIs for collections, payouts, cards and mobile money.
@@ -370,6 +376,7 @@
 - [Recurly](https://recurly.com) - Subscription management and recurring billing platform with a REST API and hosted pages.
 - [Revolut](https://www.revolut.com) - Digital banking app with multi-currency accounts, cards, transfers, trading and budgeting tools.
 - [SlowBooks-Pro-2026](https://www.slowbookspro.com/) - Offline double-entry bookkeeping with US payroll, invoicing and inventory; no cloud account, runs on Windows, Mac and Linux.
+- [Square](https://squareup.com/us/en) - Point-of-sale hardware and software for accepting payments, managing inventory and processing online orders.
 - [Square Developers](https://developer.squareup.com) - Square developer platform: Payments, Orders, Catalog and Terminal APIs with SDKs and sandbox.
 - [Stripe](https://stripe.com) - Payment platform for internet businesses: accept payments, manage subscriptions, billing, invoicing and payouts.
 - [Sure](https://sure.am/) - Self-hosted personal finance app for tracking money, investments and budgets with AI-assisted insights; Monarch/YNAB alternative.

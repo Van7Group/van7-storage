@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) ← | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 1405**
+**Items in this section: 1407**
 
 ## Contents
-- [Agent Memory](#agent-memory) (78)
+- [Agent Memory](#agent-memory) (79)
 - [AI Agents](#ai-agents) (411)
 - [AI Images](#ai-images) (51)
 - [AI Search](#ai-search) (35)
@@ -15,7 +15,7 @@
 - [AI Video](#ai-video) (62)
 - [API & MCP](#api--mcp) (204)
 - [Avatars & Deepfakes](#avatars--deepfakes) (12)
-- [CLI Tools](#cli-tools) (55)
+- [CLI Tools](#cli-tools) (56)
 - [Collections](#collections) (42)
 - [Local Models](#local-models) (105)
 - [Routers & Gateways](#routers--gateways) (36)
@@ -64,6 +64,7 @@
 - [Mengram](https://mengram.io/) - AI memory layer for Claude Code and other agents, with automatic saving and recall of context across sessions.
 - [mex](https://mexmemory.com/) - Project memory for AI coding agents, kept as a structured wiki in your repo with a code graph and drift detection; for Claude Code and Cursor.
 - [Milvus](https://milvus.io/) - High-performance open-source vector database for storing and searching embeddings — billions of vectors, hybrid search, GPU indexes.
+- [mindcorpus](https://mindcorpus.org/) - Desktop app that organizes AI chats, notes and files into a local knowledge base and lets users choose which assistants can access it.
 - [MongoDB Atlas Vector Search](https://www.mongodb.com/products/platform/atlas-vector-search) - Vector search inside MongoDB Atlas: store embeddings next to operational data and run semantic queries from one unified index.
 - [Nacre](https://nacre.work/) - Self-hosted permission-aware document index for AI agents: each person and agent sees only the files they are cleared for.
 - [Nomic](https://www.nomic.ai/) - Open embedding models and Atlas, a platform to explore, label and cluster large text and image datasets with embeddings.
@@ -992,6 +993,7 @@
 - [Fabric](https://github.com/danielmiessler/fabric) - Open-source framework augmenting humans with AI: crowd-selected prompt patterns (summarize, extract) applied anywhere via CLI; Go; MIT.
 - [Free Coding Models](https://github.com/vava-nessa/free-coding-models) - A CLI tool: finds, benchmarks and installs 170+ free coding LLMs from 15+ providers in real time; a free replacement for paid APIs for agents.
 - [free-pi](https://freepi.ai/) - Free AI coding agent CLI for the terminal: Pi harness, daily free allowance funded by terminal ads, several hosted models; npx free-pi-cli; TypeScript; MIT.
+- [Gemini API CLI](https://github.com/google-gemini/gemini-api-cli) - Experimental command-line client for calling the Gemini API from scripts, AI agents and CI pipelines to generate media and analyze files.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Open-source terminal agent from Google that brings Gemini into the shell with a large context window, MCP support and a free tier.
 - [gogcli](https://github.com/openclaw/gogcli) - Google Workspace in your terminal: manage Gmail, Drive, Calendar, Contacts and Sheets from the CLI, built for humans and AI agents; Go; MIT.
 - [herdr-reviewr](https://github.com/persiyanov/herdr-reviewr) - Code-review pane for the herdr agent terminal: read the agent's diff next to the chat, comment on lines and send comments back to the agent; unified and split views; Rust; MIT.

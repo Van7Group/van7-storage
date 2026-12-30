@@ -1,19 +1,19 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 5735,
+ "items_total": 5744,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 1405,
+   "count": 1407,
    "subsections": [
     {
      "id": "ai_memory",
      "name": "Agent Memory",
-     "count": 78
+     "count": 79
     },
     {
      "id": "ai_agents",
@@ -53,7 +53,7 @@
     {
      "id": "ai_cli",
      "name": "CLI Tools",
-     "count": 55
+     "count": 56
     },
     {
      "id": "ai_lists",
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 562,
+   "count": 569,
    "subsections": [
     {
      "id": "biz_crm",
@@ -140,7 +140,7 @@
     {
      "id": "biz_crypto",
      "name": "Crypto & Wallets",
-     "count": 97
+     "count": 102
     },
     {
      "id": "biz_jobs",
@@ -155,7 +155,7 @@
     {
      "id": "biz_pay",
      "name": "Payments",
-     "count": 47
+     "count": 49
     },
     {
      "id": "biz_realty",

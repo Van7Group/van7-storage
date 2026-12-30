@@ -3,7 +3,7 @@
 [Search the live catalog](https://van7-moldova.com/labs/catalog/) · [Import and metadata guide](docs/catalog.md)
 
 <!-- generated:summary -->
-Public catalog of **5,735 tools** across **122 categories** for AI agents and automation.
+Public catalog of **5,744 tools** across **122 categories** for AI agents and automation.
 <!-- end:summary -->
 
 Catalog data: CC0-1.0.
@@ -36,9 +36,9 @@ Raw URLs to fetch:
 <!-- generated:sections -->
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1405 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1407 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 322 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 562 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 569 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 163 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 848 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
 | [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 434 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
@@ -78,21 +78,21 @@ An untagged entry has no recorded pricing information.
 ## Recently added
 
 <!-- generated:recent -->
+- [Dodo Payments](https://dodopayments.com/) - Billing and payments platform for AI and SaaS products with subscriptions, usage metering and prepaid credits.
+- [mindcorpus](https://mindcorpus.org/) - Desktop app that organizes AI chats, notes and files into a local knowledge base and lets users choose which assistants can access it.
+- [Trojan](https://trojan.com/) - Token trading platform available through a web app and Telegram bot.
+- [Photon on SOL](https://photon-sol.tinyastro.io/) - Web trading terminal for discovering and trading tokens on Solana.
+- [Rabby Wallet](https://rabby.io/) - Crypto wallet for Ethereum and other EVM-compatible networks.
+- [Backpack Exchange](https://backpack.exchange/) - Trading platform for spot crypto markets and perpetual contracts.
+- [Uniswap](https://app.uniswap.org/) - Web interface for swapping tokens through the Uniswap protocol using a connected wallet.
+- [Square](https://squareup.com/us/en) - Point-of-sale hardware and software for accepting payments, managing inventory and processing online orders.
+- [Gemini API CLI](https://github.com/google-gemini/gemini-api-cli) - Experimental command-line client for calling the Gemini API from scripts, AI agents and CI pipelines to generate media and analyze files.
 - [Ares (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#ares) - Glossary entry for Ares in the AICloudReport infographic, position 46 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
 - [VulnBot (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#vulnbot) - Glossary entry for VulnBot in the AICloudReport infographic, position 45 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
 - [AutoPT (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#autopt) - Glossary entry for AutoPT in the AICloudReport infographic, position 44 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
 - [hackingBuddyGPT (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#hackingbuddygpt) - Glossary entry for hackingBuddyGPT in the AICloudReport infographic, position 43 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
 - [HackSynth (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#hacksynth) - Glossary entry for HackSynth in the AICloudReport infographic, position 42 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
 - [Incalmo (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#incalmo) - Glossary entry for Incalmo in the AICloudReport infographic, position 41 of 46. Topic: Research prototypes. Russian notes on terminology and source context.
-- [Mergen MCP (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#mergen-mcp) - Glossary entry for Mergen MCP in the AICloudReport infographic, position 39 of 46. Topic: Security tool integration (MCP). Russian notes on terminology and source context.
-- [CAI (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cai) - Glossary entry for CAI in the AICloudReport infographic, position 38 of 46. Topic: Broader agent frameworks. Russian notes on terminology and source context.
-- [cyber-harness (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cyber-harness) - Glossary entry for cyber-harness in the AICloudReport infographic, position 36 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
-- [CYBERMES (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#cybermes) - Glossary entry for CYBERMES in the AICloudReport infographic, position 34 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
-- [Nebula (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#nebula) - Glossary entry for Nebula in the AICloudReport infographic, position 32 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
-- [RAPTOR (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#raptor) - Glossary entry for RAPTOR in the AICloudReport infographic, position 31 of 46. Topic: Offensive agents and coding harnesses. Russian notes on terminology and source context.
-- [FORANG (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#forang) - Glossary entry for FORANG in the AICloudReport infographic, position 30 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
-- [Pojun (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#pojun) - Glossary entry for Pojun in the AICloudReport infographic, position 29 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
-- [virga (AICloudReport reference)](https://github.com/Van7Group/van7-storage/blob/main/docs/aicloudreport-2027.md#virga) - Glossary entry for virga in the AICloudReport infographic, position 28 of 46. Topic: Command and control (C2). Russian notes on terminology and source context.
 <!-- end:recent -->
 
 ## How to read an entry

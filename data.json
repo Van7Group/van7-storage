@@ -47334,6 +47334,71 @@
     "aicloudreport"
    ],
    "id": "it_7821bce3e1d7f9ad091f"
+  },
+  {
+   "name": "Gemini API CLI",
+   "url": "https://github.com/google-gemini/gemini-api-cli",
+   "cat": "ai_cli",
+   "desc": "Experimental command-line client for calling the Gemini API from scripts, AI agents and CI pipelines to generate media and analyze files.",
+   "website": "https://aistudio.google.com/docs/cli",
+   "github": "https://github.com/google-gemini/gemini-api-cli",
+   "id": "it_592df7359516986c2d99"
+  },
+  {
+   "name": "Square",
+   "url": "https://squareup.com/us/en",
+   "cat": "biz_pay",
+   "desc": "Point-of-sale hardware and software for accepting payments, managing inventory and processing online orders.",
+   "id": "it_963b948caa4e33cb7d0c"
+  },
+  {
+   "name": "Uniswap",
+   "url": "https://app.uniswap.org/",
+   "cat": "biz_crypto",
+   "desc": "Web interface for swapping tokens through the Uniswap protocol using a connected wallet.",
+   "id": "it_17cf44d91db9e2e496ec"
+  },
+  {
+   "name": "Backpack Exchange",
+   "url": "https://backpack.exchange/",
+   "cat": "biz_crypto",
+   "desc": "Trading platform for spot crypto markets and perpetual contracts.",
+   "id": "it_b14c35d855d96497e120"
+  },
+  {
+   "name": "Rabby Wallet",
+   "url": "https://rabby.io/",
+   "cat": "biz_crypto",
+   "desc": "Crypto wallet for Ethereum and other EVM-compatible networks.",
+   "id": "it_9cc6b8cd5846d18cfeec"
+  },
+  {
+   "name": "Photon on SOL",
+   "url": "https://photon-sol.tinyastro.io/",
+   "cat": "biz_crypto",
+   "desc": "Web trading terminal for discovering and trading tokens on Solana.",
+   "id": "it_e0845af6213a1aa781f0"
+  },
+  {
+   "name": "Trojan",
+   "url": "https://trojan.com/",
+   "cat": "biz_crypto",
+   "desc": "Token trading platform available through a web app and Telegram bot.",
+   "id": "it_ef15310d70211a45a579"
+  },
+  {
+   "name": "mindcorpus",
+   "url": "https://mindcorpus.org/",
+   "cat": "ai_memory",
+   "desc": "Desktop app that organizes AI chats, notes and files into a local knowledge base and lets users choose which assistants can access it.",
+   "id": "it_237ea9877e2ceb24fff9"
+  },
+  {
+   "name": "Dodo Payments",
+   "url": "https://dodopayments.com/",
+   "cat": "biz_pay",
+   "desc": "Billing and payments platform for AI and SaaS products with subscriptions, usage metering and prepaid credits.",
+   "id": "it_3826b58d22b6946fef3f"
   }
  ]
 }
