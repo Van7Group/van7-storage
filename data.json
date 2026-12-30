@@ -46443,6 +46443,401 @@
     "mobile",
     "assistant"
    ]
+  },
+  {
+   "id": "it_b79b21fb9ce0df6031db",
+   "name": "Rattle Solana",
+   "desc": "Browser compiler for Solana programs written in Rattle: compile, compare deployed bytes with source, explore devnet programs, MCP and validator dashboard.",
+   "url": "https://www.rattlesolana.xyz/",
+   "cat": "dev_tools",
+   "tags": [
+    "solana",
+    "compiler",
+    "web3",
+    "dev"
+   ]
+  },
+  {
+   "id": "it_4e78c38e599458a82a3e",
+   "name": "HeyReach",
+   "desc": "LinkedIn automation for agencies and sales teams: scale outreach across many LinkedIn accounts with invites, messages and safety limits.",
+   "url": "https://www.heyreach.io/",
+   "cat": "biz_mkt",
+   "tags": [
+    "linkedin",
+    "outreach",
+    "automation",
+    "sales"
+   ]
+  },
+  {
+   "id": "it_4b6b9596baca01ba67ff",
+   "name": "Lemlist",
+   "desc": "Outbound sales platform: find verified contacts, choose who to target, and run multi-channel outreach from the CRM, inbox or AI assistant.",
+   "url": "https://www.lemlist.com/",
+   "cat": "biz_mkt",
+   "tags": [
+    "outreach",
+    "email",
+    "sales",
+    "crm"
+   ]
+  },
+  {
+   "id": "it_fc9132a3b06781c6c593",
+   "name": "ZoomInfo",
+   "desc": "AI GTM platform and B2B data layer: company and contact data, buyer intent and sales workflows for go-to-market teams.",
+   "url": "https://www.zoominfo.com/",
+   "cat": "biz_mkt",
+   "tags": [
+    "sales",
+    "b2b-data",
+    "gtm",
+    "leads"
+   ]
+  },
+  {
+   "id": "it_bd8bbcf8661ce2a67354",
+   "name": "Smartlead",
+   "desc": "Cold email software for outbound at scale: unlimited mailboxes, AI warmup, deliverability tools and multi-channel campaigns.",
+   "url": "https://www.smartlead.ai/",
+   "cat": "biz_mkt",
+   "tags": [
+    "cold-email",
+    "outreach",
+    "sales",
+    "email"
+   ]
+  },
+  {
+   "id": "it_1fce82ee5be27e188ad5",
+   "name": "Clay",
+   "desc": "GTM data platform: pull data on any company or person, run agentic workflows and launch outbound plays from one workspace.",
+   "url": "https://app.clay.com/",
+   "cat": "biz_mkt",
+   "tags": [
+    "gtm",
+    "enrichment",
+    "data",
+    "automation"
+   ]
+  },
+  {
+   "id": "it_97150e80bc1936f1775c",
+   "name": "Arbitrum",
+   "desc": "Finance-native Ethereum Layer 2 blockchain: cheap fast transactions, app infrastructure, tokenization and custom chain environments.",
+   "url": "https://arbitrum.io/",
+   "cat": "biz_crypto",
+   "tags": [
+    "layer2",
+    "ethereum",
+    "blockchain",
+    "defi"
+   ]
+  },
+  {
+   "id": "it_2ab373200163cf78a24f",
+   "name": "Starknet",
+   "desc": "Ethereum Layer 2 network for building and running smart contracts written in Cairo using STARK validity proofs.",
+   "url": "https://www.starknet.io/",
+   "cat": "biz_crypto",
+   "tags": [
+    "layer2",
+    "ethereum",
+    "zk",
+    "blockchain"
+   ]
+  },
+  {
+   "id": "it_4005c155123cbaadaee8",
+   "name": "MegaETH",
+   "desc": "Ethereum Layer 2 network for low-latency applications with real-time transaction processing.",
+   "url": "https://www.megaeth.com/",
+   "cat": "biz_crypto",
+   "tags": [
+    "layer2",
+    "ethereum",
+    "blockchain",
+    "performance"
+   ]
+  },
+  {
+   "id": "it_815a622fb9417e4e3a04",
+   "name": "Optimism",
+   "desc": "Ethereum Layer 2 and OP Stack infrastructure: launch scalable, customizable chains and apps with Ethereum-grade security.",
+   "url": "https://optimism.io/",
+   "cat": "biz_crypto",
+   "tags": [
+    "layer2",
+    "ethereum",
+    "op-stack",
+    "blockchain"
+   ]
+  },
+  {
+   "id": "it_cb033ea6d1f8f969deec",
+   "name": "Product Hunt",
+   "desc": "Daily launch site where makers present new products and the community upvotes and discusses the best new tools.",
+   "url": "https://www.producthunt.com/",
+   "cat": "biz_mkt",
+   "tags": [
+    "launch",
+    "products",
+    "community",
+    "discovery"
+   ]
+  },
+  {
+   "id": "it_627348eb97b512b6c5f1",
+   "name": "AlternativeTo",
+   "desc": "Crowdsourced directory of software alternatives: search any app and find similar programs for Windows, Mac, Linux, web and mobile.",
+   "url": "https://alternativeto.net/",
+   "cat": "biz_mkt",
+   "tags": [
+    "alternatives",
+    "software",
+    "directory",
+    "discovery"
+   ]
+  },
+  {
+   "id": "it_b22a1326610802de1bc5",
+   "name": "Cabal",
+   "desc": "Live Solana feed of what streamers are watching and buying: trending meme coins, alerts and onchain activity in real time.",
+   "url": "https://cabal.live/",
+   "cat": "biz_crypto",
+   "tags": [
+    "solana",
+    "memecoins",
+    "streamers",
+    "trading"
+   ]
+  },
+  {
+   "id": "it_04936d086bd0325bd963",
+   "name": "Pyth Network",
+   "desc": "Real-time market data oracle: price feeds for crypto, equities, FX and commodities for apps, institutions and AI systems.",
+   "url": "https://www.pyth.network/",
+   "cat": "biz_crypto",
+   "tags": [
+    "oracle",
+    "price-feeds",
+    "market-data",
+    "defi"
+   ]
+  },
+  {
+   "id": "it_b5de41235d94f4ad6234",
+   "name": "GMGN.AI",
+   "desc": "Multi-chain memecoin trading terminal: discover new launches, copy smart money and trade on Solana, BNB Chain, Base and Ethereum.",
+   "url": "https://gmgn.ai/?chain=sol",
+   "cat": "biz_crypto",
+   "tags": [
+    "memecoins",
+    "trading",
+    "solana",
+    "analytics"
+   ]
+  },
+  {
+   "id": "it_a56487798afb7c21d5c3",
+   "name": "AffectUI",
+   "desc": "Open-source React UI kit for AI agents: components for agent trees, tool calls, traces, handoffs and approvals, installed via shadcn or MCP.",
+   "url": "https://github.com/flohoeller/affectui",
+   "cat": "design_ui",
+   "tags": [
+    "react",
+    "ui",
+    "agents",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_87001a475e476d1b0b0c",
+   "name": "GSAP",
+   "desc": "GreenSock Animation Platform: high-performance JavaScript animation library for any JS project; free with every plugin included.",
+   "url": "https://github.com/greensock/GSAP",
+   "cat": "design_anim",
+   "tags": [
+    "animation",
+    "javascript",
+    "library",
+    "web"
+   ]
+  },
+  {
+   "id": "it_7fc635373efe7fb17631",
+   "name": "Remotion (OpenAI plugin)",
+   "desc": "OpenAI Codex plugin with Remotion skills: best practices, animations, captions, 3D, maps and rendering for programmatic React videos.",
+   "url": "https://github.com/openai/plugins/tree/main/plugins/remotion",
+   "cat": "ai_skills",
+   "tags": [
+    "openai",
+    "plugin",
+    "video",
+    "remotion"
+   ]
+  },
+  {
+   "id": "it_4ee30ab174e766bc83e0",
+   "name": "Hatch Pet (OpenAI skill)",
+   "desc": "OpenAI curated Codex skill that creates, repairs and packages animated pets and spritesheets from character art or brand cues.",
+   "url": "https://github.com/openai/skills/tree/main/skills/.curated/hatch-pet",
+   "cat": "ai_skills",
+   "tags": [
+    "openai",
+    "skill",
+    "sprites",
+    "animation"
+   ]
+  },
+  {
+   "id": "it_eae2df30d3faa1c088c9",
+   "name": "Game Studio (OpenAI plugin)",
+   "desc": "OpenAI Codex plugin for browser games: guided 2D and 3D workflows, asset pipelines, sprites, three.js and Phaser skills, and playtesting support.",
+   "url": "https://github.com/openai/plugins/tree/main/plugins/game-studio",
+   "cat": "ai_skills",
+   "tags": [
+    "openai",
+    "plugin",
+    "games",
+    "codex"
+   ]
+  },
+  {
+   "id": "it_cea4ec9799f2f55bb7ec",
+   "name": "OpenAI.fm",
+   "desc": "Open-source demo for the OpenAI Speech API: try text-to-speech voices, tune instructions and build voice experiences in the browser.",
+   "url": "https://github.com/openai/openai-fm",
+   "cat": "ai_voice",
+   "tags": [
+    "tts",
+    "speech",
+    "openai",
+    "demo"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_c75ceda7ba0b85507ed7",
+   "name": "Imagegen (OpenAI skill)",
+   "desc": "OpenAI system skill for Codex: generate and edit raster images such as photos, illustrations, textures, sprites, mockups and cutouts.",
+   "url": "https://github.com/openai/skills/tree/main/skills/.system/imagegen",
+   "cat": "ai_skills",
+   "tags": [
+    "openai",
+    "skill",
+    "images",
+    "codex"
+   ]
+  },
+  {
+   "id": "it_095e6644a7a9ce510d27",
+   "name": "Figma (OpenAI plugin)",
+   "desc": "OpenAI Codex plugin for Figma design-to-code workflows: read frames, generate UI code, create designs and design system libraries.",
+   "url": "https://github.com/openai/plugins/tree/main/plugins/figma",
+   "cat": "ai_skills",
+   "tags": [
+    "openai",
+    "plugin",
+    "figma",
+    "design"
+   ]
+  },
+  {
+   "id": "it_7e7358e1af1ce4e43463",
+   "name": "Shap-E",
+   "desc": "OpenAI research model that generates 3D objects conditioned on text or images; MIT-licensed code for text-to-3D.",
+   "url": "https://github.com/openai/shap-e",
+   "cat": "design_3d",
+   "tags": [
+    "3d",
+    "generation",
+    "openai",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_2dec547e29a8c5d8bd55",
+   "name": "Sora Sample App",
+   "desc": "OpenAI sample app to get started with the Video API and Sora: generate and remix AI videos from prompts and images.",
+   "url": "https://github.com/openai/openai-sora-sample-app",
+   "cat": "ai_video",
+   "tags": [
+    "sora",
+    "video",
+    "api",
+    "sample"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_8590a0effb130f01cc37",
+   "name": "OpenAI Plugins",
+   "desc": "Official OpenAI plugin catalog for Codex and ChatGPT: integrations for Figma, Remotion, Slack, Stripe, Canva and other tools.",
+   "url": "https://github.com/openai/plugins",
+   "cat": "ai_skills",
+   "tags": [
+    "openai",
+    "plugins",
+    "integrations",
+    "codex"
+   ]
+  },
+  {
+   "id": "it_85601fdefb9228daa238",
+   "name": "Speech (OpenAI skill)",
+   "desc": "OpenAI curated Codex skill for text-to-speech: narration, voiceovers and batch speech clips via the OpenAI Audio API and a bundled CLI.",
+   "url": "https://github.com/openai/skills/tree/main/skills/.curated/speech",
+   "cat": "ai_skills",
+   "tags": [
+    "openai",
+    "skill",
+    "tts",
+    "audio"
+   ]
+  },
+  {
+   "id": "it_eaf6652a90bee3a1c7ca",
+   "name": "HyperFrames (OpenAI plugin)",
+   "desc": "OpenAI Codex plugin for HyperFrames: author and render videos from HTML, CSS and GSAP with skills for captions, audio visuals and blocks.",
+   "url": "https://github.com/openai/plugins/tree/main/plugins/hyperframes",
+   "cat": "ai_skills",
+   "tags": [
+    "openai",
+    "plugin",
+    "video",
+    "hyperframes"
+   ]
+  },
+  {
+   "id": "it_2549c909abe78488a7ce",
+   "name": "Treg Free",
+   "desc": "API gateway for AI agents offering a daily free quota for search, email and data enrichment services.",
+   "url": "https://freeapi.now/",
+   "cat": "ai_router",
+   "tags": [
+    "api",
+    "free",
+    "agents",
+    "enrichment"
+   ]
+  },
+  {
+   "id": "it_ea058b14a8a1d363830f",
+   "name": "Void",
+   "desc": "Open-source AI IDE: bring swarms of agents and shared memory to your coding team in a fork of VS Code.",
+   "url": "https://voideditor.com/",
+   "cat": "dev_edit",
+   "tags": [
+    "ide",
+    "editor",
+    "agents",
+    "open-source"
+   ],
+   "free": "oss"
   }
  ]
 }

@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) ← | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 543**
+**Items in this section: 557**
 
 ## Contents
 - [CRM](#crm) (52)
-- [Crypto & Wallets](#crypto--wallets) (90)
+- [Crypto & Wallets](#crypto--wallets) (97)
 - [Jobs](#jobs) (41)
-- [Marketing & SEO](#marketing--seo) (105)
+- [Marketing & SEO](#marketing--seo) (112)
 - [Payments](#payments) (47)
 - [Real Estate](#real-estate) (9)
 - [Shops](#shops) (32)
@@ -79,6 +79,7 @@
 - [AICoin](https://www.aicoin.com/) - Crypto market data and news platform: real-time prices, exchange feeds, multi-dimensional analytics and an investor community.
 - [Alchemy](https://www.alchemy.com) - Blockchain developer platform: RPC nodes, enhanced APIs, webhooks and smart contract tooling.
 - [AlphaSquared](https://alphasquared.io) - Risk metric that scores the crypto market cycle from capitulation to euphoria to help time buys and sells.
+- [Arbitrum](https://arbitrum.io/) - Finance-native Ethereum Layer 2 blockchain: cheap fast transactions, app infrastructure, tokenization and custom chain environments.
 - [Arkham](https://arkm.com) - On-chain intelligence platform that de-anonymises wallets with entity labels and tracks flows of funds, exchanges and whales.
 - [Artemis Analytics](https://www.artemis.xyz/) - Crypto fundamentals data platform: on-chain activity, fees, revenue and usage metrics for chains, apps and stablecoins.
 - [ASXN Data](https://data.asxn.xyz) - Hyperliquid analytics dashboard: protocol metrics, vaults, traders, order flow and on-chain data in one place.
@@ -88,6 +89,7 @@
 - [Binance Square](https://www.binance.com/en/square) - Crypto news feed and creator platform by Binance: read market updates from traders and earn USDC for writing posts.
 - [Bisq](https://bisq.network/) - Decentralized bitcoin exchange: open-source desktop app to buy and sell BTC for fiat or altcoins peer-to-peer, no central server and no KYC.
 - [Blockscout](https://www.blockscout.com) - Open-source multichain block explorer: search transactions, addresses, tokens and verified contracts on many EVM chains.
+- [Cabal](https://cabal.live/) - Live Solana feed of what streamers are watching and buying: trending meme coins, alerts and onchain activity in real time.
 - [Checkonchain](https://www.checkonchain.com) - Bitcoin on-chain market analysis with free charts on realised cap, supply in profit and cycle metrics plus paid research.
 - [Coinalyze](https://coinalyze.net) - Aggregated crypto futures data: open interest, funding rates, liquidations, CVD, volume and basis across exchanges.
 - [Coinank](https://coinank.com) - Crypto derivatives data: liquidation heatmaps, open interest, funding rates, long/short ratios and order flow across exchanges.
@@ -114,6 +116,7 @@
 - [Fomo](https://fomo.family/) - Social-first crypto trading app for memecoins, altcoins and stablecoins with wallet and web platform.
 - [Foundry](https://getfoundry.sh) - Rust toolkit for Ethereum development: compile, test, fuzz, debug and deploy with Forge and Anvil.
 - [Glassnode](https://glassnode.com/) - Institutional on-chain analytics: exchange flows, holder cohorts, market indicators and research dashboards for digital assets.
+- [GMGN.AI](https://gmgn.ai/?chain=sol) - Multi-chain memecoin trading terminal: discover new launches, copy smart money and trade on Solana, BNB Chain, Base and Ethereum.
 - [Haveno](https://haveno.exchange/) - Decentralized peer-to-peer exchange built on Monero and Tor for private trading without KYC or a central operator.
 - [Hyblock Capital](https://hyblockcapital.com) - Crypto trading indicators and AI trading companion: liquidation levels, order book heatmaps, funding and autonomous execution.
 - [Hyperdash](https://hyperdash.com/) - Trade and research global markets with live data, follow top traders and track positions across crypto, equities and FX.
@@ -132,6 +135,7 @@
 - [LunarCrush](https://lunarcrush.com/) - Social intelligence for crypto: ranks coins by mentions and sentiment, tracking influencer activity and community trends in real time.
 - [Magic Eden](https://magiceden.io/) - Cross-chain NFT marketplace to buy, sell and mint digital collectibles on Solana, Bitcoin and EVM chains.
 - [MarketCapOf](https://marketcapof.com) - Compares assets by market capitalisation and models what price a coin would reach at another asset's valuation.
+- [MegaETH](https://www.megaeth.com/) - Ethereum Layer 2 network for low-latency applications with real-time transaction processing.
 - [Messari](https://messari.io/) - Crypto research platform with project reports, AI news summaries, live prices, token unlock schedules and fundraising data.
 - [MetaDAO](https://metadao.fi/) - Solana launchpad where projects raise funds through futarchy-style ICOs governed by market predictions.
 - [MetaSuites](https://www.metasuites.io) - Browser extension that adds on-chain intelligence to block explorers and X, showing wallet labels and fund flows.
@@ -139,6 +143,7 @@
 - [Monero](https://www.getmonero.org/) - Private untraceable cryptocurrency: ring signatures, stealth addresses and confidential amounts make payments and balances unlinkable by default.
 - [MoonPay Agents](https://www.moonpay.com/agents) - MoonAgents gives AI agents a non-custodial wallet, virtual account and zero-fee stablecoin onramps via MoonPay CLI, app and MCP skills.
 - [Nansen](https://nansen.ai/) - On-chain intelligence with 500M+ labelled wallets: tracks smart money flows, token analytics and portfolio activity with AI.
+- [Optimism](https://optimism.io/) - Ethereum Layer 2 and OP Stack infrastructure: launch scalable, customizable chains and apps with Ethereum-grade security.
 - [Orion Terminal](https://screener.orionterminal.com) - Real-time perpetual futures screener for Binance and Hyperliquid with open interest, funding rates and price change filters.
 - [PancakeSwap](https://pancake.xyz/) - All-in-one multichain DEX: swap, earn yield, provide liquidity and trade perps across several chains from one interface.
 - [Phantom](https://phantom.com) - Self-custodial multichain wallet for Solana, Ethereum and Bitcoin with swaps, staking and NFT support in browser and mobile.
@@ -146,6 +151,7 @@
 - [PreStocks](https://prestocks.com/) - Tokenized pre-IPO stocks: buy and track pre-IPO companies with instant on-chain access.
 - [Privy](https://www.privy.io/) - Embedded wallet infrastructure to build wallets, hold crypto and move stablecoins, with programmable agent wallets and spending policies.
 - [Pump.fun](https://pump.fun/) - Solana memecoin launchpad that lets anyone create and trade tokens along a bonding curve.
+- [Pyth Network](https://www.pyth.network/) - Real-time market data oracle: price feeds for crypto, equities, FX and commodities for apps, institutions and AI systems.
 - [python-kraken-sdk](https://github.com/btschwertfeger/python-kraken-sdk) - Python client for Kraken spot and futures APIs with REST and WebSocket support for market data.
 - [QuickNode](https://www.quicknode.com) - Blockchain infrastructure with multi-chain RPC endpoints, streams and marketplace add-ons.
 - [Rainbet](https://rainbet.com/) - Online casino and sportsbook with slots, live games and crypto deposits.
@@ -156,6 +162,7 @@
 - [Satrush](https://satrush.io/) - Mine Bitcoin on Solana by picking blocks and entering rounds across three mining vaults.
 - [Solana](https://solana.com) - High-performance blockchain network for low-cost, near-instant payments, stablecoins and x402 agent-to-service payments.
 - [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) - Connects AI agents to Solana protocols for swaps, transfers, token launches, NFTs and DeFi actions.
+- [Starknet](https://www.starknet.io/) - Ethereum Layer 2 network for building and running smart contracts written in Cairo using STARK validity proofs.
 - [Tenderly](https://docs.tenderly.co) - Ethereum developer platform for simulation, debugging, gas profiling and transaction monitoring.
 - [The Graph](https://thegraph.com) - Indexing protocol and hosted service for querying blockchain data through GraphQL subgraphs.
 - [The Kingfisher](https://thekingfisher.io) - Bitcoin liquidation map and heatmap: see where BTC longs and shorts get liquidated before the wick does.
@@ -218,6 +225,7 @@
 - [AI Lead Generation Agent](https://github.com/GURPREETKAURJETHRA/AI-Lead-Generation-Agent) - AI lead generation agent: finding potential customers, enrichment, nurturing — sales automation.
 - [AiToEarn](https://aitoearn.ai/en) - Cross-platform publishing and creator-monetization automation for Douyin, Xiaohongshu, TikTok, YouTube, Instagram and more.
 - [Alexandria Growth Teardown](https://alexandria.firecrawl.dev/go/growth-teardown) - Firecrawl Alexandria teardown that reverse-engineers how a company grew: the traffic, search, ads and funding moves behind each jump, readable inside ChatGPT or Claude.
+- [AlternativeTo](https://alternativeto.net/) - Crowdsourced directory of software alternatives: search any app and find similar programs for Windows, Mac, Linux, web and mobile.
 - [Altorank](https://altorank.co/) - SEO content workspace: keyword research, AI-drafted articles and a human-approval gate before publishing; Surfer/Frase alternative.
 - [AnswerThePublic](https://answerthepublic.com/en) - Keyword/content ideas (NP Digital): enter topic/URL to questions/phrases people search on Google/YouTube/Amazon/ChatGPT. Trend monitoring, AI dashboard; free start, paid for more.
 - [Aura++](https://auraplusplus.com/) - one-click product launch platform; get featured, badges, backlinks; for makers; free and paid; launch blog post
@@ -234,6 +242,7 @@
 - [Clarity](https://clarity.microsoft.com/) - Microsoft Clarity free web analytics: session recordings, heatmaps, AI summaries and chat, AI visibility tracking, brand agents; MCP server and browser extension; GDPR/CCPA ready, free forever.
 - [Claude Ads](https://github.com/AgriciDaniel/claude-ads) - Paid-media operations skill for Claude Code across 12 ad platforms: Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat and X.
 - [Claude SEO](https://github.com/AgriciDaniel/claude-seo) - Universal SEO skill for Claude Code: 26 sub-skills and 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness, backlinks and local SEO.
+- [Clay](https://app.clay.com/) - GTM data platform: pull data on any company or person, run agentic workflows and launch outbound plays from one workspace.
 - [CodoSEO](https://codoseo.com) - Daily SEO and AI-bot-access monitoring for your site with email alerts and ready-to-forward fix suggestions.
 - [ConfettiSaaS](https://confettisaas.com/) - SaaS directory for founders; submit product for visibility and backlinks; for founders; free listing; backlinks
 - [DarkUGC](https://darkugc.com) - Free research library of viral short-form UGC videos for app marketing: 15000+ videos from 400+ brands with creator, views, format and engagement data, benchmarks and creator brief builder.
@@ -250,6 +259,7 @@
 - [Google Keyword Planner](https://business.google.com/en-all/ad-tools/keyword-planner/) - Free keyword research tool inside Google Ads: related keyword ideas, search volume and its trend, bid estimates and click/impression forecasts. Requires a Google Ads account with at least one campaign, in Expert Mode.
 - [Google Trends](https://trends.google.com/trends/) - Free Google tool for exploring search interest in terms and topics by time, region and popularity, with a Trending Now view of what people searched for in the last 24 hours.
 - [Hermoso](https://hermoso.ai/) - AI marketing automation from ChatGPT or Claude: ads, posting to 18 channels, campaigns on 14+ ad platforms and DM replies.
+- [HeyReach](https://www.heyreach.io/) - LinkedIn automation for agencies and sales teams: scale outreach across many LinkedIn accounts with invites, messages and safety limits.
 - [HTML Editor for Gmail by cloudHQ](https://www.html-editor-for-email.com) - Chrome extension for Gmail: split-screen HTML editor - code custom HTML email with tables, buttons and images directly in Gmail compose.
 - [Instance](https://github.com/Instance-sale/instance) - Self-hosted Instagram sales-funnel automation with a contact manager that keeps every lead in your own database.
 - [Kaito Studio](https://studio.kaito.ai) - Creator and KOL marketing platform for X: brands launch campaigns and pick creators from a network of 200,000+.
@@ -257,6 +267,7 @@
 - [Kit](https://kit.com/) - Email marketing for creators, formerly ConvertKit: visual automations, landing pages, commerce and newsletter growth tools.
 - [Launch Llama](https://tools.launchllama.co/) - free startup launch platform; submit and promote your startup; for founders; permanent free listing; backlinks
 - [LeadHunt](https://leadhunt.info/) - Business lead generation platform with verified contact data, CRM, pipelines and voice agents; connect your own API keys.
+- [Lemlist](https://www.lemlist.com/) - Outbound sales platform: find verified contacts, choose who to target, and run multi-channel outreach from the CRM, inbox or AI assistant.
 - [LinkedIn MCP](https://github.com/mcp-layer/linkedin-mcp-server) - LinkedIn posting via official REST API (no official LinkedIn MCP): free-ish, LinkedIn app/OAuth; official API = safe; avoid cookie wrappers.
 - [Mailchimp](https://mailchimp.com/) - Email marketing and automation platform: campaigns, segmentation, journeys and CRM features driven by customer behaviour data.
 - [Marketing for Founders](https://github.com/EdoStra/Marketing-for-Founders) - Curated link list for getting the first 10/100/1000 users: launch sites, SEO, AEO/GEO, Reddit, cold outreach, email, pricing, landing pages, validation. CC-BY-SA-4.0.
@@ -276,6 +287,7 @@
 - [Paperboy](https://paperboyseo.com/) - SEO article generator that reads Search Console data, researches live sources and fact-checks drafts before publishing.
 - [PeerPush](https://peerpush.net/) - product discovery platform for people and AI; structured product data; for builders; free; AI discoverability
 - [Postiz](https://github.com/gitroomhq/postiz-app) - Open-source social media scheduler: post scheduling, analytics, all platforms, self-host.
+- [Product Hunt](https://www.producthunt.com/) - Daily launch site where makers present new products and the community upvotes and discusses the best new tools.
 - [Qualtrics](https://www.qualtrics.com/) - Experience management platform for customer, employee and product surveys with AI analytics.
 - [Quora](https://www.quora.com/) - Question-and-answer platform where people ask and answer questions on any topic; useful for audience and question research, content ideas and community answers.
 - [RankInPublic](https://rankinpublic.xyz/) - launch SaaS in weekly tournaments; get backlinks, traffic, votes; for SaaS founders; free and paid
@@ -296,6 +308,7 @@
 - [Similarweb - Website Traffic, AI Traffic & SEO Checker](https://www.similarweb.com) - Chrome extension: instant website analysis with traffic stats, AI-chatbot traffic insights, top keywords, traffic sources and SEO metrics for any site.
 - [Skool](https://www.skool.com/) - Community platform to discover or create free and paid communities and courses.
 - [Slashdot](https://slashdot.org/) - tech news and B2B software reviews; news for nerds; for tech professionals; free; user submissions
+- [Smartlead](https://www.smartlead.ai/) - Cold email software for outbound at scale: unlimited mailboxes, AI warmup, deliverability tools and multi-channel campaigns.
 - [Social Blade](https://socialblade.com/) - Creator stats for 168M channels on YouTube/TikTok/Twitch/IG/FB: daily growth, rankings, comparison, earnings calculator. Paid adds longer history/report cards; Business API available.
 - [SoPilot](https://sopilot.net/) - Web service: X (Twitter) marketing growth system; tracks rising creators, topics and breakout posts, AI-assisted content creation, engagement and publishing; SaaS, free tier.
 - [Sort Feed - Sort, Download & Transcribe. Works on Instagram, TikTok +2 more](https://sortfeed.com) - Chrome extension: sort Instagram, TikTok, Facebook and YouTube posts by views, likes or outliers; bulk download, transcribe and export to Sheets.
@@ -317,6 +330,7 @@
 - [XOutlier](https://xoutlier.com) - Chrome extension for X (Twitter) research: ranks top organic outlier posts on a profile over 180/365 days, filters boosted ads, exports to AI/CSV/JSON; local.
 - [YouTube MCP](https://github.com/pauling-ai/youtube-mcp-server) - Community YouTube MCP with 40 tools: upload, thumbnails, playlists, comments, Analytics; free, Google OAuth; official Data API underneath.
 - [yutu](https://github.com/eat-pray-ai/yutu) - CLI, MCP server and AI agent that automates YouTube: uploading and optimizing videos, comments, playlists and channel branding.
+- [ZoomInfo](https://www.zoominfo.com/) - AI GTM platform and B2B data layer: company and contact data, buyer intent and sales workflows for go-to-market teams.
 ↑ [back to top](#)
 
 ## Payments

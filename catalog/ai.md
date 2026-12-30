@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) ← | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 1361**
+**Items in this section: 1372**
 
 ## Contents
 - [Agent Memory](#agent-memory) (78)
@@ -12,15 +12,15 @@
 - [AI Images](#ai-images) (51)
 - [AI Search](#ai-search) (35)
 - [AI Security](#ai-security) (31)
-- [AI Video](#ai-video) (61)
+- [AI Video](#ai-video) (62)
 - [API & MCP](#api--mcp) (204)
 - [Avatars & Deepfakes](#avatars--deepfakes) (12)
 - [CLI Tools](#cli-tools) (55)
 - [Collections](#collections) (42)
 - [Local Models](#local-models) (105)
-- [Routers & Gateways](#routers--gateways) (35)
-- [Skills](#skills) (129)
-- [Voice & Transcription](#voice--transcription) (85)
+- [Routers & Gateways](#routers--gateways) (36)
+- [Skills](#skills) (137)
+- [Voice & Transcription](#voice--transcription) (86)
 - [Other](#other) (27)
 
 ## Agent Memory
@@ -693,6 +693,7 @@
 - [SANA](https://github.com/NVlabs/Sana) - Generative models and training and inference tools from NVIDIA for image and video synthesis.
 - [SeeCut](https://github.com/YeJe-cpu/SeeCut) - AI skill for auto-editing talking heads: digital human/person → a short dynamic video. The agent cuts, renders and checks its own work via Gemini itself, up to 3 self-improvement iterations.
 - [Sora](https://sora.chatgpt.com) - OpenAI's text-to-video product for generating and remixing short videos from prompts and images.
+- [Sora Sample App](https://github.com/openai/openai-sora-sample-app) - OpenAI sample app to get started with the Video API and Sora: generate and remix AI videos from prompts and images.
 - [Tela](https://github.com/sfumato-ai/tela) - Bare-metal C++20/CUDA inference engine for MiniMax-H3 video/image generation on your NVIDIA GPU, streaming in as little as 3 GB VRAM.
 - [ultrafast](https://ultrafast.mov/) - Render GPU-accelerated video from a JSON document for AI agents, without a browser process; Apache-2.0 or MIT, runs on Metal and Vulkan.
 - [UniMate](https://linzhanmou.com/unimate/) - Generate articulated motion for any rigged 3D skeleton from a text prompt, with no per-skeleton retraining. A SIGGRAPH Asia 2026 research model.
@@ -1173,6 +1174,7 @@
 - [Switchyard](https://github.com/NVIDIA-NeMo/Switchyard) - Routes LLM traffic between OpenAI and Anthropic API formats with multi-backend routing for coding agents; Apache-2.0, Rust.
 - [Tokedex](https://github.com/ArtificialAnalysis/Tokedex) - Open-source LLM gateway from Artificial Analysis for routing requests by benchmark scores, latency and cost, tracking token usage and managing model fallbacks.
 - [treg (OpenRouter for Tools)](https://github.com/superdesigndev/treg) - OpenRouter for agent tools: one base URL and token to call thousands of pay-per-call endpoints (SEO, social, enrichment, scraping, media) plus team keys, skills and CLIs via CLI and MCP.
+- [Treg Free](https://freeapi.now/) - API gateway for AI agents offering a daily free quota for search, email and data enrichment services.
 - [UnoRouter](https://unorouter.com) - One key for 233+ AI models through a single OpenAI-compatible API; chat, agents and coding clients; free and paid models.
 - [WusRouter](https://wusrouter.com/) - WusRouter — free AI model gateway: access free models and integrate them into your apps through one endpoint.
 - [ZenMux](https://zenmux.ai/platform/management) - Unified API gateway for 100+ AI models from many providers; OpenAI/Anthropic/Vertex-compatible base URL, one API key after signup, paid plans.
@@ -1225,7 +1227,9 @@
 - [Email Marketing Bible](https://emailmarketingskill.com/) - Agent skill that audits email programs, builds flows from a prompt, writes on-brand copy and runs ESP operations via MCP.
 - [Facebook Skills](https://github.com/sergebulaev/facebook-skills) - Claude Code and Codex skills for Facebook Pages: write short and story posts, extract hooks, draft replies and plan a week of content; approve before publishing.
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract plus MCP server for Claude Code, Cursor and Codex; cut, captions, reframe, loudness, exports.
+- [Figma (OpenAI plugin)](https://github.com/openai/plugins/tree/main/plugins/figma) - OpenAI Codex plugin for Figma design-to-code workflows: read frames, generate UI code, create designs and design system libraries.
 - [Find Skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) - Agent skill that teaches your assistant when and how to search the skills registry, so it finds and offers an installable skill instead of writing tools from scratch.
+- [Game Studio (OpenAI plugin)](https://github.com/openai/plugins/tree/main/plugins/game-studio) - OpenAI Codex plugin for browser games: guided 2D and 3D workflows, asset pipelines, sprites, three.js and Phaser skills, and playtesting support.
 - [garden-skills](https://github.com/ConardLi/garden-skills) - MIT-licensed skills collection for Claude Code, Cursor and Codex: polished web presentations, designs and AI images.
 - [gbro-collage-broll](https://github.com/pyang5166/gbro-collage-broll) - A skill for generating B-roll in the style of halftone collages: three-stage approval, animation assembled from the first/last frame via Gemini Omni Flash.
 - [GEO SEO Claude](https://github.com/zubair-trabzada/geo-seo-claude) - Claude Code skill for GEO/SEO auditing of a site for AI search: citability, AI crawlers, llms.txt, brand mentions, schema, PDF reports for clients.
@@ -1234,11 +1238,14 @@
 - [GSAP Skills](https://github.com/greensock/gsap-skills) - skills for AI agents on GSAP: professional web animations from a text description
 - [Gstack](https://github.com/garrytan/gstack) - Set of 23 role-specialized slash commands that turn Claude Code into a virtual engineering team for building and shipping.
 - [Hallmark](https://github.com/nutlope/hallmark) - Anti-AI-slop design skill for Claude Code, Cursor and Codex that pushes output away from generic template looks.
+- [Hatch Pet (OpenAI skill)](https://github.com/openai/skills/tree/main/skills/.curated/hatch-pet) - OpenAI curated Codex skill that creates, repairs and packages animated pets and spritesheets from character art or brand cues.
 - [Herk Edit Kit](https://github.com/nateherkai/herk-edit-kit) - 15 agent skills for Codex and Claude Code to edit videos and Shorts on HyperFrames and GSAP: cut dead air, captions, B-roll, motion graphics, 406 template cards; markdown; MIT.
 - [Hermes DaVinci Resolve Plugin](https://github.com/wassermanproductions/hermes-davinci-resolve-plugin) - Hermes Agent plugin for DaVinci Resolve on macOS: Studio live control of media, timelines, markers and renders, or FCPXML/CSV interchange for free Resolve; Python; MIT.
 - [HOLA](https://github.com/blackrock/HOLA) - Black-box hyperparameter optimization library (Python/Rust): define a parameter space and objective, get trial suggestions; local or distributed ask/tell server.
+- [HyperFrames (OpenAI plugin)](https://github.com/openai/plugins/tree/main/plugins/hyperframes) - OpenAI Codex plugin for HyperFrames: author and render videos from HTML, CSS and GSAP with skills for captions, audio visuals and blocks.
 - [HyperFrames Motion Reel Skill](https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill) - Claude Code skill that turns a one-line theme into a beat-synced, render-ready HyperFrames+GSAP video (120 BPM / 60 FPS presets); English and Japanese docs; MIT.
 - [i-have-adhd](https://github.com/ayghri/i-have-adhd) - a skill for coding agents: action first, numbered steps, no fluff or preamble
+- [Imagegen (OpenAI skill)](https://github.com/openai/skills/tree/main/skills/.system/imagegen) - OpenAI system skill for Codex: generate and edit raster images such as photos, illustrations, textures, sprites, mockups and cutouts.
 - [Impeccable](https://github.com/pbakaus/impeccable) - Design vocabulary skill for coding agents: steer output with polish and bolder commands, audit and catch AI slop before shipping.
 - [Instagram Agent Skill](https://github.com/Jakeschincariol/instagram-agent-skill) - Thirteen Claude skills that run an Instagram account: Reels from 26 scored hook formulas, viral research, caption linting and a humanizer; free, MIT.
 - [Khazix Skills](https://github.com/KKKKhazix/khazix-skills) - Seven ready-made AI skills for Claude Code, Codex and other coding agents: disk-cleanup automation, multi-model code review and deep research.
@@ -1259,6 +1266,7 @@
 - [Nopus](https://github.com/Vistyy/nopus) - Deterministic prose checks for coding agents' replies: strips fluff and excess pathos from the answers of Claude Code, Codex and other agents.
 - [NVidia Skills](https://github.com/NVIDIA/skills) - NVIDIA's verified Agent Skills for its products, installable into Claude Code and other agents for physical AI and robotics.
 - [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Teams-first multi-agent orchestration layer for Claude Code: agent teams, hooks, slash commands and workflow automations installed as plugins; MIT.
+- [OpenAI Plugins](https://github.com/openai/plugins) - Official OpenAI plugin catalog for Codex and ChatGPT: integrations for Figma, Remotion, Slack, Stripe, Canva and other tools.
 - [opencode-dynamic-context-pruning](https://github.com/Tarquinen/opencode-dynamic-context-pruning) - OpenCode plugin that cuts obsolete tool output to save tokens; free, no key; community.
 - [opencode-firecrawl](https://github.com/firecrawl/opencode-firecrawl) - Official Firecrawl OpenCode plugin: scraping/crawling via Firecrawl CLI inside OpenCode; freemium, needs Firecrawl key; official.
 - [opencode-tavily](https://www.npmjs.com/package/opencode-tavily) - Official Tavily OpenCode plugin: web search/extract/crawl via Tavily CLI wired into OpenCode events; freemium, needs Tavily key; official.
@@ -1270,6 +1278,7 @@
 - [Presentation Design Prompts](https://github.com/SlideSpeak/presentation-design-prompts) - Free DESIGN.md prompt and layout rules that make ChatGPT or Claude produce well-designed presentation slides.
 - [prompts.chat](https://prompts.chat/) - Open-source prompt library and community: browse, share, collect prompts, skills and workflows; self-host, CLI/App Store/Raycast clients; MIT code, CC0 content.
 - [Pstack Claude](https://github.com/michael-denyer/pstack-claude) - Rigorous agent workflow skills for Claude Code, Codex, Pi and other coding harnesses, covering planning, TDD, review and shipping. MIT licensed.
+- [Remotion (OpenAI plugin)](https://github.com/openai/plugins/tree/main/plugins/remotion) - OpenAI Codex plugin with Remotion skills: best practices, animations, captions, 3D, maps and rendering for programmatic React videos.
 - [Remotion Agent Skills](https://github.com/remotion-dev/skills) - Official Remotion skill pack for agents: create projects, markup best practices, studio preview, render, maps; Claude Code, Codex, Cursor, Kimi; npx skills add remotion-dev/skills; Apache-2.0.
 - [Remotion Motion Graphics Skills](https://github.com/Liamrjohnston/remotion-motion-graphics-skill) - Four skills producing broadcast-quality Remotion motion graphics: kinetic text, workflow diagrams, cinematic camera moves, terminal demos; guided intake, QA, render; MIT.
 - [ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) - 20 Claude Code skills for careers: ATS optimization of resumes, cover letters, interview preparation, salary negotiation.
@@ -1288,6 +1297,7 @@
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills that detects malicious patterns, prompt injection and data exfiltration.
 - [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) - 14 agent skills for social research via ScrapeCreators API: outlier posts, comment mining, transcripts, competitor teardown, ad libraries, trends, influencers; npx skills add; MIT.
 - [Social Media Skills](https://github.com/charlie947/social-media-skills) - 17 markdown skills for Codex/Claude: LinkedIn profile/posts, post scoring, niche research, content planning, Reel/YouTube thumbnails, carousels/infographics. Plugin/skill/zipped install. MIT.
+- [Speech (OpenAI skill)](https://github.com/openai/skills/tree/main/skills/.curated/speech) - OpenAI curated Codex skill for text-to-speech: narration, voiceovers and batch speech clips via the OpenAI Audio API and a bundled CLI.
 - [Stitch Skills](https://github.com/google-labs-code/stitch-skills) - Agent Skills library for Google's Stitch MCP server: turn a prompt into UI screens; follows the Agent Skills open standard for Claude Code, Cursor, Gemini CLI.
 - [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) - a Claude Code extension framework: persona, commands, MCP integrations, thinking
 - [superCMO Skills](https://github.com/SupercmoHQ/superCMO-skills) - Open-source skills for any AI agent (Claude, Cursor, Hermes) to generate end-to-end marketing campaigns: UGC videos, ad videos and product photography; Apache-2.0.
@@ -1348,6 +1358,7 @@
 - [NeMo Speech](https://github.com/NVIDIA-NeMo/Speech) - NVIDIA NeMo toolkit for training and running speech recognition, synthesis and speaker processing models.
 - [Noise Cancelling App](https://webcameffects.app/en) - Chrome extension: AI microphone noise cancellation for calls, streams and recording - removes traffic, keyboard and background noise in real time.
 - [Omi](https://www.omi.me/) - Open-source wearable pendant and screen assistant that records conversations, transcribes and summarizes them into searchable memory; MIT.
+- [OpenAI.fm](https://github.com/openai/openai-fm) - Open-source demo for the OpenAI Speech API: try text-to-speech voices, tune instructions and build voice experiences in the browser.
 - [openless](https://github.com/Open-Less/openless) - Local-first dictation for macOS and Windows: hold a key, speak, and get AI-polished text at the cursor using your own ASR and LLM keys.
 - [Openlive](https://openlive.dev/) - Local voice and vision layer for AI agents with on-device speech processing, barge-in support and any-model provider choice, Apache-2.0.
 - [Parrotflow](https://parrotflow.io/) - Programmable macOS dictation that turns speech into formatted text with custom rules, scripts and on-device models; no cloud audio.

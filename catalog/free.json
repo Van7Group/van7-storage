@@ -1,10 +1,10 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "count": 1040,
+ "count": 1045,
  "by_tag": {
   "free": 41,
-  "oss": 862,
+  "oss": 867,
   "freemium": 137
  },
  "items": [
@@ -105,6 +105,20 @@
    "cat": "devices_android",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_a56487798afb7c21d5c3",
+   "name": "AffectUI",
+   "url": "https://github.com/flohoeller/affectui",
+   "desc": "Open-source React UI kit for AI agents: components for agent trees, tool calls, traces, handoffs and approvals, installed via shadcn or MCP.",
+   "cat": "design_ui",
+   "free": "oss",
+   "tags": [
+    "react",
+    "ui",
+    "agents",
+    "open-source"
+   ]
   },
   {
    "id": "it_17932123208231",
@@ -6000,6 +6014,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_cea4ec9799f2f55bb7ec",
+   "name": "OpenAI.fm",
+   "url": "https://github.com/openai/openai-fm",
+   "desc": "Open-source demo for the OpenAI Speech API: try text-to-speech voices, tune instructions and build voice experiences in the browser.",
+   "cat": "ai_voice",
+   "free": "oss",
+   "tags": [
+    "tts",
+    "speech",
+    "openai",
+    "demo"
+   ]
+  },
+  {
    "id": "it_1793376156675021",
    "name": "OpenArt",
    "url": "https://openart.ai/",
@@ -7932,6 +7960,20 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_7e7358e1af1ce4e43463",
+   "name": "Shap-E",
+   "url": "https://github.com/openai/shap-e",
+   "desc": "OpenAI research model that generates 3D objects conditioned on text or images; MIT-licensed code for text-to-3D.",
+   "cat": "design_3d",
+   "free": "oss",
+   "tags": [
+    "3d",
+    "generation",
+    "openai",
+    "open-source"
+   ]
+  },
+  {
    "id": "it_1794698843470811317",
    "name": "ShareX",
    "url": "https://getsharex.com",
@@ -8141,6 +8183,20 @@
    "cat": "hack_def",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_2dec547e29a8c5d8bd55",
+   "name": "Sora Sample App",
+   "url": "https://github.com/openai/openai-sora-sample-app",
+   "desc": "OpenAI sample app to get started with the Video API and Sora: generate and remix AI videos from prompts and images.",
+   "cat": "ai_video",
+   "free": "oss",
+   "tags": [
+    "sora",
+    "video",
+    "api",
+    "sample"
+   ]
   },
   {
    "id": "it_1793399126323011",
@@ -9131,6 +9187,20 @@
    "cat": "ai_voice",
    "free": "oss",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it_ea058b14a8a1d363830f",
+   "name": "Void",
+   "url": "https://voideditor.com/",
+   "desc": "Open-source AI IDE: bring swarms of agents and shared memory to your coding team in a fork of VS Code.",
+   "cat": "dev_edit",
+   "free": "oss",
+   "tags": [
+    "ide",
+    "editor",
+    "agents",
+    "open-source"
+   ]
   },
   {
    "id": "it_1793401277210036",

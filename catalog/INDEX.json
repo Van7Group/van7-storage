@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 5664,
+ "items_total": 5694,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 1361,
+   "count": 1372,
    "subsections": [
     {
      "id": "ai_memory",
@@ -38,7 +38,7 @@
     {
      "id": "ai_video",
      "name": "AI Video",
-     "count": 61
+     "count": 62
     },
     {
      "id": "ai_api",
@@ -68,17 +68,17 @@
     {
      "id": "ai_router",
      "name": "Routers & Gateways",
-     "count": 35
+     "count": 36
     },
     {
      "id": "ai_skills",
      "name": "Skills",
-     "count": 129
+     "count": 137
     },
     {
      "id": "ai_voice",
      "name": "Voice & Transcription",
-     "count": 85
+     "count": 86
     }
    ],
    "json": "catalog/ai.json",
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 543,
+   "count": 557,
    "subsections": [
     {
      "id": "biz_crm",
@@ -140,7 +140,7 @@
     {
      "id": "biz_crypto",
      "name": "Crypto & Wallets",
-     "count": 90
+     "count": 97
     },
     {
      "id": "biz_jobs",
@@ -150,7 +150,7 @@
     {
      "id": "biz_mkt",
      "name": "Marketing & SEO",
-     "count": 105
+     "count": 112
     },
     {
      "id": "biz_pay",
@@ -232,17 +232,17 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 845,
+   "count": 848,
    "subsections": [
     {
      "id": "design_3d",
      "name": "3D",
-     "count": 656
+     "count": 657
     },
     {
      "id": "design_anim",
      "name": "Animations",
-     "count": 19
+     "count": 20
     },
     {
      "id": "design_fonts",
@@ -267,7 +267,7 @@
     {
      "id": "design_ui",
      "name": "UI Libraries",
-     "count": 63
+     "count": 64
     }
    ],
    "json": "catalog/design.json",
@@ -278,7 +278,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 431,
+   "count": 433,
    "subsections": [
     {
      "id": "dev_api",
@@ -293,12 +293,12 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 240
+     "count": 241
     },
     {
      "id": "dev_edit",
      "name": "Editors",
-     "count": 88
+     "count": 89
     },
     {
      "id": "dev_pkg",

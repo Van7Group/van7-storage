@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) ← | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 431**
+**Items in this section: 433**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (24)
 - [Data Recovery](#data-recovery) (21)
-- [Developer Tools](#developer-tools) (240)
-- [Editors](#editors) (88)
+- [Developer Tools](#developer-tools) (241)
+- [Editors](#editors) (89)
 - [Package Managers](#package-managers) (12)
 - [Terminals](#terminals) (15)
 - [Visualization](#visualization) (21)
@@ -233,6 +233,7 @@
 - [Ramulus](https://a-ahandani.github.io/ramulus/) - Local-first Git GUI with a visual branch graph, editor-grade diffs and your AI coding agent in one window. No account, cloud or telemetry.
 - [Rataflow](https://rataflow.furkankly.dev/) - Rust library for building interactive node-based flow graph editors in the terminal on top of ratatui, with pan, zoom and drag support.
 - [Ratatui](https://ratatui.rs/) - Fast Rust library for rich terminal user interfaces with a widget toolkit, constraint-based layouts and sub-millisecond rendering. MIT licensed.
+- [Rattle Solana](https://www.rattlesolana.xyz/) - Browser compiler for Solana programs written in Rattle: compile, compare deployed bytes with source, explore devnet programs, MCP and validator dashboard.
 - [Raycast](https://www.raycast.com/) - Keyboard launcher for macOS and Windows: apps, files, clipboard, extensions and AI commands.
 - [REA for Web](https://github.com/sulaimwn/REA-For-Web) - Explore a web application's architecture visually and ask an AI assistant how its components work.
 - [React](https://react.dev) - JavaScript library for building user interfaces from reusable components, the base of most modern web frontends.
@@ -397,6 +398,7 @@
 - [Visual Studio](https://visualstudio.microsoft.com) - Microsoft's full-featured IDE for .NET, C++, desktop, web and game development with debuggers and profilers.
 - [Visual Studio Code](https://code.visualstudio.com/) - Microsoft free source-code editor: IntelliSense, debugging, Git integration, extensions marketplace; Windows/macOS/Linux.
 - [Vitest](https://vitest.dev) - Vite-powered JavaScript test runner with Jest-compatible API, coverage and snapshots.
+- [Void](https://voideditor.com/) - Open-source AI IDE: bring swarms of agents and shared memory to your coding team in a fork of VS Code.
 - [Zed](https://zed.dev/) - High-performance collaborative code editor written in Rust: multiplayer editing, AI assistance, fast UI; free, GPL/MIT mix.
 - [Zettlr](https://zettlr.com/) - GPL-licensed Markdown workbench for researchers and long-form writers, producing citation-ready notes and papers locally.
 ↑ [back to top](#)

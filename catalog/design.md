@@ -4,16 +4,16 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) ← | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 845**
+**Items in this section: 848**
 
 ## Contents
-- [3D](#3d) (656)
-- [Animations](#animations) (19)
+- [3D](#3d) (657)
+- [Animations](#animations) (20)
 - [Fonts](#fonts) (17)
 - [Icons](#icons) (15)
 - [Maps](#maps) (18)
 - [Tools](#tools) (52)
-- [UI Libraries](#ui-libraries) (63)
+- [UI Libraries](#ui-libraries) (64)
 - [Other](#other) (5)
 
 ## 3D
@@ -510,6 +510,7 @@
 - [Sequential trichrome - The Ground Wire](https://cpp-3d-styles.petergostev.chatgpt.site/#12b) - Sequential trichrome C++ 3D style: Forked lightning strikes a tall metal wind pump beside a red barn under dark storm clouds.
 - [Sgraffito in the round - The Fastest Furrow](https://cpp-3d-styles.petergostev.chatgpt.site/#41b) - A tiny motorcyclist in red follows three golden rake teeth along pale grooves in dark clay. A Sgraffito in the round C++ 3D piece from the Craft collection.
 - [Shadow moire - The First Stitch to Go](https://cpp-3d-styles.petergostev.chatgpt.site/#103c) - Shadow moire C++ 3D style: Dark concentric rings trace a bulge in orange fabric beside a taut braided cord.
+- [Shap-E](https://github.com/openai/shap-e) - OpenAI research model that generates 3D objects conditioned on text or images; MIT-licensed code for text-to-3D.
 - [Shattered still life - One for the House](https://cpp-3d-styles.petergostev.chatgpt.site/#23d) - A cork flies past a green bottle as red droplets spill from toppling glasses over a chequered table. A Shattered still life C++ 3D piece from the Fine art collection.
 - [Sheared mohair marionettes - Just a Little Off the Top](https://cpp-3d-styles.petergostev.chatgpt.site/#04d) - 'Just a Little Off the Top' (Sheared mohair marionettes): A dog in a striped barber's cape looks up at the shaved patch between its long brown ears.
 - [Sheared velvet downhill - The Crevasse in the Sofa](https://cpp-3d-styles.petergostev.chatgpt.site/#37a) - A miniature skier leaves two silver tracks in blue velvet and jumps the gap between cushions. (Sheared velvet downhill; 'The Crevasse in the Sofa').
@@ -681,6 +682,7 @@
 - [Anime.js](https://animejs.com/) - Lightweight JavaScript animation library: timelines, easing and SVG morphing for web interfaces with a small footprint.
 - [DesignBookmark Motion](https://designbookmark.com/motion) - Gallery of animated UI components, each with a copyable prompt for AI coding agents; web.
 - [Effekseer](https://github.com/effekseer/effekseer) - Visual particle-effects editor for games; exports to Unity, Unreal, Godot, DxLib and Cocos2d-x with runtime libraries included.
+- [GSAP](https://github.com/greensock/GSAP) - GreenSock Animation Platform: high-performance JavaScript animation library for any JS project; free with every plugin included.
 - [GSAP UI](https://gsap.com/ui/) - GSAP UI animation plugins for web interfaces including Flip, Draggable and SplitText
 - [Jitter](https://jitter.video/) - Web based collaborative motion design tool with AI generated animations
 - [Kawai Text Animations](https://kawai-text-animation.pages.dev/) - Browser gallery of 100 text animations: preview them, pick the ones you like and copy the code straight into a site.
@@ -814,6 +816,7 @@
 ## UI Libraries
 - [21st.dev](https://21st.dev/) - Library of 12,000+ crafted React and Tailwind CSS components and templates from design engineers; browse, preview live, install free.
 - [A2UI](https://github.com/a2ui-project/a2ui) - Open standard letting agents generate rich user interfaces: agent sends declarative JSON describing UI intent, client renders with native Flutter, Angular or Lit components; Apache-2.0.
+- [AffectUI](https://github.com/flohoeller/affectui) - Open-source React UI kit for AI agents: components for agent trees, tool calls, traces, handoffs and approvals, installed via shadcn or MCP.
 - [Ant Design Vue](https://antdv.com/) - Enterprise-grade Ant Design component library for Vue 2/3 with SSR and Electron support.
 - [assistant-ui](https://github.com/assistant-ui/assistant-ui) - Open-source TypeScript/React library providing prebuilt, shadcn-style UI components (thread, composer, message primitives) for building AI chat interfaces in React apps.
 - [Astryx](https://github.com/meta/astryx) - Meta's open-source design system, fully customizable and built agent-ready: components and tokens an AI agent can understand and apply consistently.

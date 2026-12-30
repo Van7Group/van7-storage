@@ -3,7 +3,7 @@
 [Search the live catalog](https://van7-moldova.com/labs/catalog/) · [Import and metadata guide](docs/catalog.md)
 
 <!-- generated:summary -->
-Public catalog of **5,664 tools** across **122 categories** for AI agents and automation.
+Public catalog of **5,694 tools** across **122 categories** for AI agents and automation.
 <!-- end:summary -->
 
 Catalog data: CC0-1.0.
@@ -36,12 +36,12 @@ Raw URLs to fetch:
 <!-- generated:sections -->
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1361 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 1372 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 322 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 543 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 557 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 163 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
-| [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 845 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
-| [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 431 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
+| [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 848 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
+| [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 433 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
 | [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 120 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 100 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
 | [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 380 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
@@ -57,10 +57,10 @@ Raw URLs to fetch:
 ## Free and open-source picks
 
 <!-- generated:pricing -->
-[1,040 entries](catalog/free.md) have a tag based on their description.
+[1,045 entries](catalog/free.md) have a tag based on their description.
 
 - `free` (41) requires no key, account or payment card.
-- `oss` (862) covers open source, open weights and self-hosted tools.
+- `oss` (867) covers open source, open weights and self-hosted tools.
 - `freemium` (137) offers a free tier alongside paid plans.
 
 An untagged entry has no recorded pricing information.
@@ -72,27 +72,27 @@ An untagged entry has no recorded pricing information.
 ## Top subcategories
 
 <!-- generated:top -->
-[3D / Design](catalog/design.md#3d) (656) · [AI Agents / AI & Agents](catalog/ai.md#ai-agents) (411) · [Developer Tools / Development](catalog/dev.md#developer-tools) (240) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (204) · [Courses / Knowledge](catalog/edu.md#courses) (167) · [Pentest / Hacking](catalog/hack.md#pentest) (154) · [Defense / Hacking](catalog/hack.md#defense) (153) · [Skills / AI & Agents](catalog/ai.md#skills) (129) · [Trading / Business](catalog/biz.md#trading) (129) · [Browser / Automation](catalog/auto.md#browser) (125) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (116) · [Local Models / AI & Agents](catalog/ai.md#local-models) (105)
+[3D / Design](catalog/design.md#3d) (657) · [AI Agents / AI & Agents](catalog/ai.md#ai-agents) (411) · [Developer Tools / Development](catalog/dev.md#developer-tools) (241) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (204) · [Courses / Knowledge](catalog/edu.md#courses) (167) · [Pentest / Hacking](catalog/hack.md#pentest) (154) · [Defense / Hacking](catalog/hack.md#defense) (153) · [Skills / AI & Agents](catalog/ai.md#skills) (137) · [Trading / Business](catalog/biz.md#trading) (129) · [Browser / Automation](catalog/auto.md#browser) (125) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (116) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (112)
 <!-- end:top -->
 
 ## Recently added
 
 <!-- generated:recent -->
-- [OrionSpace](https://orionspace.app/) - Pocket AI agent for Apple devices: an agent of your own that keeps things handled so you have time for yourself.
-- [Tucano](https://github.com/eduwxyz/tucano) - Open-source multi-agent desktop app: agent teams, channels, approvals and visible control of every action.
-- [Caddy AI](https://caddy.app/) - Personal AI you text on iMessage, RCS or WhatsApp: free in beta, with calendars, reminders and daily tasks.
-- [AgenticOS](https://github.com/vstorm-co/agenticos) - Open-source self-hosted AI agent platform for company teams: workflows, channels, memory scopes and model routing.
-- [Kimi Claw](https://www.kimi.ai/bot) - Moonshot AI cloud-hosted agent: 24/7 assistant with long-term memory, Claw groups and one-click OpenClaw deployment.
-- [ChatGPT Dots](https://chatgpt.com/dots/) - OpenAI Dots: proactive personal assistants inside ChatGPT that keep working on tasks and get to know how you work.
-- [Coucou](https://github.com/Louis-CFM/coucou) - Open-source tiny friend in your Mac notch and on iPhone that watches your AI coding agents like Claude Code and Codex.
-- [Alfi (Text.ai)](https://www.text.ai/) - Alfi by Text.ai keeps your group chat alive: an AI participant that replies and helps in group conversations.
-- [Martin](https://www.trymartin.com/) - AI personal assistant you can call, text or email: manages inbox, calendar, reminders and wake-up calls.
-- [Persona](https://meetagent.com/) - Persona AI agent, now sold as Agent with the $179 Agent Band: iMessage assistant and a screenless wearable.
-- [Orbits](https://tryorbits.com/) - Bit by Orbits: shared AI assistant for running a family home, with calendars, reminders and household tasks on phone.
-- [Boba](https://boba.app/) - Free AI assistant for group chats from humans&: helps plan, decide and get things done together.
-- [Noodle](https://usenoodle.app/) - Personal AI agents across your Mac and iPhone: open-source app for running bots on your own devices.
-- [Go Bot](https://github.com/xyc999-ai/go-bot) - Self-hosted Go agent harness with per-account containers: open-source alternative to Muse, Grok Bot and Dots.
-- [Crew](https://crew.you/) - AI work assistant for briefings, meetings and email drafts, with apps, voice mode and messenger channels.
+- [Void](https://voideditor.com/) - Open-source AI IDE: bring swarms of agents and shared memory to your coding team in a fork of VS Code.
+- [Treg Free](https://freeapi.now/) - API gateway for AI agents offering a daily free quota for search, email and data enrichment services.
+- [HyperFrames (OpenAI plugin)](https://github.com/openai/plugins/tree/main/plugins/hyperframes) - OpenAI Codex plugin for HyperFrames: author and render videos from HTML, CSS and GSAP with skills for captions, audio visuals and blocks.
+- [Speech (OpenAI skill)](https://github.com/openai/skills/tree/main/skills/.curated/speech) - OpenAI curated Codex skill for text-to-speech: narration, voiceovers and batch speech clips via the OpenAI Audio API and a bundled CLI.
+- [OpenAI Plugins](https://github.com/openai/plugins) - Official OpenAI plugin catalog for Codex and ChatGPT: integrations for Figma, Remotion, Slack, Stripe, Canva and other tools.
+- [Sora Sample App](https://github.com/openai/openai-sora-sample-app) - OpenAI sample app to get started with the Video API and Sora: generate and remix AI videos from prompts and images.
+- [Shap-E](https://github.com/openai/shap-e) - OpenAI research model that generates 3D objects conditioned on text or images; MIT-licensed code for text-to-3D.
+- [Figma (OpenAI plugin)](https://github.com/openai/plugins/tree/main/plugins/figma) - OpenAI Codex plugin for Figma design-to-code workflows: read frames, generate UI code, create designs and design system libraries.
+- [Imagegen (OpenAI skill)](https://github.com/openai/skills/tree/main/skills/.system/imagegen) - OpenAI system skill for Codex: generate and edit raster images such as photos, illustrations, textures, sprites, mockups and cutouts.
+- [OpenAI.fm](https://github.com/openai/openai-fm) - Open-source demo for the OpenAI Speech API: try text-to-speech voices, tune instructions and build voice experiences in the browser.
+- [Game Studio (OpenAI plugin)](https://github.com/openai/plugins/tree/main/plugins/game-studio) - OpenAI Codex plugin for browser games: guided 2D and 3D workflows, asset pipelines, sprites, three.js and Phaser skills, and playtesting support.
+- [Hatch Pet (OpenAI skill)](https://github.com/openai/skills/tree/main/skills/.curated/hatch-pet) - OpenAI curated Codex skill that creates, repairs and packages animated pets and spritesheets from character art or brand cues.
+- [Remotion (OpenAI plugin)](https://github.com/openai/plugins/tree/main/plugins/remotion) - OpenAI Codex plugin with Remotion skills: best practices, animations, captions, 3D, maps and rendering for programmatic React videos.
+- [GSAP](https://github.com/greensock/GSAP) - GreenSock Animation Platform: high-performance JavaScript animation library for any JS project; free with every plugin included.
+- [AffectUI](https://github.com/flohoeller/affectui) - Open-source React UI kit for AI agents: components for agent trees, tool calls, traces, handoffs and approvals, installed via shadcn or MCP.
 <!-- end:recent -->
 
 ## How to read an entry

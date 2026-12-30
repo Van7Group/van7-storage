@@ -9,9 +9,9 @@ description: `oss` (open source, open weights or self-hostable), `free` (usable 
 account or card) or `freemium` (a free tier exists next to paid plans). Entries without a tag
 are not listed — the catalog does not know their price, and guessing would be worse than saying so.
 
-**Items: 1040** — free 41 · oss 862 · freemium 137
+**Items: 1045** — free 41 · oss 867 · freemium 137
 
-## AI & Agents (348)
+## AI & Agents (350)
 - [9router](https://github.com/decolua/9router) `oss` - Self-hosted MIT router for coding CLIs (Claude Code, Codex, Cursor, Cline, Copilot): one OpenAI-compatible endpoint over 40+ providers with automatic fallback to cheap or free tiers.
 - [ADK Python](https://github.com/google/adk-python) `oss` - Google Agent Development Kit for Python: code-first framework to build, evaluate and deploy AI agents and multi-agent workflows with tools and MCP; pip install google-adk; Apache-2.0.
 - [Agency Agents](https://github.com/msitarzewski/agency-agents) `oss` - Collection of role-based AI agents for Claude Code: frontend, marketing, QA and other specialists as ready-to-install markdown subagents; desktop app for macOS, Linux, Windows; MIT.
@@ -242,6 +242,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) `oss` - Lightweight open-source framework for building multi-agent workflows with tools, handoffs, and tracing.
 - [OpenAI Cookbook](https://github.com/openai/openai-cookbook) `oss` - Collection: example code and guides for common tasks with the OpenAI API (RAG, embeddings, function calling, evals); mostly Python notebooks; MIT.
 - [OpenAI Evals](https://github.com/openai/evals) `oss` - Framework for evaluating LLMs and LLM systems, plus an open-source registry of benchmarks and eval templates.
+- [OpenAI.fm](https://github.com/openai/openai-fm) `oss` - Open-source demo for the OpenAI Speech API: try text-to-speech voices, tune instructions and build voice experiences in the browser.
 - [OpenArt](https://openart.ai/) `freemium` - AI art platform: image and video generation, model marketplace, character training; daily free credits.
 - [Openbot](https://github.com/CopilotKit/openbot) `oss` - Open-source AI coworkers from CopilotKit: each has its own computer with a browser, files and tools, every action is approved before and logged after. Works with any AG-UI agent.
 - [Openbots r2hu1](https://github.com/r2hu1/openbots) `oss` - Self-hosted agent teams with their own cloud desktops: AI coworkers that access apps and deliver finished work.
@@ -318,6 +319,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Slack MCP Server (korotovsky)](https://github.com/korotovsky/slack-mcp-server) `oss` - MCP server for Slack that needs no extra permissions: channels, DMs, group DMs, apps and smart history fetching; MIT.
 - [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) `oss` - 14 agent skills for social research via ScrapeCreators API: outlier posts, comment mining, transcripts, competitor teardown, ad libraries, trends, influencers; npx skills add; MIT.
 - [Social Media Skills](https://github.com/charlie947/social-media-skills) `oss` - 17 markdown skills for Codex/Claude: LinkedIn profile/posts, post scoring, niche research, content planning, Reel/YouTube thumbnails, carousels/infographics. Plugin/skill/zipped install. MIT.
+- [Sora Sample App](https://github.com/openai/openai-sora-sample-app) `oss` - OpenAI sample app to get started with the Video API and Sora: generate and remix AI videos from prompts and images.
 - [Supabase MCP](https://github.com/supabase/mcp) `oss` - Official MCP server for Supabase projects: manage tables, fetch logs and configs, run queries and generate TypeScript types for AI assistants; npx @supabase/mcp-server-supabase; Apache-2.0.
 - [superCMO Skills](https://github.com/SupercmoHQ/superCMO-skills) `oss` - Open-source skills for any AI agent (Claude, Cursor, Hermes) to generate end-to-end marketing campaigns: UGC videos, ad videos and product photography; Apache-2.0.
 - [SWE-AF](https://github.com/Agent-Field/SWE-AF) `oss` - Autonomous software engineering fleet of AI agents: plan, code, test and ship production-grade pull requests on AgentField; Apache-2.0.
@@ -551,9 +553,10 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Zulip](https://zulip.com) `oss` - Open-source team chat with threaded conversations, self-hosting and a full API.
 ↑ [back to top](#)
 
-## Design (40)
+## Design (42)
 - [A2UI](https://github.com/a2ui-project/a2ui) `oss` - Open standard letting agents generate rich user interfaces: agent sends declarative JSON describing UI intent, client renders with native Flutter, Angular or Lit components; Apache-2.0.
 - [Adobe Express](https://www.adobe.com/express/) `freemium` - Adobe Express design tool with templates for graphics, social posts, photos, and short videos; free tier.
+- [AffectUI](https://github.com/flohoeller/affectui) `oss` - Open-source React UI kit for AI agents: components for agent trees, tool calls, traces, handoffs and approvals, installed via shadcn or MCP.
 - [Astryx](https://github.com/meta/astryx) `oss` - Meta's open-source design system, fully customizable and built agent-ready: components and tokens an AI agent can understand and apply consistently.
 - [Baked AI Brand Kit](https://baked.design/ai-brand-kit/) `free` - Paste your website and get a brand kit AI understands: colors, fonts, logo and voice as DESIGN.md, BRAND.md, SKILL.md for Claude, ChatGPT, Cursor; free, no sign up.
 - [Blender](https://www.blender.org) `oss` - Open-source 3D creation suite for modeling, animation, rendering, VFX and video editing.
@@ -586,6 +589,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Recraft AI](https://www.recraft.ai/) `freemium` - AI design generator for designers: vector and raster images, brand styles, mockups; free plan with daily credits.
 - [Rive](https://rive.app/) `oss` - Real time 2D and 3D design and animation engine with editor, CLI and open source runtimes
 - [Sand3D](https://sandflow.ai/sand3d/) `oss` - 3D library of 100K open-source objects written as code (Sand3D); dataset on Hugging Face, GitHub library, meshes for Blender, three.js and glTF.
+- [Shap-E](https://github.com/openai/shap-e) `oss` - OpenAI research model that generates 3D objects conditioned on text or images; MIT-licensed code for text-to-3D.
 - [Tabler Icons](https://tabler.io/icons) `oss` - Free open-source SVG icon set with 6500+ icons: adjustable size, colour and stroke, packaged for React, Vue, Figma and more.
 - [tldraw](https://tldraw.com/) `oss` - Open-source infinite canvas SDK and whiteboard in TypeScript; build custom collaborative diagram apps; self-host
 - [UIBall](https://uiball.com/ldrs/) `oss` - Free open-source loading animations as copy-paste HTML or drop-in web components, compatible with any modern framework.
@@ -594,7 +598,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Webstudio](https://webstudio.is/) `oss` - Open-source visual website builder: full CSS control, headless CMS (Ghost/Strapi/Notion/Airtable), auto WebP/AVIF, CLI/MCP. Publish to Webstudio Cloud or export/self-host (Pages, Netlify, Vercel).
 ↑ [back to top](#)
 
-## Development (81)
+## Development (82)
 - [ADCode](https://adcode.bluethenics.com/versions) `oss` - Free AI code editor: chat, helper agents, tools, preview, automations, AGENTS.md support; Windows/Linux deb/AppImage/Store; Apache-2.0.
 - [Apache Ant](https://ant.apache.org/) `oss` - Classic Java build tool driven by XML buildfiles; legacy but still maintained; free, Apache-2.0.
 - [Apache Maven](https://maven.apache.org/) `oss` - Java build and dependency management tool: POM model, repositories, plugins; free, Apache-2.0.
@@ -673,6 +677,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Trello](https://trello.com/) `freemium` - Visual kanban boards for task management with checklists and automation; free tier plus paid plans.
 - [Unleash](https://www.getunleash.io) `oss` - Feature flag service with an open-source core, gradual rollouts and A/B experimentation.
 - [UrBackup](https://www.urbackup.org) `oss` - Client/server network backup for Windows and Linux; open source.
+- [Void](https://voideditor.com/) `oss` - Open-source AI IDE: bring swarms of agents and shared memory to your coding team in a fork of VS Code.
 - [Wave Terminal](https://www.waveterm.dev/) `oss` - Open source AI-native terminal with file previews, remote file editing and built-in browser
 - [Woodpecker](https://woodpecker-ci.org/) `oss` - Simple self-hosted CI/CD engine with pipelines defined in YAML, supporting GitHub, GitLab, Gitea and Forgejo without vendor lock-in.
 - [Zed](https://zed.dev/) `oss` - High-performance collaborative code editor written in Rust: multiplayer editing, AI assistance, fast UI; free, GPL/MIT mix.
