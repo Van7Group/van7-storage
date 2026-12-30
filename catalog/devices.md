@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) ← | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 120**
+**Items in this section: 121**
 
 ## Contents
 - [Android](#android) (61)
-- [Emulators](#emulators) (23)
+- [Emulators](#emulators) (24)
 - [Operating Systems](#operating-systems) (25)
 - [Virtual Machines](#virtual-machines) (8)
 - [Other](#other) (3)
@@ -86,6 +86,7 @@
 - [Cemu](https://cemu.info/) - Wii U emulator for Windows: runs most of the library, upscaling to 4K.
 - [Docker Android](https://github.com/budtmo/docker-android) - Android emulator in Docker: a full Android with VNC/noVNC access, video stream, ADB. For testing apps, bots and automation in the cloud.
 - [Escrpy](https://github.com/viarotel-org/escrcpy) - Desktop GUI for scrcpy: mirror and control an Android phone from a computer with mouse, keyboard, file transfer and screen recording.
+- [iDroid](https://github.com/tiann/iDroid) - Runs iOS and iPadOS natively on arm64 Android in an app, downloading Apple firmware during setup; needs 6 GB RAM, 50 GB free and a supported GPU.
 - [KytyPS5](https://github.com/KytyPS5/KytyPS5) - Open-source PS5 translation layer (Windows/Linux/macOS), Kyty fork. Vulkan 1.3, shader recompiler, Qt 6 launcher. GPL-2.0, active; boots Unreal/Unity/custom titles.
 - [Lamda](https://github.com/firerpa/lamda) - Android device control platform for automation: WebRTC screen streaming, UI and OCR automation, Frida hooks and proxy control.
 - [LD Player](https://www.ldplayer.net/) - Android emulator for Windows: run mobile games and apps on PC with key mapping, multi-instance support and high frame rates.

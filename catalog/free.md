@@ -9,9 +9,9 @@ description: `oss` (open source, open weights or self-hostable), `free` (usable 
 account or card) or `freemium` (a free tier exists next to paid plans). Entries without a tag
 are not listed — the catalog does not know their price, and guessing would be worse than saying so.
 
-**Items: 1074** — free 41 · oss 896 · freemium 137
+**Items: 1078** — free 41 · oss 899 · freemium 138
 
-## AI & Agents (376)
+## AI & Agents (377)
 - [9router](https://github.com/decolua/9router) `oss` - Self-hosted MIT router for coding CLIs (Claude Code, Codex, Cursor, Cline, Copilot): one OpenAI-compatible endpoint over 40+ providers with automatic fallback to cheap or free tiers.
 - [ADK Python](https://github.com/google/adk-python) `oss` - Google Agent Development Kit for Python: code-first framework to build, evaluate and deploy AI agents and multi-agent workflows with tools and MCP; pip install google-adk; Apache-2.0.
 - [Agency Agents](https://github.com/msitarzewski/agency-agents) `oss` - Collection of role-based AI agents for Claude Code: frontend, marketing, QA and other specialists as ready-to-install markdown subagents; desktop app for macOS, Linux, Windows; MIT.
@@ -388,6 +388,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Z.ai Chat](https://chat.z.ai) `freemium` - Free web AI chat and agent by Z.ai (GLM models) at chat.z.ai; no login for basic use, paid plan for heavier workloads.
 - [Zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) `oss` - Fast, small and fully autonomous AI personal assistant infrastructure in Rust: any OS and platform, deploy anywhere, swap models and channels; Apache-2.0.
 - [Zro](https://zro.moonmath.ai) `oss` - Private, zero-retention inference endpoint for coding agents; OpenAI-compatible API, multi-region, open-source serving stack.
+- [Zé Bot (MeuZé)](https://meuze.com.br/) `freemium` - Local-first desktop workspace for creating, coordinating and tracking AI agents, with shared memory, MCP tools, routines and approvals.
 ↑ [back to top](#)
 
 ## Automation (66)
@@ -710,7 +711,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Zed](https://zed.dev/) `oss` - High-performance collaborative code editor written in Rust: multiplayer editing, AI assistance, fast UI; free, GPL/MIT mix.
 ↑ [back to top](#)
 
-## Devices (46)
+## Devices (47)
 - [Aegis](https://f-droid.org/packages/com.beemdevelopment.aegis/) `oss` - FOSS two-factor app for Android: TOTP/HOTP, encrypted vault, backups; GPL-3.0.
 - [agent-device](https://github.com/callstack/agent-device) `oss` - Mobile app automation for AI coding agents: inspect, control, debug and verify iOS, Android, HarmonyOS, TV and web apps via CLI, built-in MCP server or Node.js API; npm; MIT.
 - [Amaze File Manager](https://github.com/TeamAmaze/AmazeFileManager) `oss` - Open-source material-design file manager for Android with root support, SMB/FTP and compression; GPL-3.0; on F-Droid.
@@ -728,6 +729,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Fossify File Manager](https://github.com/FossifyOrg/File-Manager) `oss` - FOSS file manager, view of internal storage and SD card, no ads or internet permission; continuation of Simple File Manager; GPL-3.0.
 - [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) `oss` - FOSS music player, no ads or internet permission; continuation of Simple Music Player; GPL-3.0.
 - [HeliBoard](https://github.com/Helium314/HeliBoard) `oss` - Fork of OpenBoard with more layouts, gestures and optional autocomplete; privacy-conscious, no network; Android, GPL-3.0; on F-Droid.
+- [iDroid](https://github.com/tiann/iDroid) `oss` - Runs iOS and iPadOS natively on arm64 Android in an app, downloading Apple firmware during setup; needs 6 GB RAM, 50 GB free and a supported GPU.
 - [IVPN](https://www.ivpn.net/) `oss` - Privacy-focused VPN: WireGuard, multihop, no-logs audited; paid with free trial; open-source apps.
 - [Joplin](https://github.com/laurent22/joplin) `oss` - Open-source notes and to-do app with Markdown, E2EE sync via Nextcloud/Dropbox/Joplin Cloud; desktop, mobile, CLI; AGPL-3.0.
 - [K-9 Mail](https://k9mail.app/) `oss` - Open-source Android email client over IMAP/POP, now the base of Thunderbird for Android; GPL-2.0+.
@@ -772,7 +774,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Stockfish](https://stockfishchess.org) `oss` - Strong open-source chess engine used by analysis tools and online platforms.
 ↑ [back to top](#)
 
-## Hacking (118)
+## Hacking (119)
 - [AIDE](https://aide.github.io/) `oss` - Advanced Intrusion Detection Environment: file and directory integrity checker via db of hashes; free, GPL.
 - [Anchore Engine](https://github.com/anchore/anchore-engine) `oss` - Service scanning container images against vulnerability and policy checks; free, Apache-2.0; successor Anchore Enterprise.
 - [angr](https://github.com/angr/angr) `oss` - Platform-agnostic binary analysis framework: symbolic execution, decompilation, control-flow and data-dependency analysis, value-set analysis, program instrumentation; Python 3; BSD-2-Clause.
@@ -821,6 +823,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Greenbone GVM](https://github.com/greenbone/openvas-scanner) `oss` - Open-source vulnerability scanner and manager with a huge feed of network tests, part of the Greenbone Community Edition.
 - [GRR Rapid Response](https://github.com/google/grr) `oss` - Google incident response framework: remote live forensics, artifact collection, hunt across fleets; free, Apache-2.0.
 - [Guymager](https://sourceforge.net/projects/guymager/) `oss` - Forensic imager for Linux: fast EWF/dd image acquisition with verification; free, GPL.
+- [HackBrowserData](https://github.com/moonD4rk/HackBrowserData) `oss` - Go CLI for authorized security testing, incident response and digital forensics that decrypts and exports passwords, cookies and history from 29 browsers.
 - [HashiCorp Vault](https://developer.hashicorp.com/vault) `oss` - Secrets management: dynamic credentials, encryption as a service, PKI; free self-hosted core, paid cloud.
 - [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) `oss` - MCP server letting AI agents operate 150+ cybersecurity tools for authorized pentesting (recon, scanning, exploitation tooling); MIT; 13k stars.
 - [IDA Pro MCP](https://github.com/mrexodia/ida-pro-mcp) `oss` - MCP server for 'vibe reversing' in IDA Pro 8.3+/9: LLM-guided decompile, analyze and inspect via tools exposed to any MCP client; Python 3.11, uv, idalib; MIT.
@@ -1015,7 +1018,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Wikisource](https://wikisource.org) `free` - Free library of source texts transcribed and maintained by volunteers.
 ↑ [back to top](#)
 
-## Media (34)
+## Media (35)
 - [7-Zip](https://www.7-zip.org) `oss` - Free open-source file archiver for Windows with high compression ratios and support for many formats.
 - [AnyDoc](https://github.com/firecrawl/anydoc) `oss` - Open-source document parser from Firecrawl: PDF, DOCX, PPTX, images → markdown/structure via LLM. A replacement for proprietary parsers.
 - [BlitzRecorder](https://blitzrecorder.com/) `oss` - Open-source Mac app to record screen and face, cut pauses, and export in 4K for YouTube or Shorts.
@@ -1048,6 +1051,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Reelfolio](https://reelfolio.io) `freemium` - Turn screenshots and screen recordings into polished portfolio showreels: 245+ motion styles, drag-and-drop editor, cloud render in 16:9, 9:16 and square; freemium.
 - [Shotcut](https://shotcut.org/) `oss` - Free open-source cross-platform video editor for Windows, macOS and Linux with a wide format support and no import required.
 - [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) `oss` - Open-source OCR engine with training tools and bindings for many languages.
+- [trackerslist](https://github.com/ngosang/trackerslist) `oss` - Daily-updated lists of public BitTorrent trackers (best, all, UDP, HTTP, HTTPS, WS, I2P) with ready-to-use TXT links and mirrors.
 - [Unlimited-OCR](https://huggingface.co/baidu/Unlimited-OCR) `oss` - Baidu open vision-language OCR model for one-shot long-horizon parsing of long documents, images and PDFs, multilingual; weights on Hugging Face and GitHub; MIT.
 - [WolfCut (Concat)](https://github.com/jub0t/WolfCut) `oss` - Free open-source CapCut replacement: multi-track video editing, auto-subtitles (whisper locally), TTS, no watermark — Rust, fully offline, Win/macOS/Linux/Android.
 ↑ [back to top](#)

@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) ← | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 246**
+**Items in this section: 247**
 
 ## Contents
 - [Compression](#compression) (28)
 - [Images](#images) (45)
 - [OCR](#ocr) (24)
-- [Torrents & Downloads](#torrents--downloads) (32)
+- [Torrents & Downloads](#torrents--downloads) (33)
 - [Video Editing](#video-editing) (97)
 - [Other](#other) (20)
 
@@ -146,6 +146,7 @@
 - [Telegram Video Downloader - TVDownloader](https://tvdownloader.com) - Chrome extension: downloads videos, images and audio from Telegram Web in one click, including private-group media, with original file titles.
 - [torlink](https://github.com/baairon/torlink) - program for searching and downloading torrents right from the terminal (command line), with no setup at all.
 - [Torrie](https://torrie.download/) - Run a free, native macOS BitTorrent client with plugins, a web remote, and a JSON-RPC API, built in Rust with a GPU-accelerated interface.
+- [trackerslist](https://github.com/ngosang/trackerslist) - Daily-updated lists of public BitTorrent trackers (best, all, UDP, HTTP, HTTPS, WS, I2P) with ready-to-use TXT links and mirrors.
 - [TurboFiles](https://martinonami.github.io/TurboFiles/) - Manage file transfers to remote servers in a free, open-source desktop app for macOS, Windows and Linux, with an AI assistant that acts on your files.
 - [Video Downloader Plus](https://vidow.io) - Chrome extension: detects and downloads videos from any website, capturing HLS, DASH and MP4 streams up to 8K, merging audio and video, converting formats and casting to TV.
 - [Video DownloadHelper](https://downloadhelper.net) - Browser extension that downloads video and audio from thousands of sites, with format conversion and batch capture.

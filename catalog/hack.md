@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) ← | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 381**
+**Items in this section: 383**
 
 ## Contents
 - [Brute Force](#brute-force) (11)
 - [DDoS](#ddos) (2)
-- [Defense](#defense) (154)
+- [Defense](#defense) (155)
 - [Pentest](#pentest) (154)
 - [Phishing](#phishing) (10)
-- [Tools](#tools) (37)
+- [Tools](#tools) (38)
 - [Other](#other) (13)
 
 ## Brute Force
@@ -96,6 +96,7 @@
 - [Grsecurity](https://grsecurity.net/) - Hardened Linux kernel patches and RBAC system; commercial subscriptions for stable patches; free test patches historically.
 - [Grype](https://github.com/anchore/grype) - Vulnerability scanner for container images, filesystems and SBOMs.
 - [Guymager](https://sourceforge.net/projects/guymager/) - Forensic imager for Linux: fast EWF/dd image acquisition with verification; free, GPL.
+- [HackBrowserData](https://github.com/moonD4rk/HackBrowserData) - Go CLI for authorized security testing, incident response and digital forensics that decrypts and exports passwords, cookies and history from 29 browsers.
 - [HashiCorp Vault](https://developer.hashicorp.com/vault) - Secrets management: dynamic credentials, encryption as a service, PKI; free self-hosted core, paid cloud.
 - [HCL AppScan](https://www.hcl-software.com/appscan) - Application security testing suite: SAST, DAST, IAST for web and mobile; paid commercial.
 - [Infisical](https://infisical.com) - Secrets management platform for apps, CI and AI agents with CLI and SDKs.
@@ -375,6 +376,7 @@
 - [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) - Identifies file types, packers, compilers and protectors of executables on Windows, Linux and macOS with signatures.
 - [dnSpy](https://github.com/dnSpy/dnSpy) - .NET debugger and assembly editor for decompiling, editing and debugging .NET binaries without source code.
 - [EMBA](https://github.com/e-m-b-a/emba) - Firmware security analyzer that unpacks images, detects binaries and checks for weak configurations and known vulnerabilities.
+- [ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) - ESP32 firmware suite of WiFi and Bluetooth offensive and defensive tools: deauthentication, wardriving, beacon, port scanning and ESP32-C5/S2 support.
 - [F Society](https://github.com/Manisso/fsociety) - Penetration testing framework that bundles a large collection of offensive security scripts and tools behind one menu.
 - [Firmware Analysis Toolkit](https://github.com/attify/firmware-analysis-toolkit) - Firmware security research platform combining binary analysis, taint tracing and emulation for IoT and embedded devices.
 - [Ghidra](https://github.com/NationalSecurityAgency/ghidra) - A legendary reverse engineering framework from the NSA: disassembler + decompiler, analysis of binaries of any architecture, scripts in Java/Python. A standard for RE and malware analysis. Current version 12.1.3.

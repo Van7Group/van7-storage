@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [AI & Agents](ai.md) ← | [Automation](auto.md) | [Business](biz.md) | [Communications](chat.md) | [Design](design.md) | [Development](dev.md) | [Devices](devices.md) | [Games](games.md) | [Hacking](hack.md) | [Infrastructure](infra.md) | [Knowledge](edu.md) | [Life](life.md) | [Media](media.md) | [Networks & Hardware](net.md) | [OSINT](osint.md) | [Windows](win.md)
 
-**Items in this section: 1410**
+**Items in this section: 1411**
 
 ## Contents
 - [Agent Memory](#agent-memory) (79)
-- [AI Agents](#ai-agents) (412)
+- [AI Agents](#ai-agents) (413)
 - [AI Images](#ai-images) (51)
 - [AI Search](#ai-search) (34)
 - [AI Security](#ai-security) (64)
@@ -518,6 +518,7 @@
 - [Zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) - Fast, small and fully autonomous AI personal assistant infrastructure in Rust: any OS and platform, deploy anywhere, swap models and channels; Apache-2.0.
 - [Zeron](https://zeron.sh/) - Native local-first control plane to orchestrate Claude Code, Codex, Cursor, Devin and other coding agents from any device, with optional multi-device sync.
 - [Zeroshot](https://zeroshot.sh/) - QA workflow engine that routes coding agents through enforced review graphs with independent reviewers and repair loops, run via Docker.
+- [Zé Bot (MeuZé)](https://meuze.com.br/) - Local-first desktop workspace for creating, coordinating and tracking AI agents, with shared memory, MCP tools, routines and approvals.
 ↑ [back to top](#)
 
 ## AI Images
